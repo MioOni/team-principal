@@ -35,6 +35,7 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/05-open-questions.md` | Things still to decide |
 | `docs/06-physics-research.md` | Physics and race-modelling research, what we implement, confidence tags, gaps, regulation eras |
 | `docs/07-workplan.md` | Workplan: tooling reality, decisions needed, slice-by-slice tasks and exit criteria, risks, next three sessions |
+| `docs/08-management-design.md` | Management design: what team principals and technical directors really do, lessons from rival games' reviews, people model, meetings, delegation, performance, build-plan changes |
 
 ## Layout
 

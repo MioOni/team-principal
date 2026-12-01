@@ -19,6 +19,7 @@ investments, hires and strategies actually make the car faster.
 | AI teams | Rivals hire, develop, go bankrupt, and make both good and bad decisions |
 | Career start | Create your own team, or take over a backmarker |
 | Regulation eras | Era 1 = the 2014-2019 hybrid turbo + DRS rules (first playable era). Era 2 = the 2022-2025 ground-effect rules (second era, built after era 1). Each era is a data bundle, not hard-coded. See "Regulation eras" below |
+| Management | Management is most of the play time (owner, 1 Dec 2026). The player stays team principal and can wear the technical-director hat or delegate it. See "Management pillars" below and `08-management-design.md` |
 
 ## Management depth (target)
 
@@ -30,6 +31,17 @@ investments, hires and strategies actually make the car faster.
 - **Race weekend:** practice programmes, setup, qualifying, race strategy, safety car / weather gambles, live radio.
 - **Drivers:** contracts, morale, number-1/number-2 tension, reaction to team orders.
 - **Regulations:** rule changes that reshuffle the order. The first real example is the step from era 1 to era 2 (below).
+
+## Management pillars
+
+Proposed 1 Dec 2026, from the real jobs and the rival games' reviews (`08-management-design.md`). Not yet playtested.
+
+1. **Attention is the scarce resource.** A week has a few slots for meetings, one-to-ones and reviews. What you skip or delegate has a cost.
+2. **Hats and delegation.** People and culture, technical arbitration (the TD hat), race weekend, commercial, politics. Each is hands-on, supervised, delegated or autonomous.
+3. **People are individuals.** Hidden traits, goals, memories, relationships. You see estimates with error bars, not exact values.
+4. **State moves the sim, within bounds.** Morale, trust and culture change named parameters inside ranges seen in the data, and the screen always shows the causes.
+5. **Few meetings, each with a real decision.** No dominant answer, wording built from state, delegable. Fewer, better meetings beat many chores.
+6. **AI teams use the same rules.** No free information, no rubber-banding.
 
 ## Regulation eras
 

@@ -1,8 +1,8 @@
 # 07 — Workplan
 
-Status: draft v1, 1 Dec 2026. Living document: update it at the end of every working session (tick tasks, move dates, log decisions).
+Status: draft v2, 1 Dec 2026 (v2 adds the management design from `08-management-design.md`: a thin debrief loop after slice 2, slice 5 split and resized). Living document: update it at the end of every working session (tick tasks, move dates, log decisions).
 The slice list matches `04-roadmap.md`. The research behind each slice is in `06-physics-research.md`. The regulation-era decision is in
-`01-vision-and-decisions.md`.
+`01-vision-and-decisions.md`. The management systems are designed in `08-management-design.md`.
 
 **Sizes are rough.** A "session" means one long working chat like the ones so far. Treat every size as plus or minus 50%. There are
 no calendar dates yet, because we don't know how many sessions a week you can run. Tell us and we convert sizes to dates.
@@ -56,6 +56,11 @@ message instead of failing silently.
 | 7 | Allow package installs in the network settings (takes a new chat to apply) | Slice 6 for calibration, slice 7 for 3D | We work without installs through slices 0-5 | FastF1 calibration, Three.js, Tauri, Vite |
 | 8 | Working title and licence | Before anything is public | Keep "Team Principal" as a placeholder name and all rights reserved | Store page, public repo |
 | 9 | Playtest feedback after each slice: three bullets (felt right, felt wrong, confusing) | After each slice | We judge by exit criteria only, which misses feel | Every balancing decision |
+| 10 | Accept the management re-plan: a thin debrief loop after slice 2 (slice 2b) and slice 5 grown to 7-9 sessions (proposal, doc 08 section 12) | Before slice 3 | Yes | Slice order and sizes |
+| 11 | Meeting dialogue: structured choices with wording built from state, or free text lines? | Slice 5c | Structured choices | Meeting design |
+| 12 | Can the board sack you? | Slice 5 | Yes, as visible pressure you can see coming | Career loop, difficulty |
+
+More management questions (power-unit supply in era 1, gardening-leave rules, media, personal life of staff) are in `08-management-design.md` section 14. All have defaults, so none blocks slice 0 or 1.
 
 ---
 
@@ -66,16 +71,18 @@ message instead of failing silently.
 | 0 | Setup | Repo builds, tests run, one command makes a playable HTML file, era-1 data bundle loads | 1 | none |
 | 1 | Track + lap-time sim | Change wing level on a fictional circuit and see lap time, speed trace and sensitivities | 2-3 | 0 |
 | 2 | Race sim v1 | Watch a 10-car race in 2D, call pit stops, read a timing tower | 3-4 | 1 |
+| 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
-| 5 | Team management | A full season loop with staff, money, drivers, calendar and saves | 4-5 | 3, 4 |
+| 5 | Team management | A full season loop with staff, money, drivers, meetings, delegation, calendar and saves (sub-steps 5a-5f) | 7-9 | 3, 4, 2b |
 | 6 | Living world + era 2 | AI teams that hire, fail and go bankrupt, and a rule change into the ground-effect era | 4-6 | 5 |
 | 7 | 3D | Chase, cockpit and front-wing cameras, auto-drop to 2D at high speed | 3-4 | 3 (needs Three.js) |
 | 8 | Art, audio, polish | Your mockups applied, sound, onboarding, balancing | 3-5, ongoing | 5, art from you |
 | 9 | Desktop + release prep | Tauri build, saves on disk, licence and legal checks, store page | 2-3 | 6 |
 
-Cumulative: slices 0-2 about 6-8 sessions (first playable race). Slices 0-3 about 10-14 (**"Race day" playtest**). Slices 0-5 about 17-22
-(**"Season" playtest**). Slices 0-6 about 21-28 (**"Living world and era change" playtest**). Everything to release candidate about 29-40.
+Cumulative: slices 0-2 about 6-8 sessions (first playable race), about 7-10 with the debrief loop (2b). Slices 0-3 about 11-16 (**"Race day" playtest**).
+Slices 0-5 about 21-28 (**"Season" playtest**). Slices 0-6 about 25-34 (**"Living world and era change" playtest**). Everything to release candidate
+about 33-46. Before the management re-plan these were 6-8, 10-14, 17-22, 21-28 and 29-40, so the re-plan adds 4 to 6 sessions.
 
 Slice 7 only needs slice 3, so it can move earlier if 3D matters more to you than management depth. We'd decide at the "Race day" playtest.
 
@@ -132,6 +139,22 @@ Exit: a full 10-car race is deterministic from a seed. Your pit calls visibly ch
 within a few seconds of race time per driver (the dissertation's own re-simulation landed between -4.1 s and +1.6 s on its example, which is our reference target). 1,000 headless races
 run in a time we set when we measure it.
 
+### Slice 2b: Debrief loop (1-2 sessions)
+
+The thin version of the management loop (race, explain, talk, adjust, race), built before the big management slice so we learn early whether it is
+interesting. Design: `08-management-design.md` sections 6 and 12.
+
+Tasks
+- [ ] 2b.1 Race event log with causes from the slice 2 sim (tyre state, fuel, traffic, pit loss)
+- [ ] 2b.2 Engineer cause analysis after a race, each cause with a confidence level. The full six-cause version stays in slice 3e
+- [ ] 2b.3 Minimal driver record: confidence, a few hidden traits (resilience, ego), rapport with the race engineer
+- [ ] 2b.4 One driver one-to-one with three or four structured approaches. Confidence moves lap-time scatter and error probability inside the ranges in doc 06 section 7
+- [ ] 2b.5 People events use their own random stream, so a fixed seed gives the same race with or without the talk. Tests: bounded effect, same approach lands differently on two drivers
+- [ ] 2b.6 Publish for playtest
+
+Exit: after a race you can read why you lost time, talk to a driver, and see the next race's scatter shift inside its allowed band. In the playtest
+you say whether the loop is interesting. If not, we change the design before building slice 5.
+
 ### Slice 3: Race sim v2, "Race day" (4-6 sessions)
 
 Sub-steps (each ends playable): 3a overtaking, DRS, slipstream, dirty air. 3b safety car, VSC, accidents, failures. 3c energy deployment and
@@ -153,12 +176,18 @@ restrictions and sliding scale from doc 06 section 9, correlation risk (predicte
 a build time and a risk, the lab screen turned into an engineer's room.
 Exit: an upgrade changes a real parameter and the lap time follows. A bad correlation produces a visible, explainable surprise.
 
-### Slice 5: Team management (4-5 sessions)
+### Slice 5: Team management (7-9 sessions)
 
-Tasks: staff (strategist, race engineers, head of aero, and others) with hidden traits, facilities, finance (era-1 money: sponsors and prize
-money, no cost cap), driver contracts and morale, calendar and season loop, information with uncertainty (estimates shown with error bars),
-delegation settings to limit menu work, save and load.
-Exit: three seasons playable end to end with placeholder UI. Save, reload and continue give identical results from a seed.
+Design: `08-management-design.md`. Sub-steps, each ends playable:
+- **5a People and contracts.** Person record (skills, hidden traits, goals, mood components, contract), estimates with uncertainty, staff and driver contracts with gardening leave, scouting and hiring, era-1 finance (sponsors and prize money, no cap).
+- **5b Calendar, attention and inbox.** Weekly rhythm with slots (factory week, race week, off-season), issue inbox with escalation, auto-pause rules, separate random streams for people events.
+- **5c The core meetings.** Weekly review, technical review (the TD hat), session debrief, driver one-to-one, staff "stay" talk, contract negotiation. The three worked examples in doc 08 section 6 are acceptance tests.
+- **5d Hats, delegation and org chart.** Four delegation levels, delegate bias and lag, escalation triggers, interim appointments, the TD hat held, delegated or split.
+- **5e Performance and development.** Sim-derived metrics with intervals (driver against team-mate, strategist regret, pit-stop mean, upgrade hit rate), review cycle, coaching, promotion.
+- **5f Culture, chemistry and persistence.** Cohesion and onboarding, culture variables and the report-honesty effect, the state-to-sim mapping with bounds, save and load, season loop.
+
+Exit: three seasons playable end to end with placeholder UI. Save, reload and continue give identical results from a seed. Tests from doc 08
+section 13 pass (bounded effects, no dominant meeting option, estimate convergence, radio truth). Playtest logs show how often each meeting type is skipped, delegated or regretted.
 
 ### Slice 6: Living world and era 2 (4-6 sessions)
 
@@ -217,6 +246,7 @@ Tauri build, saves on disk, licence decision, trademark and name search, data-li
 | Era-2 aero is invented | Real maps are confidential | Tag as [D], tune to plausible spreads, tell no one it is "real" |
 | Data licence for calibration constants is unverified | Could block commercial release | Fit offline, ship only constants, read terms (decision 8 and slice 9), get legal advice |
 | Browser performance with 20 cars and Monte Carlo | Fast-forward and 3D need headroom | Worker, fixed timestep, headless benchmarks from slice 2, a performance budget |
+| Management turns into menu chores (the rivals' most visible complaint, doc 08 section 3) | Management is most of the play time, so this would sink the game | Delegation by default, few consequential meetings, no dominant option, skip-rate logging, early debrief loop (slice 2b), attention slots as the core limit |
 | No playtest signal without art | Placeholder looks make feel hard to judge | Publish each slice as a playable artifact. Get your mockups in before slice 5 if you can |
 | Tooling differs between sessions | Installs are blocked and tool paths may change | Zero-dependency code, build script with fallback, record the toolchain in the README |
 
