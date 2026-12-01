@@ -6,7 +6,12 @@
 - **Physics fidelity ceiling.** Point-mass lap-time sim (planned) versus adding transient effects (weight transfer, tyre thermal model) later.
 - **Race pace of AI cars.** Pure physics versus physics plus a fudge factor for competitive balance.
 - **Art style.** Mockups to come from the owner. Placeholder style until then.
-- **Regulations.** Fictional ruleset inspired by current F1 (budget cap, active aero, energy deployment) or something simpler.
+- **Regulations.** Partly answered: two eras, 2014-2019 inspired first, 2022-2025 ground-effect inspired second (`01-vision-and-decisions.md`). Still open:
+  - Does the player pick a starting era, or does every career start in era 1 and meet era 2 as a rule change? How many fictional seasons before the change, and is the date fixed or does the world vote on it?
+  - Do we add the 2026-style formula (active aero, bigger electric share) as era 3? Its facts rest on one magazine feature so far.
+  - Era 1 inside itself: the 2017 rule step changed the cars noticeably [K], so one parameter set may not cover 2014-2019. One baseline car (the dissertation's 2017 car) plus a "slower 2014-16" variant, or two sub-eras?
+  - Finance rules differ by era (a cost cap exists only in the later era [K]). Do we model the era-1 money game without a cap?
+- **Data licence for calibration.** FastF1 is MIT, but the timing data behind it comes from F1's live timing, which is unofficial. Whether constants fitted from it can ship in a commercial game is unverified. The Jolpica terms page could not be read in this session. Needs a proper check (and probably legal advice) before release. We never ship raw data.
 - **Modding.** How open should the database be (teams, drivers, tracks)?
 - **Monetisation.** Premium price, DLC, or something else.
 - **Repository visibility.** Private until release, or public from the start?

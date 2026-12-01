@@ -18,6 +18,7 @@ investments, hires and strategies actually make the car faster.
 | Art | Mockups to come from the owner (still researching). Placeholder/procedural until then |
 | AI teams | Rivals hire, develop, go bankrupt, and make both good and bad decisions |
 | Career start | Create your own team, or take over a backmarker |
+| Regulation eras | Era 1 = the 2014-2019 hybrid turbo + DRS rules (first playable era). Era 2 = the 2022-2025 ground-effect rules (second era, built after era 1). Each era is a data bundle, not hard-coded. See "Regulation eras" below |
 
 ## Management depth (target)
 
@@ -28,7 +29,27 @@ investments, hires and strategies actually make the car faster.
 - **R&D:** concept, design, manufacture, correlate, upgrade. Wind-tunnel-to-track correlation can fail.
 - **Race weekend:** practice programmes, setup, qualifying, race strategy, safety car / weather gambles, live radio.
 - **Drivers:** contracts, morale, number-1/number-2 tension, reaction to team orders.
-- **Regulations:** rule changes that reshuffle the order.
+- **Regulations:** rule changes that reshuffle the order. The first real example is the step from era 1 to era 2 (below).
+
+## Regulation eras
+
+Decided 1 Dec 2026 (Ndari): build around two eras, in this order.
+
+| Era | Real-world inspiration | Why this order | Data situation (details in `06-physics-research.md`, section 13) |
+|---|---|---|---|
+| 1 | 2014-2019: hybrid V6 turbo, DRS, fuel-flow limit | Best-documented era. The TUM dissertation gives race-model parameters, event statistics and a 2017 car parameter set for exactly these seasons | Good. Public timing data for all of it (Ergast successor, FastF1 from 2018) |
+| 2 | 2022-2025: ground-effect floor, 18-inch tyres, smaller wake | Changes how cars follow each other and adds ride-height/porpoising trade-offs, which is a good gameplay contrast | Partial. Rules, timing and a public wake table exist. Real aero maps are confidential, so era-2 aero is calibrated or invented, and tagged as such |
+
+How eras work in the game:
+- An era is a **data bundle** (mass, power unit and energy limits, fuel, tyre set, aero model including the wake curve, aero modes,
+  pit and safety-car rules, finance rules). The simulation code reads the bundle. It never contains era-specific numbers.
+- The era bundle is also what a **regulation change** swaps at a season boundary, so the rule-change event in the world
+  simulation and the second era are the same feature.
+- All names stay fictional. "Era 1" and "Era 2" are internal ids. The UI uses invented names.
+- Not decided yet: whether the player picks a starting era, or every career starts in era 1 and meets era 2 as a rule change
+  (`05-open-questions.md`).
+- The 2026 formula (active aero, bigger electric share) is a possible era 3. Its facts come from one magazine feature so far, so it
+  stays out of scope until we re-check them.
 
 ## Realism principle
 

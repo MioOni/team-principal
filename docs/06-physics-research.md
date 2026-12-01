@@ -1,8 +1,9 @@
 # 06 — Physics research
 
-Status: draft v2, 1 Dec 2026. v2 adds the full text of the TUM dissertation (Heilmeier, 2022), which Ndari supplied
-after our tools were blocked from it. This is the physics and race-modelling reading list turned into a build plan:
-what the literature says, what we implement, how far we go in each slice, and what is still unverified.
+Status: draft v3, 1 Dec 2026. v2 added the full text of the TUM dissertation (Heilmeier, 2022), which Ndari supplied
+after our tools were blocked from it. v3 adds section 13: the two regulation eras Ndari chose (2014-2019 first, ground effect
+2022-2025 second) and what public data exists for each. This is the physics and race-modelling reading list turned into a build
+plan: what the literature says, what we implement, how far we go in each slice, and what is still unverified.
 
 ## How to read this doc
 
@@ -148,6 +149,7 @@ wear_rate = k_wear(compound) * slip_energy * g(T_surface above window)
   which shifts the front/rear balance. The Oxford model uses density 1.2 kg/m³ and a 1.5 m² reference area, with
   coefficients given as curves. [V]
 - Ground-effect underbodies are very sensitive to ride height, which is where porpoising comes from. [S, earlier search]
+  A 2022 paper models it with a decay term on a ride-height aero map (section 13).
 
 [D] Game model: `C_L(v, ride_height, wing_level, yaw)`, `C_D(...)` as small lookup tables per car; balance from centre of
 pressure. Ride height is a *setup* variable with a performance gain and a risk (bottoming/porpoising probability
@@ -445,6 +447,7 @@ upgrade in the game maps to one of these rows.
 | 3 Race sim v2 | Section 4 (wake, slipstream, aero modes), 6 (energy), 7 (overtake, SC/VSC, failures), 8 (weather, track evolution). |
 | 4 Car and R&D | Section 9 (budgets, correlation risk, sliding scale), 10 (parameter sheet). |
 | 5-6 Team and world | Section 7 (Beta-Bernoulli beliefs), 9 (information quality), the lap-wise model for AI/off-screen races. |
+| 6 Era 2 (ground effect) | Section 13 (era bundle, ride-height aero, porpoising, data availability, calibration plan). Era 1 data files for slices 1-3 come from sections 2-10. |
 
 ---
 
@@ -457,7 +460,10 @@ upgrade in the game maps to one of these rows.
 3. **Slipstream numbers** come from a fan site. Treat as a sanity check only.
 4. **Compound deltas** (2 s/lap, 18-lap crossover) are one track in one paper.
 5. **Wet grip**: no F1-specific model found.
-6. **Ride-height / porpoising** and **CFD-tunnel-track correlation** came from earlier search results and were not re-read in full this round.
+6. **Ride-height / porpoising**: one paper was read this round through a summarising fetch tool, covering only the first 100,000 of 144,006 characters of the page (section 13). **CFD-tunnel-track correlation** still comes from earlier search results and was not re-read in full.
+9. **Era 2 (ground effect) aero**: no public aero maps exist. Era-2 `C_L`, `C_D` and ride-height curves will be invented and tuned, and must carry `[D]` in the data file (section 13).
+10. **Era 2 rules**: mass, tyre and floor details come from search snippets, not from the FIA regulations. Read the regulation PDFs before writing the era-2 bundle.
+11. **Data licence for calibration constants** (FastF1, OpenF1, Jolpica): unverified for commercial use. The Jolpica terms page was not read (section 13).
 7. **Single-source regulation facts** (2026 power, mass, active aero) come from one magazine feature. Re-check before relying on them in a "regulation era" data file.
 8. **Compute cost claims** (point mass vs bicycle model) from earlier results, not re-verified.
 
@@ -476,7 +482,106 @@ upgrade in the game maps to one of these rows.
 
 ---
 
-## 13. Sources
+## 13. Regulation eras and data availability
+
+Added 1 Dec 2026 after Ndari chose the plan: **era 1 = 2014-2019**, **era 2 = ground effect (2022-2025)**. Design side is in
+`01-vision-and-decisions.md` and `03-architecture.md` (an era is a data bundle). This section is the research side.
+
+Reading note: the web pages used here were read through a fetch tool that returns a summary, not the raw text. Treat their
+numbers as **[S]** until re-read from the source. Items marked [V-D] come from the dissertation PDF.
+
+### The two eras side by side
+
+| | Era 1: 2014-2019 | Era 2: 2022-2025 |
+|---|---|---|
+| Car concept | Hybrid V6 turbo with DRS, no refuelling, no cost cap [K]. The 2017 rules made cars wider with wider tyres and more downforce, so 2014-16 cars are slower than 2017-19 [K] | Ground-effect floor with underbody tunnels, 18-inch wheels with low-profile tyres [S] |
+| Minimum mass | The dissertation's 2017 car is 733 kg with driver and fuel [V-D, p. 71] | About 800 kg. Snippets say 798 kg without fuel including an 80 kg driver, and 800 kg in 2025 with an 82 kg driver allowance. Exact per-season values need checking against the FIA regulations [S] |
+| Wake (downforce kept by a follower at 10 m / 20 m) | 55% / 65% [V] (The Race, FIA CFD) | 85% / 95% for the 2022 baseline, falling to 65% / 80% for developed 2025 cars [V] |
+| Aero sensitivity | The dissertation's text never mentions ride height, porpoising or ground effect (full-text search), and its car model has no ride-height term [V-D] | High ride-height sensitivity, with porpoising as the failure mode. The floor was changed in 2023 to limit it [S] |
+| Power unit | 567 kW ICE at 11,400 rpm, 100 kg/h fuel flow, 120 kW MGU-K [V-D, 2017 car]. MGU-H present [K] | Same hybrid family. MGU-H still present until the end of 2025, removed in 2026 [K for era 2, V for 2026: Motorsport Magazine] |
+| Tyres | Pirelli compounds, designations A1 to A7 used across seasons in the dissertation [V-D] | 18-inch, different load and temperature behaviour. No numbers read yet |
+| Public race statistics | 121 races, 131,527 laps in the dissertation's database [V-D, pp. 30-31]. Event statistics (safety cars, VSC, accidents, failures) in section 7 | Not compiled. Would be built from FastF1 / OpenF1 |
+
+### Where the data comes from
+
+| Source | What it gives | Coverage | Caveats |
+|---|---|---|---|
+| FastF1 (Python library, MIT) | Lap timing, telemetry, position, tyre compound and age, from F1's live timing feed [S] | From 2018 [S]. A 2026 preprint used it for 2021-2025 laps with compound and tyre life [S] | The feed behind it is unofficial. Commercial use of anything derived from it is unverified |
+| OpenF1 (open-source API) | Timing and related data | Historical data free from 2023, real-time access paid [S] | Same licence question |
+| Jolpica-F1 | Ergast-compatible results, laps, pit stops. It replaces Ergast, which shut down at the end of 2024 [S] | 1950 onward, as Ergast did [K] | Free tier is non-commercial according to a search snippet [S]. **We could not read its terms page in this session** |
+| TUM dissertation databases | Timing DB (121 races, 2014-2019, 131,527 laps, SQLite) and a track DB (25 circuits) on GitHub [V-D, pp. 29-31] | 2014-2019 | Licence not checked. Built from Ergast, plus FCY phases and tyre compounds entered by hand from race recordings and Pirelli stint graphics |
+| FIA CFD wake table | Downforce kept by a follower, 2022 baseline and 2025 cars | See section 4 | Straight-line, two identical cars [V] |
+| Aero maps of real cars | None public | | The porpoising paper below states its own aero data are confidential [S] |
+
+How the dissertation built its timing database matters to us: Ergast lacked FCY (safety car / VSC) phases and tyre compounds,
+so the author added them by hand [V-D, p. 31]. FastF1's compound and tyre-age fields cover part of that gap from 2018.
+
+### Porpoising and ride-height aero (Energies 2022, 15(18), 6677) [S, partly read]
+
+- The paper uses CFD-based look-up maps of drag, lift and aero balance against front and rear ride height, for a GP2/F2-class car,
+  fitted with a 10-coefficient polynomial.
+- To get porpoising it multiplies front and rear downforce by a decay term `(h / h_static)^(1/d)` with `d = 7`. Downforce falls
+  to zero when the floor touches the ground and is unchanged at the static height.
+- In its dynamic model, porpoising starts at about 210 km/h at about 6 Hz, with pitch swings above 1 degree and about ±0.6 g
+  vertical acceleration on straights. The rear axle leads, and the tyres, not the suspension, act as the underdamped bouncers.
+- Setup effects: doubling damping helps only partly. Stiffer bump stops or springs mostly move the onset speed by 10 km/h.
+  Raising static ride height by 5 mm front and 10 mm rear delays onset to about 260 km/h. Raising it by 10 mm front and
+  20 mm rear removes it but costs downforce. The lap-time sim in the paper projected a grid slot of 16th for the first fix
+  and 20th for the second, against 22nd for the porpoising car.
+- The paper says it does not claim quantitative accuracy. Its results are qualitative guidance.
+
+[D] What we take from it: a **ride-height-sensitive floor** (`C_L` rises as the floor gets lower, with the decay shape above as the
+starting curve), a **porpoising onset speed** that depends on static ride height, spring/bump setup and a per-car stability trait,
+and a **trade-off the player's engineers can explain**: run low for downforce and risk the bounce, or raise the car and lose
+lap time. Era 1 has none of this, so it is a real reason for era 2 to feel different.
+
+### What lap-time data says about dirty air (preprint, arXiv 2608.03192) [S]
+
+- Method: FastF1 laps for 2021-2025, dry green-flag laps only, about 100,000 laps. The author regressed lap time on gap to the car
+  ahead with tyre and fuel corrections. The sub-counts in the fetched summary (20,362 and 85,760) do not add up to the total, so we
+  use none of them.
+- Result: a pooled gap effect of about 0.014 s per second of gap (p = 0.073). The paper reads the sign as "closer following goes with
+  faster laps", so the timing data shows no clean lap-time penalty for following. Season estimates by causal forest: 0.0186 (2021),
+  0.0137 (2022), 0.0001 (2023), 0.0074 (2024), -0.0052 (2025). No 2022-2025 season differed significantly from 2021. The paper
+  expected a strong 2022 effect that faded, and the data did not show it.
+- The author lists these caveats: causal-forest assumptions that cannot be verified, lap number used as a fuel proxy, an imperfect tyre
+  correction, and only five seasons of data. The tyre coefficients came out with signs the author calls unexpected (for example SOFT
+  tyre life -0.321 s/lap).
+
+[D] Lessons for us: (1) **do not calibrate the wake from lap times.** Use the FIA CFD table for the shape and keep timing data only
+as a sanity check. (2) Our offline calibration must use proper fuel correction and per-stint fits like the dissertation does, not
+lap number as a fuel proxy, or tyre-wear fits will carry wrong signs.
+
+### What we do for era 2 [D]
+
+- **Era bundle** with the same fields as era 1, plus: ride-height aero map, porpoising parameters, 18-inch tyre set, DRS as in era 1
+  [K], wake curve from the FIA table (85/95 at the start, drifting toward 65/80 as cars are developed, which also gives the world
+  simulation a "teams claw the benefit back" mechanic that The Race describes [V]).
+- **Aero numbers are invented and tuned**, since real maps are confidential. Tune so a fictional era-2 car is plausible against
+  era 2 lap-time spreads, and tag every constant `[D]` with the target it was tuned to.
+- **Calibration data**: FastF1 2022-2025 and OpenF1 2023+ for stint degradation, pit loss, scatter, safety-car statistics. Same offline
+  method as era 1 (section 12).
+- **Build order**: era 1 through slices 1-5, era 2 in slice 6 together with the regulation-change event.
+
+### Data hygiene and licence [D]
+
+- Calibration runs offline. We store only fitted constants in the era files, each with `source`, `confidence` and `date`. No raw
+  timing data, telemetry or real names ship in the game.
+- Before release: read the FastF1, OpenF1 and Jolpica terms, check the position on F1 timing data and trademarks with a lawyer, and
+  re-check the dissertation databases' licences if we want to ship anything derived from them.
+- Real circuit centrelines from OpenStreetMap (the ODbL licence, which has attribution and share-alike duties [K]) are for private
+  validation tests only. Shipped circuits stay fictional.
+
+### To do for the era files
+1. Read the FIA technical regulations for both eras and fill the rules fields from them.
+2. Read the remaining part of the porpoising paper (the fetch covered about 100,000 of 144,006 characters) and any 2023 floor-change
+   analysis.
+3. Read the Jolpica, OpenF1 and FastF1 terms in full.
+4. Decide the era-1 sub-era question (one 2017 baseline car, or two) in `05-open-questions.md`.
+
+---
+
+## 14. Sources
 
 Papers and technical
 - Heilmeier et al., *Application of Monte Carlo Methods to Consider Probabilistic Effects in a Race Simulation for Circuit Motorsport*, Appl. Sci. 2020, 10(12), 4229. https://www.mdpi.com/2076-3417/10/12/4229
@@ -507,3 +612,9 @@ Industry / press (lower confidence)
 - Beautru et al., friction vs water depth. https://vtechworks.lib.vt.edu/server/api/core/bitstreams/1b0cd260-5201-4d92-a645-03c9ce7a5e91/content
 - Pit-lane duration blog analysis. https://v3rac1ty.github.io/posts/F1_ML_Analysis/
 - Slipstream explainer (fan site). https://www.f1-fansite.com/glossary/slipstream/
+
+Added in v3 (eras and data)
+- Porpoising and ride-height aero maps, Energies 2022, 15(18), 6677 (title not captured; first 100,000 of 144,006 characters read). https://www.mdpi.com/1996-1073/15/18/6677
+- Dirty-air effect on lap time across 2021-2025 using FastF1 laps, arXiv 2608.03192 (title not captured; read through a summarising fetch). https://arxiv.org/pdf/2608.03192
+- FastF1, OpenF1 and Jolpica-F1 descriptions came from search results only. Their terms pages were not read (the Jolpica terms request was not approved in this session).
+- Dissertation chapter 4.1, race-track and timing databases (pp. 29-31 of its numbering): read from the PDF.

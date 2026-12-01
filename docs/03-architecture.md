@@ -61,6 +61,15 @@ Output: a speed-versus-distance profile and a sensitivity map (what costs time, 
 | Heavy sim | Web Worker, maybe WASM later | Keeps the UI smooth at high game speed |
 | Desktop later | Tauri | Small, web-based, reuses the codebase |
 
+## Regulation eras are data
+
+Everything a rule book decides lives in an era bundle under `data/eras/` (one file per era), not in code: minimum mass, fuel and
+fuel-flow limits, power-unit and energy limits, tyre set and compound behaviour, aero model (lift and drag shape, ride-height
+sensitivity, wake curve, DRS or aero modes), pit and safety-car rules, finance rules. Every number carries `source` and
+`confidence` fields (tags in `06-physics-research.md`). The simulation takes an era bundle as input, and a regulation change is
+the world simulation swapping the bundle at a season boundary. Era 1 (2014-2019 inspired) is built first. Era 2 (2022-2025
+ground-effect inspired) adds a ride-height-sensitive floor and a porpoising model on the same interfaces.
+
 ## Tracks
 
 Authored as centreline + width + elevation, turned into a spline with curvature. **All shipped circuits are fictional.**
