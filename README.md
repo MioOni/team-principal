@@ -1,0 +1,55 @@
+# Team Principal (working title)
+
+A realistic **F1-style team-principal management game**. You don't drive. You build the team that wins:
+hire the strategist and engineers, decide what to invest in, run the race weekend from the pit wall, and
+outlast rivals who hire, develop, make good decisions, make bad decisions, and sometimes go bankrupt.
+
+Think *F1 Manager* / *Motorsport Manager*, but with a physics-driven car model underneath, so every
+upgrade, setup choice and strategy call has a real, explainable cause and effect.
+
+**Status:** pre-production. Design and research only, no code yet. See `docs/`.
+
+## Pillars
+
+1. **Everything flows through a physical car model.** R&D, staff and facilities change real parameters
+   (downforce, drag, mass, cooling, power curve, tyre behaviour). A lap-time simulator turns those into pace.
+   No "+3 aero" stat sticks.
+2. **You are the team principal, not the driver.** You give team orders and strategy calls; the cars drive themselves.
+3. **A living world.** AI teams run their own economies and make good *and* bad decisions.
+4. **Realistic causes, legible feedback.** The race engineer tells you *why* you're slow.
+5. **2D and 3D.** Follow your drivers in 3D (cockpit, rear/chase, front-wing cameras). At high game speeds the view
+   drops to 2D automatically. 2D-first from the start.
+
+## Decisions so far
+
+See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
+
+## Docs
+
+| File | What's in it |
+|---|---|
+| `docs/01-vision-and-decisions.md` | What we're making and what's been decided |
+| `docs/02-github-research.md` | Open-source projects surveyed, with licences and how we may use each |
+| `docs/03-architecture.md` | Simulation / world / rendering split and module layout |
+| `docs/04-roadmap.md` | Build order in playable slices |
+| `docs/05-open-questions.md` | Things still to decide |
+
+## Layout
+
+```
+src/sim/        pure-TypeScript physics + race simulation (no DOM, no Three.js)
+src/world/      team, staff, R&D, finance, calendar, AI teams (runs in a worker)
+src/render2d/   2D top-down race view
+src/render3d/   3D race view and cameras
+src/ui/         management screens, pit wall, menus
+data/tracks/    fictional circuit definitions (centreline, width, elevation)
+assets/mockups/ UI / livery mockups
+docs/           design, research, architecture, roadmap
+```
+
+## Licence
+
+Not chosen yet. Until then, all rights reserved. The game is intended for eventual commercial release, so we
+avoid copying code from GPL / LGPL / AGPL projects (see `docs/02-github-research.md`).
+
+All teams, drivers and circuits in the game are fictional. No Formula 1 trademarks, names or logos are used.
