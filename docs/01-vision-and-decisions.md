@@ -14,7 +14,7 @@ investments, hires and strategies actually make the car faster.
 | Role | Team principal. Team orders and strategy only, never driving |
 | Platform | Browser first. PC (desktop) release later |
 | Release | Planned eventual commercial release |
-| Views | 2D from the start. 3D later with cockpit, rear/chase and **front-wing** cameras. Auto-drop to 2D at high game speed |
+| Views | 2D from the start, as a **Motorsport Manager-style top-down race view** (owner, 1 Dec 2026; spec in `03-architecture.md`). 3D later with cockpit, rear/chase and **front-wing** cameras. Auto-drop to 2D at high game speed |
 | Art | Mockups to come from the owner (still researching). Placeholder/procedural until then |
 | AI teams | Rivals hire, develop, go bankrupt, and make both good and bad decisions |
 | Career start | Create your own team, or take over a backmarker |

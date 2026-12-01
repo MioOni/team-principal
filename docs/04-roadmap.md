@@ -6,7 +6,7 @@ Each stage ends with something you can run and judge.
 |---|---|---|
 | 0 | Project setup | Vite + TypeScript + Three.js + Vitest, deterministic RNG, worker scaffold |
 | 1 | Track + lap-time sim | One fictional circuit, a car, a lap time; change wing level and watch the trade-off in a 2D debug view. Uses the **era 1** data bundle (2014-2019 inspired; reference car = the dissertation's 2017 car) |
-| 2 | Race sim v1 (2D) | 10 cars, tyres (temperature, wear), fuel, pit stops, timing tower, a strategy panel |
+| 2 | Race sim v1 (2D top-down) | 10 cars on a Motorsport Manager-style overhead race view, tyres (temperature, wear), fuel, pit stops, timing tower, a strategy panel |
 | 2b | Debrief loop | After a race: engineer's causes, one driver one-to-one, effect visible in the next race (thin management loop, proposed in doc 08) |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, ERS, safety car/VSC, weather, failures, team orders, radio |
 | 4 | Car and R&D | Components to parameters, wind tunnel/CFD time, correlation risk, upgrade packages |

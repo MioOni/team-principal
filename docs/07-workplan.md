@@ -72,7 +72,7 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 |---|---|---|---|---|
 | 0 | Setup | Repo builds, tests run, one command makes a playable HTML file, era-1 data bundle loads | 1 | none |
 | 1 | Track + lap-time sim | Change wing level on a fictional circuit and see lap time, speed trace and sensitivities | 2-3 | 0 |
-| 2 | Race sim v1 | Watch a 10-car race in 2D, call pit stops, read a timing tower | 3-4 | 1 |
+| 2 | Race sim v1 | Watch a 10-car race in the top-down 2D view, call pit stops, read a timing tower | 3-4 | 1 |
 | 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
@@ -133,6 +133,7 @@ Tasks
 - [ ] 2.3 Ten fictional cars and drivers as data, a grid, driver scatter
 - [ ] 2.4 Continuous 2D race sim: cars on the racing line at the lap-sim speed profile scaled by live tyre, fuel and driver state. Simple pass rule for now (replaced in slice 3)
 - [ ] 2.5 Timing tower, strategy panel (box now, compound, target lap), results screen
+- [ ] 2.5b Top-down race view (canvas 2D): track drawn from centreline and width, car sprites in team colours with driver labels, camera modes (whole track, follow car, follow pack), toggleable overlays (racing line, gaps, tyre ring, wake zone), interpolation from snapshots. Spec in doc 03. Lateral offsets are cosmetic until slice 3a
 - [ ] 2.6 Cross-model test: lap-wise model against the continuous sim on the same race
 - [ ] 2.7 Headless Monte Carlo harness: 1,000 races, histograms of results and pit counts
 - [ ] 2.8 Publish for playtest
@@ -159,7 +160,7 @@ you say whether the loop is interesting. If not, we change the design before bui
 
 ### Slice 3: Race sim v2, "Race day" (4-6 sessions)
 
-Sub-steps (each ends playable): 3a overtaking, DRS, slipstream, dirty air. 3b safety car, VSC, accidents, failures. 3c energy deployment and
+Sub-steps (each ends playable): 3a overtaking, DRS, slipstream, dirty air, with a real lateral position per car so cars can run side by side and the top-down view shows it. 3b safety car, VSC, accidents, failures. 3c energy deployment and
 lift and coast. 3d weather and track evolution (dry first, wet later). 3e team orders, radio and the first "why am I slow?" diagnostics.
 
 Exit, measured over 200 simulated races against doc 06 section 7 targets (2014-2019 statistics):

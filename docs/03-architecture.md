@@ -50,6 +50,24 @@ Output: a speed-versus-distance profile and a sensitivity map (what costs time, 
 - At high game speed the 3D view switches to 2D automatically.
 - UI is separate from rendering: management screens, pit wall, timing tower, radio, telemetry.
 
+### The 2D race view: Motorsport Manager-style top-down (owner, 1 Dec 2026)
+
+The owner asked for the 2D view to be like Motorsport Manager's top-down view. What we know about the reference [S]: the original game was built around
+a 3D race view, and a December 2016 update added a 2D overhead mode that players can switch to instantly, for a tactical overview and for weaker
+computers (GamingOnLinux, WorthPlaying). Stuff's review mentions top-down and isometric views, with isometric heavier on graphics hardware. We have not
+seen the view ourselves. Everything below is our own design, and we take the idea of a readable overhead race view, not another game's look, layout or assets.
+
+[D] Spec for slice 2:
+- **Camera.** Overhead, pan and zoom. Modes: whole track, follow a selected car, follow the pack (frames the leader and the car behind). Click a car or a timing-tower row to select it.
+- **Track.** Drawn from the centreline plus a width: asphalt, kerbs, pit lane, start line, sector marks, DRS zones. Vector, so it stays sharp at any zoom.
+- **Cars.** Top-down sprites drawn in code (body, wings, wheels) in team colours, with a driver code label and small state markers (in pit, DRS open, damaged, flag). Rotated to the racing-line direction.
+- **Overlays, each toggleable.** Racing line, gap to the car ahead and behind, tyre-state ring, sector colours, and a wake zone behind a car. The wake overlay is how the "why am I slow?" explanation becomes visible on the track.
+- **Around it.** Timing tower, strategy panel (pit calls, pace mode, orders), radio feed, play and pause with speed steps.
+- **Rendering.** Canvas 2D with no dependencies. The sim runs at a fixed step and the renderer interpolates between snapshots and never changes sim state. 20 cars should be well inside budget [K], to be measured in the slice 2 benchmark.
+- **Honest limit in slice 2.** Cars follow the racing line, so side-by-side running and wake recovery with lateral offset need a real lateral position per car. That arrives in slice 3a, and until then lateral offsets in the view are cosmetic.
+- **Later.** The same snapshots feed the 3D cameras (slice 7). At high game speed 3D drops to this view.
+- **Art.** Procedural placeholders now. The owner's mockups replace them. Do not copy another game's art or UI.
+
 ## Tech plan
 
 | Concern | Choice | Why |

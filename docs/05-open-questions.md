@@ -5,7 +5,7 @@
 - **Series structure.** One top series only, or a feeder ladder later?
 - **Physics fidelity ceiling.** Point-mass lap-time sim (planned) versus adding transient effects (weight transfer, tyre thermal model) later.
 - **Race pace of AI cars.** Pure physics versus physics plus a fudge factor for competitive balance.
-- **Art style.** Mockups to come from the owner. Placeholder style until then.
+- **Art style.** Mockups to come from the owner. Placeholder style until then. The 2D race view is a Motorsport Manager-style top-down view (decided 1 Dec 2026). Still open: what the owner likes most about that view and what to change. Screenshots welcome, as references for layout only.
 - **Regulations.** Partly answered: two eras, 2014-2019 inspired first, 2022-2025 ground-effect inspired second (`01-vision-and-decisions.md`). Still open:
   - Does the player pick a starting era, or does every career start in era 1 and meet era 2 as a rule change? How many fictional seasons before the change, and is the date fixed or does the world vote on it?
   - Do we add the 2026-style formula (active aero, bigger electric share) as era 3? Its facts rest on one magazine feature so far.
