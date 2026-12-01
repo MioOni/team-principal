@@ -1,6 +1,7 @@
 # 06 — Physics research
 
-Status: draft v1, 1 Dec 2026. This is the physics and race-modelling reading list turned into a build plan:
+Status: draft v2, 1 Dec 2026. v2 adds the full text of the TUM dissertation (Heilmeier, 2022), which Ndari supplied
+after our tools were blocked from it. This is the physics and race-modelling reading list turned into a build plan:
 what the literature says, what we implement, how far we go in each slice, and what is still unverified.
 
 ## How to read this doc
@@ -9,7 +10,8 @@ Every statement carries a confidence tag so nobody (including future us) mistake
 
 | Tag | Meaning |
 |---|---|
-| **[V]** | Read in the source text during this research round. |
+| **[V]** | Read in the source text during this research round (web pages, papers, or the dissertation PDF). |
+| **[V-D]** | Read in the TUM dissertation PDF (page numbers refer to its own numbering). Values are 2014-2019 F1 examples. |
 | **[S]** | Seen only in a search snippet or a secondary/news article. Treat as a hint. |
 | **[K]** | Standard vehicle-dynamics / engineering knowledge, not taken from a fetched source. |
 | **[D]** | Our design proposal. Not a fact about real F1. |
@@ -42,6 +44,12 @@ re-implement. We do not copy code (`docs/02-github-research.md`).
 The two must agree on average. A standing test: run both on the same race and assert the finishing times stay within
 a tolerance (section 12).
 
+The dissertation backs this split. It chose lap-wise discretisation on purpose, because a time-based sim would need far more
+input data and compute. In its own critique it says a time-based sim would allow overtaking to depend on the track layout and
+DRS zones, and would fix the SC/VSC inaccuracies, at the cost of more parameters and runtime. The author published a
+prototype of a time-discrete race simulator for that reason (`heilmeiera/time-discrete-race-simulator`, licence not checked,
+study only). [V-D, pp. 76-79, 169]
+
 ---
 
 ## 2. Lap-time simulation (the car model's engine)
@@ -54,7 +62,17 @@ a tolerance (section 12).
   brakes early enough to meet the next corner limit; it steps about 0.1 m along the track and reports a few seconds per
   run. It neglects load transfer and gives a critical radius (about 144 m for its vehicle) above which grip does not
   limit speed. [V]
-- The classic QSS method (forward/backward passes from corner speed limits) is textbook. [K]
+- The dissertation's lap-time sim ("forward/backward plus" solver, QSS) works on a pre-computed racing line sampled every 5 m.
+  At each point it computes lateral acceleration from curvature, tyre loads (with longitudinal and lateral load transfer and
+  downforce), and per-axle tyre force potential. The friction circle splits that potential between lateral and longitudinal force.
+  Acceleration is the minimum of what the remaining tyre force and the powertrain can give. When the car is too fast for a corner,
+  a short backward loop corrects the braking. One Shanghai lap (5,310 m) took about 1.3 s in Python. [V-D, pp. 64-72]
+- Validation numbers: 91.506 s simulated vs 91.678 s real for a Shanghai qualifying lap, and within about ±1.5 s of real
+  qualifying times at three other tracks with no tuning of other parameters. [V-D, p. 72]
+- Tyre force potential is degressive with load. Original form: `F = μ (p1·Fz + p2·Fz²)`. Later revision: `F = μ_w · Fz ·
+  (μ0 + (∂μ/∂Fz)(Fz − Fz0))` with a nominal load Fz0, a weather factor μ_w, and the weaker tyre of an axle limiting
+  braking. [V-D, pp. 66, 76]
+- Mass sensitivity from this sim at Shanghai: about 0.062 s/kg over 730-830 kg, almost linear. [V-D, p. 72]
 - Heavier models: a single-track model with longitudinal, lateral and yaw motion, empirical combined-slip tyres,
   speed-dependent aero centre of pressure (Oxford F1 optimal-control thesis). It has no pitch, roll or heave. [V]
 - Optimal-control sims find the true minimum-time trajectory but are far more expensive. [S]
@@ -91,6 +109,13 @@ scaling, not integration. That is what lets a browser run 20 cars plus a world s
 - Compound deltas from a recent F1 strategy paper: with a fresh set, soft is the reference, hard costs about 2 s per
   lap more, and the hard overtakes the soft after about 18 laps. Soft and medium show a small warm-up effect over the
   first 5-10 laps. These are for one unspecified track. [V]
+- The dissertation's race sim models degradation per compound as a **linear** function of tyre age, `t = k0 + age·k1`
+  (a logarithmic form was used in the first paper). Automatic fitting tried linear, quadratic and cubic polynomials and found
+  only the linear one robust. Example slopes in the Abu Dhabi parameter set: about 0.013-0.050 s per lap, per driver, with
+  compound offsets up to about 0.9 s (softer = 0 reference). It cites another author's assumption that the soft compound is 0.7 s
+  per lap faster when fresh and wears twice as fast. [V-D, pp. 79-83, 88-89]
+- Its own caveat: the same compound degrades at different rates early and late in a race (fuel mass), which the model
+  cannot represent. [V-D, p. 171]
 - A Bayesian analysis of real race data found about 0.05-0.06 s per lap of degradation for hard and medium, with wide
   intervals and little evidence of a difference between compounds, and a negative apparent degradation in the first
   laps of a stint (warm-up). One driver, one race. [V]
@@ -172,11 +197,14 @@ era decide whether it's gated by gap (DRS-like) or free (2026-like). Fictional n
 
 - Lap time depends on car mass, and the sensitivity differs by track (the Michelin article quotes different values for
   Singapore and Spa). [S]
+- Dissertation values: lap-time mass sensitivity 0.033 s/kg in the Abu Dhabi race-sim parameter set and 0.062 s/kg from its Shanghai
+  lap-time sim. The race-sim value is found by comparing early and late laps on the same compound and tyre age and regressing
+  against burnt fuel. Fuel allowance per race: 100 kg (2014-16), 105 kg (2017-18), 110 kg (2019). Fuel burn per lap is the
+  allowance divided by race laps (1.79 kg/lap in the example). [V-D, pp. 80-81, 83, 87-88]
 - A tyre-grip rule of thumb ties 10 kg to about 0.3 s per lap at an average circuit. [S, truncated snippet]
   That implies about 0.03 s per kg per lap, a common ballpark. [K]
-- ⚠ A Michelin simulation article reports sensitivities of 2.5 s/kg (F1, Singapore) and 1.5 s/kg (Spa), and a race-level
-  effect of about -0.44 s/kg. The extract does not make the unit basis clear (per race or per lap), so **do not use these
-  yet**. Needs a direct read of the article.
+- ⚠ A Michelin simulation article reports 2.5 s/kg (F1, Singapore) and 1.5 s/kg (Spa). Next to the dissertation's per-lap
+  values of 0.03-0.06 s/kg, those cannot be per-lap figures; they look like race-level aggregates. **Do not use them.**
 - The same article describes ~100 kg fuel for a ~300 km F1 race, and a strategy of starting flat-out and saving more
   as the race goes on (about 2% saving mid-race and about 4% at the end at Singapore), possibly under-fuelling by ~2 kg. [V]
 - Fuel limits in the Oxford 2014-era F1 model: 100 kg race fuel and 100 kg/h flow. [V] The 2026 rules replace the mass-flow
@@ -193,6 +221,12 @@ era decide whether it's gated by gap (DRS-like) or free (2026-like). Fictional n
   flow. [V] (Oxford)
 - 2026 rules: MGU-K 350 kW, MGU-H removed, ICE about 400 kW (versus 550-560 kW), recovery up to 8.5 MJ per lap, minimum
   mass 768 kg (from 800). About 50/50 split between ICE and electric. [V] (Motorsport Magazine)
+- Dissertation experiment (2017-style F1 car, Shanghai, 2 MJ of boost energy, no recuperation): lap time 94.445 s with no boost,
+  93.602 s boosting as early as possible, 93.134 s boosting where the time to the next braking point is longest, and
+  93.125 s boosting at the lowest speeds. So the energy was worth about 1.3 s, and *where* it is spent was worth about 0.5 s.
+  Energy used just before a braking point gives little gain, which is why drivers lift and coast. [V-D, pp. 72-73]
+- In its Formula E example, lift and coast cost 0.488 s per lap but is the only way to stay within the per-lap energy
+  allowance. [V-D, p. 73]
 - Energy management is, in the literature, an **optimal-control** problem: where on the lap you deploy decides the lap
   time. [S]
 
@@ -213,8 +247,10 @@ From the literature, lap time = base + tyre + fuel + car + driver + start/grid +
 We add: wake penalty, slipstream gain, energy deployment, weather, and noise. [D]
 
 ### Start
-- A simple start model: time lost from grid position uses a square-root-of-distance form with an average
-  acceleration of about 11.2 m/s², 8 m slot spacing, and a small reaction constant. [V, as extracted. Check the paper before using the constants]
+- Start model: time from lights to the start line is `t = sqrt(2 (p_grid − p_s) / a_avg) + t_r`, with p_s = 0.8 (virtual start-line position),
+  t_r = 0.2 s (reaction), a_avg = 11.2 m/s² (fitted on 2019 data), 8 m between grid slots. Each driver gets an extra Gaussian
+  start-performance term, mean about ±0.1 s and SD about 0.1-0.25 s. [V-D, p. 98, Table A1]
+- In the deterministic version the first-lap handicap is `t_grid = position · 1.0 s + 2.5 s` (example values). [V-D, pp. 81, 83]
 
 ### Pit stops
 - Pit loss = time driving the pit lane minus time on track for the same section. It is added to the in-lap and out-lap. [V]
@@ -223,6 +259,11 @@ We add: wake penalty, slipstream gain, energy deployment, weather, and noise. [D
   pit entry/exit fall relative to the neutralised zone. [V]
 - A recent F1 strategy paper measured relative to a normal lap: in-lap about +11.5 s, out-lap about +15 s, both in
   consecutive laps about +26.6 s, with an 80 km/h pit limit. One track. [V]
+- Dissertation example parameters: in-lap loss 2.0 s, pit-lane drive-through (out-lap) 18.5 s, average stationary time 3.0 s,
+  5 s or 10 s added for penalties. Pit lane loss measured on four tracks under normal conditions: 17.85-20.60 s. [V-D, pp. 81, 83, 104]
+- Log-logistic parameters per team (shape, loc, scale in seconds, 2019 data), for stops up to 4 s slower than the race's fastest:
+  Mercedes (1.563, −0.046, 0.480), Red Bull (2.045, −0.094, 0.598), Ferrari (2.414, −0.153, 0.737), McLaren (2.639, −0.235, 0.980),
+  Alfa Romeo (5.827, −0.953, 2.327). Better crews have a narrower, earlier distribution. [V-D, Table A2]
 - Data points: a blog analysis of F1 pit-lane durations 2011-2024 reports mean about 24.4 s, SD about 3.4 s, IQR about 22-26 s
   (pit-lane time, not stationary). [S, low quality] Stationary stop times in recent seasons are roughly 2-3 s. [S]
 
@@ -243,10 +284,35 @@ distribution. All real numbers get replaced by calibrated ones.
 limit, bunching, and lapped-car rules. The ghost-car numbers (1.4x / 1.6x, 50% / 25% wear) are still useful for the
 lap-wise planning model and as a calibration target.
 
+Dissertation statistics for event generation (2014-2019 for SC, 2015-2019 for VSC): [V-D, pp. 100-104, Tables 4-6, A3, A4]
+
+| Item | Value |
+|---|---|
+| Safety cars per race | 0: 45.5%, 1: 41.3%, 2: 9.9%, 3 or more: 3.3% |
+| When an SC starts | 36.4% on lap 1, then 13.6% / 13.6% / 8.0% / 19.3% / 9.1% across the five race-fifths |
+| SC length | 2 laps 18.2%, 3: 25.0%, 4: 22.7%, 5: 19.3%, 6: 5.7%, 7: 6.8%, 8: 2.3% |
+| VSC after a failure | probability 0.227; length 1 lap 47.9%, 2: 39.6%, 3: 2.1%, 4: 10.4% |
+| Pit-lane loss, normal / VSC / SC | Catalunya 19.04 / 10.03 / 7.88 s; Melbourne 17.85 / 12.95 / 12.61; Monza 20.60 / 15.42 / 10.16; Suzuka 19.48 / 15.05 / 13.60 |
+
+Other rules from the same source: every SC is assumed to come from an accident (one driver retires at its start), a failure
+causes a VSC or nothing, DRS is off for two laps after an SC, and FCY phases are fixed at a *race time* before the run so all
+cars are hit at the same moment, not at the same lap. The 50% / 25% wear and fuel factors are the authors' own estimates. [V-D]
+
+[D] These tables are exactly what an event director needs for AI-versus-AI races and for the player's expectation ("about a
+55% chance of at least one safety car"), but in the live sim they should come from causes (accidents, failures, debris), with the
+table as a calibration target.
+
 ### Overtaking
 - Lap-wise literature: an overtake is assumed when the pursuer's computed race time is sufficiently smaller than the car
-  ahead's, and lap times of both are adjusted. [V] The exact threshold and time-loss values were **not** visible in
-  the readable parts of the sources and the dissertation was blocked by the host's bot protection.
+  ahead's, and lap times of both are adjusted. [V]
+- The dissertation's rule: the follower overtakes if its computed race-time advantage exceeds a **track-specific minimum gap**
+  (`t_gap,overtake`, 1.0 s in the Abu Dhabi example), which measures how hard the track is for passing. DRS applies within a 1 s window and gives
+  a track-specific gain (−0.8 s in the example). Both cars then take a time loss: 0.1 s for the winner and 0.6 s for the loser
+  (examples). If no pass happens, the gap is held at a minimum following gap (0.95 s). A team-order matrix shifts the threshold per
+  driver pair (±0.1 to 1.0 s examples). Two cars in a long duel take about 0.3 s per lap because they leave the optimal line. [V-D, pp. 81-83, 156]
+- Known limits of that approach: no slipstream, multiple overtakes in one lap can happen by accident of the time loss, lapping
+  is not modelled, and similar-pace pairs stick together because real drivers back off to save tyres or try an undercut and the
+  model does not. [V-D, pp. 82, 84, 156]
 
 [D] Continuous overtake resolver, per approach to a braking zone:
 1. Pace delta from physics (tyre, energy, fuel, wake, slipstream), not from stat sticks.
@@ -254,11 +320,17 @@ lap-wise planning model and as a calibration target.
 3. Driver traits: aggression, braking skill, racecraft, risk appetite.
 4. Outcome: clean pass, defended, side-by-side into the next corner, contact (with damage and penalty rules).
 5. Cost to both: passer loses some time, passed car loses more. Both lose energy and tyre.
-Tuning target: DRS-era overtake counts per race at different tracks, calibrated from public timing data offline.
+Tuning targets: the minimum-gap values above (about 1 s, track-dependent), the 0.1 s / 0.6 s time losses, and overtake counts per
+race at different tracks, calibrated from public timing data offline. AI drivers should include the "back off, save tyres, plan
+an undercut" behaviour that the lap-wise model misses.
 
 ### Reliability and incidents
 - The literature estimates driver accident probability and team failure probability with Beta-Bernoulli Bayesian updating
   (prior fitted from pooled data, posterior from that driver/team's record). [V]
+- Dissertation parameters (2019 season): accident probability per race 4.5-7.2% by driver; failure probability per race 4.1% (best team)
+  to 11.7% (worst); priors fitted only on drivers/teams with at least 30 races, so nobody gets a zero chance. The prior is Beta with
+  `α = ((1−μ)/σ² − 1/μ)·μ²`, `β = α(1/μ − 1)`; the posterior is `Beta(α+z, β+N−z)`. [V-D, pp. 96, 99, Tables A1-A2]
+- Lap-time scatter SD per driver: about 0.46 s (best) to 0.84 s (worst), mean zero. [V-D, Table A1]
 - Lap-time scatter: deviations around a smooth per-stint fit are approximately normal, so add zero-mean Gaussian noise with a
   driver-specific SD. First two laps, pit laps and neutralised laps are excluded from the fit. [V]
 
@@ -322,7 +394,7 @@ final game values. [V]
 | Group | Parameter | Reference | Notes |
 |---|---|---|---|
 | Mass | Car + driver | 660-710 kg (2013/14 model); 768 kg min in 2026 rules | Fuel on top (≈100 kg start) |
-| Mass | Static balance | CoM 1.8 m from front axle on 3.4 m wheelbase (≈47% front, derived) | Setup lever |
+| Mass | Static balance | CoM 1.8 m from front axle on 3.4 m wheelbase (≈47% front, derived); dissertation 2017 car 1.632 m from the rear axle on 3.6 m (≈45% front, derived) | Setup lever |
 | Mass | CoM height | 0.3 m | |
 | Mass | Yaw inertia | 450 kg·m² | Bicycle model only |
 | Power | ICE peak | 560 kW (2013), 440 kW (2014), ≈400 kW (2026 rules) | Power curve, not a constant |
@@ -339,6 +411,25 @@ final game values. [V]
 | Chassis | Wheelbase | 3.4 m (2013/14 model); 3,400 mm in the 2026 rules (from 3,600) | |
 | Brakes | Cooling / fade | game parameter | Optional, later |
 | Reliability | Component life, stress sensitivities | game parameters | Section 7 |
+
+### Second reference: the dissertation's 2017 F1 car (Shanghai lap-time sim) [V-D, p. 71, Table I]
+
+| Parameter | Value |
+|---|---|
+| Mass incl. driver and fuel | 733 kg |
+| Wheelbase / track width | 3.6 m / 1.6 m |
+| CoM distance to rear axle / height | 1.632 m / 0.335 m |
+| Drag (C_D · A) | 1.56 m², 1.295 m² with DRS (about −17%, derived) |
+| Lift, front / rear (C_L · A) | 2.20 / 2.68 m² (about 45% of downforce at the front, derived) |
+| Air density | 1.18 kg/m³ |
+| ICE max power | 567 kW at 11,400 rpm; fuel flow limit 100 kg/h |
+| MGU-K | 120 kW, 200 N·m, boost efficiency 0.9, minimum speed for use 100 km/h |
+| Rolling resistance | 0.03 |
+| Tyre model (front / rear) | p1 = 1.66 / 2.03, p2 = −2.5e-5 / −2.0e-5, with `F = μ(p1·Fz + p2·Fz²)` |
+
+The units are printed inconsistently in the source (N⁻¹, N⁻²), so we read p1 as dimensionless and p2 as 1/N. That gives an effective
+friction of about 1.61 / 1.56 / 1.51 / 1.46 at 2 / 4 / 6 / 8 kN on a front tyre (and about 1.99 to 1.87 on a rear tyre), which
+is close to the Oxford figures above. [derived]
 
 The first playable car should use **about 15 of these**, with the rest stubbed. The point of the sheet is that every
 upgrade in the game maps to one of these rows.
@@ -360,10 +451,9 @@ upgrade in the game maps to one of these rows.
 ## 12. Gaps, unverified items and validation plan
 
 ### Unverified or weak
-1. **Dissertation not read.** The TUM dissertation (Heilmeier) has the equations and parameter values for tyre
-   degradation, fuel effect, overtaking thresholds and pit losses. The host blocked automated access. Ask Ndari to download it,
-   or read it in a browser. This is the most valuable single source.
-2. **Michelin mass-sensitivity units** unclear (section 5).
+1. ~~Dissertation not read~~ **Resolved:** Ndari supplied the PDF. Its values are for 2014-2019 hybrid-era cars with DRS, one-track
+   examples, and dry running only. It states that wet races (11 of 121 in its database) were left out.
+2. **Michelin mass-sensitivity figures** conflict with the dissertation's per-lap values, so they are unused (section 5).
 3. **Slipstream numbers** come from a fan site. Treat as a sanity check only.
 4. **Compound deltas** (2 s/lap, 18-lap crossover) are one track in one paper.
 5. **Wet grip**: no F1-specific model found.
@@ -372,6 +462,9 @@ upgrade in the game maps to one of these rows.
 8. **Compute cost claims** (point mass vs bicycle model) from earlier results, not re-verified.
 
 ### Validation plan
+- **Targets from the dissertation:** a QSS lap within about 0.2 s of a known lap on one track and within about 1.5 s on others
+  with no per-track tuning; a full race re-simulation within a few seconds per driver (its Abu Dhabi result: −4.1 to +1.6 s of
+  race time, with the largest miss explained by a driver who stopped attacking). [V-D, pp. 72, 83]
 - **Unit-physics tests (no data needed):** a flat circular corner at μ and radius R gives v = √(μ g R) without aero; with aero,
   speed rises as expected; braking distance matches v²/(2 μ g); power-limited top speed matches drag balance; energy is conserved.
 - **Cross-model test:** continuous race sim vs lap-wise planning model on the same race within a tolerance.
@@ -389,7 +482,8 @@ Papers and technical
 - Heilmeier et al., *Application of Monte Carlo Methods to Consider Probabilistic Effects in a Race Simulation for Circuit Motorsport*, Appl. Sci. 2020, 10(12), 4229. https://www.mdpi.com/2076-3417/10/12/4229
 - Heilmeier et al., *Virtual Strategy Engineer: Using Artificial Neural Networks for Making Race Strategy Decisions in Circuit Motorsport*, Appl. Sci. 2020, 10(21), 7805. https://mdpi.com/2076-3417/10/21/7805
 - Heilmeier et al., race simulation for strategy decisions (2018 abstract). https://mediatum.ub.tum.de/node?id=1462798
-- Heilmeier, dissertation *Simulation of Circuit Races for the Objective Evaluation of Race Strategy Decisions* (TUM). https://mediatum.ub.tum.de/doc/1647512/1647512.pdf (not readable by our tools)
+- Heilmeier, dissertation *Simulation of Circuit Races for the Objective Evaluation of Race Strategy Decisions* (TUM). https://mediatum.ub.tum.de/doc/1647512/1647512.pdf (read in full from the PDF Ndari supplied)
+- Open-source tools referenced by the dissertation (study only, licences not checked here): `TUMFTM/race-simulation`, `TUMFTM/laptime-simulation`, `heilmeiera/time-discrete-race-simulator`.
 - *Towards Learning-Based Formula 1 Race Strategies*, arXiv 2512.21570. https://arxiv.org/pdf/2512.21570
 - Bayesian tyre degradation from race data, arXiv 2512.00640. https://arxiv.org/pdf/2512.00640
 - Boettinger & Klotz, *Mastering Nordschleife*, arXiv 2306.16088. https://arxiv.org/abs/2306.16088
