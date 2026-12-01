@@ -1,6 +1,6 @@
 # 08 — Management design
 
-Status: draft v1, 1 Dec 2026. Written after Ndari said most of the play time will be management: what a technical director and team
+Status: draft v1, 1 Dec 2026. Decisions accepted by the owner the same day: the re-plan in section 12, structured-choice meetings (section 6), and a board that can sack you (section 14). Written after Ndari said most of the play time will be management: what a technical director and team
 principal really do, staff and morale, meetings with staff and drivers, performance. It uses research on the real jobs and on what
 players criticise in F1 Manager and Motorsport Manager. Physics hooks refer to `06-physics-research.md`, slices to `04-roadmap.md` and
 `07-workplan.md`.
@@ -243,7 +243,9 @@ These come straight from the complaints in section 3.
 1. **Few and consequential.** A meeting exists only if it ends in a decision with a real trade-off. If one option is best for everyone, it is a bug.
 2. **State-driven.** Options and effects depend on the person's traits, mood, history and relationships. The same words land differently on different people.
 3. **Structured choices, not scripts.** About three to five approach or offer parameters, with wording built from state. No fixed bank of ten
-   questions that repeats.
+   questions that repeats. **Decided (1 Dec 2026).** The sim only ever consumes these structured parameters. That keeps results deterministic, saves
+   and replays exact, and effects bounded. Typed text, if we ever add it, can only be an optional layer that fills in or phrases those parameters. It
+   never changes the sim by itself (see the note after the worked examples).
 4. **Visible reaction, hidden depth.** You see how it landed and why. You do not see every trait until you have learned them.
 5. **Cost is shown.** Slots, and what you give up by attending or skipping.
 6. **Delegable.** Recurring meetings can be handed over. You get a summary with the delegate's bias, and escalation triggers wake you up.
@@ -266,6 +268,18 @@ Sim effect: lap-time scatter and error probability move inside their ranges for 
 Trigger: the package scored well in the tunnel and not on track. You see predicted against measured. Choices: post-mortem as a no-blame review, a
 named-person review, or skip it. Effects: culture, honesty of future correlation reports, short-term morale of the aero team, and whether the
 head of aero starts hiding problems. A named-person review may be right if there was carelessness, and costly if there was not.
+
+
+### Note: could players type free text? [D]
+Feasible only as an optional layer on top of the structured meetings, not as the engine of them.
+- **What the sim needs.** A meeting has to end in a few bounded numbers (approach, tone, offer, promise). Anything typed must be reduced to those
+  numbers before it touches the sim.
+- **Hard parts.** Running a language model needs a paid service or a local model. Output varies between runs, so a seeded save would stop replaying exactly
+  unless the result is stored in the save. Players will try to talk their way into free money, so every effect is clamped. Cost, latency, offline play and
+  content moderation all become ours to manage. [K] We have not researched current model options for the browser or desktop build.
+- **Safe shape.** The player picks a structured approach and may add a short note. A classifier turns the note into a tone or emphasis parameter inside the
+  allowed range, and the reply text is cosmetic and stored in the save. With no model available, the game falls back to state-built wording.
+- **When.** Not before slice 8. We revisit it at the "Season" playtest, once we know which meetings players actually enjoy.
 
 ---
 
@@ -360,8 +374,8 @@ Net effect on the workplan: about 4 to 6 more sessions, so a release candidate a
 
 ## 14. Open questions
 
-1. How rich is the dialogue? Structured choices only (default), or short text lines with state-built wording?
-2. Can you be sacked by the board? (Default: yes, as a pressure system you can see coming.)
+1. ~~How rich is the dialogue?~~ **Decided 1 Dec 2026:** structured choices with wording built from state. Optional free-text layer parked (section 6 note).
+2. ~~Can you be sacked by the board?~~ **Decided 1 Dec 2026:** yes, as a pressure system you can see coming.
 3. Do we model the principal's own background and career (section 4)?
 4. Do we model media and public image beyond the rare media moment?
 5. Power-unit supply in era 1: works, customer, or a simplified supplier relationship?

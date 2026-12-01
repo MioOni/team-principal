@@ -60,6 +60,8 @@ message instead of failing silently.
 | 11 | Meeting dialogue: structured choices with wording built from state, or free text lines? | Slice 5c | Structured choices | Meeting design |
 | 12 | Can the board sack you? | Slice 5 | Yes, as visible pressure you can see coming | Career loop, difficulty |
 
+Decisions 10, 11 and 12 were accepted by the owner on 1 Dec 2026: re-plan yes, structured choices (an optional free-text layer is parked, `08-management-design.md` section 6), board can sack you.
+
 More management questions (power-unit supply in era 1, gardening-leave rules, media, personal life of staff) are in `08-management-design.md` section 14. All have defaults, so none blocks slice 0 or 1.
 
 ---
