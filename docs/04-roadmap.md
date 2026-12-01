@@ -15,6 +15,8 @@ Each stage ends with something you can run and judge.
 | 8 | Art, audio, polish | Owner's mockups applied, sound, onboarding, balancing |
 | 9 | Desktop + release prep | Tauri build, saves on disk, licence decision, store page |
 
+The physics behind each slice, with sources and confidence tags, is in [`06-physics-research.md`](06-physics-research.md) (section 11 maps slices to research).
+
 ## Rule of thumb
 
 Slices 1 to 3 are the heart of the game. If the race doesn't feel right and explain itself, nothing built on top of it will save it.

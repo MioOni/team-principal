@@ -33,6 +33,7 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/03-architecture.md` | Simulation / world / rendering split and module layout |
 | `docs/04-roadmap.md` | Build order in playable slices |
 | `docs/05-open-questions.md` | Things still to decide |
+| `docs/06-physics-research.md` | Physics and race-modelling research, what we implement, confidence tags, gaps |
 
 ## Layout
 
