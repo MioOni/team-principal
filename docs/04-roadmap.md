@@ -17,6 +17,8 @@ Each stage ends with something you can run and judge.
 
 The physics behind each slice, with sources and confidence tags, is in [`06-physics-research.md`](06-physics-research.md) (section 11 maps slices to research).
 
+Tasks, exit criteria, sizes and risks for each slice are in [`07-workplan.md`](07-workplan.md).
+
 ## Rule of thumb
 
 Slices 1 to 3 are the heart of the game. If the race doesn't feel right and explain itself, nothing built on top of it will save it.
