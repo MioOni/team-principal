@@ -105,7 +105,7 @@ Tasks
 - [x] Worker message protocol (types only) in `src/world/protocol.ts`
 - [x] README: how to run checks and build
 - [x] A test that keeps `src/sim` free of `Math.random`, clocks, browser and Node APIs
-- [~] Render spike (`src/render3d/spike/`, published as an artifact): a lit 3D scene with a road ribbon, instanced crowd, buildings and trees, 20 cars, an elevated tilted camera with three modes, a quality switch and a 5 second benchmark. Everything except the Three.js calls themselves was tested here, in headless Chromium with a stand-in for Three.js (12 of 12 checks). The real Three.js calls run for the first time on your device, and the frame rate is still to be measured there
+- [x] Render spike (`src/render3d/spike/`, published as an artifact): a lit 3D scene with a road ribbon, instanced crowd, buildings and trees, 20 cars, an elevated tilted camera with three modes, a quality switch and a 5 second benchmark. Everything except the Three.js calls themselves was tested here, in headless Chromium with a stand-in for Three.js (12 of 12 checks). First reading on the owner's device (2 Dec 2026, Intel HD Graphics 5500, a 2015 integrated GPU, high quality, 937x677 at 1x): 214 of 215 frames averaged 16.6 ms (about 60 fps, the display limit), plus one 1,450 ms hitch that pulled the average to 42.9 fps. Cause of the hitch not yet known (likely first-use shader compile); the benchmark now lists hitches with their time
 
 Exit: `scripts/check.sh` green (56 tests). Same seed gives the same random stream. Era bundle loads and validates. Build writes one HTML file that opens. The render spike opens on your device and moves (not yet confirmed).
 
