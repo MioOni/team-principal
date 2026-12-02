@@ -1,6 +1,6 @@
 # 07 — Workplan
 
-Status: draft v2, 1 Dec 2026 (v2 adds the management design from `08-management-design.md`: a thin debrief loop after slice 2, slice 5 split and resized). Living document: update it at the end of every working session (tick tasks, move dates, log decisions).
+Status: draft v3, 2 Dec 2026 (v2 added the management design from `08-management-design.md`: a thin debrief loop after slice 2, slice 5 split and resized. v3 makes the race view a 3D aerial camera, which moves the 3D renderer from slice 7 into slice 2). Living document: update it at the end of every working session (tick tasks, move dates, log decisions).
 The slice list matches `04-roadmap.md`. The research behind each slice is in `06-physics-research.md`. The regulation-era decision is in
 `01-vision-and-decisions.md`. The management systems are designed in `08-management-design.md`.
 
@@ -17,7 +17,7 @@ Done:
 - Physics research v3 with confidence tags, era-1 parameter sets from the TUM dissertation, and the era plan (`docs/06`).
 - Private repo `MioOni/team-principal`. No game code yet.
 
-Decided: two regulation eras (era 1 = 2014-2019 inspired first, era 2 = ground effect 2022-2025 inspired second), 2D first, browser first,
+Decided: two regulation eras (era 1 = 2014-2019 inspired first, era 2 = ground effect 2022-2025 inspired second), a 3D-rendered aerial race view from slice 2 (owner, 2 Dec 2026), browser first,
 fictional content only, deterministic simulation separate from rendering.
 
 ---
@@ -32,7 +32,7 @@ Checked in the sandbox on 1 Dec 2026. Package installs are refused (network off 
 | Type checking | `tsc` 7.0 | | `tsc --noEmit` is the type gate |
 | Bundling to the browser | `esbuild` 0.28 (in `/opt/npm-tools`) | Vite dev server | A small build script bundles the game into **one self-contained HTML file** |
 | Numerical prototyping | Python 3 with numpy, scipy, matplotlib, pandas | FastF1, Jolpica client (pip refused) | Python reference model for the lap-time sim now. FastF1 calibration waits for network settings |
-| 3D | | Three.js | Not needed until slice 7. Needs npm or a vendored copy |
+| 3D | Headless Chromium with software WebGL works here (checked 2 Dec 2026). Playtest pages may load Three.js from a CDN the artifact rules allow | Three.js on disk | Needed from slice 2 (the aerial race view). Playtests load it from a CDN. Local screenshot tests and the offline or desktop build need a copy: attach `three.module.min.js`, or allow installs |
 | Desktop | | Tauri | Slice 9 |
 
 How you play it: the cloud sandbox cannot serve a local web page to you. So every slice is published as a single-file HTML **artifact**
@@ -53,7 +53,8 @@ message instead of failing silently.
 | 4 | Circuit character: what should the first fictional circuit feel like (fast and flowing, stop-and-go, street-like)? | Slice 1 | We design a mixed 5 km circuit and a short tight one for contrast | Lab screen and early tuning |
 | 5 | Art mockups and UI direction | Slice 5 for layout, slice 8 for final art | Dark, dense, timing-screen style placeholder UI | UI structure, livery style |
 | 6 | Hours or sessions per week | Any time | No calendar, sizes only | Dates |
-| 7 | Allow package installs in the network settings (takes a new chat to apply) | Slice 6 for calibration, slice 7 for 3D | We work without installs through slices 0-5 | FastF1 calibration, Three.js, Tauri, Vite |
+| 7 | Allow package installs in the network settings (takes a new chat to apply), or attach `three.module.min.js` for Three.js alone | Before slice 2 for Three.js, slice 6 for calibration | Playtests load Three.js from a CDN and we work without installs. No local render tests | Local render tests, offline build, FastF1 calibration, Tauri, Vite |
+| 13 | Race view look: the 3D aerial camera from your reference screenshot, built procedurally first, final art in slice 8 | Decided 2 Dec 2026 | Yes (this is what you chose) | Slice 2 size, art budget |
 | 8 | Working title and licence | Before anything is public | Keep "Team Principal" as a placeholder name and all rights reserved | Store page, public repo |
 | 9 | Playtest feedback after each slice: three bullets (felt right, felt wrong, confusing) | After each slice | We judge by exit criteria only, which misses feel | Every balancing decision |
 | 10 | Accept the management re-plan: a thin debrief loop after slice 2 (slice 2b) and slice 5 grown to 7-9 sessions (proposal, doc 08 section 12) | Before slice 3 | Yes | Slice order and sizes |
@@ -72,21 +73,21 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 |---|---|---|---|---|
 | 0 | Setup | Repo builds, tests run, one command makes a playable HTML file, era-1 data bundle loads | 1 | none |
 | 1 | Track + lap-time sim | Change wing level on a fictional circuit and see lap time, speed trace and sensitivities | 2-3 | 0 |
-| 2 | Race sim v1 | Watch a 10-car race in the top-down 2D view, call pit stops, read a timing tower | 3-4 | 1 |
+| 2 | Race sim v1 and aerial view | Watch a 10-car race from the 3D aerial camera (procedural scenery), call pit stops, read a timing tower | 5-6 | 0, 1 |
 | 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
 | 5 | Team management | A full season loop with staff, money, drivers, meetings, delegation, calendar and saves (sub-steps 5a-5f) | 7-9 | 3, 4, 2b |
 | 6 | Living world + era 2 | AI teams that hire, fail and go bankrupt, and a rule change into the ground-effect era | 4-6 | 5 |
-| 7 | 3D | Chase, cockpit and front-wing cameras, auto-drop to 2D at high speed | 3-4 | 3 (needs Three.js) |
+| 7 | Driver cameras | Chase, cockpit and front-wing cameras on the same 3D scene, higher-detail cars, high-speed simplification | 2-3 | 2, 3 |
 | 8 | Art, audio, polish | Your mockups applied, sound, onboarding, balancing | 3-5, ongoing | 5, art from you |
 | 9 | Desktop + release prep | Tauri build, saves on disk, licence and legal checks, store page | 2-3 | 6 |
 
-Cumulative: slices 0-2 about 6-8 sessions (first playable race), about 7-10 with the debrief loop (2b). Slices 0-3 about 11-16 (**"Race day" playtest**).
-Slices 0-5 about 21-28 (**"Season" playtest**). Slices 0-6 about 25-34 (**"Living world and era change" playtest**). Everything to release candidate
-about 33-46. Before the management re-plan these were 6-8, 10-14, 17-22, 21-28 and 29-40, so the re-plan adds 4 to 6 sessions.
+Cumulative: slices 0-2 about 8-10 sessions (first playable race), about 9-12 with the debrief loop (2b). Slices 0-3 about 13-18 (**"Race day" playtest**).
+Slices 0-5 about 23-30 (**"Season" playtest**). Slices 0-6 about 27-36 (**"Living world and era change" playtest**). Everything to release candidate
+about 34-47. Before the aerial-view change these were 9-12, 11-16, 21-28, 25-34 and 33-46. The aerial view adds about 2 sessions to slice 2 and takes about 1 off slice 7, so net about +1. The art gap to the reference screenshot is not in these numbers (see risks).
 
-Slice 7 only needs slice 3, so it can move earlier if 3D matters more to you than management depth. We'd decide at the "Race day" playtest.
+The aerial view is built in slice 2, so slice 7 only adds the driver cameras and can move earlier or later as you like.
 
 ---
 
@@ -103,14 +104,15 @@ Tasks
 - [ ] `data/eras/era1-hybrid-drs.json`: the 2017-car parameter sheet, wake table, event statistics and pit/tyre/fuel values from doc 06 sections 2-10, each with its tag
 - [ ] Worker message protocol (types only) for the world simulation
 - [ ] README: how to run checks and build
+- [ ] Render spike: one page with a lit 3D scene (a track ribbon, boxes, 20 moving markers, an elevated tilted camera) using Three.js loaded from a CDN, published as an artifact. It proves WebGL runs in the artifact frame and tells us the frame rate on your device before we build on it
 
-Exit: `scripts/check.sh` green. Same seed gives the same random stream. Era bundle loads and validates. Build writes one HTML file that opens.
+Exit: `scripts/check.sh` green. Same seed gives the same random stream. Era bundle loads and validates. Build writes one HTML file that opens. The render spike opens on your device and moves.
 
 ### Slice 1: Track + lap-time sim (2-3 sessions)
 
 Tasks
 - [ ] 1.1 Python reference model of the quasi-steady-state solver (numpy), written from the papers' descriptions, not from the LGPL code
-- [ ] 1.2 Track format: centreline, width, elevation, turned into a spline with curvature. Two fictional circuits: a mixed 5 km one and a short tight one
+- [ ] 1.2 Track format: centreline, width, elevation, turned into a spline with curvature, plus scenery zones (grandstands, building areas, trees, pit buildings) that the 3D view reads. Two fictional circuits: a mixed 5 km one and a short tight one
 - [ ] 1.3 TypeScript solver: corner speed limits (friction circle with aero), forward pass (power and drag), backward pass (braking), per-axle load transfer, load-sensitive tyre force
 - [ ] 1.4 Car model from about 15 parameters in the era bundle. Wing level scales lift and drag together
 - [ ] 1.5 Unit-physics tests from doc 06 section 12 (corner speed equals sqrt(mu g R) without aero, braking distance matches v squared over 2 mu g, top speed matches drag balance, more downforce raises corner speed and lowers top speed, heavier is slower)
@@ -125,22 +127,26 @@ explains it.
 Risks: tuning rabbit hole. Timebox it and aim for believable shapes, not decimals. Optional: a private validation run on a real circuit
 centreline to reproduce the dissertation's 91.5 s Shanghai lap, if we can get the data legally for private tests only.
 
-### Slice 2: Race sim v1 (3-4 sessions)
+### Slice 2: Race sim v1 and the aerial view (5-6 sessions)
 
 Tasks
 - [ ] 2.1 Lap-wise planning model: base + tyre + fuel + car + driver + grid + pit terms (doc 06 section 7), with Monte Carlo ready
 - [ ] 2.2 Tyre model v1: compounds, warm-up and temperature window, wear and a cliff. Fuel burn and fuel-mass effect. Start model. Pit-stop time with per-team variability
 - [ ] 2.3 Ten fictional cars and drivers as data, a grid, driver scatter
-- [ ] 2.4 Continuous 2D race sim: cars on the racing line at the lap-sim speed profile scaled by live tyre, fuel and driver state. Simple pass rule for now (replaced in slice 3)
+- [ ] 2.4 Continuous race sim (cars along the track line, no rendering): cars on the racing line at the lap-sim speed profile scaled by live tyre, fuel and driver state. Simple pass rule for now (replaced in slice 3)
 - [ ] 2.5 Timing tower, strategy panel (box now, compound, target lap), results screen. From the reference screenshot (doc 03): minimap, event line, tags on selected cars, a per-car driver panel with a pit button and gaps ahead and behind, weather strip, race bar
-- [ ] 2.5b Top-down race view (canvas 2D): track drawn from centreline and width, car sprites in team colours with driver labels, camera modes (whole track, follow car, follow pack), toggleable overlays (racing line, gaps, tyre ring, wake zone), interpolation from snapshots. Spec in doc 03. Lateral offsets are cosmetic until slice 3a
+- [ ] 2.5b Aerial view, part 1: Three.js scene, track mesh from the track file (asphalt, kerbs, run-off, barriers, pit lane, start line), lighting, camera modes (whole circuit, follow car, follow pack), low-poly cars in team colours moved from interpolated snapshots. Spec in doc 03
+- [ ] 2.5c Aerial view, part 2: procedural scenery from the scenery zones (grandstands with an instanced crowd, buildings, trees, pit buildings, helipad) and cheap shadows
+- [ ] 2.5d Overlays and tags: racing line, gaps, tyre ring, wake zone as ground decals, selected-car tags as HTML at the projected position. Lateral offsets are cosmetic until slice 3a
+- [ ] 2.5e Performance pass: instancing, draw-call budget, a quality setting, fast-forward simplification, a benchmark with 20 cars. We set the frame-rate target from what we measure
+- [ ] 2.5f Render tests (only once a copy of Three.js is on disk): headless Chromium screenshots of the scene at fixed cameras, compared with stored references
 - [ ] 2.6 Cross-model test: lap-wise model against the continuous sim on the same race
 - [ ] 2.7 Headless Monte Carlo harness: 1,000 races, histograms of results and pit counts
 - [ ] 2.8 Publish for playtest
 
 Exit: a full 10-car race is deterministic from a seed. Your pit calls visibly change the result and the screen says why. Cross-model difference is
 within a few seconds of race time per driver (the dissertation's own re-simulation landed between -4.1 s and +1.6 s on its example, which is our reference target). 1,000 headless races
-run in a time we set when we measure it.
+run in a time we set when we measure it. The race is watchable from the aerial camera at a frame rate we measure and set, and the view never changes sim state.
 
 ### Slice 2b: Debrief loop (1-2 sessions)
 
@@ -160,7 +166,7 @@ you say whether the loop is interesting. If not, we change the design before bui
 
 ### Slice 3: Race sim v2, "Race day" (4-6 sessions)
 
-Sub-steps (each ends playable): 3a overtaking, DRS, slipstream, dirty air, with a real lateral position per car so cars can run side by side and the top-down view shows it. 3b safety car, VSC, accidents, failures. 3c energy deployment and
+Sub-steps (each ends playable): 3a overtaking, DRS, slipstream, dirty air, with a real lateral position per car so cars can run side by side and the aerial view shows it. 3b safety car, VSC, accidents, failures. 3c energy deployment and
 lift and coast. 3d weather and track evolution (dry first, wet later). 3e team orders, radio and the first "why am I slow?" diagnostics.
 
 Exit, measured over 200 simulated races against doc 06 section 7 targets (2014-2019 statistics):
@@ -200,10 +206,10 @@ calibration from FastF1 and OpenF1 once installs are allowed.
 Exit: a headless 20-season soak test shows no runaway champion and a believable number of bankruptcies and recoveries. The era change reshuffles
 the order and the engineer can explain why.
 
-### Slice 7: 3D (3-4 sessions)
+### Slice 7: Driver cameras and 3D detail (2-3 sessions)
 
-Chase, cockpit and front-wing cameras, an Aerial camera preset (elevated, tilted, with scenery, like the owner's reference screenshot, see doc 03), automatic drop to 2D at high game speed, performance budget for 20 cars. Needs Three.js (npm or vendored copy).
-Exit: the same race plays in 2D and 3D from the same snapshot data with no state changes from rendering.
+Chase, cockpit and front-wing cameras on the same 3D scene as the aerial view, higher-detail car models (needs art or asset packs), simplification at high game speed (lower detail, or the flat map fallback only if the slice 2 benchmark showed weak devices need it), and a performance budget for 20 cars with close-up cameras.
+Exit: the same race can be watched from the aerial, chase, cockpit and front-wing cameras from the same snapshot data, with no state changes from rendering.
 
 ### Slice 8: Art, audio and polish (3-5 sessions, ongoing)
 
@@ -250,6 +256,9 @@ Tauri build, saves on disk, licence decision, trademark and name search, data-li
 | Data licence for calibration constants is unverified | Could block commercial release | Fit offline, ship only constants, read terms (decision 8 and slice 9), get legal advice |
 | Browser performance with 20 cars and Monte Carlo | Fast-forward and 3D need headroom | Worker, fixed timestep, headless benchmarks from slice 2, a performance budget |
 | Management turns into menu chores (the rivals' most visible complaint, doc 08 section 3) | Management is most of the play time, so this would sink the game | Delegation by default, few consequential meetings, no dominant option, skip-rate logging, early debrief loop (slice 2b), attention slots as the core limit |
+| The aerial look costs more than a flat map, and procedural scenery will look basic next to the reference screenshot | The reference looks like an art-heavy production | Procedural low-poly scenery in slice 2 so the camera, track and pipeline work. Scenery is data-driven, so better art swaps in without touching the sim. Budget the final look in slice 8 with an artist or asset packs |
+| Browser 3D performance across devices | 20 cars, scenery, overlays and a worker sim at once | Benchmark in slice 2, instancing, a quality setting, fast-forward simplification, flat map fallback only if needed |
+| Three.js is not installed here and playtests depend on a CDN | A CDN outage or a version change would break the playtest page | Pin the version, prove it in the slice 0 spike, get a vendored copy (attach the file or allow installs) before slice 2 |
 | No playtest signal without art | Placeholder looks make feel hard to judge | Publish each slice as a playable artifact. Get your mockups in before slice 5 if you can |
 | Tooling differs between sessions | Installs are blocked and tool paths may change | Zero-dependency code, build script with fallback, record the toolchain in the README |
 
@@ -258,7 +267,7 @@ Tauri build, saves on disk, licence decision, trademark and name search, data-li
 ## 9. What happens next
 
 Next three sessions (no waiting on installs):
-1. **Slice 0.** Everything in the slice 0 list above.
+1. **Slice 0.** Everything in the slice 0 list above, including the render spike.
 2. **Slice 1, part one.** Python reference model, track format and the two circuits, TypeScript solver, physics tests.
 3. **Slice 1, part two.** Lab screen, Python/TypeScript cross-check, publish for your first playtest.
 

@@ -42,10 +42,10 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 ```
 src/sim/        pure-TypeScript physics + race simulation (no DOM, no Three.js)
 src/world/      team, staff, R&D, finance, calendar, AI teams (runs in a worker)
-src/render2d/   2D top-down race view
-src/render3d/   3D race view and cameras
+src/render3d/   3D aerial race view (default) and later the driver cameras (Three.js)
+src/render2d/   flat map fallback, only if the benchmark shows we need it
 src/ui/         management screens, pit wall, menus
-data/tracks/    fictional circuit definitions (centreline, width, elevation)
+data/tracks/    fictional circuit definitions (centreline, width, elevation, scenery zones)
 assets/mockups/ UI / livery mockups
 docs/           design, research, architecture, roadmap
 ```

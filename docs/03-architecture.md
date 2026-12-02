@@ -46,27 +46,16 @@ Output: a speed-versus-distance profile and a sensitivity map (what costs time, 
 
 ## Layer 5: Presentation
 
-- Reads interpolated snapshots. Cameras: top-down 2D, 3D chase/rear, cockpit, front-wing.
-- At high game speed the 3D view switches to 2D automatically.
+- Reads interpolated snapshots. Cameras: aerial (the default race view), 3D chase/rear, cockpit, front-wing. A flat 2D map is only a possible low-spec fallback.
+- At high game speed the view simplifies automatically (lower detail, or the flat map if we build it).
 - UI is separate from rendering: management screens, pit wall, timing tower, radio, telemetry.
 
-### The 2D race view: Motorsport Manager-style top-down (owner, 1 Dec 2026)
+### The race view: 3D-rendered aerial camera (owner, 2 Dec 2026)
 
-The owner asked for the 2D view to be like Motorsport Manager's top-down view. What we know about the reference [S]: the original game was built around
-a 3D race view, and a December 2016 update added a 2D overhead mode that players can switch to instantly, for a tactical overview and for weaker
-computers (GamingOnLinux, WorthPlaying). Stuff's review mentions top-down and isometric views, with isometric heavier on graphics hardware. We have not
-seen the view ourselves. Everything below is our own design, and we take the idea of a readable overhead race view, not another game's look, layout or assets.
-
-[D] Spec for slice 2:
-- **Camera.** Overhead, pan and zoom. Modes: whole track, follow a selected car, follow the pack (frames the leader and the car behind). Click a car or a timing-tower row to select it.
-- **Track.** Drawn from the centreline plus a width: asphalt, kerbs, pit lane, start line, sector marks, DRS zones. Vector, so it stays sharp at any zoom.
-- **Cars.** Top-down sprites drawn in code (body, wings, wheels) in team colours, with a driver code label and small state markers (in pit, DRS open, damaged, flag). Rotated to the racing-line direction.
-- **Overlays, each toggleable.** Racing line, gap to the car ahead and behind, tyre-state ring, sector colours, and a wake zone behind a car. The wake overlay is how the "why am I slow?" explanation becomes visible on the track.
-- **Around it.** Timing tower, strategy panel (pit calls, pace mode, orders), radio feed, play and pause with speed steps.
-- **Rendering.** Canvas 2D with no dependencies. The sim runs at a fixed step and the renderer interpolates between snapshots and never changes sim state. 20 cars should be well inside budget [K], to be measured in the slice 2 benchmark.
-- **Honest limit in slice 2.** Cars follow the racing line, so side-by-side running and wake recovery with lateral offset need a real lateral position per car. That arrives in slice 3a, and until then lateral offsets in the view are cosmetic.
-- **Later.** The same snapshots feed the 3D cameras (slice 7). At high game speed 3D drops to this view.
-- **Art.** Procedural placeholders now. The owner's mockups replace them. Do not copy another game's art or UI.
+History. On 1 Dec the owner asked for the 2D view to be like Motorsport Manager's top-down view. That game added a 2D overhead mode in a December 2016
+update as an instant switch from 3D, for a tactical overview and for weaker computers (GamingOnLinux, WorthPlaying) [S]. On 2 Dec the owner sent a
+reference screenshot and confirmed that **the race view should look like its 3D aerial camera**. So the default race view is a 3D-rendered scene seen from an
+elevated, tilted camera with scenery, not a flat map. Everything the sim does is unchanged, because the renderer only reads snapshots.
 
 #### Reference screenshot from the owner (2 Dec 2026)
 
@@ -85,18 +74,33 @@ event line, tags on selected cars, a per-car driver panel with a pit button and 
 the data screens (our engineer's "why am I slow?" page). One difference from the screenshot is deliberate. It shows exact tyre percentages, while our
 information design (`08-management-design.md` section 10) shows your own cars' tyre state as the engineer's estimate with a range, and rivals' as rougher ranges.
 
-**Open question for the owner.** Is the 2D view meant to look like this 3D aerial camera, or like a flat top-down map? The aerial look needs 3D models of track,
-scenery and cars (the biggest art cost in the project) plus Three.js, which we cannot install yet. Default until you decide: build the flat top-down view in slice 2
-with a scenery layer drawn as simple top-down shapes, and add an "Aerial" camera preset to the 3D work in slice 7 so the same race can be watched in this style.
+[D] Spec, from slice 2:
+- **Renderer.** Three.js (WebGL) on the main thread, sim in a worker. The renderer interpolates snapshots and never changes sim state.
+- **Camera.** Elevated and tilted by default, with limited pan, zoom, rotate and tilt. Modes: whole circuit, follow a selected car, follow the pack. Click a car or a tower row to select.
+- **Track.** A mesh built in code from the track file (centreline, width, elevation): asphalt, kerbs, run-off, barriers, pit lane, start line, sector marks, DRS zones.
+- **Scenery.** Procedural low-poly in slice 2: grandstands with an instanced crowd, buildings from extruded boxes, trees, pit buildings, a helipad, billboards. Scenery zones live in the track file, so each fictional circuit gets its own setting. Matching the screenshot's detail needs an artist or asset packs and belongs to slice 8. The procedural version will look much plainer than the reference.
+- **Cars.** Low-poly, built in code (body, wings, wheels) in team colours. They are small at this camera distance, so detail matters little. Selected cars carry a tag drawn as HTML at the projected position.
+- **Overlays.** Racing line, gaps, tyre ring, sector colours and the wake zone, drawn as ground ribbons and decals. The wake zone makes "why am I slow?" visible on the track.
+- **HUD.** HTML and CSS above the canvas: timing tower, minimap, event line, driver panels, race bar, weather strip.
+- **Performance.** Instancing for crowd, trees and buildings, a draw-call budget, a quality setting, and simplification during fast-forward. We benchmark with 20 cars in slice 2 and set the frame-rate target then. Unmeasured so far [K].
+- **Flat map fallback.** A cheap 2D map for weak devices and very high speed. Built only if the benchmark shows we need it. Motorsport Manager added the same kind of mode for lower-end machines.
+- **Honest limit in slice 2.** Cars follow the racing line, so side-by-side running and wake recovery with lateral offset need a real lateral position per car. That arrives in slice 3a, and until then lateral offsets are cosmetic.
+- **Later.** Chase, cockpit and front-wing cameras reuse the same scene (slice 7).
+- **Art.** Procedural placeholders now. The owner's mockups replace them. Do not copy another game's art or UI.
+
+#### 3D tooling, checked 2 Dec 2026
+- Three.js is not installed in the sandbox and package installs are refused, so there is no copy on disk [V].
+- Published playtest pages run under a content security policy that allows scripts from cdnjs, jsDelivr (npm) and unpkg [S: the artifact page rules]. That Three.js is hosted there is [K]. So playtests can load Three.js at runtime. The version gets pinned, and a spike in slice 0 proves it works before we build on it.
+- Headless Chromium with software WebGL works in the sandbox [V]. That allows screenshot tests of the scene, but only once a copy of Three.js is on disk. Two routes: the owner attaches `three.module.min.js` (MIT licence), or allows package installs in the network settings. Either also gives the offline and desktop build its vendored copy.
 
 ## Tech plan
 
 | Concern | Choice | Why |
 |---|---|---|
 | Language | TypeScript | One language across sim, world and UI |
-| Build | Vite | Fast iteration |
-| 3D | Three.js | Mature, MIT, browser-native |
-| Tests | Vitest | Physics needs regression tests (known behaviours, determinism) |
+| Build | esbuild now, Vite when installs are allowed | Single-file HTML builds work today |
+| 3D | Three.js (race view from slice 2) | Mature, MIT, browser-native. Loaded from a CDN in playtest pages, vendored copy for offline and desktop |
+| Tests | `node --test` now, Vitest when installs are allowed | Physics needs regression tests (known behaviours, determinism) |
 | Heavy sim | Web Worker, maybe WASM later | Keeps the UI smooth at high game speed |
 | Desktop later | Tauri | Small, web-based, reuses the codebase |
 
