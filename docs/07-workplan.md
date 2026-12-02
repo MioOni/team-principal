@@ -118,11 +118,11 @@ Tasks
 - [x] 1.3 TypeScript solver: corner speed limits (friction circle with aero), forward pass (power and drag), backward pass (braking), per-axle load transfer, load-sensitive tyre force
 - [x] 1.4 Car model from about 15 parameters in the era bundle. Wing level scales lift and drag together
 - [x] 1.5 Unit-physics tests from doc 06 section 12 (corner speed equals sqrt(mu g R) without aero, braking distance matches v squared over 2 mu g, top speed matches drag balance, more downforce raises corner speed and lowers top speed, heavier is slower)
-- [ ] 1.6 Lab screen: track map coloured by speed, speed trace against distance, wing slider, lap time, and a sensitivity table (plus or minus 1 kg, 1% grip, 1% drag, 10 kW)
+- [x] 1.6 Lab screen: track map coloured by speed, speed trace against distance, wing slider, lap time, and a sensitivity table (plus or minus 1 kg, 1% grip, 1% drag, 10 kW). Built as `src/lab/` with the analysis in `src/sim/analysis.ts` (tests in `analysis.test.ts`); extras: a grey reference lap on the trace, a wing sweep with the best level, a downforce row separate from drag, hover readout with sideways and braking g. Checked in headless Chrome with `scripts/lab-browser-test.mjs` (16 checks, page numbers equal the Node solver)
 - [x] 1.7 Cross-check TypeScript against the Python model within 0.05 s on both circuits
-- [ ] 1.8 Publish the lab as an artifact for you to play with
+- [x] 1.8 Publish the lab as an artifact for you to play with (published 2 Dec 2026, private to the owner)
 
-Exit: all physics tests pass. Mass sensitivity lands in the dissertation's range (about 0.03 to 0.06 s per kg, a [V-D] value in doc 06 section 5).
+Exit: all physics tests pass. Mass sensitivity lands in the dissertation's range (about 0.03 to 0.06 s per kg, a [V-D] value in doc 06 section 5). **Result:** 0.032 s/kg on Silverpine (inside the band, at its low end) and 0.025 s/kg on Monteluce (a little under); it falls slowly as the step grows (0.029 and 0.023 over 100 kg). Accepted for now, to be recalibrated when more circuits exist.
 Lap times on the fictional circuits look like F1 (a 5 km circuit in the 80-100 s band, to be confirmed against real lap-time ranges). You can find the wing trade-off yourself and the sensitivity table
 explains it.
 

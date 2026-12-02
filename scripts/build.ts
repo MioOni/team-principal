@@ -14,6 +14,7 @@ interface BuildEntry {
 
 const BUILDS: Record<string, BuildEntry> = {
   spike: { entry: "src/render3d/spike/main.ts", template: "src/render3d/spike/index.html" },
+  lab: { entry: "src/lab/main.ts", template: "src/lab/index.html" },
 };
 
 const root = fileURLToPath(new URL("..", import.meta.url));

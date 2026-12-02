@@ -7,7 +7,7 @@ outlast rivals who hire, develop, make good decisions, make bad decisions, and s
 Think *F1 Manager* / *Motorsport Manager*, but with a physics-driven car model underneath, so every
 upgrade, setup choice and strategy call has a real, explainable cause and effect.
 
-**Status:** pre-production. Slice 0 (setup) is done: project scaffold, seeded RNG, fixed-timestep loop, era 1 data bundle with a validator, worker protocol types, and a 3D render spike. The game itself starts in slice 1. See `docs/07-workplan.md`.
+**Status:** pre-production. Slice 0 (setup) and slice 1 (lap-time sim) are done: scaffold, seeded RNG, fixed-timestep loop, era 1 data bundle with a validator, worker protocol types, a 3D render spike, the lap solver with an independent Python cross-check, two fictional circuits and the Lap Lab page. The race sim starts in slice 2. See `docs/07-workplan.md`.
 
 ## Run the checks and the build
 
@@ -16,6 +16,11 @@ Needs Node 22.18 or newer (it runs TypeScript directly) and `tsc`. There are no 
 ```
 bash scripts/check.sh        # type checks, data validation, all tests
 node scripts/build.ts        # writes dist/spike.html (esbuild, one self-contained page)
+node scripts/build.ts lab    # writes dist/lab.html, the Lap Lab page (works offline except for web fonts)
+node scripts/lab-browser-test.mjs [shot.png]   # opens dist/lab.html in headless Chrome and checks it (needs a browser)
+node scripts/lap-report.ts   # lap times for every circuit in data/tracks
+node scripts/build-tracks.ts # rebuilds data/tracks/*.json from data/tracks/design/*.json
+python3 python/cross_check.py  # independent Python lap solver against the TypeScript one
 node scripts/validate-data.ts  # just the data check
 ```
 

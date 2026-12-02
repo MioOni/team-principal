@@ -82,6 +82,20 @@ export function carFromEra(bundle: unknown): CarParams {
 export const withFuel = (car: CarParams, fuelKg: number): CarParams => ({ ...car, massKg: car.massKg + fuelKg });
 export const withMass = (car: CarParams, massKg: number): CarParams => ({ ...car, massKg });
 export const withGrip = (car: CarParams, gripScale: number): CarParams => ({ ...car, gripScale });
+/** Scale the drag area (DRS open and closed) by k: 0.99 is one percent less drag. */
+export const withDragScale = (car: CarParams, k: number): CarParams => ({
+  ...car,
+  dragAreaM2: car.dragAreaM2 * k,
+  dragAreaDrsM2: car.dragAreaDrsM2 * k,
+});
+/** Scale the downforce (lift area, both axles) by k, leaving drag alone: 1.01 is one percent more downforce. */
+export const withDownforceScale = (car: CarParams, k: number): CarParams => ({
+  ...car,
+  liftAreaFrontM2: car.liftAreaFrontM2 * k,
+  liftAreaRearM2: car.liftAreaRearM2 * k,
+});
+/** Add engine power in watts (negative to take it away). The MGU-K is unchanged. */
+export const withIcePower = (car: CarParams, deltaW: number): CarParams => ({ ...car, icePowerW: car.icePowerW + deltaW });
 export const withWing = (car: CarParams, level: number): CarParams => ({
   ...car,
   wingLevel: Math.min(car.wingLevelMax, Math.max(car.wingLevelMin, level)),

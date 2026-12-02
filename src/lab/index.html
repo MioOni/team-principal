@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lap Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* One dark pit-wall world, committed on purpose. Layout: summary strip on top, then map beside trace, then sweep beside table. */
+  :root {
+    color-scheme: dark;
+    --ink: #0e141b;
+    --panel: #151d27;
+    --line: #27333f;
+    --text: #e8e3d6;
+    --muted: #93a0ad;
+    --accent: #f2b84b;
+    --good: #6fd8bf;
+    --bad: #ff8a66;
+    --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+    --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--ink); color: var(--text); font: 14px/1.45 var(--body); }
+  body { min-height: 100%; }
+  main { max-width: 1180px; margin: 0 auto; padding: 18px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+  h1, h2 { font-family: var(--display); font-weight: 600; letter-spacing: 0.02em; margin: 0; text-wrap: balance; }
+  h1 { font-size: 30px; line-height: 1; }
+  h2 { font-size: 18px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; }
+  header { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: flex-end; justify-content: space-between; }
+  header p { margin: 4px 0 0; color: var(--muted); max-width: 62ch; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+  button { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; cursor: pointer; }
+  button:hover:not(:disabled) { border-color: var(--muted); }
+  button:disabled { opacity: 0.45; cursor: default; }
+  button[aria-pressed="true"] { background: #243242; border-color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; min-width: 0; }
+  .summary { display: grid; grid-template-columns: minmax(220px, 1.4fr) repeat(4, minmax(110px, 1fr)); gap: 10px; }
+  .tile { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .tile .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; }
+  .tile .v { font-family: var(--display); font-size: 28px; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .tile.lap .v { font-size: 52px; color: var(--accent); }
+  .tile .s { color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+  .good { color: var(--good); }
+  .bad { color: var(--bad); }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+  .controls label { font-weight: 500; }
+  .slider { flex: 1 1 320px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .slider-row { display: flex; align-items: center; gap: 12px; }
+  .slider-row output { font-family: var(--display); font-size: 26px; min-width: 2.6em; font-variant-numeric: tabular-nums; color: var(--accent); }
+  input[type="range"] { flex: 1; accent-color: var(--accent); min-width: 0; height: 28px; }
+  .ticks { position: relative; height: 18px; margin: 0 56px 0 78px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .ticks span { position: absolute; top: 0; white-space: nowrap; }
+  .grid2 { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 14px; }
+  .grid2.even { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .card h2 { margin-bottom: 8px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .card h2 small { font-family: var(--body); font-size: 12px; text-transform: none; letter-spacing: 0; font-weight: 400; }
+  canvas { width: 100%; display: block; touch-action: pan-y; }
+  #map { height: 360px; }
+  #trace { height: 290px; }
+  #sweep { height: 240px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: 12.5px; margin-top: 6px; align-items: center; }
+  .legend i { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; border-radius: 2px; }
+  .scale { display: inline-block; width: 120px; height: 8px; border-radius: 4px; vertical-align: middle; margin: 0 6px; background: linear-gradient(90deg, #ff7a59, #ffd166, #8fe3d0, #4aa3ff); }
+  #readout { min-height: 2.9em; margin: 8px 0 0; color: var(--text); font-variant-numeric: tabular-nums; }
+  #readout span { color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+  td.num, th.num { text-align: right; }
+  tbody tr:last-child td { border-bottom: 0; }
+  .bar { position: relative; }
+  .bar b { position: absolute; left: 0; top: 50%; height: 60%; transform: translateY(-50%); border-radius: 3px; opacity: 0.22; }
+  .bar span { position: relative; }
+  .table-wrap { overflow-x: auto; }
+  #sens.stale { opacity: 0.5; }
+  .note { color: var(--muted); font-size: 12.5px; max-width: 90ch; margin: 0; }
+  #error { display: none; background: #3a1d1d; border: 1px solid #7a3a3a; padding: 12px; border-radius: 8px; white-space: pre-wrap; }
+  @media (max-width: 860px) {
+    .summary { grid-template-columns: 1fr 1fr; }
+    .tile.lap { grid-column: 1 / -1; }
+    .grid2, .grid2.even { grid-template-columns: minmax(0, 1fr); }
+    #map { height: 300px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Lap Lab</h1>
+      <p>Era 1 baseline car on our two circuits. Drag the wing and watch where the line leaves the grey reference lap.</p>
+    </div>
+    <div class="tabs" role="group" aria-label="Circuit" id="tabs"></div>
+  </header>
+
+  <div id="error" role="alert"></div>
+
+  <section class="card summary" aria-label="Lap summary">
+    <div class="tile lap"><span class="k">Lap time</span><span class="v" id="lapTime">--:--.---</span><span class="s" id="lapDelta">&nbsp;</span></div>
+    <div class="tile"><span class="k">Average</span><span class="v" id="avg">-</span><span class="s">km/h</span></div>
+    <div class="tile"><span class="k">Top speed</span><span class="v" id="top">-</span><span class="s">km/h</span></div>
+    <div class="tile"><span class="k">Slowest corner</span><span class="v" id="slow">-</span><span class="s">km/h</span></div>
+    <div class="tile"><span class="k">Full throttle</span><span class="v" id="full">-</span><span class="s">of the lap</span></div>
+  </section>
+
+  <section class="card controls" aria-label="Wing setting">
+    <div class="slider">
+      <div class="slider-row">
+        <label for="wing">Wing level</label>
+        <input type="range" id="wing" min="1" max="10" step="0.1" value="5">
+        <output id="wingOut" for="wing">5.0</output>
+      </div>
+      <div class="ticks" aria-hidden="true"><span style="left: 0">1 less drag</span><span style="left: 44.4%; transform: translateX(-50%)">5 reference</span><span style="right: 0">10 more downforce</span></div>
+    </div>
+    <div class="tabs">
+      <button type="button" id="resetWing">Back to level 5</button>
+      <button type="button" id="bestWing" disabled>Best wing</button>
+    </div>
+  </section>
+
+  <div class="grid2">
+    <section class="card" aria-label="Track map">
+      <h2>Track <small id="mapNote"></small></h2>
+      <canvas id="map" role="img" aria-label="Track map coloured by speed"></canvas>
+      <div class="legend"><span>slow <span class="scale"></span> fast</span><span id="scaleRange"></span><span>numbers are corners</span></div>
+    </section>
+    <section class="card" aria-label="Speed trace">
+      <h2>Speed around the lap</h2>
+      <canvas id="trace" role="img" aria-label="Speed against distance"></canvas>
+      <div class="legend"><span><i style="background: var(--accent)"></i>this setting</span><span><i style="background: #5b6b7c"></i>wing level 5</span><span><i style="background: rgba(143,227,208,.35)"></i>DRS straight</span></div>
+      <p id="readout" aria-live="off"><span>Move over the map or the trace to read a point.</span></p>
+    </section>
+  </div>
+
+  <div class="grid2 even">
+    <section class="card" aria-label="Wing level against lap time">
+      <h2>Wing level against lap time <small id="sweepNote"></small></h2>
+      <canvas id="sweep" role="img" aria-label="Lap time for each wing level"></canvas>
+      <div class="legend"><span><i style="background: var(--accent)"></i>this setting</span><span><i style="background: var(--good)"></i>best level</span></div>
+    </section>
+    <section class="card" aria-label="Sensitivities">
+      <h2>What one step is worth <small>change in lap time, seconds</small></h2>
+      <div class="table-wrap">
+        <table id="sens">
+          <thead><tr><th>Part</th><th>Step</th><th class="num">Step up</th><th class="num">Step down</th></tr></thead>
+          <tbody id="sensBody"></tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top: 10px">Negative is faster. Downforce moves alone here, with drag held, so you can see what the wing bundles together.</p>
+    </section>
+  </div>
+
+  <p class="note">Model output for the era 1 baseline car (2014 to 2019 style): dry, no race fuel, hybrid energy spread over the lap, DRS open on the marked straights, balanced setup. These are not real lap times. Tyre, mass and power numbers come from the era data file with their sources; the wing curves, drivetrain efficiency and roll-transfer share are our own design values and will change.</p>
+</main>
+<!--SCRIPT-->
+</body>
+</html>
