@@ -12,6 +12,7 @@ import { clamp, wrap } from "../../sim/units.ts";
 import { buildTrack, distanceToTrack, leftOf } from "./track.ts";
 import { buildRibbon } from "./ribbon.ts";
 import { DEMO_CONTROL_POINTS, TRACK_HALF_WIDTH } from "./circuit.ts";
+import { formatSummary, summariseFrames } from "./bench.ts";
 
 // Three.js is loaded at run time and has no type declarations in this repo yet, so it is untyped here.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -482,11 +483,8 @@ async function main(): Promise<void> {
         bench.frames.push(frameMs);
         if (now - bench.startedAt >= 5000) {
           bench.active = false;
-          const sorted = [...bench.frames].sort((a, b) => a - b);
-          const avgMs = sorted.reduce((a, b) => a + b, 0) / sorted.length;
-          const p99 = sorted[Math.min(sorted.length - 1, Math.floor(0.99 * (sorted.length - 1)))] as number;
-          const worst = sorted[sorted.length - 1] as number;
-          const report = `avg ${(1000 / avgMs).toFixed(1)} fps, 1% low ${(1000 / p99).toFixed(1)} fps, worst frame ${worst.toFixed(1)} ms, ${sorted.length} frames, quality ${state.quality}, camera ${state.mode}, canvas ${canvas.clientWidth}x${canvas.clientHeight} at ${renderer.getPixelRatio()}x, GPU ${gpu}`;
+          const summary = summariseFrames(bench.frames);
+          const report = `${formatSummary(summary)}, quality ${state.quality}, camera ${state.mode}, canvas ${canvas.clientWidth}x${canvas.clientHeight} at ${renderer.getPixelRatio()}x, GPU ${gpu}`;
           benchOut.textContent = `Benchmark: ${report}`;
           console.log(`Benchmark: ${report}`);
         }
