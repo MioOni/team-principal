@@ -39,7 +39,9 @@ order of straights and corners. Not usable as geometry: any segment list, and al
 ## Conversion plan (slice 1 task 1.2a)
 
 1. Keep the metadata of all 22 circuits as the "character sheet" of each circuit.
-2. Build geometry in our own format from a seeded generator plus hand tuning. Corner radius comes from the target apex speed through the car model (`radiusForSpeed`), not from the drafts' radii. Straights absorb the closure: least-squares change of straight lengths so the loop closes and the lap length matches.
+2. Build geometry in our own format from a seeded generator plus hand tuning. Corner radius comes from the target apex speed through the car model (`radiusForSpeed`), not from the drafts' radii. Closure is solved jointly: a Newton solve over the straight lengths and the corner angles, with the lap length fixed, so the loop closes without any straight stretching by more than a few percent.
 3. Give each archetype its own recipe (number of long straights, hairpins, chicanes, left/right mix, elevation profile) so circuits stop looking alike.
-4. Run the same checker on the result with `--strict`: closure under 0.5%, turning +-360, gradient under 12%, apex speed 85% to 100% of the car's limit.
+4. Check the result: closure under 0.5% of the lap, turning +-360, gradient under 12%, apex speed within 1% of the design value (tests in `src/sim/tracks.test.ts`).
 5. First two circuits for slice 1: a mixed 5 km one from T06 "Silverpine Grand Circuit" (flowing) and a short tight one from T02 "Monteluce Technical Park". The other 20 follow before slice 5.
+
+**Status:** step 5 is done for both slice 1 circuits. Design sheets are in `data/tracks/design/`, built circuits (track-v1) in `data/tracks/silverpine.json` and `data/tracks/monteluce.json`, rebuilt with `node scripts/build-tracks.ts`.

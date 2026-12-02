@@ -1,0 +1,245 @@
+{
+  "id": "silverpine",
+  "name": "Silverpine Grand Circuit",
+  "draftId": "T06",
+  "direction": "clockwise",
+  "lapLengthM": 5600,
+  "altitudeM": 320,
+  "airTempC": 20,
+  "widthM": 15,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 500,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "North Turn",
+      "turn": "right",
+      "angleDeg": 87,
+      "apexKmh": 95
+    },
+    {
+      "kind": "straight",
+      "name": "Pine Acceleration",
+      "lengthM": 420
+    },
+    {
+      "kind": "corner",
+      "name": "Pine Left",
+      "turn": "left",
+      "angleDeg": 53,
+      "apexKmh": 140
+    },
+    {
+      "kind": "corner",
+      "name": "Pine Right",
+      "turn": "right",
+      "angleDeg": 72,
+      "apexKmh": 175
+    },
+    {
+      "kind": "corner",
+      "name": "Pine Kink",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 195
+    },
+    {
+      "kind": "straight",
+      "name": "East Straight",
+      "lengthM": 485
+    },
+    {
+      "kind": "corner",
+      "name": "East Technical Corner",
+      "turn": "right",
+      "angleDeg": 95,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Technical Link",
+      "lengthM": 675
+    },
+    {
+      "kind": "corner",
+      "name": "Technical Left",
+      "turn": "left",
+      "angleDeg": 54,
+      "apexKmh": 160
+    },
+    {
+      "kind": "straight",
+      "name": "Willow Straight",
+      "lengthM": 335
+    },
+    {
+      "kind": "corner",
+      "name": "Willow Sweep",
+      "turn": "right",
+      "angleDeg": 140,
+      "apexKmh": 215
+    },
+    {
+      "kind": "straight",
+      "name": "Lake Straight",
+      "lengthM": 840,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Lake Approach",
+      "turn": "right",
+      "angleDeg": 37,
+      "apexKmh": 130
+    },
+    {
+      "kind": "corner",
+      "name": "Lake Left",
+      "turn": "left",
+      "angleDeg": 68,
+      "apexKmh": 165
+    },
+    {
+      "kind": "straight",
+      "name": "South Link",
+      "lengthM": 430
+    },
+    {
+      "kind": "corner",
+      "name": "South Complex",
+      "turn": "right",
+      "angleDeg": 91,
+      "apexKmh": 65
+    },
+    {
+      "kind": "straight",
+      "name": "South Straight",
+      "lengthM": 400
+    },
+    {
+      "kind": "corner",
+      "name": "Forest Left",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 190
+    },
+    {
+      "kind": "corner",
+      "name": "Forest Arc",
+      "turn": "right",
+      "angleDeg": 66,
+      "apexKmh": 210
+    },
+    {
+      "kind": "straight",
+      "name": "Forest Run",
+      "lengthM": 270
+    },
+    {
+      "kind": "corner",
+      "name": "Final Bend",
+      "turn": "right",
+      "angleDeg": 37,
+      "apexKmh": 110
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 365,
+      "drs": true
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0.0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.07,
+      "heightM": 6
+    },
+    {
+      "atFraction": 0.16,
+      "heightM": 10
+    },
+    {
+      "atFraction": 0.3,
+      "heightM": 4
+    },
+    {
+      "atFraction": 0.42,
+      "heightM": -4
+    },
+    {
+      "atFraction": 0.55,
+      "heightM": -14
+    },
+    {
+      "atFraction": 0.68,
+      "heightM": -9
+    },
+    {
+      "atFraction": 0.8,
+      "heightM": 2
+    },
+    {
+      "atFraction": 0.91,
+      "heightM": 9
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "both",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand and starting facilities"
+    },
+    {
+      "atElement": "Pine Acceleration",
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense pine forest"
+    },
+    {
+      "atElement": "Willow Straight",
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "Rolling countryside"
+    },
+    {
+      "atElement": "Lake Straight",
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Large freshwater lake"
+    },
+    {
+      "atElement": "South Straight",
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Technical-sector spectator stand"
+    },
+    {
+      "atElement": "Forest Run",
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Forest-covered hillside"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Modern pit and paddock complex"
+    }
+  ]
+}

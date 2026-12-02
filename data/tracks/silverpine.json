@@ -1,0 +1,409 @@
+{
+  "format": "track-v1",
+  "id": "silverpine",
+  "name": "Silverpine Grand Circuit",
+  "provenance": {
+    "draft": "T06",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/silverpine.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 499.528,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "North Turn",
+        "turn": "right",
+        "radiusM": 31.148,
+        "angleDeg": 87.0489,
+        "apexKmh": 95
+      },
+      {
+        "kind": "straight",
+        "name": "Pine Acceleration",
+        "lengthM": 419.251
+      },
+      {
+        "kind": "corner",
+        "name": "Pine Left",
+        "turn": "left",
+        "radiusM": 54.472,
+        "angleDeg": 52.9592,
+        "apexKmh": 140
+      },
+      {
+        "kind": "corner",
+        "name": "Pine Right",
+        "turn": "right",
+        "radiusM": 71.021,
+        "angleDeg": 72.035,
+        "apexKmh": 175
+      },
+      {
+        "kind": "corner",
+        "name": "Pine Kink",
+        "turn": "left",
+        "radiusM": 79.517,
+        "angleDeg": 44.9599,
+        "apexKmh": 195
+      },
+      {
+        "kind": "straight",
+        "name": "East Straight",
+        "lengthM": 483.855
+      },
+      {
+        "kind": "corner",
+        "name": "East Technical Corner",
+        "turn": "right",
+        "radiusM": 18.703,
+        "angleDeg": 95.0345,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Technical Link",
+        "lengthM": 675.722
+      },
+      {
+        "kind": "corner",
+        "name": "Technical Left",
+        "turn": "left",
+        "radiusM": 64.18,
+        "angleDeg": 54.01,
+        "apexKmh": 160
+      },
+      {
+        "kind": "straight",
+        "name": "Willow Straight",
+        "lengthM": 334.62
+      },
+      {
+        "kind": "corner",
+        "name": "Willow Sweep",
+        "turn": "right",
+        "radiusM": 87.315,
+        "angleDeg": 139.9701,
+        "apexKmh": 215
+      },
+      {
+        "kind": "straight",
+        "name": "Lake Straight",
+        "lengthM": 844.867,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Lake Approach",
+        "turn": "right",
+        "radiusM": 49.404,
+        "angleDeg": 36.9687,
+        "apexKmh": 130
+      },
+      {
+        "kind": "corner",
+        "name": "Lake Left",
+        "turn": "left",
+        "radiusM": 66.505,
+        "angleDeg": 68.0384,
+        "apexKmh": 165
+      },
+      {
+        "kind": "straight",
+        "name": "South Link",
+        "lengthM": 431.135
+      },
+      {
+        "kind": "corner",
+        "name": "South Complex",
+        "turn": "right",
+        "radiusM": 16.413,
+        "angleDeg": 90.9536,
+        "apexKmh": 65
+      },
+      {
+        "kind": "straight",
+        "name": "South Straight",
+        "lengthM": 400.611
+      },
+      {
+        "kind": "corner",
+        "name": "Forest Left",
+        "turn": "left",
+        "radiusM": 77.46,
+        "angleDeg": 45.0277,
+        "apexKmh": 190
+      },
+      {
+        "kind": "corner",
+        "name": "Forest Arc",
+        "turn": "right",
+        "radiusM": 85.428,
+        "angleDeg": 65.9841,
+        "apexKmh": 210
+      },
+      {
+        "kind": "straight",
+        "name": "Forest Run",
+        "lengthM": 270.13
+      },
+      {
+        "kind": "corner",
+        "name": "Final Bend",
+        "turn": "right",
+        "radiusM": 38.996,
+        "angleDeg": 37.0004,
+        "apexKmh": 110
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 364.749,
+        "drs": true
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 392,
+        "heightM": 6
+      },
+      {
+        "atM": 896,
+        "heightM": 10
+      },
+      {
+        "atM": 1680,
+        "heightM": 4
+      },
+      {
+        "atM": 2352,
+        "heightM": -4
+      },
+      {
+        "atM": 3080,
+        "heightM": -14
+      },
+      {
+        "atM": 3808,
+        "heightM": -9
+      },
+      {
+        "atM": 4480,
+        "heightM": 2
+      },
+      {
+        "atM": 5096,
+        "heightM": 9
+      }
+    ],
+    "widthM": 15,
+    "altitudeM": 320,
+    "airTempC": 20
+  },
+  "summary": {
+    "lapLengthM": 5600,
+    "corners": 13,
+    "longestStraightM": 844.9,
+    "elevationRangeM": 24.2,
+    "drsZones": 2,
+    "raceLaps": 55,
+    "raceDistanceKm": 308
+  },
+  "pit": {
+    "entryAtM": 5295.3,
+    "exitAtM": 160,
+    "lengthM": 410,
+    "speedLimitKmh": 80,
+    "timeLossS": 22
+  },
+  "apexKmh": [
+    0,
+    95,
+    0,
+    140,
+    175,
+    195,
+    0,
+    70,
+    0,
+    160,
+    0,
+    215,
+    0,
+    130,
+    165,
+    0,
+    65,
+    0,
+    190,
+    210,
+    0,
+    110,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 499.528,
+      "side": "both",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand and starting facilities"
+    },
+    {
+      "atM": 546.851,
+      "lengthM": 419.251,
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense pine forest"
+    },
+    {
+      "atM": 2419.239,
+      "lengthM": 334.62,
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "Rolling countryside"
+    },
+    {
+      "atM": 2967.163,
+      "lengthM": 844.867,
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Large freshwater lake"
+    },
+    {
+      "atM": 4380.07,
+      "lengthM": 400.611,
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Technical-sector spectator stand"
+    },
+    {
+      "atM": 4939.939,
+      "lengthM": 270.13,
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Forest-covered hillside"
+    },
+    {
+      "atM": 5235.251,
+      "lengthM": 364.749,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Modern pit and paddock complex"
+    }
+  ],
+  "character": {
+    "archetype": "flowing",
+    "design_intent": "A flowing permanent circuit through rolling pine-covered countryside, with linked medium- and high-speed corners that reward aerodynamic efficiency and driver rhythm. Unlike a conventional power circuit, its straights are interrupted by long loaded turns that make aerodynamic balance more important than maximum speed.",
+    "location_fictional": "Silverpine, Norvale",
+    "setting": {
+      "type": "forest",
+      "time_of_race": "day",
+      "visual_theme": "Deep green forests, silver-grey asphalt, pale kerbs, natural grass banks and modern glass hospitality buildings."
+    },
+    "climate": {
+      "typical_race_month": "May",
+      "air_temp_c_range": [
+        16,
+        24
+      ],
+      "track_temp_c_range": [
+        22,
+        35
+      ],
+      "humidity_pct_range": [
+        40,
+        65
+      ],
+      "rain_probability_race_pct": 22,
+      "wind_speed_ms_typical": 3,
+      "wind_gustiness_0_to_10": 4
+    },
+    "demands_0_to_10": {
+      "downforce_needed": 9,
+      "top_speed_importance": 6,
+      "traction_importance": 7,
+      "braking_severity": 7,
+      "mechanical_grip_importance": 7,
+      "tyre_wear_front": 7,
+      "tyre_wear_rear": 6,
+      "tyre_overheating_risk": 6,
+      "fuel_consumption": 6,
+      "engine_cooling_demand": 5,
+      "brake_cooling_demand": 6,
+      "energy_recovery_opportunity": 7,
+      "kerb_riding_importance": 5,
+      "ride_height_sensitivity": 8
+    },
+    "surface": {
+      "abrasiveness_0_to_10": 6,
+      "base_grip_0_to_10": 8,
+      "grip_evolution_0_to_10": 7,
+      "bumpiness_0_to_10": 3,
+      "wet_grip_loss_0_to_10": 8
+    },
+    "strengths_and_weaknesses": {
+      "rewards": [
+        "High-speed aerodynamic efficiency",
+        "Balanced downforce",
+        "Stable cornering",
+        "Consistent tyre temperatures",
+        "Precise steering"
+      ],
+      "punishes": [
+        "Poor aerodynamic balance",
+        "Excessive drag",
+        "Unstable high-speed behaviour",
+        "Weak front-end response"
+      ],
+      "best_car_traits": [
+        "Efficient underfloor",
+        "High-speed stability",
+        "Balanced front and rear grip",
+        "Responsive steering"
+      ],
+      "worst_car_traits": [
+        "Nervous high-speed platform",
+        "Poor aerodynamic efficiency",
+        "Excessive tyre temperature variation"
+      ],
+      "driver_traits_that_help": [
+        "Smooth steering",
+        "High-speed confidence",
+        "Consistency",
+        "Precision"
+      ],
+      "strategy_notes": "A one-stop strategy should be competitive for most teams. The relatively smooth surface supports consistent long stints, although the fast corners create sustained front-tyre loading. Teams should monitor front-left temperature and avoid excessive aerodynamic adjustments that destabilise the car in the flowing sections."
+    },
+    "incidents": {
+      "safety_car_likelihood_pct": 12,
+      "track_limits_problem_0_to_10": 7,
+      "run_off_summary": "Mostly grass and paved run-off with selected gravel traps. The forest sections have limited visibility and narrow recovery routes, while the open lake sector has generous paved run-off."
+    },
+    "overtakingDifficulty0to10": 5,
+    "draftEstimates": {
+      "est_lap_time_s": 96,
+      "avg_speed_kmh": 210,
+      "top_speed_kmh": 322,
+      "min_speed_kmh": 65,
+      "full_throttle_pct": 61
+    }
+  }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Type check (whole project, then the sim with no DOM and no Node), validate data, run tests.
+# Type check (whole project, then the sim with no DOM and no Node), validate data, run tests, cross-check the Python reference model.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -17,4 +17,10 @@ echo "== data"
 node scripts/validate-data.ts
 echo "== tests"
 node --test --test-reporter=spec "src/**/*.test.ts"
+echo "== cross-check (Python reference vs TypeScript solver)"
+if python3 -c "import scipy" 2>/dev/null; then
+  python3 python/cross_check.py | tail -3
+else
+  echo "(skipped: python3 with scipy not found)"
+fi
 echo "== all checks passed"

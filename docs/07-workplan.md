@@ -112,14 +112,14 @@ Exit: `scripts/check.sh` green (56 tests). Same seed gives the same random strea
 ### Slice 1: Track + lap-time sim (2-3 sessions)
 
 Tasks
-- [ ] 1.1 Python reference model of the quasi-steady-state solver (numpy), written from the papers' descriptions, not from the LGPL code
-- [ ] 1.2 Track format: centreline, width, elevation, turned into a spline with curvature, plus scenery zones (grandstands, building areas, trees, pit buildings) that the 3D view reads. Two fictional circuits: a mixed 5 km one and a short tight one
-- [ ] 1.2a Convert the ChatGPT circuit drafts (`data/tracks/drafts/`, findings in its README): keep their metadata, regenerate geometry in our format with radii from apex speeds and closure solved by the straights; checker `scripts/check-circuits.ts` must pass on the result. Slice 1 needs two: T06 (mixed 5 km) and T02 (short tight). The other 20 before slice 5
-- [ ] 1.3 TypeScript solver: corner speed limits (friction circle with aero), forward pass (power and drag), backward pass (braking), per-axle load transfer, load-sensitive tyre force
-- [ ] 1.4 Car model from about 15 parameters in the era bundle. Wing level scales lift and drag together
-- [ ] 1.5 Unit-physics tests from doc 06 section 12 (corner speed equals sqrt(mu g R) without aero, braking distance matches v squared over 2 mu g, top speed matches drag balance, more downforce raises corner speed and lowers top speed, heavier is slower)
+- [x] 1.1 Python reference model of the quasi-steady-state solver (numpy), written from the papers' descriptions, not from the LGPL code
+- [x] 1.2 Track format: centreline, width, elevation, turned into a spline with curvature, plus scenery zones (grandstands, building areas, trees, pit buildings) that the 3D view reads. Two fictional circuits: a mixed 5 km one and a short tight one
+- [x] 1.2a Convert the ChatGPT circuit drafts (`data/tracks/drafts/`, findings in its README): keep their metadata, regenerate geometry in our format with radii from apex speeds and closure solved jointly over straights and corner angles (`src/tracks/convert.ts`, design sheets in `data/tracks/design/`, `node scripts/build-tracks.ts`). Done for T06 Silverpine (5.6 km) and T02 Monteluce (4.1 km). The other 20 before slice 5
+- [x] 1.3 TypeScript solver: corner speed limits (friction circle with aero), forward pass (power and drag), backward pass (braking), per-axle load transfer, load-sensitive tyre force
+- [x] 1.4 Car model from about 15 parameters in the era bundle. Wing level scales lift and drag together
+- [x] 1.5 Unit-physics tests from doc 06 section 12 (corner speed equals sqrt(mu g R) without aero, braking distance matches v squared over 2 mu g, top speed matches drag balance, more downforce raises corner speed and lowers top speed, heavier is slower)
 - [ ] 1.6 Lab screen: track map coloured by speed, speed trace against distance, wing slider, lap time, and a sensitivity table (plus or minus 1 kg, 1% grip, 1% drag, 10 kW)
-- [ ] 1.7 Cross-check TypeScript against the Python model within 0.05 s on both circuits
+- [x] 1.7 Cross-check TypeScript against the Python model within 0.05 s on both circuits
 - [ ] 1.8 Publish the lab as an artifact for you to play with
 
 Exit: all physics tests pass. Mass sensitivity lands in the dissertation's range (about 0.03 to 0.06 s per kg, a [V-D] value in doc 06 section 5).

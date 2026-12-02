@@ -1,0 +1,466 @@
+{
+  "format": "track-v1",
+  "id": "monteluce",
+  "name": "Monteluce Technical Park",
+  "provenance": {
+    "draft": "T02",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/monteluce.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 563.062,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "First Compression",
+        "turn": "left",
+        "radiusM": 18.703,
+        "angleDeg": 87.1809,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "First Link",
+        "lengthM": 99.837
+      },
+      {
+        "kind": "corner",
+        "name": "First Transition",
+        "turn": "right",
+        "radiusM": 54.472,
+        "angleDeg": 40.8091,
+        "apexKmh": 140
+      },
+      {
+        "kind": "straight",
+        "name": "Upper Link",
+        "lengthM": 164.599
+      },
+      {
+        "kind": "corner",
+        "name": "Upper Left",
+        "turn": "left",
+        "radiusM": 59.405,
+        "angleDeg": 57.185,
+        "apexKmh": 150
+      },
+      {
+        "kind": "corner",
+        "name": "Upper Right",
+        "turn": "right",
+        "radiusM": 66.505,
+        "angleDeg": 45.7944,
+        "apexKmh": 165
+      },
+      {
+        "kind": "straight",
+        "name": "Forest Straight",
+        "lengthM": 308.481,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Forest Brake",
+        "turn": "left",
+        "radiusM": 16.413,
+        "angleDeg": 107.2064,
+        "apexKmh": 65
+      },
+      {
+        "kind": "straight",
+        "name": "Forest Link",
+        "lengthM": 99.97
+      },
+      {
+        "kind": "corner",
+        "name": "Forest Sweep",
+        "turn": "right",
+        "radiusM": 68.785,
+        "angleDeg": 34.806,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Middle Link",
+        "lengthM": 174.665
+      },
+      {
+        "kind": "corner",
+        "name": "Middle Compression",
+        "turn": "left",
+        "radiusM": 23.52,
+        "angleDeg": 79.1617,
+        "apexKmh": 80
+      },
+      {
+        "kind": "corner",
+        "name": "Middle Direction Change",
+        "turn": "right",
+        "radiusM": 46.829,
+        "angleDeg": 46.8434,
+        "apexKmh": 125
+      },
+      {
+        "kind": "straight",
+        "name": "Valley Acceleration",
+        "lengthM": 279.705
+      },
+      {
+        "kind": "corner",
+        "name": "Valley Long Left",
+        "turn": "left",
+        "radiusM": 71.021,
+        "angleDeg": 55.1094,
+        "apexKmh": 175
+      },
+      {
+        "kind": "corner",
+        "name": "Valley Long Right",
+        "turn": "right",
+        "radiusM": 75.359,
+        "angleDeg": 35.9035,
+        "apexKmh": 185
+      },
+      {
+        "kind": "straight",
+        "name": "Valley Straight",
+        "lengthM": 240.047
+      },
+      {
+        "kind": "corner",
+        "name": "Technical Entry",
+        "turn": "left",
+        "radiusM": 41.619,
+        "angleDeg": 61.0623,
+        "apexKmh": 115
+      },
+      {
+        "kind": "corner",
+        "name": "Technical Middle",
+        "turn": "right",
+        "radiusM": 64.18,
+        "angleDeg": 44.9502,
+        "apexKmh": 160
+      },
+      {
+        "kind": "corner",
+        "name": "Technical Exit",
+        "turn": "left",
+        "radiusM": 68.785,
+        "angleDeg": 50.0561,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Lower Straight",
+        "lengthM": 609.054
+      },
+      {
+        "kind": "corner",
+        "name": "Lower Entry",
+        "turn": "right",
+        "radiusM": 77.46,
+        "angleDeg": 48.9769,
+        "apexKmh": 190
+      },
+      {
+        "kind": "corner",
+        "name": "Lower Sweep",
+        "turn": "left",
+        "radiusM": 83.501,
+        "angleDeg": 36.0312,
+        "apexKmh": 205
+      },
+      {
+        "kind": "straight",
+        "name": "Lower Link",
+        "lengthM": 240.587
+      },
+      {
+        "kind": "corner",
+        "name": "Lower Hairpin",
+        "turn": "left",
+        "radiusM": 12.135,
+        "angleDeg": 136.0092,
+        "apexKmh": 55
+      },
+      {
+        "kind": "straight",
+        "name": "Hairpin Exit",
+        "lengthM": 199.674
+      },
+      {
+        "kind": "corner",
+        "name": "Final Technical Entry",
+        "turn": "left",
+        "radiusM": 23.52,
+        "angleDeg": 30.036,
+        "apexKmh": 80
+      },
+      {
+        "kind": "corner",
+        "name": "Final Technical Middle",
+        "turn": "right",
+        "radiusM": 38.996,
+        "angleDeg": 40.9546,
+        "apexKmh": 110
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 359.273,
+        "drs": true
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 494.4,
+        "heightM": 5
+      },
+      {
+        "atM": 1030,
+        "heightM": 13
+      },
+      {
+        "atM": 1565.6,
+        "heightM": 20
+      },
+      {
+        "atM": 2060,
+        "heightM": 12
+      },
+      {
+        "atM": 2554.4,
+        "heightM": 4
+      },
+      {
+        "atM": 3090,
+        "heightM": -3
+      },
+      {
+        "atM": 3625.6,
+        "heightM": -6
+      },
+      {
+        "atM": 3955.2,
+        "heightM": -2
+      }
+    ],
+    "widthM": 12,
+    "altitudeM": 310,
+    "airTempC": 17
+  },
+  "summary": {
+    "lapLengthM": 4120,
+    "corners": 18,
+    "longestStraightM": 609.1,
+    "elevationRangeM": 26,
+    "drsZones": 2,
+    "raceLaps": 75,
+    "raceDistanceKm": 309
+  },
+  "pit": {
+    "entryAtM": 3820.7,
+    "exitAtM": 160,
+    "lengthM": 390,
+    "speedLimitKmh": 80,
+    "timeLossS": 20.5
+  },
+  "apexKmh": [
+    0,
+    70,
+    0,
+    140,
+    0,
+    150,
+    165,
+    0,
+    65,
+    0,
+    170,
+    0,
+    80,
+    125,
+    0,
+    175,
+    185,
+    0,
+    115,
+    160,
+    170,
+    0,
+    190,
+    205,
+    0,
+    55,
+    0,
+    80,
+    110,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 563.062,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main spectator stand overlooking the start straight"
+    },
+    {
+      "atM": 730.156,
+      "lengthM": 164.599,
+      "side": "right",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense forest bordering the upper section"
+    },
+    {
+      "atM": 1007.2,
+      "lengthM": 308.481,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Compact viewing platform over the main passing zone"
+    },
+    {
+      "atM": 1733.593,
+      "lengthM": 279.705,
+      "side": "both",
+      "kind": "hills",
+      "size": "large",
+      "note": "Terraced green slopes around the valley section"
+    },
+    {
+      "atM": 2523.678,
+      "lengthM": 609.054,
+      "side": "right",
+      "kind": "bridge",
+      "size": "medium",
+      "note": "Pedestrian bridge linking the spectator areas"
+    },
+    {
+      "atM": 3520.848,
+      "lengthM": 199.674,
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Technical facilities and race administration buildings"
+    },
+    {
+      "atM": 3760.727,
+      "lengthM": 359.273,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit and paddock complex"
+    }
+  ],
+  "character": {
+    "archetype": "downforce",
+    "design_intent": "A compact technical circuit built around a dense sequence of medium-speed corners, short acceleration zones and several linked direction changes. Unlike Veyronis, this venue rewards aerodynamic efficiency, front-end precision and tyre consistency rather than outright engine power.",
+    "location_fictional": "Monteluce, Bellarion",
+    "setting": {
+      "type": "mountain",
+      "time_of_race": "day",
+      "visual_theme": "Terraced green hills, pale stone spectator buildings, deep forest surroundings, silver barriers and muted blue-grey mountain scenery."
+    },
+    "climate": {
+      "typical_race_month": "March",
+      "air_temp_c_range": [
+        14,
+        21
+      ],
+      "track_temp_c_range": [
+        20,
+        29
+      ],
+      "humidity_pct_range": [
+        45,
+        65
+      ],
+      "rain_probability_race_pct": 18,
+      "wind_speed_ms_typical": 3,
+      "wind_gustiness_0_to_10": 4
+    },
+    "demands_0_to_10": {
+      "downforce_needed": 10,
+      "top_speed_importance": 3,
+      "traction_importance": 7,
+      "braking_severity": 7,
+      "mechanical_grip_importance": 8,
+      "tyre_wear_front": 8,
+      "tyre_wear_rear": 6,
+      "tyre_overheating_risk": 7,
+      "fuel_consumption": 4,
+      "engine_cooling_demand": 4,
+      "brake_cooling_demand": 6,
+      "energy_recovery_opportunity": 9,
+      "kerb_riding_importance": 8,
+      "ride_height_sensitivity": 9
+    },
+    "surface": {
+      "abrasiveness_0_to_10": 5,
+      "base_grip_0_to_10": 8,
+      "grip_evolution_0_to_10": 7,
+      "bumpiness_0_to_10": 3,
+      "wet_grip_loss_0_to_10": 6
+    },
+    "strengths_and_weaknesses": {
+      "rewards": [
+        "High aerodynamic efficiency",
+        "Strong front-end grip",
+        "Responsive suspension",
+        "Consistent tyre temperatures"
+      ],
+      "punishes": [
+        "Poor mechanical grip",
+        "Unstable platform",
+        "Excessive ride height",
+        "Weak low-speed traction"
+      ],
+      "best_car_traits": [
+        "High downforce",
+        "Precise front suspension",
+        "Stable aerodynamic platform",
+        "Good kerb compliance"
+      ],
+      "worst_car_traits": [
+        "Low downforce",
+        "Nervous rear end",
+        "Poor traction",
+        "Unstable braking"
+      ],
+      "driver_traits_that_help": [
+        "Cornering precision",
+        "Tyre management",
+        "Smooth steering inputs",
+        "Consistency"
+      ],
+      "strategy_notes": "A one-stop race is possible, but front tyre degradation can make a two-stop strategy competitive. Track position is particularly valuable because overtaking is difficult outside the main straight and the heavy-braking entry. Teams should prioritise qualifying and avoid excessive tyre overheating during traffic."
+    },
+    "incidents": {
+      "safety_car_likelihood_pct": 12,
+      "track_limits_problem_0_to_10": 6,
+      "run_off_summary": "Grass and narrow tarmac recovery areas dominate the outer corners. Selected tight corners have raised kerbs and limited space, making driver precision important."
+    },
+    "overtakingDifficulty0to10": 8,
+    "draftEstimates": {
+      "est_lap_time_s": 82,
+      "avg_speed_kmh": 180.88,
+      "top_speed_kmh": 305,
+      "min_speed_kmh": 52,
+      "full_throttle_pct": 54
+    }
+  }
+}

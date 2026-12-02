@@ -312,6 +312,47 @@
       "unit": "1",
       "source": "1 - 1.295 / 1.56 from the car section",
       "confidence": "derived"
+    },
+    "wingLevelRange": {
+      "value": [
+        1,
+        10
+      ],
+      "unit": "level",
+      "source": "Design: ten wing settings, 1 = least wing, 10 = most",
+      "confidence": "D"
+    },
+    "wingLevelDefault": {
+      "value": 5,
+      "unit": "level",
+      "source": "Design: the reference car (liftArea and dragArea above) is the setting 5 car",
+      "confidence": "D"
+    },
+    "wingLiftPerLevel": {
+      "value": 0.035,
+      "unit": "1 per level",
+      "source": "Design value, to be tuned so the lab shows a believable wing trade-off per circuit",
+      "confidence": "D",
+      "note": "Lift factor = 1 + wingLiftPerLevel * s - wingLiftCurvature * s^2, where s = wing level minus the default. Wings give diminishing lift as the angle grows."
+    },
+    "wingLiftCurvature": {
+      "value": 0.003,
+      "unit": "1 per level^2",
+      "source": "Design value, to be tuned with wingLiftPerLevel",
+      "confidence": "D"
+    },
+    "wingDragPerLevel": {
+      "value": 0.032,
+      "unit": "1 per level",
+      "source": "Design value, to be tuned with wingLiftPerLevel",
+      "confidence": "D",
+      "note": "Drag factor = 1 + wingDragPerLevel * s + wingDragCurvature * s^2, applied to drag area with DRS closed and open. Induced drag grows faster than lift."
+    },
+    "wingDragCurvature": {
+      "value": 0.0015,
+      "unit": "1 per level^2",
+      "source": "Design value, to be tuned with wingLiftPerLevel",
+      "confidence": "D"
     }
   },
   "pit": {
@@ -695,6 +736,40 @@
       "source": "docs/06 section 5 and docs/07 slice 1 exit criterion",
       "confidence": "derived",
       "note": "Lap-time sensitivity to mass that the lab must land in."
+    }
+  },
+  "solver": {
+    "stepLength": {
+      "value": 5,
+      "unit": "m",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 64-72 (racing line sampled every 5 m)",
+      "confidence": "V-D"
+    },
+    "drivetrainEfficiency": {
+      "value": 0.95,
+      "unit": "1",
+      "source": "Design assumption; the dissertation's torque-curve and gearbox model is not reproduced",
+      "confidence": "D",
+      "note": "Applied to the sum of ICE and MGU-K power to get power at the wheels."
+    },
+    "rollTransferFrontShare": {
+      "value": 0.5,
+      "unit": "1",
+      "source": "Design assumption: lateral load transfer shared evenly between the axles",
+      "confidence": "D"
+    },
+    "tyreLongToLatRatio": {
+      "value": 0.969,
+      "unit": "1",
+      "source": "Mean of 1.75/1.80 at 2 kN and 1.40/1.45 at 6 kN (tyres.peakFrictionLongitudinal and peakFrictionLateral)",
+      "confidence": "derived",
+      "note": "Longitudinal tyre force potential as a share of lateral potential at the same load."
+    },
+    "maxSpeed": {
+      "value": 130,
+      "unit": "m/s",
+      "source": "Design: upper bound for corner speed search (468 km/h)",
+      "confidence": "D"
     }
   }
 }

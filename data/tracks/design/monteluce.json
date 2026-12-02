@@ -1,0 +1,290 @@
+{
+  "id": "monteluce",
+  "name": "Monteluce Technical Park",
+  "draftId": "T02",
+  "direction": "anticlockwise",
+  "lapLengthM": 4120,
+  "altitudeM": 310,
+  "airTempC": 17,
+  "widthM": 12,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 565,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "First Compression",
+      "turn": "left",
+      "angleDeg": 87,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "First Link",
+      "lengthM": 100
+    },
+    {
+      "kind": "corner",
+      "name": "First Transition",
+      "turn": "right",
+      "angleDeg": 41,
+      "apexKmh": 140
+    },
+    {
+      "kind": "straight",
+      "name": "Upper Link",
+      "lengthM": 165
+    },
+    {
+      "kind": "corner",
+      "name": "Upper Left",
+      "turn": "left",
+      "angleDeg": 57,
+      "apexKmh": 150
+    },
+    {
+      "kind": "corner",
+      "name": "Upper Right",
+      "turn": "right",
+      "angleDeg": 46,
+      "apexKmh": 165
+    },
+    {
+      "kind": "straight",
+      "name": "Forest Straight",
+      "lengthM": 310,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Forest Brake",
+      "turn": "left",
+      "angleDeg": 107,
+      "apexKmh": 65
+    },
+    {
+      "kind": "straight",
+      "name": "Forest Link",
+      "lengthM": 100
+    },
+    {
+      "kind": "corner",
+      "name": "Forest Sweep",
+      "turn": "right",
+      "angleDeg": 35,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Middle Link",
+      "lengthM": 175
+    },
+    {
+      "kind": "corner",
+      "name": "Middle Compression",
+      "turn": "left",
+      "angleDeg": 79,
+      "apexKmh": 80
+    },
+    {
+      "kind": "corner",
+      "name": "Middle Direction Change",
+      "turn": "right",
+      "angleDeg": 47,
+      "apexKmh": 125
+    },
+    {
+      "kind": "straight",
+      "name": "Valley Acceleration",
+      "lengthM": 280
+    },
+    {
+      "kind": "corner",
+      "name": "Valley Long Left",
+      "turn": "left",
+      "angleDeg": 55,
+      "apexKmh": 175
+    },
+    {
+      "kind": "corner",
+      "name": "Valley Long Right",
+      "turn": "right",
+      "angleDeg": 36,
+      "apexKmh": 185
+    },
+    {
+      "kind": "straight",
+      "name": "Valley Straight",
+      "lengthM": 240
+    },
+    {
+      "kind": "corner",
+      "name": "Technical Entry",
+      "turn": "left",
+      "angleDeg": 61,
+      "apexKmh": 115
+    },
+    {
+      "kind": "corner",
+      "name": "Technical Middle",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 160
+    },
+    {
+      "kind": "corner",
+      "name": "Technical Exit",
+      "turn": "left",
+      "angleDeg": 50,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Lower Straight",
+      "lengthM": 605
+    },
+    {
+      "kind": "corner",
+      "name": "Lower Entry",
+      "turn": "right",
+      "angleDeg": 49,
+      "apexKmh": 190
+    },
+    {
+      "kind": "corner",
+      "name": "Lower Sweep",
+      "turn": "left",
+      "angleDeg": 36,
+      "apexKmh": 205
+    },
+    {
+      "kind": "straight",
+      "name": "Lower Link",
+      "lengthM": 240
+    },
+    {
+      "kind": "corner",
+      "name": "Lower Hairpin",
+      "turn": "left",
+      "angleDeg": 136,
+      "apexKmh": 55
+    },
+    {
+      "kind": "straight",
+      "name": "Hairpin Exit",
+      "lengthM": 200
+    },
+    {
+      "kind": "corner",
+      "name": "Final Technical Entry",
+      "turn": "left",
+      "angleDeg": 30,
+      "apexKmh": 80
+    },
+    {
+      "kind": "corner",
+      "name": "Final Technical Middle",
+      "turn": "right",
+      "angleDeg": 41,
+      "apexKmh": 110
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 360,
+      "drs": true
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0.0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.12,
+      "heightM": 5
+    },
+    {
+      "atFraction": 0.25,
+      "heightM": 13
+    },
+    {
+      "atFraction": 0.38,
+      "heightM": 20
+    },
+    {
+      "atFraction": 0.5,
+      "heightM": 12
+    },
+    {
+      "atFraction": 0.62,
+      "heightM": 4
+    },
+    {
+      "atFraction": 0.75,
+      "heightM": -3
+    },
+    {
+      "atFraction": 0.88,
+      "heightM": -6
+    },
+    {
+      "atFraction": 0.96,
+      "heightM": -2
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main spectator stand overlooking the start straight"
+    },
+    {
+      "atElement": "Upper Link",
+      "side": "right",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense forest bordering the upper section"
+    },
+    {
+      "atElement": "Forest Straight",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Compact viewing platform over the main passing zone"
+    },
+    {
+      "atElement": "Valley Acceleration",
+      "side": "both",
+      "kind": "hills",
+      "size": "large",
+      "note": "Terraced green slopes around the valley section"
+    },
+    {
+      "atElement": "Lower Straight",
+      "side": "right",
+      "kind": "bridge",
+      "size": "medium",
+      "note": "Pedestrian bridge linking the spectator areas"
+    },
+    {
+      "atElement": "Hairpin Exit",
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Technical facilities and race administration buildings"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit and paddock complex"
+    }
+  ]
+}
