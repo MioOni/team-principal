@@ -68,6 +68,27 @@ seen the view ourselves. Everything below is our own design, and we take the ide
 - **Later.** The same snapshots feed the 3D cameras (slice 7). At high game speed 3D drops to this view.
 - **Art.** Procedural placeholders now. The owner's mockups replace them. Do not copy another game's art or UI.
 
+#### Reference screenshot from the owner (2 Dec 2026)
+
+The owner sent one screenshot of a racing management game as a reference. The image is not stored in the repo (it is another studio's artwork). This is what
+it shows, read from the image at enlarged size. Small text is hard to read, so figures and labels here are approximate [S].
+- **Camera.** Not a flat 2D view. It is a 3D-rendered aerial camera, tilted, with perspective, over a city circuit with scenery (grandstands with crowds, a helipad, buildings, a pit-lane roof). Cars are tiny at this zoom, and the selected ones carry a tag (number, name, a tyre percentage).
+- **Timing tower (left).** One row per driver: position, team badge, name, gap to leader (gap to the car ahead for the others), tyre icon with a percentage. The player's two cars are highlighted. A small arrow control sits above it.
+- **Top bar.** Session name and date, a menu button, a weather strip (track state, current temperature, forecast in N minutes) and a "Data Centre" button for deeper data.
+- **Event line (top centre).** A short race event, such as a driver locking up.
+- **Minimap (top right).** Track outline with car markers.
+- **Driver panels (bottom corners), one per player car.** Number and name, two quick-action buttons, a large PIT button, a portrait, lap number and last lap time, tyre icon with percentage and a per-lap wear figure, a fuel margin in laps, small ratings, and a strip with the gaps to the cars behind and ahead.
+- **Race bar (bottom centre).** Session and lap counter (lap 2 of 73), play and pause, speed arrows with a multiplier, and a view toggle.
+
+[D] What we take for our own design. We already plan the timing tower, strategy panel, radio and speed controls. From this reference we add: a minimap, an
+event line, tags on selected cars, a per-car driver panel with a pit button and the gaps ahead and behind, a weather and track-state strip, and a button that opens
+the data screens (our engineer's "why am I slow?" page). One difference from the screenshot is deliberate. It shows exact tyre percentages, while our
+information design (`08-management-design.md` section 10) shows your own cars' tyre state as the engineer's estimate with a range, and rivals' as rougher ranges.
+
+**Open question for the owner.** Is the 2D view meant to look like this 3D aerial camera, or like a flat top-down map? The aerial look needs 3D models of track,
+scenery and cars (the biggest art cost in the project) plus Three.js, which we cannot install yet. Default until you decide: build the flat top-down view in slice 2
+with a scenery layer drawn as simple top-down shapes, and add an "Aerial" camera preset to the 3D work in slice 7 so the same race can be watched in this style.
+
 ## Tech plan
 
 | Concern | Choice | Why |

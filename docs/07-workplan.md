@@ -132,7 +132,7 @@ Tasks
 - [ ] 2.2 Tyre model v1: compounds, warm-up and temperature window, wear and a cliff. Fuel burn and fuel-mass effect. Start model. Pit-stop time with per-team variability
 - [ ] 2.3 Ten fictional cars and drivers as data, a grid, driver scatter
 - [ ] 2.4 Continuous 2D race sim: cars on the racing line at the lap-sim speed profile scaled by live tyre, fuel and driver state. Simple pass rule for now (replaced in slice 3)
-- [ ] 2.5 Timing tower, strategy panel (box now, compound, target lap), results screen
+- [ ] 2.5 Timing tower, strategy panel (box now, compound, target lap), results screen. From the reference screenshot (doc 03): minimap, event line, tags on selected cars, a per-car driver panel with a pit button and gaps ahead and behind, weather strip, race bar
 - [ ] 2.5b Top-down race view (canvas 2D): track drawn from centreline and width, car sprites in team colours with driver labels, camera modes (whole track, follow car, follow pack), toggleable overlays (racing line, gaps, tyre ring, wake zone), interpolation from snapshots. Spec in doc 03. Lateral offsets are cosmetic until slice 3a
 - [ ] 2.6 Cross-model test: lap-wise model against the continuous sim on the same race
 - [ ] 2.7 Headless Monte Carlo harness: 1,000 races, histograms of results and pit counts
@@ -202,7 +202,7 @@ the order and the engineer can explain why.
 
 ### Slice 7: 3D (3-4 sessions)
 
-Chase, cockpit and front-wing cameras, automatic drop to 2D at high game speed, performance budget for 20 cars. Needs Three.js (npm or vendored copy).
+Chase, cockpit and front-wing cameras, an Aerial camera preset (elevated, tilted, with scenery, like the owner's reference screenshot, see doc 03), automatic drop to 2D at high game speed, performance budget for 20 cars. Needs Three.js (npm or vendored copy).
 Exit: the same race plays in 2D and 3D from the same snapshot data with no state changes from rendering.
 
 ### Slice 8: Art, audio and polish (3-5 sessions, ongoing)
