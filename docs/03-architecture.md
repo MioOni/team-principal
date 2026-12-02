@@ -86,7 +86,15 @@ information design (`08-management-design.md` section 10) shows your own cars' t
 - **Flat map fallback.** A cheap 2D map for weak devices and very high speed. Built only if the benchmark shows we need it. Motorsport Manager added the same kind of mode for lower-end machines.
 - **Honest limit in slice 2.** Cars follow the racing line, so side-by-side running and wake recovery with lateral offset need a real lateral position per car. That arrives in slice 3a, and until then lateral offsets are cosmetic.
 - **Later.** Chase, cockpit and front-wing cameras reuse the same scene (slice 7).
-- **Art.** Procedural placeholders now. The owner's mockups replace them. Do not copy another game's art or UI.
+- **Art.** Procedural placeholders now. The owner's concept art (below) is the target look. Do not copy another game's art or UI.
+
+#### Owner's concept art for era 1 (2 Dec 2026)
+
+Three images made with ChatGPT's image generator are in `assets/mockups/` with a README and the prompts. They are reference only and never ship.
+- **Race screen** ("Riviera Circuit", fictional): a full HUD on a near-photoreal aerial view. It covers our spec and adds a top bar with the round and weather and a progress bar in the race bar. It follows our rule of showing tyre wear as a range. The checklist is task 2.5a in the workplan.
+- **Car sheet:** a 2017-2019-style car, teal with white and orange. The views do not line up as true orthographic drawings, so the low-poly car is sized from regulation dimensions and our car data, and the sheet gives shape language and a livery pattern. Liveries are parameters in code (base colour, accent, stripes, sponsor block).
+- **Scenery kit:** the piece list for slice 2 scenery. Its style is a stylised miniature, plainer than the race screen. The target for procedural art is the kit's shapes with the race screen's lighting (warm sun, soft shadows, tilt-shift depth of field, a colour grade).
+- **Rights.** Purely AI-generated images may not be copyrightable, so we treat them as reference and make the shipped art ourselves or buy licensed packs (slice 8). Check the generator's terms before anything derived from them is released.
 
 #### 3D tooling, checked 2 Dec 2026
 - Three.js is not installed in the sandbox and package installs are refused, so there is no copy on disk [V].

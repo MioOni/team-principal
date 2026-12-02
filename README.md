@@ -17,8 +17,8 @@ upgrade, setup choice and strategy call has a real, explainable cause and effect
 2. **You are the team principal, not the driver.** You give team orders and strategy calls; the cars drive themselves.
 3. **A living world.** AI teams run their own economies and make good *and* bad decisions.
 4. **Realistic causes, legible feedback.** The race engineer tells you *why* you're slow.
-5. **2D and 3D.** Follow your drivers in 3D (cockpit, rear/chase, front-wing cameras). At high game speeds the view
-   drops to 2D automatically. 2D-first from the start.
+5. **A 3D aerial race view.** The default view is a 3D-rendered aerial camera over the circuit, from the first race.
+   Later you can follow your drivers in 3D (cockpit, chase, front-wing cameras). A flat map is only a fallback for weak devices.
 
 ## Decisions so far
 
@@ -46,7 +46,7 @@ src/render3d/   3D aerial race view (default) and later the driver cameras (Thre
 src/render2d/   flat map fallback, only if the benchmark shows we need it
 src/ui/         management screens, pit wall, menus
 data/tracks/    fictional circuit definitions (centreline, width, elevation, scenery zones)
-assets/mockups/ UI / livery mockups
+assets/mockups/ concept art and UI mockups (reference only, see its README)
 docs/           design, research, architecture, roadmap
 ```
 
