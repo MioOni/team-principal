@@ -93,20 +93,21 @@ The aerial view is built in slice 2, so slice 7 only adds the driver cameras and
 
 ## 5. Slice by slice
 
-### Slice 0: Setup (1 session)
+### Slice 0: Setup (1 session) — done 2 Dec 2026, except the check on your device
 
 Tasks
-- [ ] `package.json` (no dependencies), `tsconfig.json` (strict, `erasableSyntaxOnly`, `verbatimModuleSyntax`, `allowImportingTsExtensions`)
-- [ ] `scripts/check.sh`: type check plus all tests. `scripts/build.ts`: esbuild to `dist/<slice>.html` with a clear fallback message
-- [ ] `src/sim/rng.ts`: seeded random generator with tests for determinism and distribution sanity (our own implementation)
-- [ ] Fixed-timestep loop helper and unit/maths helpers
-- [ ] Data schema: every constant is `{ value, unit, source, confidence }`. A validator rejects constants without a source or confidence
-- [ ] `data/eras/era1-hybrid-drs.json`: the 2017-car parameter sheet, wake table, event statistics and pit/tyre/fuel values from doc 06 sections 2-10, each with its tag
-- [ ] Worker message protocol (types only) for the world simulation
-- [ ] README: how to run checks and build
-- [ ] Render spike: one page with a lit 3D scene (a track ribbon, boxes, 20 moving markers, an elevated tilted camera) using Three.js loaded from a CDN, published as an artifact. It proves WebGL runs in the artifact frame and tells us the frame rate on your device before we build on it
+- [x] `package.json` (no dependencies), `tsconfig.json` (strict, `erasableSyntaxOnly`, `verbatimModuleSyntax`, `allowImportingTsExtensions`), plus `tsconfig.sim.json` that type-checks `src/sim` with no DOM and no Node types
+- [x] `scripts/check.sh`: type check plus all tests. `scripts/build.ts`: esbuild to `dist/<slice>.html` with a clear fallback message
+- [x] `src/sim/rng.ts`: seeded random generator (sfc32, our own seeding) with named forks, saved state, normal and log-logistic draws. Tests for determinism, a pinned stream, forks, saved state and distribution sanity
+- [x] Fixed-timestep loop helper (`loop.ts`), interpolation helpers (`interp.ts`), unit and maths helpers (`units.ts`)
+- [x] Data schema (`data.ts`): every constant is `{ value, unit, source, confidence }`. A validator rejects bare values, and constants without a unit, source or confidence
+- [x] `data/eras/era1-hybrid-drs.json`: 77 constants (60 read in the dissertation, 10 verified elsewhere, 3 secondary, 4 derived) from doc 06 sections 2-10. Real team names are left out of the data (crew tiers and circuits are anonymised). Tests check derived values and that the probability tables sum to one
+- [x] Worker message protocol (types only) in `src/world/protocol.ts`
+- [x] README: how to run checks and build
+- [x] A test that keeps `src/sim` free of `Math.random`, clocks, browser and Node APIs
+- [~] Render spike (`src/render3d/spike/`, published as an artifact): a lit 3D scene with a road ribbon, instanced crowd, buildings and trees, 20 cars, an elevated tilted camera with three modes, a quality switch and a 5 second benchmark. Everything except the Three.js calls themselves was tested here, in headless Chromium with a stand-in for Three.js (12 of 12 checks). The real Three.js calls run for the first time on your device, and the frame rate is still to be measured there
 
-Exit: `scripts/check.sh` green. Same seed gives the same random stream. Era bundle loads and validates. Build writes one HTML file that opens. The render spike opens on your device and moves.
+Exit: `scripts/check.sh` green (56 tests). Same seed gives the same random stream. Era bundle loads and validates. Build writes one HTML file that opens. The render spike opens on your device and moves (not yet confirmed).
 
 ### Slice 1: Track + lap-time sim (2-3 sessions)
 
@@ -268,11 +269,11 @@ Tauri build, saves on disk, licence decision, trademark and name search, data-li
 ## 9. What happens next
 
 Next three sessions (no waiting on installs):
-1. **Slice 0.** Everything in the slice 0 list above, including the render spike.
+1. ~~**Slice 0.**~~ Done 2 Dec 2026 (the render spike still needs a frame-rate reading from your device).
 2. **Slice 1, part one.** Python reference model, track format and the two circuits, TypeScript solver, physics tests.
 3. **Slice 1, part two.** Lab screen, Python/TypeScript cross-check, publish for your first playtest.
 
-What we need from you before session 2: answers to decisions 1, 2 and 4 in section 3 (or "use the defaults"). Art mockups and the other decisions can wait.
+Decisions 1, 2 and 4 in section 3 run on the defaults ("use the defaults", 2 Dec 2026): every career starts in era 1, one 2017-style baseline car, and the first circuit is a mixed 5 km one plus a short tight one. Still wanted before slice 2: a copy of `three.module.min.js` or package installs allowed.
 
 ## 10. Parking lot
 

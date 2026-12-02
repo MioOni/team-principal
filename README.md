@@ -7,7 +7,19 @@ outlast rivals who hire, develop, make good decisions, make bad decisions, and s
 Think *F1 Manager* / *Motorsport Manager*, but with a physics-driven car model underneath, so every
 upgrade, setup choice and strategy call has a real, explainable cause and effect.
 
-**Status:** pre-production. Design and research only, no code yet. See `docs/`.
+**Status:** pre-production. Slice 0 (setup) is done: project scaffold, seeded RNG, fixed-timestep loop, era 1 data bundle with a validator, worker protocol types, and a 3D render spike. The game itself starts in slice 1. See `docs/07-workplan.md`.
+
+## Run the checks and the build
+
+Needs Node 22.18 or newer (it runs TypeScript directly) and `tsc`. There are no dependencies to install.
+
+```
+bash scripts/check.sh        # type checks, data validation, all tests
+node scripts/build.ts        # writes dist/spike.html (esbuild, one self-contained page)
+node scripts/validate-data.ts  # just the data check
+```
+
+`scripts/check.sh` also type-checks `src/sim` on its own with no DOM and no Node types, and a test fails if the sim uses `Math.random`, the clock or browser APIs. The render spike loads Three.js from a CDN when the page opens, so it needs internet access.
 
 ## Pillars
 

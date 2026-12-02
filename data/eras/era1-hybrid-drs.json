@@ -1,0 +1,700 @@
+{
+  "meta": {
+    "id": "era1-hybrid-drs",
+    "name": "Era 1: hybrid turbo with DRS",
+    "schemaVersion": 1,
+    "inspiredBy": "2014-2019 Formula 1 regulations (hybrid V6 turbo, DRS, refuelling banned)",
+    "description": "First regulation era. Reference car and statistics from the TUM dissertation (2017 car, 2014-2019 events), plus a few values from the Oxford 2013/14 F1 model and FIA/press figures. Values are for calibration and tuning, not final game values. All teams, drivers and circuits in the game are fictional."
+  },
+  "car": {
+    "mass": {
+      "value": 733,
+      "unit": "kg",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "Includes driver and fuel. The dissertation's 2017 car on a Shanghai lap."
+    },
+    "wheelbase": {
+      "value": 3.6,
+      "unit": "m",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "trackWidth": {
+      "value": 1.6,
+      "unit": "m",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "comDistanceToRearAxle": {
+      "value": 1.632,
+      "unit": "m",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "comHeight": {
+      "value": 0.335,
+      "unit": "m",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "staticFrontWeightFraction": {
+      "value": 0.4533,
+      "unit": "1",
+      "source": "1.632 m / 3.6 m from the two constants above",
+      "confidence": "derived",
+      "note": "Share of weight on the front axle."
+    },
+    "dragArea": {
+      "value": 1.56,
+      "unit": "m^2",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "C_D times reference area, DRS closed."
+    },
+    "dragAreaDrsOpen": {
+      "value": 1.295,
+      "unit": "m^2",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "About 17% less than with DRS closed (derived)."
+    },
+    "liftAreaFront": {
+      "value": 2.2,
+      "unit": "m^2",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "C_L times reference area, front axle. Magnitude is downforce."
+    },
+    "liftAreaRear": {
+      "value": 2.68,
+      "unit": "m^2",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "C_L times reference area, rear axle."
+    },
+    "frontDownforceShare": {
+      "value": 0.4508,
+      "unit": "1",
+      "source": "2.20 / (2.20 + 2.68) from the two constants above",
+      "confidence": "derived"
+    },
+    "airDensity": {
+      "value": 1.18,
+      "unit": "kg/m^3",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "Weather-dependent in the game."
+    },
+    "rollingResistance": {
+      "value": 0.03,
+      "unit": "1",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "Coefficient."
+    },
+    "tyreModelFront": {
+      "value": {
+        "p1": 1.66,
+        "p2": -2.5e-05
+      },
+      "unit": "1 and 1/N",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "F = mu * (p1 * Fz + p2 * Fz^2). Units are printed inconsistently in the source. We read p1 as dimensionless and p2 as 1/N, which gives an effective friction of about 1.61, 1.56, 1.51 and 1.46 at 2, 4, 6 and 8 kN."
+    },
+    "tyreModelRear": {
+      "value": {
+        "p1": 2.03,
+        "p2": -2e-05
+      },
+      "unit": "1 and 1/N",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "Same form as the front. Effective friction about 1.99 to 1.87 over 2 to 8 kN."
+    }
+  },
+  "powerUnit": {
+    "iceMaxPower": {
+      "value": 567,
+      "unit": "kW",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D",
+      "note": "At the rpm below."
+    },
+    "iceMaxPowerRpm": {
+      "value": 11400,
+      "unit": "rpm",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "fuelFlowLimit": {
+      "value": 100,
+      "unit": "kg/h",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I; Oxford 2013/14 F1 model",
+      "confidence": "V-D"
+    },
+    "mgukPower": {
+      "value": 120,
+      "unit": "kW",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "mgukTorque": {
+      "value": 200,
+      "unit": "N*m",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "mgukBoostEfficiency": {
+      "value": 0.9,
+      "unit": "1",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "mgukMinSpeedForUse": {
+      "value": 100,
+      "unit": "km/h",
+      "source": "Heilmeier 2022, TUM dissertation, p. 71, Table I",
+      "confidence": "V-D"
+    },
+    "energyStore": {
+      "value": 4,
+      "unit": "MJ",
+      "source": "Oxford 2013/14 F1 model (docs/06 section 6)",
+      "confidence": "V"
+    },
+    "energyRecoverPerLapMax": {
+      "value": 2,
+      "unit": "MJ",
+      "source": "Oxford 2013/14 F1 model (docs/06 section 6)",
+      "confidence": "V"
+    },
+    "energyDeployPerLapMax": {
+      "value": 4,
+      "unit": "MJ",
+      "source": "Oxford 2013/14 F1 model (docs/06 section 6)",
+      "confidence": "V"
+    }
+  },
+  "tyres": {
+    "peakFrictionLongitudinal": {
+      "value": {
+        "at2kN": 1.75,
+        "at6kN": 1.4
+      },
+      "unit": "1",
+      "source": "Oxford 2013/14 F1 model (docs/06 section 3)",
+      "confidence": "V",
+      "note": "Per tyre, interpolated between 2 and 6 kN of vertical load. Friction falls as load rises."
+    },
+    "peakFrictionLateral": {
+      "value": {
+        "at2kN": 1.8,
+        "at6kN": 1.45
+      },
+      "unit": "1",
+      "source": "Oxford 2013/14 F1 model (docs/06 section 3)",
+      "confidence": "V"
+    },
+    "shapeFactor": {
+      "value": 1.9,
+      "unit": "1",
+      "source": "Oxford 2013/14 F1 model (docs/06 section 3)",
+      "confidence": "V",
+      "note": "Only needed if we use a Magic-Formula-like curve."
+    },
+    "loadExponentRange": {
+      "value": [
+        0.7,
+        0.9
+      ],
+      "unit": "1",
+      "source": "Milliken, via Wikipedia (docs/06 section 3)",
+      "confidence": "S",
+      "note": "Peak force rises with vertical load roughly as Fz to this power. We start at 0.8."
+    },
+    "thermalWindow": {
+      "value": [
+        90,
+        120
+      ],
+      "unit": "degC",
+      "source": "Typical quoted range (docs/06 section 3)",
+      "confidence": "S"
+    },
+    "gripSensitivity": {
+      "value": 0.3,
+      "unit": "s per 1% grip",
+      "source": "Rule of thumb, truncated snippet (docs/06 section 3)",
+      "confidence": "S",
+      "note": "One percent of grip is worth about 0.3 s of lap time, about the same as 10 kg."
+    },
+    "degradationSlopeRange": {
+      "value": [
+        0.013,
+        0.05
+      ],
+      "unit": "s/lap",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 79-83, 88-89",
+      "confidence": "V-D",
+      "note": "Linear degradation, by driver, Abu Dhabi parameter set. Softer compound is the zero reference."
+    },
+    "compoundOffsetMax": {
+      "value": 0.9,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 79-83, 88-89",
+      "confidence": "V-D",
+      "note": "Largest offset between compounds in that parameter set."
+    },
+    "softFreshAdvantageAssumed": {
+      "value": 0.7,
+      "unit": "s/lap",
+      "source": "Heilmeier 2022, TUM dissertation, cites another author",
+      "confidence": "V-D",
+      "note": "Another author's assumption: soft is this much faster when fresh and wears twice as fast. Not a measured value."
+    },
+    "hardMinusSoftFresh": {
+      "value": 2.0,
+      "unit": "s/lap",
+      "source": "Recent F1 strategy paper (docs/06 section 3), one unspecified track",
+      "confidence": "V",
+      "note": "The hard overtakes the soft after about 18 laps in that example."
+    }
+  },
+  "fuel": {
+    "raceAllowance": {
+      "value": {
+        "2014-2016": 100,
+        "2017-2018": 105,
+        "2019": 110
+      },
+      "unit": "kg",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 80-81, 83, 87-88",
+      "confidence": "V-D",
+      "note": "Race fuel allowance by season. Refuelling is banned in this era."
+    },
+    "massSensitivityRaceSim": {
+      "value": 0.033,
+      "unit": "s/kg",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 80-81, 83, 87-88",
+      "confidence": "V-D",
+      "note": "Abu Dhabi race-sim parameter set."
+    },
+    "massSensitivityLapSim": {
+      "value": 0.062,
+      "unit": "s/kg",
+      "source": "Heilmeier 2022, TUM dissertation, p. 72",
+      "confidence": "V-D",
+      "note": "Shanghai lap-time sim, almost linear over 730-830 kg."
+    }
+  },
+  "aero": {
+    "wakeDownforceRetained": {
+      "value": {
+        "10m": 0.55,
+        "20m": 0.65
+      },
+      "unit": "1",
+      "source": "FIA CFD, reported by The Race (docs/06 section 4)",
+      "confidence": "V",
+      "note": "Share of downforce kept by a follower, straight line, two identical cars. Pre-2022 cars."
+    },
+    "wakeRecoveryOffset": {
+      "value": 0.5,
+      "unit": "car widths",
+      "source": "Durham, Newbon et al. (docs/06 section 4)",
+      "confidence": "V",
+      "note": "Downforce loss returns to the isolated level once the lateral offset exceeds about this."
+    },
+    "drsDragReduction": {
+      "value": 0.17,
+      "unit": "1",
+      "source": "1 - 1.295 / 1.56 from the car section",
+      "confidence": "derived"
+    }
+  },
+  "pit": {
+    "inLapLoss": {
+      "value": 2.0,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81, 83, 104",
+      "confidence": "V-D",
+      "note": "Example parameter."
+    },
+    "pitLaneDriveThrough": {
+      "value": 18.5,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81, 83, 104",
+      "confidence": "V-D",
+      "note": "Added to the out-lap. Example parameter."
+    },
+    "stationaryTimeMean": {
+      "value": 3.0,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81, 83, 104",
+      "confidence": "V-D"
+    },
+    "penaltyTimes": {
+      "value": [
+        5,
+        10
+      ],
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81, 83, 104",
+      "confidence": "V-D"
+    },
+    "pitLaneLossRange": {
+      "value": [
+        17.85,
+        20.6
+      ],
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81, 83, 104",
+      "confidence": "V-D",
+      "note": "Measured on four tracks under normal conditions."
+    },
+    "stopTimeCrewTiers": {
+      "value": [
+        {
+          "tier": 1,
+          "shape": 1.563,
+          "loc": -0.046,
+          "scale": 0.48
+        },
+        {
+          "tier": 2,
+          "shape": 2.045,
+          "loc": -0.094,
+          "scale": 0.598
+        },
+        {
+          "tier": 3,
+          "shape": 2.414,
+          "loc": -0.153,
+          "scale": 0.737
+        },
+        {
+          "tier": 4,
+          "shape": 2.639,
+          "loc": -0.235,
+          "scale": 0.98
+        },
+        {
+          "tier": 5,
+          "shape": 5.827,
+          "loc": -0.953,
+          "scale": 2.327
+        }
+      ],
+      "unit": "table",
+      "source": "Heilmeier 2022, TUM dissertation, Table A2 (2019 data)",
+      "confidence": "V-D",
+      "note": "Log-logistic stop-time parameters in seconds for five real crews, best (tier 1) to worst (tier 5), team names left out. Valid for stops up to 4 s slower than the race's fastest. Better crews have a narrower, earlier distribution."
+    },
+    "pitLaneLossByCondition": {
+      "value": [
+        {
+          "circuit": "A",
+          "normal": 19.04,
+          "vsc": 10.03,
+          "safetyCar": 7.88
+        },
+        {
+          "circuit": "B",
+          "normal": 17.85,
+          "vsc": 12.95,
+          "safetyCar": 12.61
+        },
+        {
+          "circuit": "C",
+          "normal": 20.6,
+          "vsc": 15.42,
+          "safetyCar": 10.16
+        },
+        {
+          "circuit": "D",
+          "normal": 19.48,
+          "vsc": 15.05,
+          "safetyCar": 13.6
+        }
+      ],
+      "unit": "table",
+      "source": "Heilmeier 2022, TUM dissertation, Table 6",
+      "confidence": "V-D",
+      "note": "Pit-lane time loss in seconds on four real circuits (names left out). Calibration target for pit-lane loss under neutralisation: it depends on layout, so 'halve it' is not accurate."
+    }
+  },
+  "start": {
+    "virtualStartLinePosition": {
+      "value": 0.8,
+      "unit": "m",
+      "source": "Heilmeier 2022, TUM dissertation, p. 98, Table A1",
+      "confidence": "V-D",
+      "note": "p_s in t = sqrt(2 * (p_grid - p_s) / a_avg) + t_r. Unit read as metres from the formula. Check against the dissertation before relying on it."
+    },
+    "reactionTime": {
+      "value": 0.2,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, p. 98, Table A1",
+      "confidence": "V-D"
+    },
+    "averageAcceleration": {
+      "value": 11.2,
+      "unit": "m/s^2",
+      "source": "Heilmeier 2022, TUM dissertation, p. 98, Table A1",
+      "confidence": "V-D",
+      "note": "Fitted on 2019 data."
+    },
+    "gridSlotSpacing": {
+      "value": 8,
+      "unit": "m",
+      "source": "Heilmeier 2022, TUM dissertation, p. 98, Table A1",
+      "confidence": "V-D"
+    },
+    "startPerformanceSd": {
+      "value": [
+        0.1,
+        0.25
+      ],
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, p. 98, Table A1",
+      "confidence": "V-D",
+      "note": "Extra Gaussian start-performance term per driver, mean about plus or minus 0.1 s."
+    },
+    "firstLapHandicapDeterministic": {
+      "value": {
+        "perGridPosition": 1.0,
+        "constant": 2.5
+      },
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81, 83",
+      "confidence": "V-D",
+      "note": "Example values: t_grid = position * 1.0 s + 2.5 s."
+    }
+  },
+  "events": {
+    "safetyCarsPerRace": {
+      "value": {
+        "0": 0.455,
+        "1": 0.413,
+        "2": 0.099,
+        "3+": 0.033
+      },
+      "unit": "probability",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 100-104, Tables 4-6",
+      "confidence": "V-D",
+      "note": "2014-2019. Calibration target for the live sim."
+    },
+    "safetyCarStartTiming": {
+      "value": {
+        "lap1": 0.364,
+        "raceFifths": [
+          0.136,
+          0.136,
+          0.08,
+          0.193,
+          0.091
+        ]
+      },
+      "unit": "probability",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 100-104, Tables 4-6",
+      "confidence": "V-D",
+      "note": "When a safety car starts: lap 1, then across the five race-fifths."
+    },
+    "safetyCarLengthLaps": {
+      "value": {
+        "2": 0.182,
+        "3": 0.25,
+        "4": 0.227,
+        "5": 0.193,
+        "6": 0.057,
+        "7": 0.068,
+        "8": 0.023
+      },
+      "unit": "probability",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 100-104, Tables 4-6",
+      "confidence": "V-D"
+    },
+    "vscAfterFailureProbability": {
+      "value": 0.227,
+      "unit": "probability",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 100-104, Tables 4-6",
+      "confidence": "V-D",
+      "note": "2015-2019."
+    },
+    "vscLengthLaps": {
+      "value": {
+        "1": 0.479,
+        "2": 0.396,
+        "3": 0.021,
+        "4": 0.104
+      },
+      "unit": "probability",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 100-104, Tables 4-6",
+      "confidence": "V-D"
+    },
+    "neutralisedLapTimeFactor": {
+      "value": {
+        "vsc": 1.4,
+        "safetyCar": 1.6
+      },
+      "unit": "1",
+      "source": "Literature ghost-car approach (docs/06 section 7)",
+      "confidence": "V",
+      "note": "Multiplier on the base lap time. Useful for the lap-wise planning model and as a calibration target."
+    },
+    "neutralisedWearAndFuelFactor": {
+      "value": {
+        "vsc": 0.5,
+        "safetyCar": 0.25
+      },
+      "unit": "1",
+      "source": "Heilmeier 2022, TUM dissertation, the authors' own estimates",
+      "confidence": "V-D",
+      "note": "Share of normal tyre wear and fuel use."
+    },
+    "drsOffAfterSafetyCarLaps": {
+      "value": 2,
+      "unit": "laps",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 100-104",
+      "confidence": "V-D"
+    }
+  },
+  "reliability": {
+    "accidentProbabilityPerRace": {
+      "value": [
+        0.045,
+        0.072
+      ],
+      "unit": "probability",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 96, 99, Tables A1-A2",
+      "confidence": "V-D",
+      "note": "Range across drivers, 2019 season."
+    },
+    "failureProbabilityPerRace": {
+      "value": [
+        0.041,
+        0.117
+      ],
+      "unit": "probability",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 96, 99, Tables A1-A2",
+      "confidence": "V-D",
+      "note": "Range across teams, best to worst, 2019 season."
+    },
+    "priorMinimumRaces": {
+      "value": 30,
+      "unit": "races",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 96, 99",
+      "confidence": "V-D",
+      "note": "Priors were fitted only on drivers and teams with at least this many races, so nobody gets a zero chance."
+    },
+    "lapTimeScatterSd": {
+      "value": [
+        0.46,
+        0.84
+      ],
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, Table A1",
+      "confidence": "V-D",
+      "note": "Per-driver standard deviation around a smooth stint fit, best to worst. Mean zero."
+    }
+  },
+  "racing": {
+    "minimumGapToOvertake": {
+      "value": 1.0,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81-83, 156",
+      "confidence": "V-D",
+      "note": "Track-specific. The Abu Dhabi example value. A measure of how hard a track is for passing."
+    },
+    "drsWindow": {
+      "value": 1.0,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81-83, 156",
+      "confidence": "V-D"
+    },
+    "drsGain": {
+      "value": -0.8,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81-83, 156",
+      "confidence": "V-D",
+      "note": "Track-specific. Example value."
+    },
+    "overtakeTimeLoss": {
+      "value": {
+        "winner": 0.1,
+        "loser": 0.6
+      },
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81-83, 156",
+      "confidence": "V-D",
+      "note": "Example values."
+    },
+    "minimumFollowingGap": {
+      "value": 0.95,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81-83, 156",
+      "confidence": "V-D"
+    },
+    "duelLossPerLap": {
+      "value": 0.3,
+      "unit": "s/lap",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 81-83, 156",
+      "confidence": "V-D",
+      "note": "Two cars in a long duel lose about this because they leave the optimal line."
+    }
+  },
+  "calibrationTargets": {
+    "lapSimValidationShanghai": {
+      "value": {
+        "simulated": 91.506,
+        "real": 91.678
+      },
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, p. 72",
+      "confidence": "V-D",
+      "note": "One qualifying lap on a 5,310 m circuit."
+    },
+    "lapSimOtherTracksTolerance": {
+      "value": 1.5,
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, p. 72",
+      "confidence": "V-D",
+      "note": "Within about this of real qualifying times at three other tracks, with no tuning."
+    },
+    "energyBoostExperiment": {
+      "value": {
+        "noBoost": 94.445,
+        "boostEarliest": 93.602,
+        "boostLongestToBraking": 93.134,
+        "boostLowestSpeeds": 93.125,
+        "boostEnergyMJ": 2
+      },
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, pp. 72-73",
+      "confidence": "V-D",
+      "note": "2017-style car, Shanghai, 2 MJ of boost, no recuperation. The energy was worth about 1.3 s and where it is spent was worth about 0.5 s."
+    },
+    "raceResimulationError": {
+      "value": [
+        -4.1,
+        1.6
+      ],
+      "unit": "s",
+      "source": "Heilmeier 2022, TUM dissertation, Abu Dhabi result",
+      "confidence": "V-D",
+      "note": "Difference between simulated and real race time per driver. Our cross-model target in slice 2."
+    },
+    "massSensitivityAcceptedRange": {
+      "value": [
+        0.03,
+        0.06
+      ],
+      "unit": "s/kg",
+      "source": "docs/06 section 5 and docs/07 slice 1 exit criterion",
+      "confidence": "derived",
+      "note": "Lap-time sensitivity to mass that the lab must land in."
+    }
+  }
+}

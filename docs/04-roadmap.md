@@ -4,7 +4,7 @@ Each stage ends with something you can run and judge.
 
 | # | Slice | What you can do at the end |
 |---|---|---|
-| 0 | Project setup | TypeScript, esbuild and node:test (Vite and Vitest when installs are allowed), deterministic RNG, worker scaffold, a Three.js render spike |
+| 0 | Project setup (done 2 Dec 2026) | TypeScript, esbuild and node:test (Vite and Vitest when installs are allowed), deterministic RNG, worker scaffold, a Three.js render spike |
 | 1 | Track + lap-time sim | One fictional circuit, a car, a lap time; change wing level and watch the trade-off in a 2D debug view. Uses the **era 1** data bundle (2014-2019 inspired; reference car = the dissertation's 2017 car) |
 | 2 | Race sim v1 and aerial view | 10 cars on a 3D-rendered aerial race view like the owner's reference screenshot (elevated camera, procedural scenery), tyres (temperature, wear), fuel, pit stops, timing tower, a strategy panel |
 | 2b | Debrief loop | After a race: engineer's causes, one driver one-to-one, effect visible in the next race (thin management loop, proposed in doc 08) |
