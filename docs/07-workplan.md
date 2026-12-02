@@ -114,6 +114,7 @@ Exit: `scripts/check.sh` green (56 tests). Same seed gives the same random strea
 Tasks
 - [ ] 1.1 Python reference model of the quasi-steady-state solver (numpy), written from the papers' descriptions, not from the LGPL code
 - [ ] 1.2 Track format: centreline, width, elevation, turned into a spline with curvature, plus scenery zones (grandstands, building areas, trees, pit buildings) that the 3D view reads. Two fictional circuits: a mixed 5 km one and a short tight one
+- [ ] 1.2a Convert the ChatGPT circuit drafts (`data/tracks/drafts/`, findings in its README): keep their metadata, regenerate geometry in our format with radii from apex speeds and closure solved by the straights; checker `scripts/check-circuits.ts` must pass on the result. Slice 1 needs two: T06 (mixed 5 km) and T02 (short tight). The other 20 before slice 5
 - [ ] 1.3 TypeScript solver: corner speed limits (friction circle with aero), forward pass (power and drag), backward pass (braking), per-axle load transfer, load-sensitive tyre force
 - [ ] 1.4 Car model from about 15 parameters in the era bundle. Wing level scales lift and drag together
 - [ ] 1.5 Unit-physics tests from doc 06 section 12 (corner speed equals sqrt(mu g R) without aero, braking distance matches v squared over 2 mu g, top speed matches drag balance, more downforce raises corner speed and lowers top speed, heavier is slower)

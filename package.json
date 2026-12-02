@@ -10,6 +10,7 @@
     "check": "bash scripts/check.sh",
     "test": "node --test --test-reporter=spec \"src/**/*.test.ts\"",
     "build": "node scripts/build.ts",
-    "validate:data": "node scripts/validate-data.ts"
+    "validate:data": "node scripts/validate-data.ts",
+    "check:circuits": "node scripts/check-circuits.ts"
   }
 }

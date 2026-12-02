@@ -1,0 +1,130 @@
+{
+  "id": "T05",
+  "name": "Altavento Mountain Circuit",
+  "location_fictional": "Altavento, Veyra",
+  "archetype": "altitude",
+  "design_intent": "A high-altitude circuit situated on a broad mountain plateau, with thin air reducing aerodynamic downforce and engine cooling capacity. Its combination of fast direction changes and slow technical corners rewards cars with excellent mechanical grip and efficient aerodynamic efficiency.",
+  "setting": {
+    "type": "mountain",
+    "time_of_race": "day",
+    "visual_theme": "Pale mountain rock, dark green alpine forests, grey asphalt, white grandstands and distant snow-covered peaks."
+  },
+  "layout": {
+    "direction": "anticlockwise",
+    "lap_length_m": 4800,
+    "race_laps": 64,
+    "corner_count": 9,
+    "width_m_min": 12,
+    "width_m_max": 18,
+    "start_straight_length_m": 850
+  },
+  "segments": [
+    {"id":1,"name":"Plateau Straight","type":"straight","length_m":850,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":18,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_10":2,"overtaking_chance_0_10":9,"drs":true,"typical_apex_speed_kmh":null,"notes":"Main acceleration zone at altitude."},
+    {"id":2,"name":"Eagle Turn","type":"corner","length_m":67.195,"radius_m":110,"angle_deg":35,"turn":"left","elevation_change_m":0,"banking_deg":2,"width_m":15,"surface":"new_asphalt","kerb":"raised","run_off":"tarmac","braking_zone_intensity_0_10":9,"overtaking_chance_0_10":8,"drs":false,"typical_apex_speed_kmh":75,"notes":"Heavy braking into a slow mountain corner."},
+    {"id":3,"name":"North Ridge Straight","type":"straight","length_m":300,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"mixed","braking_zone_intensity_0_10":3,"overtaking_chance_0_to_10":4,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short acceleration between loaded corners."},
+    {"id":4,"name":"Ridge Sweep","type":"corner","length_m":125.664,"radius_m":180,"angle_deg":40,"turn":"left","elevation_change_m":0,"banking_deg":3,"width_m":16,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_10":2,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":225,"notes":"Fast sustained lateral loading."},
+    {"id":5,"name":"Pine Link","type":"straight","length_m":250,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":14,"surface":"worn_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_10":2,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short forest-lined acceleration."},
+    {"id":6,"name":"Forest Compression","type":"corner","length_m":39.270,"radius_m":90,"angle_deg":25,"turn":"left","elevation_change_m":-30,"banking_deg":1,"width_m":12,"surface":"worn_asphalt","kerb":"raised","run_off":"grass","braking_zone_intensity_0_10":8,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":65,"notes":"Descending technical corner."},
+    {"id":7,"name":"Valley Straight","type":"straight","length_m":500,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":16,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":6,"drs":false,"typical_apex_speed_kmh":null,"notes":"Approach to the central mountain sector."},
+    {"id":8,"name":"Valley Corner","type":"corner","length_m":172.788,"radius_m":220,"angle_deg":45,"turn":"left","elevation_change_m":0,"banking_deg":2,"width_m":17,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_10":3,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":210,"notes":"Long loaded corner."},
+    {"id":9,"name":"Summit Link","type":"straight","length_m":300,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"mixed","braking_zone_intensity_0_to_10":3,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short approach to the summit."},
+    {"id":10,"name":"Summit Hairpin","type":"corner","length_m":68.068,"radius_m":130,"angle_deg":30,"turn":"left","elevation_change_m":40,"banking_deg":2,"width_m":14,"surface":"new_asphalt","kerb":"raised","run_off":"tarmac","braking_zone_intensity_0_to_10":9,"overtaking_chance_0_to_10":6,"drs":false,"typical_apex_speed_kmh":60,"notes":"High-altitude braking and traction test."},
+    {"id":11,"name":"Summit Run","type":"straight","length_m":450,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":17,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":5,"drs":false,"typical_apex_speed_kmh":null,"notes":"Fast section with reduced aerodynamic drag."},
+    {"id":12,"name":"Alpine Arc","type":"corner","length_m":218.166,"radius_m":250,"angle_deg":50,"turn":"left","elevation_change_m":0,"banking_deg":4,"width_m":18,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":1,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":260,"notes":"Very fast loaded mountain corner."},
+    {"id":13,"name":"East Plateau Straight","type":"straight","length_m":250,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short run toward the technical section."},
+    {"id":14,"name":"Pine Valley Bend","type":"corner","length_m":61.087,"radius_m":100,"angle_deg":35,"turn":"left","elevation_change_m":-10,"banking_deg":1,"width_m":13,"surface":"worn_asphalt","kerb":"raised","run_off":"grass","braking_zone_intensity_0_to_10":7,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":85,"notes":"Descending corner through trees."},
+    {"id":15,"name":"Forest Straight","type":"straight","length_m":400,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":14,"surface":"worn_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":5,"drs":false,"typical_apex_speed_kmh":null,"notes":"Forest-lined acceleration zone."},
+    {"id":16,"name":"Forest Crest","type":"corner","length_m":191.986,"radius_m":200,"angle_deg":55,"turn":"left","elevation_change_m":0,"banking_deg":3,"width_m":16,"surface":"new_asphalt","kerb":"flat","run_off":"mixed","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":230,"notes":"Fast corner with limited visibility."},
+    {"id":17,"name":"Return Straight","type":"straight","length_m":446,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":17,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":6,"drs":false,"typical_apex_speed_kmh":null,"notes":"Final acceleration before the last corner."},
+    {"id":18,"name":"Final Plateau Bend","type":"corner","length_m":109.956,"radius_m":140,"angle_deg":45,"turn":"left","elevation_change_m":0,"banking_deg":1,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":5,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":125,"notes":"Final corner returning to the start line."}
+  ],
+  "elevation_and_altitude": {
+    "start_line_altitude_m_above_sea_level": 1850,
+    "lowest_point_m": 1820,
+    "highest_point_m": 1890,
+    "biggest_climb": {"segment_id":10,"gain_m":40,"gradient_pct":30.77},
+    "biggest_descent": {"segment_id":6,"loss_m":30,"gradient_pct":33.33},
+    "blind_crest_segment_ids":[16]
+  },
+  "climate": {
+    "typical_race_month":"May",
+    "air_temp_c_range":[12,22],
+    "track_temp_c_range":[20,34],
+    "humidity_pct_range":[25,50],
+    "rain_probability_race_pct":18,
+    "wind_speed_ms_typical":5,
+    "wind_gustiness_0_10":7
+  },
+  "demands_0_to_10": {
+    "downforce_needed":7,
+    "top_speed_importance":8,
+    "traction_importance":7,
+    "braking_severity":8,
+    "mechanical_grip_importance":8,
+    "tyre_wear_front":6,
+    "tyre_wear_rear":6,
+    "tyre_overheating_risk":4,
+    "fuel_consumption":7,
+    "engine_cooling_demand":10,
+    "brake_cooling_demand":7,
+    "energy_recovery_opportunity":8,
+    "kerb_riding_importance":5,
+    "ride_height_sensitivity":8
+  },
+  "surface": {
+    "abrasiveness_0_to_10":5,
+    "base_grip_0_to_10":7,
+    "grip_evolution_0_to_10":6,
+    "bumpiness_0_to_10":4,
+    "wet_grip_loss_0_to_10":8
+  },
+  "performance_estimates": {
+    "est_lap_time_s":88,
+    "avg_speed_kmh":196.36,
+    "top_speed_kmh":340,
+    "min_speed_kmh":58,
+    "full_throttle_pct":65
+  },
+  "overtaking": {
+    "overall_difficulty_0_to_10":5,
+    "best_overtaking_segment_ids":[1,2,7,10,17],
+    "drs_zones":[
+      {"start_segment_id":1,"length_m":650},
+      {"start_segment_id":11,"length_m":350}
+    ]
+  },
+  "pit_lane": {
+    "length_m":390,
+    "speed_limit_kmh":80,
+    "time_loss_s":21.5,
+    "entry_segment_id":17,
+    "exit_segment_id":1
+  },
+  "incidents": {
+    "safety_car_likelihood_pct":15,
+    "track_limits_problem_0_to_10":5,
+    "run_off_summary":"A mixture of paved run-off, grass and gravel protects the main braking zones. Forest sections have limited recovery space, while the exposed summit has strong crosswinds."
+  },
+  "strengths_and_weaknesses": {
+    "rewards":["Efficient aerodynamics","Mechanical grip","Engine reliability","Stable high-speed balance","Cooling efficiency"],
+    "punishes":["Weak cooling","Excessive drag","Poor low-speed traction","Unstable suspension"],
+    "best_car_traits":["Efficient underfloor","Low drag","Strong mechanical grip","Effective cooling"],
+    "worst_car_traits":["Poor cooling architecture","High aerodynamic drag","Unstable rear platform"],
+    "driver_traits_that_help":["Elevation awareness","Braking precision","Consistency","Confidence through blind corners"],
+    "strategy_notes":"Tyre degradation is moderate, making a one-stop strategy attractive. The biggest uncertainty is mechanical reliability because the thin air reduces cooling effectiveness. Teams should consider opening cooling settings before the race rather than risking excessive component temperatures. Crosswinds can also affect cars approaching the summit."
+  },
+  "scenery_zones": [
+    {"after_segment_id":1,"side":"both","kind":"grandstand_large","size":"large","note":"Main plateau grandstand overlooking the start straight."},
+    {"after_segment_id":4,"side":"right","kind":"cliffs","size":"large","note":"Exposed mountain ridge."},
+    {"after_segment_id":6,"side":"both","kind":"trees","size":"large","note":"Dense pine forest."},
+    {"after_segment_id":10,"side":"left","kind":"hills","size":"large","note":"Summit viewing area."},
+    {"after_segment_id":12,"side":"right","kind":"snow","size":"medium","note":"Distant snowy peaks."},
+    {"after_segment_id":16,"side":"both","kind":"trees","size":"medium","note":"Alpine forest surrounding the crest."}
+  ],
+  "self_check": {
+    "sum_of_segment_lengths_m":4800,
+    "sum_of_signed_corner_angles_deg":360,
+    "sum_of_elevation_changes_m":0,
+    "corner_segments_counted":9
+  }
+}

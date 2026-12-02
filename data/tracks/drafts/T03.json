@@ -1,0 +1,137 @@
+{
+  "id": "T03",
+  "name": "Port Azure Street Circuit",
+  "location_fictional": "Azure Bay, Caldris",
+  "archetype": "street",
+  "design_intent": "A narrow coastal street circuit built through a dense waterfront district, combining tight corners, short acceleration zones and several rapid changes of direction. Its defining feature is the absence of generous recovery space, making driver confidence, qualifying performance and safety-car timing especially important.",
+  "setting": {
+    "type": "street",
+    "time_of_race": "night",
+    "visual_theme": "Turquoise harbour water, illuminated white buildings, deep navy barriers, orange track lighting and crowded waterfront grandstands."
+  },
+  "layout": {
+    "direction": "clockwise",
+    "lap_length_m": 3620,
+    "race_laps": 85,
+    "corner_count": 19,
+    "width_m_min": 9,
+    "width_m_max": 14,
+    "start_straight_length_m": 780
+  },
+  "segments": [
+    {"id": 1, "name": "Harbour Front Straight", "type": "straight", "length_m": 780, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 14, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 8, "drs": true, "typical_apex_speed_kmh": null, "notes": "Main passing opportunity beside the waterfront."},
+    {"id": 2, "name": "Customs Corner", "type": "corner", "length_m": 41.451, "radius_m": 95, "angle_deg": 25, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 11, "surface": "street_asphalt", "kerb": "raised", "run_off": "walls", "braking_zone_intensity_0_10": 9, "overtaking_chance_0_to_10": 7, "drs": false, "typical_apex_speed_kmh": 55, "notes": "Heavy braking beside a close concrete barrier."},
+    {"id": 3, "name": "Old Port Bend", "type": "corner", "length_m": 34.034, "radius_m": 130, "angle_deg": 15, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 10, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_10": 4, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 90, "notes": "A tight transition with limited room to correct mistakes."},
+    {"id": 4, "name": "Marina Sweep", "type": "corner", "length_m": 62.832, "radius_m": 180, "angle_deg": 20, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 12, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 155, "notes": "A medium-speed waterfront corner."},
+    {"id": 5, "name": "Warehouse Turn", "type": "corner", "length_m": 19.635, "radius_m": 75, "angle_deg": 15, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 9, "surface": "street_asphalt", "kerb": "aggressive", "run_off": "walls", "braking_zone_intensity_0_to_10": 8, "overtaking_chance_0_to_10": 3, "drs": false, "typical_apex_speed_kmh": 60, "notes": "Very slow corner where traction and rear stability matter."},
+    {"id": 6, "name": "Dockside Link", "type": "straight", "length_m": 720, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 12, "surface": "street_asphalt", "kerb": "none", "run_off": "walls", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 7, "drs": true, "typical_apex_speed_kmh": null, "notes": "A long waterfront acceleration section."},
+    {"id": 7, "name": "Foundry Entry", "type": "corner", "length_m": 91.630, "radius_m": 210, "angle_deg": 25, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 13, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 7, "overtaking_chance_0_to_10": 5, "drs": false, "typical_apex_speed_kmh": 95, "notes": "A medium-speed entry with a narrow exit."},
+    {"id": 8, "name": "Foundry Transition", "type": "corner", "length_m": 41.888, "radius_m": 160, "angle_deg": 15, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 12, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 125, "notes": "A short transition between two loaded corners."},
+    {"id": 9, "name": "Elevated Harbour Rise", "type": "corner", "length_m": 38.397, "radius_m": 110, "angle_deg": 20, "turn": "right", "elevation_change_m": 15, "banking_deg": 1, "width_m": 10, "surface": "street_asphalt", "kerb": "raised", "run_off": "walls", "braking_zone_intensity_0_to_10": 5, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 85, "notes": "An uphill corner with a slightly blind approach."},
+    {"id": 10, "name": "Upper District Bend", "type": "corner", "length_m": 18.326, "radius_m": 70, "angle_deg": 15, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 9, "surface": "street_asphalt", "kerb": "aggressive", "run_off": "walls", "braking_zone_intensity_0_to_10": 9, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 50, "notes": "One of the slowest and most demanding corners."},
+    {"id": 11, "name": "Central Boulevard", "type": "straight", "length_m": 650, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 13, "surface": "street_asphalt", "kerb": "none", "run_off": "walls", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 7, "drs": false, "typical_apex_speed_kmh": null, "notes": "A city-centre acceleration zone with limited passing width."},
+    {"id": 12, "name": "Museum Corner", "type": "corner", "length_m": 39.270, "radius_m": 90, "angle_deg": 25, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 10, "surface": "street_asphalt", "kerb": "raised", "run_off": "walls", "braking_zone_intensity_0_to_10": 8, "overtaking_chance_0_to_10": 5, "drs": false, "typical_apex_speed_kmh": 65, "notes": "A tight braking zone in front of the central spectator area."},
+    {"id": 13, "name": "Gallery Bend", "type": "corner", "length_m": 36.652, "radius_m": 140, "angle_deg": 15, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 11, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 115, "notes": "A medium-speed bend that requires a stable front end."},
+    {"id": 14, "name": "Civic Square Turn", "type": "corner", "length_m": 69.813, "radius_m": 200, "angle_deg": 20, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 12, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 5, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 145, "notes": "A long, loaded corner with a constrained outside line."},
+    {"id": 15, "name": "Eastern Arcade", "type": "corner", "length_m": 19.635, "radius_m": 50, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 9, "surface": "street_asphalt", "kerb": "aggressive", "run_off": "walls", "braking_zone_intensity_0_to_10": 9, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 55, "notes": "A very tight turn with high traction demand."},
+    {"id": 16, "name": "Eastern Waterfront Straight", "type": "straight", "length_m": 599.517, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 14, "surface": "street_asphalt", "kerb": "none", "run_off": "walls", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 6, "drs": false, "typical_apex_speed_kmh": null, "notes": "A final waterfront acceleration zone."},
+    {"id": 17, "name": "Lighthouse Entry", "type": "corner", "length_m": 39.270, "radius_m": 100, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 11, "surface": "street_asphalt", "kerb": "raised", "run_off": "walls", "braking_zone_intensity_0_to_10": 8, "overtaking_chance_0_to_10": 4, "drs": false, "typical_apex_speed_kmh": 70, "notes": "A heavy braking point beside the harbour entrance."},
+    {"id": 18, "name": "Lighthouse Descent", "type": "corner", "length_m": 41.888, "radius_m": 160, "angle_deg": 15, "turn": "right", "elevation_change_m": -15, "banking_deg": 0, "width_m": 11, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 4, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 105, "notes": "A descending corner where rear stability is important."},
+    {"id": 19, "name": "Lighthouse Sweep", "type": "corner", "length_m": 52.360, "radius_m": 150, "angle_deg": 20, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 12, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 125, "notes": "A final medium-speed corner."},
+    {"id": 20, "name": "Old Town Bend", "type": "corner", "length_m": 19.635, "radius_m": 50, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 9, "surface": "street_asphalt", "kerb": "aggressive", "run_off": "walls", "braking_zone_intensity_0_to_10": 9, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 50, "notes": "A slow final turn that punishes poor traction."},
+    {"id": 21, "name": "Old Town Exit", "type": "corner", "length_m": 52.360, "radius_m": 150, "angle_deg": 20, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 11, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 105, "notes": "A final exit transition back toward the start straight."},
+    {"id": 22, "name": "Harbour Link", "type": "corner", "length_m": 26.180, "radius_m": 100, "angle_deg": 15, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 10, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 4, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 85, "notes": "A final linking corner."},
+    {"id": 23, "name": "Final Harbour Bend", "type": "corner", "length_m": 34.907, "radius_m": 140, "angle_deg": 15, "turn": "right", "elevation_change_m": 0, "banking_deg": 0, "width_m": 11, "surface": "street_asphalt", "kerb": "flat", "run_off": "walls", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 1, "drs": false, "typical_apex_speed_kmh": 95, "notes": "Completes the coastal street circuit."}
+  ],
+  "elevation_and_altitude": {
+    "start_line_altitude_m_above_sea_level": 12,
+    "lowest_point_m": 12,
+    "highest_point_m": 27,
+    "biggest_climb": {"segment_id": 9, "gain_m": 15, "gradient_pct": 13.64},
+    "biggest_descent": {"segment_id": 18, "loss_m": 15, "gradient_pct": 9.38},
+    "blind_crest_segment_ids": [9]
+  },
+  "climate": {
+    "typical_race_month": "April",
+    "air_temp_c_range": [17, 24],
+    "track_temp_c_range": [23, 32],
+    "humidity_pct_range": [60, 80],
+    "rain_probability_race_pct": 12,
+    "wind_speed_ms_typical": 5,
+    "wind_gustiness_0_10": 6
+  },
+  "demands_0_to_10": {
+    "downforce_needed": 8,
+    "top_speed_importance": 5,
+    "traction_importance": 9,
+    "braking_severity": 9,
+    "mechanical_grip_importance": 9,
+    "tyre_wear_front": 6,
+    "tyre_wear_rear": 8,
+    "tyre_overheating_risk": 6,
+    "fuel_consumption": 5,
+    "engine_cooling_demand": 5,
+    "brake_cooling_demand": 9,
+    "energy_recovery_opportunity": 9,
+    "kerb_riding_importance": 7,
+    "ride_height_sensitivity": 8
+  },
+  "surface": {
+    "abrasiveness_0_to_10": 3,
+    "base_grip_0_to_10": 5,
+    "grip_evolution_0_to_10": 8,
+    "bumpiness_0_to_10": 8,
+    "wet_grip_loss_0_to_10": 9
+  },
+  "performance_estimates": {
+    "est_lap_time_s": 88,
+    "avg_speed_kmh": 148.09,
+    "top_speed_kmh": 305,
+    "min_speed_kmh": 48,
+    "full_throttle_pct": 49
+  },
+  "overtaking": {
+    "overall_difficulty_0_to_10": 9,
+    "best_overtaking_segment_ids": [1, 6, 11, 12],
+    "drs_zones": [
+      {"start_segment_id": 1, "length_m": 650},
+      {"start_segment_id": 6, "length_m": 570}
+    ]
+  },
+  "pit_lane": {
+    "length_m": 430,
+    "speed_limit_kmh": 80,
+    "time_loss_s": 23.5,
+    "entry_segment_id": 21,
+    "exit_segment_id": 1
+  },
+  "incidents": {
+    "safety_car_likelihood_pct": 68,
+    "track_limits_problem_0_to_10": 2,
+    "run_off_summary": "Concrete barriers dominate almost the entire circuit. There is virtually no conventional run-off, and contact with walls can produce safety-car periods. The narrowest sections make recovery operations difficult."
+  },
+  "strengths_and_weaknesses": {
+    "rewards": ["Mechanical grip", "Low-speed traction", "Precise braking", "Driver confidence", "Strong suspension compliance"],
+    "punishes": ["Poor rear stability", "Unpredictable steering", "Weak traction", "Excessive ride height", "Inconsistent braking"],
+    "best_car_traits": ["Responsive front suspension", "High mechanical grip", "Stable rear axle", "Strong low-speed aerodynamic balance"],
+    "worst_car_traits": ["Nervous rear end", "Poor kerb compliance", "Unstable braking platform"],
+    "driver_traits_that_help": ["Qualifying speed", "Precision", "Wall proximity confidence", "Low-speed consistency", "Incident avoidance"],
+    "strategy_notes": "Track position is extremely valuable. A one-stop strategy is possible because the surface is relatively non-abrasive, but repeated safety-car periods can create opportunities for inexpensive stops. Avoid pitting both cars simultaneously unless the safety-car window is exceptionally favourable. Preserve a tyre compound capable of delivering immediate pace after a restart."
+  },
+  "scenery_zones": [
+    {"after_segment_id": 1, "side": "both", "kind": "harbour", "size": "large", "note": "Waterfront marina and illuminated spectator promenade."},
+    {"after_segment_id": 2, "side": "left", "kind": "grandstand_large", "size": "large", "note": "Main grandstand overlooking the first braking zone."},
+    {"after_segment_id": 5, "side": "right", "kind": "buildings", "size": "large", "note": "Old customs warehouses converted into hospitality facilities."},
+    {"after_segment_id": 7, "side": "left", "kind": "bridge", "size": "medium", "note": "Pedestrian bridge across the dockside road."},
+    {"after_segment_id": 11, "side": "both", "kind": "buildings", "size": "large", "note": "Dense central commercial district."},
+    {"after_segment_id": 12, "side": "right", "kind": "grandstand_small", "size": "medium", "note": "Compact spectator stand overlooking the central corner."},
+    {"after_segment_id": 16, "side": "left", "kind": "water", "size": "large", "note": "Open harbour water and illuminated marina."},
+    {"after_segment_id": 21, "side": "right", "kind": "pit_buildings", "size": "large", "note": "Temporary garage and race operations complex."}
+  ],
+  "self_check": {
+    "sum_of_segment_lengths_m": 3620,
+    "sum_of_signed_corner_angles_deg": -360,
+    "sum_of_elevation_changes_m": 0,
+    "corner_segments_counted": 19
+  }
+}

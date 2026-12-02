@@ -57,7 +57,7 @@ src/world/      team, staff, R&D, finance, calendar, AI teams (runs in a worker)
 src/render3d/   3D aerial race view (default) and later the driver cameras (Three.js)
 src/render2d/   flat map fallback, only if the benchmark shows we need it
 src/ui/         management screens, pit wall, menus
-data/tracks/    fictional circuit definitions (centreline, width, elevation, scenery zones)
+data/tracks/    fictional circuit definitions (centreline, width, elevation, scenery zones); drafts/ holds the 22 raw ChatGPT circuits, reference only
 assets/mockups/ concept art and UI mockups (reference only, see its README)
 docs/           design, research, architecture, roadmap
 ```

@@ -1,0 +1,131 @@
+{
+  "id": "T06",
+  "name": "Silverpine Grand Circuit",
+  "location_fictional": "Silverpine, Norvale",
+  "archetype": "flowing",
+  "design_intent": "A flowing permanent circuit through rolling pine-covered countryside, with linked medium- and high-speed corners that reward aerodynamic efficiency and driver rhythm. Unlike a conventional power circuit, its straights are interrupted by long loaded turns that make aerodynamic balance more important than maximum speed.",
+  "setting": {
+    "type":"forest",
+    "time_of_race":"day",
+    "visual_theme":"Deep green forests, silver-grey asphalt, pale kerbs, natural grass banks and modern glass hospitality buildings."
+  },
+  "layout": {
+    "direction":"clockwise",
+    "lap_length_m":5600,
+    "race_laps":55,
+    "corner_count":10,
+    "width_m_min":12,
+    "width_m_max":18,
+    "start_straight_length_m":900
+  },
+  "segments":[
+    {"id":1,"name":"Silverpine Straight","type":"straight","length_m":900,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":18,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":9,"drs":true,"typical_apex_speed_kmh":null,"notes":"Primary passing opportunity."},
+    {"id":2,"name":"North Sweep","type":"corner","length_m":125.664,"radius_m":180,"angle_deg":40,"turn":"right","elevation_change_m":10,"banking_deg":3,"width_m":17,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":3,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":230,"notes":"Fast uphill corner."},
+    {"id":3,"name":"Pine Acceleration","type":"straight","length_m":350,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":4,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short run through forest."},
+    {"id":4,"name":"Pine Bend","type":"corner","length_m":94.248,"radius_m":135,"angle_deg":40,"turn":"right","elevation_change_m":0,"banking_deg":2,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":3,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":205,"notes":"Medium-speed aerodynamic corner."},
+    {"id":5,"name":"East Straight","type":"straight","length_m":450,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":16,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":6,"drs":false,"typical_apex_speed_kmh":null,"notes":"Acceleration zone before the technical middle sector."},
+    {"id":6,"name":"East Technical Corner","type":"corner","length_m":52.360,"radius_m":120,"angle_deg":25,"turn":"right","elevation_change_m":-10,"banking_deg":1,"width_m":13,"surface":"worn_asphalt","kerb":"raised","run_off":"grass","braking_zone_intensity_0_to_10":8,"overtaking_chance_0_to_10":5,"drs":false,"typical_apex_speed_kmh":85,"notes":"Descending technical corner."},
+    {"id":7,"name":"Technical Link","type":"straight","length_m":300,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":13,"surface":"worn_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short connection."},
+    {"id":8,"name":"Willow Turn","type":"corner","length_m":104.720,"radius_m":200,"angle_deg":30,"turn":"right","elevation_change_m":0,"banking_deg":2,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":4,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":175,"notes":"Smooth loaded corner."},
+    {"id":9,"name":"Willow Straight","type":"straight","length_m":400,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":4,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short acceleration section."},
+    {"id":10,"name":"Lake Approach","type":"corner","length_m":69.813,"radius_m":160,"angle_deg":25,"turn":"right","elevation_change_m":-15,"banking_deg":1,"width_m":14,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":5,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":145,"notes":"Descending transition."},
+    {"id":11,"name":"Lake Straight","type":"straight","length_m":450,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":17,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":6,"drs":false,"typical_apex_speed_kmh":null,"notes":"Open acceleration beside the lake."},
+    {"id":12,"name":"Lake Sweep","type":"corner","length_m":157.080,"radius_m":180,"angle_deg":50,"turn":"right","elevation_change_m":0,"banking_deg":3,"width_m":18,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":245,"notes":"Long fast corner with high aerodynamic load."},
+    {"id":13,"name":"South Link","type":"straight","length_m":300,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":15,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":null,"notes":"Short transition."},
+    {"id":14,"name":"South Complex","type":"corner","length_m":39.270,"radius_m":90,"angle_deg":25,"turn":"right","elevation_change_m":0,"banking_deg":1,"width_m":12,"surface":"worn_asphalt","kerb":"raised","run_off":"grass","braking_zone_intensity_0_to_10":9,"overtaking_chance_0_to_10":5,"drs":false,"typical_apex_speed_kmh":65,"notes":"Slowest section."},
+    {"id":15,"name":"South Straight","type":"straight","length_m":400,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":16,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":5,"drs":false,"typical_apex_speed_kmh":null,"notes":"Final major acceleration zone."},
+    {"id":16,"name":"Forest Arc","type":"corner","length_m":122.173,"radius_m":140,"angle_deg":50,"turn":"right","elevation_change_m":15,"banking_deg":3,"width_m":16,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":2,"drs":false,"typical_apex_speed_kmh":235,"notes":"Uphill fast corner."},
+    {"id":17,"name":"Forest Return","type":"straight","length_m":446,"radius_m":null,"angle_deg":null,"turn":null,"elevation_change_m":0,"banking_deg":0,"width_m":17,"surface":"new_asphalt","kerb":"flat","run_off":"grass","braking_zone_intensity_0_to_10":2,"overtaking_chance_0_to_10":5,"drs":false,"typical_apex_speed_kmh":null,"notes":"Final approach."},
+    {"id":18,"name":"Final Bend","type":"corner","length_m":104.720,"radius_m":200,"angle_deg":30,"turn":"right","elevation_change_m":0,"banking_deg":2,"width_m":16,"surface":"new_asphalt","kerb":"flat","run_off":"tarmac","braking_zone_intensity_0_to_10":4,"overtaking_chance_0_to_10":3,"drs":false,"typical_apex_speed_kmh":165,"notes":"Final corner returning to the straight."}
+  ],
+  "elevation_and_altitude": {
+    "start_line_altitude_m_above_sea_level":320,
+    "lowest_point_m":305,
+    "highest_point_m":330,
+    "biggest_climb":{"segment_id":2,"gain_m":10,"gradient_pct":7.14},
+    "biggest_descent":{"segment_id":10,"loss_m":15,"gradient_pct":9.38},
+    "blind_crest_segment_ids":[2,16]
+  },
+  "climate": {
+    "typical_race_month":"May",
+    "air_temp_c_range":[16,24],
+    "track_temp_c_range":[22,35],
+    "humidity_pct_range":[40,65],
+    "rain_probability_race_pct":22,
+    "wind_speed_ms_typical":3,
+    "wind_gustiness_0_to_10":4
+  },
+  "demands_0_to_10": {
+    "downforce_needed":9,
+    "top_speed_importance":6,
+    "traction_importance":7,
+    "braking_severity":7,
+    "mechanical_grip_importance":7,
+    "tyre_wear_front":7,
+    "tyre_wear_rear":6,
+    "tyre_overheating_risk":6,
+    "fuel_consumption":6,
+    "engine_cooling_demand":5,
+    "brake_cooling_demand":6,
+    "energy_recovery_opportunity":7,
+    "kerb_riding_importance":5,
+    "ride_height_sensitivity":8
+  },
+  "surface": {
+    "abrasiveness_0_to_10":6,
+    "base_grip_0_to_10":8,
+    "grip_evolution_0_to_10":7,
+    "bumpiness_0_to_10":3,
+    "wet_grip_loss_0_to_10":8
+  },
+  "performance_estimates": {
+    "est_lap_time_s":96,
+    "avg_speed_kmh":210,
+    "top_speed_kmh":322,
+    "min_speed_kmh":65,
+    "full_throttle_pct":61
+  },
+  "overtaking": {
+    "overall_difficulty_0_to_10":5,
+    "best_overtaking_segment_ids":[1,2,5,11,14,15],
+    "drs_zones":[
+      {"start_segment_id":1,"length_m":700},
+      {"start_segment_id":11,"length_m":350}
+    ]
+  },
+  "pit_lane": {
+    "length_m":410,
+    "speed_limit_kmh":80,
+    "time_loss_s":22,
+    "entry_segment_id":17,
+    "exit_segment_id":1
+  },
+  "incidents": {
+    "safety_car_likelihood_pct":12,
+    "track_limits_problem_0_to_10":7,
+    "run_off_summary":"Mostly grass and paved run-off with selected gravel traps. The forest sections have limited visibility and narrow recovery routes, while the open lake sector has generous paved run-off."
+  },
+  "strengths_and_weaknesses": {
+    "rewards":["High-speed aerodynamic efficiency","Balanced downforce","Stable cornering","Consistent tyre temperatures","Precise steering"],
+    "punishes":["Poor aerodynamic balance","Excessive drag","Unstable high-speed behaviour","Weak front-end response"],
+    "best_car_traits":["Efficient underfloor","High-speed stability","Balanced front and rear grip","Responsive steering"],
+    "worst_car_traits":["Nervous high-speed platform","Poor aerodynamic efficiency","Excessive tyre temperature variation"],
+    "driver_traits_that_help":["Smooth steering","High-speed confidence","Consistency","Precision"],
+    "strategy_notes":"A one-stop strategy should be competitive for most teams. The relatively smooth surface supports consistent long stints, although the fast corners create sustained front-tyre loading. Teams should monitor front-left temperature and avoid excessive aerodynamic adjustments that destabilise the car in the flowing sections."
+  },
+  "scenery_zones":[
+    {"after_segment_id":1,"side":"both","kind":"grandstand_large","size":"large","note":"Main grandstand and starting facilities."},
+    {"after_segment_id":4,"side":"both","kind":"trees","size":"large","note":"Dense pine forest."},
+    {"after_segment_id":8,"side":"right","kind":"hills","size":"large","note":"Rolling countryside."},
+    {"after_segment_id":11,"side":"left","kind":"water","size":"large","note":"Large freshwater lake."},
+    {"after_segment_id":14,"side":"right","kind":"grandstand_small","size":"medium","note":"Technical-sector spectator stand."},
+    {"after_segment_id":16,"side":"both","kind":"trees","size":"large","note":"Forest-covered hillside."},
+    {"after_segment_id":18,"side":"right","kind":"pit_buildings","size":"large","note":"Modern pit and paddock complex."}
+  ],
+  "self_check": {
+    "sum_of_segment_lengths_m":5600,
+    "sum_of_signed_corner_angles_deg":-360,
+    "sum_of_elevation_changes_m":0,
+    "corner_segments_counted":10
+  }
+}

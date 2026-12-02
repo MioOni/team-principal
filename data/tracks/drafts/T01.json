@@ -1,0 +1,137 @@
+{
+  "id": "T01",
+  "name": "Veyronis International",
+  "location_fictional": "Veyronis, Asterra",
+  "archetype": "power",
+  "design_intent": "A high-speed circuit built around two exceptionally long straights, linked by medium-speed corners and several fast direction changes. Its defining challenge is finding the lowest-drag configuration that still provides enough stability to survive the faster corners.",
+  "setting": {
+    "type": "plains",
+    "time_of_race": "late_afternoon",
+    "visual_theme": "Open golden plains, pale concrete grandstands, dark asphalt, blue engineering structures and orange sunset lighting."
+  },
+  "layout": {
+    "direction": "clockwise",
+    "lap_length_m": 5840,
+    "race_laps": 53,
+    "corner_count": 16,
+    "width_m_min": 12,
+    "width_m_max": 18,
+    "start_straight_length_m": 1250
+  },
+  "segments": [
+    {"id": 1, "name": "Main Acceleration Straight", "type": "straight", "length_m": 1250, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 18, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 1, "overtaking_chance_0_10": 10, "drs": true, "typical_apex_speed_kmh": null, "notes": "The longest acceleration zone on the calendar, with a powerful slipstream effect."},
+    {"id": 2, "name": "West Entry", "type": "corner", "length_m": 39.27, "radius_m": 100, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 14, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 9, "overtaking_chance_0_10": 9, "drs": false, "typical_apex_speed_kmh": 85, "notes": "Heavy braking creates an important passing opportunity."},
+    {"id": 3, "name": "West Sweep", "type": "corner", "length_m": 43.197, "radius_m": 110, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 2, "width_m": 15, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 3, "overtaking_chance_0_10": 3, "drs": false, "typical_apex_speed_kmh": 175, "notes": "A short, flowing transition that rewards stable aerodynamic balance."},
+    {"id": 4, "name": "North Acceleration", "type": "straight", "length_m": 350, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 15, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 4, "drs": false, "typical_apex_speed_kmh": null, "notes": "A short acceleration zone leading into a technical pair of corners."},
+    {"id": 5, "name": "North Direction Change", "type": "corner", "length_m": 47.124, "radius_m": 120, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 13, "surface": "new_asphalt", "kerb": "flat", "run_off": "grass", "braking_zone_intensity_0_10": 5, "overtaking_chance_0_10": 3, "drs": false, "typical_apex_speed_kmh": 145, "notes": "A medium-speed corner requiring a controlled front end."},
+    {"id": 6, "name": "North Exit", "type": "corner", "length_m": 51.051, "radius_m": 130, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 2, "width_m": 14, "surface": "new_asphalt", "kerb": "flat", "run_off": "grass", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 2, "drs": false, "typical_apex_speed_kmh": 185, "notes": "A smooth exit that determines speed onto the next acceleration section."},
+    {"id": 7, "name": "Eastern Power Straight", "type": "straight", "length_m": 700, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 45, "banking_deg": 0, "width_m": 18, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_10": 1, "overtaking_chance_0_10": 8, "drs": true, "typical_apex_speed_kmh": null, "notes": "A long uphill acceleration zone culminating in a blind approach."},
+    {"id": 8, "name": "Eastern Brake Point", "type": "corner", "length_m": 54.978, "radius_m": 140, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 14, "surface": "new_asphalt", "kerb": "raised", "run_off": "tarmac", "braking_zone_intensity_0_10": 9, "overtaking_chance_0_10": 8, "drs": false, "typical_apex_speed_kmh": 75, "notes": "A substantial braking event following the uphill straight."},
+    {"id": 9, "name": "Eastern Transition", "type": "corner", "length_m": 58.905, "radius_m": 150, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 2, "width_m": 15, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 3, "overtaking_chance_0_10": 2, "drs": false, "typical_apex_speed_kmh": 165, "notes": "A flowing transition that punishes cars with excessive understeer."},
+    {"id": 10, "name": "South Link", "type": "straight", "length_m": 280, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 14, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 3, "drs": false, "typical_apex_speed_kmh": null, "notes": "Short acceleration between two medium-speed sections."},
+    {"id": 11, "name": "South Technical Entry", "type": "corner", "length_m": 62.832, "radius_m": 160, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 2, "width_m": 13, "surface": "new_asphalt", "kerb": "flat", "run_off": "grass", "braking_zone_intensity_0_10": 4, "overtaking_chance_0_10": 3, "drs": false, "typical_apex_speed_kmh": 155, "notes": "A balanced medium-speed corner with limited passing space."},
+    {"id": 12, "name": "South Technical Exit", "type": "corner", "length_m": 66.759, "radius_m": 170, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 2, "width_m": 14, "surface": "new_asphalt", "kerb": "flat", "run_off": "grass", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 2, "drs": false, "typical_apex_speed_kmh": 190, "notes": "A gradual acceleration corner requiring good rear stability."},
+    {"id": 13, "name": "South Long Straight", "type": "straight", "length_m": 650, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 18, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_10": 1, "overtaking_chance_0_10": 8, "drs": true, "typical_apex_speed_kmh": null, "notes": "An important energy deployment and overtaking opportunity."},
+    {"id": 14, "name": "Southwest Entry", "type": "corner", "length_m": 70.686, "radius_m": 180, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 2, "width_m": 16, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 5, "overtaking_chance_0_10": 4, "drs": false, "typical_apex_speed_kmh": 170, "notes": "A fast corner where excessive low-drag setup compromises confidence."},
+    {"id": 15, "name": "Southwest Sweep", "type": "corner", "length_m": 74.613, "radius_m": 190, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 3, "width_m": 16, "surface": "new_asphalt", "kerb": "flat", "run_off": "grass", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 2, "drs": false, "typical_apex_speed_kmh": 210, "notes": "A sustained high-speed load on the front tyres."},
+    {"id": 16, "name": "West Link Straight", "type": "straight", "length_m": 300, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 15, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 3, "drs": false, "typical_apex_speed_kmh": null, "notes": "A short straight that provides little time for overtaking."},
+    {"id": 17, "name": "West Fast Entry", "type": "corner", "length_m": 78.54, "radius_m": 200, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 3, "width_m": 17, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_10": 2, "drs": false, "typical_apex_speed_kmh": 235, "notes": "High-speed aerodynamic stability is essential."},
+    {"id": 18, "name": "West Fast Exit", "type": "corner", "length_m": 82.467, "radius_m": 210, "angle_deg": 22.5, "turn": "right", "elevation_change_m": -45, "banking_deg": 2, "width_m": 17, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 2, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 245, "notes": "A fast descending corner that places additional load on the front tyres."},
+    {"id": 19, "name": "Final Sector Straight", "type": "straight", "length_m": 900, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 18, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_10": 1, "overtaking_chance_0_10": 9, "drs": true, "typical_apex_speed_kmh": null, "notes": "A second major passing zone with strong slipstream effects."},
+    {"id": 20, "name": "Final Sector Entry", "type": "corner", "length_m": 54.978, "radius_m": 140, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 14, "surface": "new_asphalt", "kerb": "raised", "run_off": "tarmac", "braking_zone_intensity_0_10": 8, "overtaking_chance_0_10": 7, "drs": false, "typical_apex_speed_kmh": 90, "notes": "A heavy braking zone before the final sequence."},
+    {"id": 21, "name": "Final Sector Middle", "type": "corner", "length_m": 58.905, "radius_m": 150, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 2, "width_m": 15, "surface": "new_asphalt", "kerb": "flat", "run_off": "grass", "braking_zone_intensity_0_10": 4, "overtaking_chance_0_10": 2, "drs": false, "typical_apex_speed_kmh": 155, "notes": "A medium-speed corner that tests front-end balance."},
+    {"id": 22, "name": "Final Link", "type": "straight", "length_m": 467.52, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 16, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_10": 1, "overtaking_chance_0_10": 5, "drs": false, "typical_apex_speed_kmh": null, "notes": "A final acceleration zone toward the opening corner."},
+    {"id": 23, "name": "Final Corner Entry", "type": "corner", "length_m": 47.124, "radius_m": 120, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 14, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 5, "overtaking_chance_0_10": 3, "drs": false, "typical_apex_speed_kmh": 145, "notes": "A short corner leading into the final turn."},
+    {"id": 24, "name": "Final Corner", "type": "corner", "length_m": 51.051, "radius_m": 130, "angle_deg": 22.5, "turn": "right", "elevation_change_m": 0, "banking_deg": 1, "width_m": 14, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_10": 5, "overtaking_chance_0_10": 3, "drs": false, "typical_apex_speed_kmh": 155, "notes": "A smooth final turn that sets up the main straight."}
+  ],
+  "elevation_and_altitude": {
+    "start_line_altitude_m_above_sea_level": 85,
+    "lowest_point_m": 85,
+    "highest_point_m": 130,
+    "biggest_climb": {"segment_id": 7, "gain_m": 45, "gradient_pct": 6.43},
+    "biggest_descent": {"segment_id": 18, "loss_m": 45, "gradient_pct": 3.57},
+    "blind_crest_segment_ids": [7]
+  },
+  "climate": {
+    "typical_race_month": "March",
+    "air_temp_c_range": [19, 25],
+    "track_temp_c_range": [25, 34],
+    "humidity_pct_range": [35, 55],
+    "rain_probability_race_pct": 8,
+    "wind_speed_ms_typical": 4,
+    "wind_gustiness_0_10": 3
+  },
+  "demands_0_to_10": {
+    "downforce_needed": 4,
+    "top_speed_importance": 10,
+    "traction_importance": 5,
+    "braking_severity": 8,
+    "mechanical_grip_importance": 4,
+    "tyre_wear_front": 5,
+    "tyre_wear_rear": 6,
+    "tyre_overheating_risk": 5,
+    "fuel_consumption": 9,
+    "engine_cooling_demand": 8,
+    "brake_cooling_demand": 8,
+    "energy_recovery_opportunity": 8,
+    "kerb_riding_importance": 3,
+    "ride_height_sensitivity": 5
+  },
+  "surface": {
+    "abrasiveness_0_to_10": 4,
+    "base_grip_0_to_10": 8,
+    "grip_evolution_0_to_10": 5,
+    "bumpiness_0_to_10": 2,
+    "wet_grip_loss_0_to_10": 6
+  },
+  "performance_estimates": {
+    "est_lap_time_s": 94,
+    "avg_speed_kmh": 223.66,
+    "top_speed_kmh": 352,
+    "min_speed_kmh": 58,
+    "full_throttle_pct": 68
+  },
+  "overtaking": {
+    "overall_difficulty_0_to_10": 3,
+    "best_overtaking_segment_ids": [1, 8, 13, 19],
+    "drs_zones": [
+      {"start_segment_id": 1, "length_m": 1050},
+      {"start_segment_id": 13, "length_m": 570},
+      {"start_segment_id": 19, "length_m": 820}
+    ]
+  },
+  "pit_lane": {
+    "length_m": 420,
+    "speed_limit_kmh": 80,
+    "time_loss_s": 21.5,
+    "entry_segment_id": 20,
+    "exit_segment_id": 1
+  },
+  "incidents": {
+    "safety_car_likelihood_pct": 8,
+    "track_limits_problem_0_to_10": 3,
+    "run_off_summary": "Wide tarmac run-off dominates the major braking zones, with grass beyond selected fast corners. The circuit has generous recovery space and relatively low incident severity."
+  },
+  "strengths_and_weaknesses": {
+    "rewards": ["Low aerodynamic drag", "Strong engine deployment", "High-speed stability", "Efficient energy recovery"],
+    "punishes": ["Excessive downforce", "Poor engine cooling", "High fuel consumption", "Weak straight-line acceleration"],
+    "best_car_traits": ["Efficient rear wing", "Powerful hybrid deployment", "Stable high-speed platform"],
+    "worst_car_traits": ["High-drag aero package", "Poor cooling layout", "Weak braking stability"],
+    "driver_traits_that_help": ["Braking precision", "Energy management", "Confidence at high speed"],
+    "strategy_notes": "A one-stop strategy is the baseline if tyre degradation remains controlled. Undercuts can be effective because the long straights reward clean air and fresh tyres, while a safety-car stop is less valuable than at slower circuits. Teams should monitor engine temperatures and fuel usage closely."
+  },
+  "scenery_zones": [
+    {"after_segment_id": 1, "side": "left", "kind": "grandstand_large", "size": "large", "note": "Main grandstand overlooking the start and finish straight."},
+    {"after_segment_id": 4, "side": "right", "kind": "buildings", "size": "medium", "note": "Race control and hospitality buildings."},
+    {"after_segment_id": 7, "side": "both", "kind": "hills", "size": "medium", "note": "Low golden hills surrounding the elevated straight."},
+    {"after_segment_id": 13, "side": "left", "kind": "grandstand_small", "size": "medium", "note": "A compact spectator stand near the second DRS zone."},
+    {"after_segment_id": 19, "side": "right", "kind": "pit_buildings", "size": "large", "note": "Pit complex, garages and team facilities."},
+    {"after_segment_id": 22, "side": "left", "kind": "trees", "size": "medium", "note": "Rows of wind-shaped trees beside the final sector."}
+  ],
+  "self_check": {
+    "sum_of_segment_lengths_m": 5840,
+    "sum_of_signed_corner_angles_deg": -360,
+    "sum_of_elevation_changes_m": 0,
+    "corner_segments_counted": 16
+  }
+}

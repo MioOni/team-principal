@@ -1,0 +1,131 @@
+{
+  "id": "T04",
+  "name": "Kharif Desert Raceway",
+  "location_fictional": "Kharif, Saharim",
+  "archetype": "tyre_killer",
+  "design_intent": "A hot desert circuit built around long acceleration sections and sustained loaded corners that generate substantial tyre temperatures. The abrasive surface makes tyre conservation central to the race, while the combination of high ambient temperatures and limited natural shade creates demanding cooling conditions.",
+  "setting": {
+    "type": "desert",
+    "time_of_race": "late_afternoon",
+    "visual_theme": "Burnt orange dunes, pale sand, dark charcoal asphalt, sandstone grandstands and a distant rocky horizon."
+  },
+  "layout": {
+    "direction": "anticlockwise",
+    "lap_length_m": 5310,
+    "race_laps": 58,
+    "corner_count": 17,
+    "width_m_min": 12,
+    "width_m_max": 18,
+    "start_straight_length_m": 1500
+  },
+  "segments": [
+    {"id": 1, "name": "Desert Main Straight", "type": "straight", "length_m": 1500, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 18, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 10, "drs": true, "typical_apex_speed_kmh": null, "notes": "A major slipstream and overtaking opportunity."},
+    {"id": 2, "name": "Dune Entry", "type": "corner", "length_m": 94.248, "radius_m": 180, "angle_deg": 30, "turn": "left", "elevation_change_m": 0, "banking_deg": 2, "width_m": 15, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 8, "overtaking_chance_0_to_10": 8, "drs": false, "typical_apex_speed_kmh": 85, "notes": "Heavy braking into a broad corner with a wide exit."},
+    {"id": 3, "name": "Dune Sweep", "type": "corner", "length_m": 48.869, "radius_m": 140, "angle_deg": 20, "turn": "left", "elevation_change_m": 0, "banking_deg": 3, "width_m": 16, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 3, "drs": false, "typical_apex_speed_kmh": 180, "notes": "A sustained lateral load that heats the front tyres."},
+    {"id": 4, "name": "Sandstone Turn", "type": "corner", "length_m": 39.270, "radius_m": 90, "angle_deg": 25, "turn": "left", "elevation_change_m": 0, "banking_deg": 1, "width_m": 13, "surface": "new_asphalt", "kerb": "raised", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 8, "overtaking_chance_0_to_10": 4, "drs": false, "typical_apex_speed_kmh": 65, "notes": "A slow corner where rear tyre temperature becomes important."},
+    {"id": 5, "name": "Sandstone Exit", "type": "corner", "length_m": 62.832, "radius_m": 240, "angle_deg": 15, "turn": "left", "elevation_change_m": 0, "banking_deg": 2, "width_m": 15, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 195, "notes": "A long-radius exit that rewards smooth steering."},
+    {"id": 6, "name": "Eastern Desert Straight", "type": "straight", "length_m": 1400, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 18, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 10, "drs": true, "typical_apex_speed_kmh": null, "notes": "The second major straight, with significant engine and cooling demand."},
+    {"id": 7, "name": "Eastern Brake Corner", "type": "corner", "length_m": 87.266, "radius_m": 200, "angle_deg": 25, "turn": "left", "elevation_change_m": 0, "banking_deg": 2, "width_m": 16, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 9, "overtaking_chance_0_to_10": 8, "drs": false, "typical_apex_speed_kmh": 90, "notes": "A major braking and overtaking opportunity."},
+    {"id": 8, "name": "Eastern Transition", "type": "corner", "length_m": 38.397, "radius_m": 110, "angle_deg": 20, "turn": "left", "elevation_change_m": 0, "banking_deg": 1, "width_m": 14, "surface": "new_asphalt", "kerb": "raised", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 4, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 125, "notes": "A medium-speed transition that punishes unstable rear platforms."},
+    {"id": 9, "name": "Eastern Loaded Corner", "type": "corner", "length_m": 69.813, "radius_m": 160, "angle_deg": 25, "turn": "left", "elevation_change_m": 0, "banking_deg": 3, "width_m": 16, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 190, "notes": "A long loaded corner with high front and rear tyre energy."},
+    {"id": 10, "name": "Desert Link", "type": "corner", "length_m": 57.596, "radius_m": 220, "angle_deg": 15, "turn": "left", "elevation_change_m": 0, "banking_deg": 2, "width_m": 16, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 215, "notes": "A fast corner that rewards aerodynamic stability."},
+    {"id": 11, "name": "Central Acceleration", "type": "straight", "length_m": 1400, "radius_m": null, "angle_deg": null, "turn": null, "elevation_change_m": 0, "banking_deg": 0, "width_m": 17, "surface": "new_asphalt", "kerb": "none", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 1, "overtaking_chance_0_to_10": 9, "drs": true, "typical_apex_speed_kmh": null, "notes": "A long acceleration zone before the final technical sector."},
+    {"id": 12, "name": "Central Brake", "type": "corner", "length_m": 39.270, "radius_m": 90, "angle_deg": 25, "turn": "left", "elevation_change_m": 0, "banking_deg": 1, "width_m": 14, "surface": "new_asphalt", "kerb": "raised", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 8, "overtaking_chance_0_to_10": 6, "drs": false, "typical_apex_speed_kmh": 75, "notes": "A tight braking event followed by a traction-sensitive exit."},
+    {"id": 13, "name": "Central Sweep", "type": "corner", "length_m": 52.360, "radius_m": 120, "angle_deg": 25, "turn": "left", "elevation_change_m": 0, "banking_deg": 2, "width_m": 15, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 3, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 160, "notes": "A medium-speed corner that increases tyre temperature."},
+    {"id": 14, "name": "Western Technical Bend", "type": "corner", "length_m": 43.633, "radius_m": 100, "angle_deg": 25, "turn": "left", "elevation_change_m": 0, "banking_deg": 1, "width_m": 13, "surface": "new_asphalt", "kerb": "raised", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 7, "overtaking_chance_0_to_10": 3, "drs": false, "typical_apex_speed_kmh": 70, "notes": "A slow corner where traction and rear tyre condition matter."},
+    {"id": 15, "name": "Western Long Corner", "type": "corner", "length_m": 68.068, "radius_m": 260, "angle_deg": 15, "turn": "left", "elevation_change_m": 15, "banking_deg": 3, "width_m": 17, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 225, "notes": "A long uphill loaded corner with significant lateral tyre energy."},
+    {"id": 16, "name": "Western Sweep", "type": "corner", "length_m": 78.540, "radius_m": 180, "angle_deg": 25, "turn": "left", "elevation_change_m": 0, "banking_deg": 3, "width_m": 17, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 2, "overtaking_chance_0_to_10": 2, "drs": false, "typical_apex_speed_kmh": 200, "notes": "A sustained corner that punishes overheated front tyres."},
+    {"id": 17, "name": "Western Exit", "type": "corner", "length_m": 59.341, "radius_m": 170, "angle_deg": 20, "turn": "left", "elevation_change_m": -15, "banking_deg": 1, "width_m": 15, "surface": "new_asphalt", "kerb": "flat", "run_off": "tarmac", "braking_zone_intensity_0_to_10": 4, "overtaking_chance_0_to_10": 3, "drs": false, "typical_apex_speed_kmh": 140, "notes": "A descending exit that completes the final technical section."}
+  ],
+  "elevation_and_altitude": {
+    "start_line_altitude_m_above_sea_level": 240,
+    "lowest_point_m": 240,
+    "highest_point_m": 255,
+    "biggest_climb": {"segment_id": 15, "gain_m": 15, "gradient_pct": 5.77},
+    "biggest_descent": {"segment_id": 17, "loss_m": 15, "gradient_pct": 8.46},
+    "blind_crest_segment_ids": [15]
+  },
+  "climate": {
+    "typical_race_month": "April",
+    "air_temp_c_range": [32, 40],
+    "track_temp_c_range": [43, 56],
+    "humidity_pct_range": [15, 28],
+    "rain_probability_race_pct": 1,
+    "wind_speed_ms_typical": 6,
+    "wind_gustiness_0_to_10": 7
+  },
+  "demands_0_to_10": {
+    "downforce_needed": 6,
+    "top_speed_importance": 9,
+    "traction_importance": 8,
+    "braking_severity": 8,
+    "mechanical_grip_importance": 7,
+    "tyre_wear_front": 9,
+    "tyre_wear_rear": 10,
+    "tyre_overheating_risk": 10,
+    "fuel_consumption": 8,
+    "engine_cooling_demand": 10,
+    "brake_cooling_demand": 9,
+    "energy_recovery_opportunity": 8,
+    "kerb_riding_importance": 4,
+    "ride_height_sensitivity": 6
+  },
+  "surface": {
+    "abrasiveness_0_to_10": 10,
+    "base_grip_0_to_10": 8,
+    "grip_evolution_0_to_10": 5,
+    "bumpiness_0_to_10": 2,
+    "wet_grip_loss_0_to_10": 7
+  },
+  "performance_estimates": {
+    "est_lap_time_s": 94,
+    "avg_speed_kmh": 203.36,
+    "top_speed_kmh": 335,
+    "min_speed_kmh": 58,
+    "full_throttle_pct": 66
+  },
+  "overtaking": {
+    "overall_difficulty_0_to_10": 4,
+    "best_overtaking_segment_ids": [1, 6, 7, 11, 12],
+    "drs_zones": [
+      {"start_segment_id": 1, "length_m": 1300},
+      {"start_segment_id": 6, "length_m": 1200},
+      {"start_segment_id": 11, "length_m": 1250}
+    ]
+  },
+  "pit_lane": {
+    "length_m": 460,
+    "speed_limit_kmh": 80,
+    "time_loss_s": 22.5,
+    "entry_segment_id": 17,
+    "exit_segment_id": 1
+  },
+  "incidents": {
+    "safety_car_likelihood_pct": 7,
+    "track_limits_problem_0_to_10": 4,
+    "run_off_summary": "Wide paved run-off areas surround most corners, with gravel traps beyond selected exits. The open desert setting provides excellent visibility, although strong crosswinds and sand accumulation can cause occasional grip changes."
+  },
+  "strengths_and_weaknesses": {
+    "rewards": ["Tyre conservation", "Strong cooling systems", "Efficient aerodynamic balance", "Smooth throttle application", "Consistent long-run pace"],
+    "punishes": ["Excessive rear tyre temperatures", "Poor engine cooling", "Aggressive driving styles", "High degradation setups", "Weak thermal management"],
+    "best_car_traits": ["Efficient cooling architecture", "Low tyre energy generation", "Strong rear traction", "Stable high-speed platform"],
+    "worst_car_traits": ["Poor thermal efficiency", "Aggressive tyre loading", "High drag", "Unstable rear axle"],
+    "driver_traits_that_help": ["Tyre management", "Smooth throttle control", "Consistency", "Thermal awareness", "Long-run pace"],
+    "strategy_notes": "A two-stop strategy is the initial baseline because of the severe rear-tyre degradation and high track temperatures. A one-stop strategy may become viable for drivers with exceptionally good tyre management, especially if they can maintain pace in clean air. Undercuts can be powerful, but fresh tyres are particularly vulnerable to overheating during aggressive opening laps. Engine and brake temperatures should be monitored throughout the race."
+  },
+  "scenery_zones": [
+    {"after_segment_id": 1, "side": "both", "kind": "grandstand_large", "size": "large", "note": "Main desert grandstand overlooking the start straight."},
+    {"after_segment_id": 3, "side": "right", "kind": "desert_dunes", "size": "large", "note": "Large orange dunes beside the first loaded corners."},
+    {"after_segment_id": 6, "side": "left", "kind": "hills", "size": "large", "note": "Distant sandstone ridges visible beyond the long straight."},
+    {"after_segment_id": 7, "side": "right", "kind": "grandstand_small", "size": "medium", "note": "A compact spectator stand overlooking the major braking zone."},
+    {"after_segment_id": 11, "side": "both", "kind": "desert_dunes", "size": "large", "note": "Open desert landscape around the central acceleration section."},
+    {"after_segment_id": 14, "side": "left", "kind": "buildings", "size": "medium", "note": "Sandstone hospitality and race-control facilities."},
+    {"after_segment_id": 17, "side": "right", "kind": "pit_buildings", "size": "large", "note": "Modern garage complex and team operations facilities."}
+  ],
+  "self_check": {
+    "sum_of_segment_lengths_m": 5310,
+    "sum_of_signed_corner_angles_deg": 360,
+    "sum_of_elevation_changes_m": 0,
+    "corner_segments_counted": 17
+  }
+}
