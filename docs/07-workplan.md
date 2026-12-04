@@ -77,6 +77,7 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 | 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
+| 4b (proposed) | Car setup | Set the car up through the driver and the garage side: feedback, engineer estimates, run plan, parc fermé, or edit by hand | 3.5-4.5 | 1, 4 |
 | 5 | Team management | A full season loop with staff, money, drivers, meetings, delegation, calendar and saves (sub-steps 5a-5f) | 7-9 | 3, 4, 2b |
 | 6 | Living world + era 2 | AI teams that hire, fail and go bankrupt, and a rule change into the ground-effect era | 4-6 | 5 |
 | 7 | Driver cameras | Chase, cockpit and front-wing cameras on the same 3D scene, higher-detail cars, high-speed simplification | 2-3 | 2, 3 |
@@ -88,6 +89,9 @@ Slices 0-5 about 23-30 (**"Season" playtest**). Slices 0-6 about 27-36 (**"Livin
 about 34-47. Before the aerial-view change these were 9-12, 11-16, 21-28, 25-34 and 33-46. The aerial view adds about 2 sessions to slice 2 and takes about 1 off slice 7, so net about +1. The art gap to the reference screenshot is not in these numbers (see risks).
 
 The aerial view is built in slice 2, so slice 7 only adds the driver cameras and can move earlier or later as you like.
+
+**Proposed, not accepted (5 Dec 2026):** slice 4b (car setup, `09-setup-design.md`) adds about 3.5-4.5 sessions. If accepted, the cumulative figures for
+slices 0-5, 0-6 and the release candidate move to about 27-34, 31-40 and 38-51. The figures above are unchanged until you decide.
 
 ---
 
@@ -188,6 +192,23 @@ restrictions and sliding scale from doc 06 section 9, correlation risk (predicte
 a build time and a risk, the lab screen turned into an engineer's room.
 Exit: an upgrade changes a real parameter and the lap time follows. A bad correlation produces a visible, explainable surprise.
 
+### Slice 4b (proposed): Car setup (3.5-4.5 sessions)
+
+Status: **proposed, not accepted.** Design: `09-setup-design.md`. Owner's request, 5 Dec 2026: players can set the car up by hand, but setup is done by
+the driver and their side of the garage. This pulls a minimal practice-session model out of the parking lot.
+
+- **4b.1 Car model v2 (about 1 session).** Separate front and rear wing levels, axle-limited cornering, braking and traction, camber, toe, pressure and ride height terms,
+  phase time-loss split. Ideal setup must reproduce slice 1 lap times to 0.001 s. Python cross-check extended.
+- **4b.2 Setup loop (about 1-2 sessions).** Hidden ideal window per car, driver and circuit, five feedback channels with noise, engineer estimator with attribution noise,
+  driver relearning, change-time classes, run plan, three practice sessions, parc fermé, two-car policy, cheap model for AI teams and a consistency test.
+- **4b.3 Setup screen and practice UI (about 1 session).**
+- **4b.4 Race and qualifying use the setup (about 0.5 session).**
+
+Exit: tests in doc 09 section 14 pass. An average garage side ends FP3 within about 0.1-0.2 s of the available gain, and the Setup Lab or screen lets a player
+reason from feedback to a better car without ever seeing the true window.
+
+Option, not decided: a **Setup Lab** prototype (4b.1 plus a thin 4b.2 on the Lap Lab, about 2 sessions taken out of 4b) before slice 2, to test whether the loop is clear and fun.
+
 ### Slice 5: Team management (7-9 sessions)
 
 Design: `08-management-design.md`. Sub-steps, each ends playable:
@@ -278,5 +299,5 @@ Decisions 1, 2 and 4 in section 3 run on the defaults ("use the defaults", 2 Dec
 
 ## 10. Parking lot
 
-Wet weather detail, qualifying and practice programmes, a feeder series, modding tools, tyre thermal model beyond the first pass,
+Wet weather detail, full qualifying programmes (a minimal practice model is in proposed slice 4b), a feeder series, modding tools, tyre thermal model beyond the first pass,
 multiplayer, a 2026-style third era, console ports, localisation.
