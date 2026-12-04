@@ -1,6 +1,6 @@
 # 09 Car setup: done by the driver and their side of the garage
 
-Status: design, 5 Dec 2026. Not built. Written after the owner's request on 5 Dec 2026, which came with a screenshot of the setup screen of
+Status: design, accepted by the owner on 5 Dec 2026 (placement, parameter set and default delegation level, see section 1). Not built. Written after the owner's request on 5 Dec 2026, which came with a screenshot of the setup screen of
 F1 Manager 2024 (reference only, not stored in the repo; its notes are in section 2).
 
 ## 1. Decisions (owner, 5 Dec 2026)
@@ -9,7 +9,10 @@ F1 Manager 2024 (reference only, not stored in the repo; its notes are in sectio
 - It must be realistic: the setup is done by the **driver and their respective side of the garage**. Each car has its own garage side with its own
   engineers and mechanics, and each driver has their own setup. The player is the team principal, not the person who owns the optimum.
 
-Proposed by me, not yet accepted: where this lands in the build order and how many sessions it costs (section 12).
+- **Placement (owner, 5 Dec 2026, took the default):** slice 4b after Car and R&D, about 3.5-4.5 sessions (section 12). No early Setup Lab prototype for now; it stays available as an option.
+- **Parameter set (owner, 5 Dec 2026):** the nine in section 6 are right for version 1.
+- **Default control level (owner, 5 Dec 2026, "okay" to my default):** a new career starts supervised for the first season, so the loop teaches itself, then the player chooses.
+- **Circuit sheets against the solver:** owner asked for my suggestion; recommended in section 7 and open question 7, awaiting confirmation.
 
 ## 2. What the reference screen contains
 
@@ -116,6 +119,14 @@ circuit's character sheet (the 14 demand ratings, which we kept for this reason)
 `traction_importance` raises the weight of the differential. The two circuits we have agree in order with the solver: Monteluce asks for downforce 10 against
 Silverpine's 9, and the solver's best wing is 8.0 against 7.0.
 
+**Circuit sheets against the solver (recommended 5 Dec 2026).** The 14 demand ratings came from an AI draft and are unchecked; the solver is physics we tested and
+cross-checked. They already agree in order (Monteluce wants more downforce than Silverpine on both), but not in number, and the two scales are not the same thing
+(a 0-10 rating against a wing level where 5 is the baseline). Rule: for anything the solver can produce, the solver is the truth. The ideal wing centre comes from the solver's
+best wing, and the demand rating shown in the game (scouting, circuit card) is derived from it so the two can never disagree. For things the solver cannot produce yet
+(kerb riding, ride-height sensitivity, mechanical grip need), the sheet's ratings stay as the starting values, tagged D, until car model v2 gives the solver those terms
+(the ride-height one matters most in era 2). The sheet also keeps its other jobs: width of each window, importance weights, and flavour text. A test checks that
+sheet and solver rank all converted circuits in the same order and flags any that do not.
+
 **Five channels, measured from the same lap.** They are the phases the lap solver already separates, so the driver's words and the engineer's "why am I slow?"
 page come from the same numbers:
 
@@ -205,10 +216,10 @@ costing time. Changes, each with a Python cross-check as in slice 1:
 Constants are design values ([D]) until calibrated; we found no public source for how many tenths a mis-set car loses. Target to tune against: a well-set car loses
 almost nothing, a badly set one loses several tenths.
 
-## 12. Plan impact (proposed)
+## 12. Plan impact (accepted 5 Dec 2026)
 
 This request moves **practice programmes out of the parking lot**: a minimal version (three sessions, a run plan, tyre sets, change times, parc fermé) is needed.
-Qualifying stays minimal but must exist as the point where the sheet freezes. Proposed new **slice 4b: Car setup** after the R&D slice, in four steps:
+Qualifying stays minimal but must exist as the point where the sheet freezes. New **slice 4b: Car setup** after the R&D slice, in four steps:
 
 | Step | Content | Size |
 |---|---|---|
@@ -248,12 +259,13 @@ Cost about 2 sessions, taken out of 4b, so the net cost is small.
 
 | # | Question | Default |
 |---|---|---|
-| 1 | Where does setup land: slice 4b as proposed, or the Setup Lab prototype before slice 2? | Slice 4b, with the Setup Lab offered as an option |
-| 2 | Version 1 parameter set: the reference five plus ride height, brake bias, differential and pressures (nine), springs and dampers later | As listed in section 6 |
-| 3 | Default delegation level for a new career | Supervised for the first season so it teaches the loop, then the player's choice |
+| 1 | Where does setup land? | **Decided 5 Dec 2026:** slice 4b. Setup Lab prototype stays an option |
+| 2 | Version 1 parameter set | **Decided 5 Dec 2026:** the nine in section 6, springs and dampers later |
+| 3 | Default delegation level for a new career | **Decided 5 Dec 2026:** supervised for the first season, then the player's choice |
 | 4 | Qualifying and race trim: one sheet or two? | One sheet, frozen at the start of qualifying, with front wing and pressures as the late levers (era 1 rules) |
 | 5 | Brake bias as a cockpit control: confirm for 2014-2019 cars (the differential is confirmed as a cockpit control) | Treat as a driver control until checked |
 | 6 | How much does the driver's own style move the window (a preference, a hidden trait)? | Three style traits (front-end bite, stability, aggression), set at creation, visible only as feedback |
+| 7 | Circuit demand sheets (AI-drafted, 0-10) against the solver: downforce_needed is 9 (Silverpine) and 10 (Monteluce) but the solver's best wing is 7.0 and 8.0 | **Recommended, awaiting owner:** the solver wins (section 7) |
 
 ## Sources
 

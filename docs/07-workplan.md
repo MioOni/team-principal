@@ -77,7 +77,7 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 | 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
-| 4b (proposed) | Car setup | Set the car up through the driver and the garage side: feedback, engineer estimates, run plan, parc fermé, or edit by hand | 3.5-4.5 | 1, 4 |
+| 4b | Car setup | Set the car up through the driver and the garage side: feedback, engineer estimates, run plan, parc fermé, or edit by hand | 3.5-4.5 | 1, 4 |
 | 5 | Team management | A full season loop with staff, money, drivers, meetings, delegation, calendar and saves (sub-steps 5a-5f) | 7-9 | 3, 4, 2b |
 | 6 | Living world + era 2 | AI teams that hire, fail and go bankrupt, and a rule change into the ground-effect era | 4-6 | 5 |
 | 7 | Driver cameras | Chase, cockpit and front-wing cameras on the same 3D scene, higher-detail cars, high-speed simplification | 2-3 | 2, 3 |
@@ -90,8 +90,8 @@ about 34-47. Before the aerial-view change these were 9-12, 11-16, 21-28, 25-34 
 
 The aerial view is built in slice 2, so slice 7 only adds the driver cameras and can move earlier or later as you like.
 
-**Proposed, not accepted (5 Dec 2026):** slice 4b (car setup, `09-setup-design.md`) adds about 3.5-4.5 sessions. If accepted, the cumulative figures for
-slices 0-5, 0-6 and the release candidate move to about 27-34, 31-40 and 38-51. The figures above are unchanged until you decide.
+**Accepted 5 Dec 2026:** slice 4b (car setup, `09-setup-design.md`) adds about 3.5-4.5 sessions. The cumulative figures that include it are
+slices 0-5 about 27-34 (**"Season" playtest**), slices 0-6 about 31-40, release candidate about 38-51. The figures in the paragraph above are the earlier ones, without 4b.
 
 ---
 
@@ -192,9 +192,9 @@ restrictions and sliding scale from doc 06 section 9, correlation risk (predicte
 a build time and a risk, the lab screen turned into an engineer's room.
 Exit: an upgrade changes a real parameter and the lap time follows. A bad correlation produces a visible, explainable surprise.
 
-### Slice 4b (proposed): Car setup (3.5-4.5 sessions)
+### Slice 4b: Car setup (3.5-4.5 sessions)
 
-Status: **proposed, not accepted.** Design: `09-setup-design.md`. Owner's request, 5 Dec 2026: players can set the car up by hand, but setup is done by
+Status: **accepted by the owner, 5 Dec 2026** (placement, the nine version 1 parameters, supervised as the default control level for a first season). Design: `09-setup-design.md`. Owner's request, 5 Dec 2026: players can set the car up by hand, but setup is done by
 the driver and their side of the garage. This pulls a minimal practice-session model out of the parking lot.
 
 - **4b.1 Car model v2 (about 1 session).** Separate front and rear wing levels, axle-limited cornering, braking and traction, camber, toe, pressure and ride height terms,
@@ -207,7 +207,8 @@ the driver and their side of the garage. This pulls a minimal practice-session m
 Exit: tests in doc 09 section 14 pass. An average garage side ends FP3 within about 0.1-0.2 s of the available gain, and the Setup Lab or screen lets a player
 reason from feedback to a better car without ever seeing the true window.
 
-Option, not decided: a **Setup Lab** prototype (4b.1 plus a thin 4b.2 on the Lap Lab, about 2 sessions taken out of 4b) before slice 2, to test whether the loop is clear and fun.
+Not chosen, still possible: a **Setup Lab** prototype (4b.1 plus a thin 4b.2 on the Lap Lab, about 2 sessions taken out of 4b) before slice 2, to test whether the loop is clear and fun.
+Open, recommended answer waiting for the owner: circuit demand sheets against the solver (`09-setup-design.md` section 7). The solver wins; the sheet's downforce rating is derived from it.
 
 ### Slice 5: Team management (7-9 sessions)
 
@@ -299,5 +300,5 @@ Decisions 1, 2 and 4 in section 3 run on the defaults ("use the defaults", 2 Dec
 
 ## 10. Parking lot
 
-Wet weather detail, full qualifying programmes (a minimal practice model is in proposed slice 4b), a feeder series, modding tools, tyre thermal model beyond the first pass,
+Wet weather detail, full qualifying programmes (a minimal practice model is in slice 4b), a feeder series, modding tools, tyre thermal model beyond the first pass,
 multiplayer, a 2026-style third era, console ports, localisation.
