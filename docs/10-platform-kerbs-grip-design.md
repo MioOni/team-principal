@@ -1,6 +1,6 @@
 # 10 Ride platform, kerbs and mechanical grip
 
-Status: design proposal, 5 Dec 2026. Not built, not yet accepted (decisions in section 13). Written after the owner confirmed that the solver wins over the
+Status: design, **accepted by the owner on 5 Dec 2026** (all five decisions in section 13, "yes"). Not built. Written after the owner confirmed that the solver wins over the
 AI-drafted circuit sheets (doc 09 section 7) and asked how to implement kerb riding, ride-height sensitivity and mechanical grip, including kerbs that damage
 the car and team design choices that stop a car riding the kerbs or change its ride height.
 
@@ -172,18 +172,18 @@ For the two built circuits the sheets give ride_height_sensitivity 8 and 9, kerb
 - **Information:** the engineer's wear estimate range contains the truth at the stated rate; radio messages match the state.
 - **Derived ratings** rank the circuits the same way as the sheet's; differences are flagged.
 
-## 13. Plan impact and decisions (proposed)
+## 13. Plan impact and decisions (accepted 5 Dec 2026)
 
 This work lands inside slice 4b and touches slices 3 and 4. Estimated **about +1.5 sessions** (plus or minus 50 percent): 4b.1 car model v2 about +0.75 (platform step in the solver, track-file kerbs and roughness for the two circuits,
 Python cross-check), 4b.2 setup loop about +0.25 (platform feedback and wear estimates), slice 3 about +0.25 (strike and damage events), slice 4 about +0.25 (design concepts and correlation).
-If accepted the "Season" playtest moves from about 27-34 to about 28-36 sessions and the release candidate from about 38-51 to about 40-53.
+Accepted: the "Season" playtest moves from about 27-34 to about 28-36 sessions and the release candidate from about 38-51 to about 40-53.
 
-Decisions for the owner (each has a default):
-1. Add platform stiffness as a tenth setup slider (default: yes).
-2. Plank-wear disqualification in both eras as a real risk (default: yes).
-3. Kerb damage severity: mostly time and wear, rare retirements (default).
-4. Accept the +1.5 session cost (default: accept).
-5. Kerb and roughness data for the 20 other circuits is invented by us during conversion (default: yes, from each circuit's archetype and ratings).
+Decisions (owner, 5 Dec 2026, all five "yes"):
+1. **Decided:** platform stiffness is a tenth setup slider.
+2. **Decided:** plank-wear disqualification is a real risk in both eras.
+3. **Decided:** kerb damage is mostly time and wear, with rare retirements.
+4. **Decided:** the +1.5 session cost is accepted.
+5. **Decided:** kerb and roughness data for the 20 other circuits is invented by us during conversion, from each circuit's archetype and ratings.
 
 ## 14. Honest limits
 

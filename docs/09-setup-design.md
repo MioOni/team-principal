@@ -10,9 +10,9 @@ F1 Manager 2024 (reference only, not stored in the repo; its notes are in sectio
   engineers and mechanics, and each driver has their own setup. The player is the team principal, not the person who owns the optimum.
 
 - **Placement (owner, 5 Dec 2026, took the default):** slice 4b after Car and R&D, about 3.5-4.5 sessions (section 12). No early Setup Lab prototype for now; it stays available as an option.
-- **Parameter set (owner, 5 Dec 2026):** the nine in section 6 are right for version 1.
+- **Parameter set (owner, 5 Dec 2026):** the nine in section 6 are right for version 1. A tenth, **platform stiffness**, was accepted the same day with the platform design (`10-platform-kerbs-grip-design.md`), so version 1 has ten.
 - **Default control level (owner, 5 Dec 2026, "okay" to my default):** a new career starts supervised for the first season, so the loop teaches itself, then the player chooses.
-- **Circuit sheets against the solver (owner, 5 Dec 2026, "yes" to my suggestion):** the solver wins (section 7). The three ratings the solver cannot yet produce (kerb riding, ride-height sensitivity, mechanical grip) become derived outputs; how is designed in `10-platform-kerbs-grip-design.md` (proposal).
+- **Circuit sheets against the solver (owner, 5 Dec 2026, "yes" to my suggestion):** the solver wins (section 7). The three ratings the solver cannot yet produce (kerb riding, ride-height sensitivity, mechanical grip) become derived outputs; how is designed in `10-platform-kerbs-grip-design.md` (accepted 5 Dec 2026).
 
 ## 2. What the reference screen contains
 
@@ -41,7 +41,7 @@ percentage is the last run's reading with a range (our information pillar, doc 0
 - **Small steps near a good balance.** Sweeping package changes make the driver relearn the car. [S: Autosport, how to work with your engineer]
 - **Simulator first, track second.** Teams run a driver-in-the-loop simulator for a baseline and quick tests, but it does not predict the track perfectly (wind, tyre behaviour and new-part correlation differ), so the team adapts in FP1. [S: F1.com; TechRound]
 - **Drivers differ.** Identical setups are rare because drivers prefer different handling; one tolerates instability and loads the front tyres, another wants a stable, understeering car. [S: TechRound]
-- **Practice is three 60-minute sessions** on a traditional weekend: FP1 and FP2 on Friday, FP3 on Saturday. Mechanics change suspension and aero settings,
+- **Practice is three sessions** on a traditional weekend: FP1 and FP2 on Friday, FP3 on Saturday. In the 2014-2019 period they were 90, 90 and 60 minutes; from 2021 all three are 60 minutes (corrected 5 Dec 2026, I had written 60 for all; sources in `11-practice-programme-design.md`). Mechanics change suspension and aero settings,
   some in session and the bigger ones between sessions. [S: Motorsport.com]
 - **Parc fermé** starts when the cars first leave the pit lane in qualifying and lasts until the race. Setup is frozen. Allowed: tyre changes, tyre pressure
   checks, brake bleeding and minor front wing adjustment with existing parts. The front wing angle is the one adjustable piece of bodywork. [S: Motorsport.com; Red Bull]
@@ -94,7 +94,7 @@ to the other resets rapport.
 
 ## 6. The setup sheet
 
-Version 1 has the five items from the reference plus four that a real car needs. Everything has a range, a step and a change-time class from the era bundle.
+Version 1 has the five items from the reference plus four that a real car needs, plus **platform stiffness** (accepted 5 Dec 2026, doc 10: the one slider that trades ride-height stability and kerb tolerance against mechanical grip and response). Everything has a range, a step and a change-time class from the era bundle.
 
 | Parameter | In the reference | Moves in the solver | After parc fermé starts (era 1) |
 |---|---|---|---|
@@ -107,6 +107,7 @@ Version 1 has the five items from the reference plus four that a real car needs.
 | Brake bias | no | Braking is limited by the weaker axle, lock-up risk, entry stability | Driver control in the cockpit [K] |
 | Differential (entry, exit) | no | Exit traction against rotation | Cockpit control, adjustable [S] |
 | Tyre pressures (front, rear) | in the Tyres tab | Grip against temperature and wear. Pirelli minimum starting pressure | Adjustable above the minimum [S] |
+| Platform stiffness | no | Dynamic ride-height spread against mechanical grip, kerb tolerance and plank wear (doc 10) | Locked |
 
 Later (not version 1): springs and dampers, brake cooling ducts, gearing. The "Car Parts" tab in the reference is R&D (slice 4a), not setup.
 Era 2 changes the ranges and the sensitivities in the data, not the code.
@@ -157,7 +158,7 @@ cost almost nothing. [S: Autosport]
 
 ## 8. Time, tyres and the weekend
 
-- **Sessions.** Era 1: three 60-minute practice sessions (see section 3). The programme is a list of runs. Each run has tyres, fuel, a number of laps and a
+- **Sessions.** Era 1: practice of 90, 90 and 60 minutes; era 2: 60, 60 and 60 (`weekend.practiceSessionsMin` in the era bundle, see section 3 and doc 11). The programme is a list of runs. Each run has tyres, fuel, a number of laps and a
   purpose (setup test, tyre evaluation, long run, qualifying simulation, race simulation). The run plan shows total time and warns when it does not fit the session,
   as in the reference.
 - **Change time classes** [D, to tune]: quick (wing flap angle, tyre pressures, and the cockpit controls brake bias and differential), short (anti-roll, toe),
@@ -260,7 +261,7 @@ Cost about 2 sessions, taken out of 4b, so the net cost is small.
 | # | Question | Default |
 |---|---|---|
 | 1 | Where does setup land? | **Decided 5 Dec 2026:** slice 4b. Setup Lab prototype stays an option |
-| 2 | Version 1 parameter set | **Decided 5 Dec 2026:** the nine in section 6, springs and dampers later |
+| 2 | Version 1 parameter set | **Decided 5 Dec 2026:** the nine in section 6 plus platform stiffness (ten), springs and dampers later |
 | 3 | Default delegation level for a new career | **Decided 5 Dec 2026:** supervised for the first season, then the player's choice |
 | 4 | Qualifying and race trim: one sheet or two? | One sheet, frozen at the start of qualifying, with front wing and pressures as the late levers (era 1 rules) |
 | 5 | Brake bias as a cockpit control: confirm for 2014-2019 cars (the differential is confirmed as a cockpit control) | Treat as a driver control until checked |
