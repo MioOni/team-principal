@@ -103,7 +103,7 @@ Every team has a **ledger**: a cash balance, a debt balance, and postings with a
 
 **Timing [D].** Prize money in ten instalments across the season [S]; sponsor fees by instalment (monthly or quarterly per contract); wages monthly; development when work orders are placed. A team can run short of cash in the middle of a season even when the year balances.
 
-**Works teams [D].** A works team's power unit cost sits in the maker's own company (doc 16), as Autosport's Mercedes figure excludes engines [S]. Its budget shown here is the chassis team. A team that starts its **own power-unit programme** funds it through the owner into the maker company's separate ledger, outside the team cost cap and under the power-unit cap (doc 16 section 8.6), and only a billionaire or corporate-parent owner can carry it (section 3.2). Customers pay a supply fee (about $20m to $25m a year in 2017 [K, weak; checked in doc 16]).
+**Works teams [D].** A works team's power unit cost sits in the maker's own company (doc 16), as Autosport's Mercedes figure excludes engines [S]. Its budget shown here is the chassis team. A team that starts its **own power-unit programme** funds it through the owner into the maker company's separate ledger, outside the team cost cap and under the power-unit cap (doc 16 section 8.6), and a team pays for it from its own savings, a standing allocation and top-ups (section 3.3), with a billionaire or corporate parent able to add to it (section 3.2). Customers pay a supply fee (about $20m to $25m a year in 2017 [K, weak; checked in doc 16]).
 
 ### 3.2 Owners and cash [D]
 - **Owner-manager:** tops up losses from personal funds up to a stated limit, then asks for results.
@@ -114,6 +114,8 @@ A **credit limit** (a multiple of annual revenue) lets a team overdraw at an int
 
 ### 3.3 The budget plan [D]
 The finance director builds a yearly plan with lines for wages, development, operations, facilities and academy; you approve it with a ceiling and the **finance director forecasts the result**. Spending past the plan needs your decision (a structured choice, not a slider). In era 1 the only limit is cash. In era 2 it is the cap (section 7).
+
+**Unspent money and earmarked funds [owner, 5 Dec 13:02, D].** Money left unspent at the end of a season stays in cash, and the next year's budget is added to it; the plan shows income expected and cash brought forward as two lines. You can **earmark** part of the cash as a **fund** for a long-term goal (the first is the power-unit fund, doc 16 section 8.6): other budget lines cannot spend it unless you release it. In era 2 the cap limits what is spent in a year and not what is saved, so carrying money forward never allows spending past the cap. Investor owners dislike a large idle fund (an owner-meeting card); an owner-manager is glad to see savings.
 
 ## 4. Prize money [owner, S, D]
 

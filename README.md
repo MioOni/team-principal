@@ -61,7 +61,7 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/13a-drivers-and-junior-ladder-design.md` | Drivers and the junior ladder: five simulated background series (about 150 drivers), licence points per era, academies, scouting with uncertainty, Talent list and pathway view, mandatory rookie FP1 (draft v2) |
 | `docs/14-organisation-people-media-design.md` | Organisation chart (30 named roles per team, departments for the rest), who decides what, media system (sentiment, stories, press moments) (draft v1) |
 | `docs/15-money-and-sponsors-design.md` | Money and sponsors: the 2017 prize fund reproduced, the ledger, 23 sponsors and spots on the car, a pool of about 400, pay drivers, the era 2 cost cap, starting money for the ten set teams (draft v1) |
-| `docs/16-car-development-power-units-design.md` | Car development and power units: twelve development areas, project pipeline and lead times, aero testing allowance in both eras, correlation and verdicts, star facilities, four power-unit makers and a possible fifth, your own power unit, supply contracts, mileage and grid penalties (draft v2) |
+| `docs/16-car-development-power-units-design.md` | Car development and power units: twelve development areas, project pipeline and lead times, aero testing allowance in both eras, correlation and verdicts, star facilities, four power-unit makers and a possible fifth, your own power unit (saved for or paid yearly), the customer package, supply contracts, mileage and grid penalties (draft v3) |
 
 ## Layout
 

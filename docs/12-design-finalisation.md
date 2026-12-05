@@ -149,18 +149,28 @@ All eleven were answered yes; items 3, 4 and 7 came with additions (recorded in 
 | 10 | Tactical penalties allowed; policy Protect, Balanced (default) or Stretch; era 1 allocation four of each element, to be verified | Yes |
 | 11 | Default delegation for the TD hat: Supervise | Yes |
 
-## 6e. Batch 7: questions raised by the batch 6 answers (5 Dec 2026, awaiting the owner's answers)
+## 6e. Batch 7: questions raised by the batch 6 answers (answered 5 Dec 2026, 13:02)
+
+Answers 1, 2, 3 and 6 were yes; 4 and 5 came with changes (recorded in `16-car-development-power-units-design.md` section 15).
+
+| # | Decision | Answer |
+|---|---|---|
+| 1 | Own power-unit programme can start at the start of any of seasons 1 to 4, first racing season in era 2 (a data flag opens era 1) | Yes |
+| 2 | One fifth-maker slot: your programme first if started before the era notice, else a seed draw at the notice (external maker 40%, team 3 20%, nobody 40%); a late programme needs the slot open | Yes |
+| 3 | Newcomer is unfrozen for its first two racing seasons, closing 30% of its gap each, then frozen | Yes |
+| 4 | Funding (about $275m to $365m through the first racing season, then about $95m a year, outside the team cap) | **Changed:** any team can save for it as a long-term goal; unspent money carries into the next season with next year's budget added; or a set amount comes out of the budget every year once it starts, with top-ups at any time to speed it up |
+| 5 | "Necessary parts" | **Changed:** "all the parts that customer teams buy with the PU", so the whole package (power unit, transmission, installation kit and cooling, energy software), not only the gearbox |
+| 6 | Facility upgrade prices and times and the starting stars by team | Yes |
+
+## 6f. Batch 8: questions raised by the batch 7 answers (5 Dec 2026, awaiting the owner's answers)
 
 Each has a recommended default from `16-car-development-power-units-design.md` section 15.
 
 | # | Decision | Recommended |
 |---|---|---|
-| 1 | Own power-unit programme can start at the start of any of seasons 1 to 4, first racing season in era 2 (a data flag opens era 1) | Yes |
-| 2 | One fifth-maker slot: your programme first if started before the era notice, else a seed draw at the notice (external maker 40%, team 3 20%, nobody 40%); a late programme needs the slot open | Yes |
-| 3 | Newcomer is unfrozen for its first two racing seasons, closing 30% of its gap each, then frozen | Yes |
-| 4 | Only a billionaire or corporate-parent owner can fund a programme (about $275m to $365m through the first racing season, then about $95m a year, outside the team cap) | Yes |
-| 5 | "Necessary parts" means the transmission: customers buy it with the PU package, works teams and gearbox-programme teams make their own | Transmission only |
-| 6 | Facility upgrade prices and times and the starting stars by team | Yes |
+| 1 | Progress model: 1.0 programme-season for $45m of development a season after a $90m plant, 0.6 for each extra $45m up to 1.6 a season, capped at 4; money cannot fully buy back a late start | Yes |
+| 2 | Owner's say: a pitch card at the start, better odds when the fund already covers the plan, a refusal can be asked again, an owner never forces a stop | Yes |
+| 3 | Package scope: power unit, transmission, installation kit and cooling, energy software; rear suspension and brakes stay yours | As listed |
 
 ## 7. Design rounds, then the freeze
 
@@ -169,7 +179,7 @@ Each has a recommended default from `16-car-development-power-units-design.md` s
 | 1 | 13 Season, career and AI world (**draft v2, 5 Dec**: `13-season-career-world-design.md`) and 13a Drivers and the junior ladder (**draft v1**: `13a-drivers-and-junior-ladder-design.md`) | Calendar, career start and end, board objectives, era change, team identities, driver market, AI team economics and buy-outs |
 | 2 | 14 Organisation and people (**draft v1 written 5 Dec**: `14-organisation-people-media-design.md`) | The Mercedes-style chart, who decides what, media system, communications |
 | 3 | 15 Money and sponsors (**draft v2, 5 Dec**: `15-money-and-sponsors-design.md`) | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
-| 4 | 16 Car development and power units (**draft v2, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
+| 4 | 16 Car development and power units (**draft v3, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
 | 5 | 17 Race weekend | Qualifying run plans, penalties, wet weather, team orders, radio, "why am I slow?" |
 | 6 | 18 Experience and business | Onboarding, difficulty, information design, UI language, saves, modding, platforms, licence |
 
