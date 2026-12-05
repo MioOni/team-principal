@@ -216,9 +216,11 @@ Items 1 to 8, 10 and 11 were answered "yes". Item 9 came back as "$20". The owne
 | 11 | Age rating through IARC; injuries as text only, no deaths | Yes |
 | 12 | Owner's addition: "the modding aspect should be extensive: players should be able to rename teams, import livery skins, change UI screens and etc" | Section 8 of doc 18 redesigned in v1.1 |
 
-## 6j. Batch 12: questions raised by the batch 11 answers (open)
+## 6j. Batch 12: questions raised by the batch 11 answers (answered 5 Dec 2026, 18:08: yes to all five)
 
-| # | Decision | Recommended |
+Round 6 (doc 18) now has no open questions.
+
+| # | Decision | Answer |
 |---|---|---|
 | 1 | Modding tiers: data, assets (with livery skins) and UI packs at launch; **scripts after launch** in a sandbox (if you want scripts at launch, about +2 to +3 sessions for the sandbox) | Yes |
 | 2 | A free Customise screen: rename teams, drivers and staff, set colours, import a livery with a live preview, pick helmets and a layout preset, export as a pack | Yes |
@@ -235,7 +237,7 @@ Items 1 to 8, 10 and 11 were answered "yes". Item 9 came back as "$20". The owne
 | 3 | 15 Money and sponsors (**draft v2, 5 Dec**: `15-money-and-sponsors-design.md`) | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
 | 4 | 16 Car development and power units (**draft v3, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
 | 5 | 17 Race weekend (**draft v1.2, 5 Dec; no open questions**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
-| 6 | 18 Experience and business (**draft v1.1, 5 Dec; batch 11 answered, batch 12 open**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, extensive modding (data, assets, UI as data), platforms and performance budget, a $20 price, distribution and demo, name, licence, data licence, age rating |
+| 6 | 18 Experience and business (**draft v1.2, 5 Dec; no open questions**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, extensive modding (data, assets, UI as data), platforms and performance budget, a $20 price, distribution and demo, name, licence, data licence, age rating |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 

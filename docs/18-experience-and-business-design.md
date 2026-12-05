@@ -1,6 +1,6 @@
 # 18 Experience and business: onboarding, challenge, information design, accessibility, saves, modding, platforms, price and licence
 
-Status: draft v1.1, 5 Dec 2026. **Batch 11 was answered at 17:11** (yes to 1 to 8, 10 and 11; item 9 came back as "$20"; the owner added item 12, **extensive modding**). v1.1 redesigns section 8 around it, fixes the price, and opens **batch 12** (section 13, 5 items) for what the modding answer raises. Design round 6, the last one before the freeze read-through. Nothing here is built. It carries out the owner's earlier answers on difficulty, saves and business (doc 12, batch 1, items 13 to 15), and fills in what those answers left open in `05-open-questions.md` (name, licence, modding, monetisation, repository visibility, data licence) and in `07-workplan.md` (slice 8 onboarding and accessibility, slice 9 desktop and release).
+Status: draft v1.2, 5 Dec 2026, **all batches answered; doc 18 has no open questions** (batch 12 answered 18:08: yes to all five). **Batch 11 was answered at 17:11** (yes to 1 to 8, 10 and 11; item 9 came back as "$20"; the owner added item 12, **extensive modding**). v1.1 redesigned section 8 around it and fixed the price; batch 12 (section 13, 5 items) settled what the modding answer raised. Design round 6, the last one before the freeze read-through. Nothing here is built. It carries out the owner's earlier answers on difficulty, saves and business (doc 12, batch 1, items 13 to 15), and fills in what those answers left open in `05-open-questions.md` (name, licence, modding, monetisation, repository visibility, data licence) and in `07-workplan.md` (slice 8 onboarding and accessibility, slice 9 desktop and release).
 
 | Tag | Meaning |
 |---|---|
@@ -34,6 +34,7 @@ Four honest limits up front.
 | 6 sessions a week is the build pace, used when sizes become dates (after the freeze) | [owner] batch 1 |
 | The name, the code licence, modding openness, monetisation details, repository visibility and the data licence for calibration constants were still open | `05-open-questions.md` |
 | **Batch 11 (17:11): yes to onboarding, challenge and assists, information and language, accessibility, saves, platforms, distribution with a free first-season demo, name and licence, age rating; price $20; modding to be extensive: rename teams, import livery skins, change UI screens "and etc"** | [owner] |
+| **Batch 12 (18:08): yes to all five: modding tiers 1 to 3 at launch and scripts after launch, the Customise screen, Workshop at launch if the spike passes, the mod kit and the real-names stance, and UI as data from slice 5** | [owner] |
 
 ## 2. What the research shows
 
@@ -456,7 +457,9 @@ If the plan has to shrink, **the first cuts are**, in order: Steam Workshop (fil
 | 11 | Age rating through IARC, injuries as text only | Yes |
 | 12 | (Owner's addition) "The modding aspect should be extensive: players should be able to rename teams, import livery skins, change UI screens and etc" | **New: section 8 redesigned** |
 
-### Batch 12 (open): questions raised by the batch 11 answers
+### Batch 12 (answered 5 Dec 2026, 18:08: yes to all five): questions raised by the batch 11 answers
+
+Doc 18 now has no open questions. The text of the questions follows.
 
 1. **Modding tiers.** Tiers 1 to 3 at launch (data packs, asset packs with livery skins, and UI packs with themes, screen layouts and extra screens built from existing cards), and **scripts (tier 4) after launch** in a sandbox with a restricted interface, as the first modding step once the game has shipped. Scripts are left out of version 1 because a script from a stranger can read saves, call the network and break determinism, and a sandbox is a project of its own. **Recommended: yes.** If you want scripts at launch, say so and I will size the sandbox (about +2 to +3 sessions) before the freeze.
 2. **The Customise screen.** A free in-game screen where a player renames teams, drivers and staff, sets colours, imports a livery image with a live preview, picks helmets and a layout preset, and exports the result as a pack, with no files to edit (section 8.8). **Recommended: yes.**
