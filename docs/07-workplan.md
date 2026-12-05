@@ -208,7 +208,8 @@ Exit: tests in doc 09 section 14 pass. An average garage side ends FP3 within ab
 reason from feedback to a better car without ever seeing the true window.
 
 Not chosen, still possible: a **Setup Lab** prototype (4b.1 plus a thin 4b.2 on the Lap Lab, about 2 sessions taken out of 4b) before slice 2, to test whether the loop is clear and fun.
-Open, recommended answer waiting for the owner: circuit demand sheets against the solver (`09-setup-design.md` section 7). The solver wins; the sheet's downforce rating is derived from it.
+Decided 5 Dec 2026: circuit demand sheets against the solver (`09-setup-design.md` section 7). The solver wins; ratings are derived from it.
+Proposed, not accepted: the ride platform, kerb riding, kerb damage and mechanical grip (`10-platform-kerbs-grip-design.md`), about +1.5 sessions across 4b.1, 4b.2, slice 3 and slice 4. If accepted, the Season playtest moves to about 28-36 sessions and the release candidate to about 40-53.
 
 ### Slice 5: Team management (7-9 sessions)
 

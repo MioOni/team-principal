@@ -12,7 +12,7 @@ F1 Manager 2024 (reference only, not stored in the repo; its notes are in sectio
 - **Placement (owner, 5 Dec 2026, took the default):** slice 4b after Car and R&D, about 3.5-4.5 sessions (section 12). No early Setup Lab prototype for now; it stays available as an option.
 - **Parameter set (owner, 5 Dec 2026):** the nine in section 6 are right for version 1.
 - **Default control level (owner, 5 Dec 2026, "okay" to my default):** a new career starts supervised for the first season, so the loop teaches itself, then the player chooses.
-- **Circuit sheets against the solver:** owner asked for my suggestion; recommended in section 7 and open question 7, awaiting confirmation.
+- **Circuit sheets against the solver (owner, 5 Dec 2026, "yes" to my suggestion):** the solver wins (section 7). The three ratings the solver cannot yet produce (kerb riding, ride-height sensitivity, mechanical grip) become derived outputs; how is designed in `10-platform-kerbs-grip-design.md` (proposal).
 
 ## 2. What the reference screen contains
 
@@ -119,7 +119,7 @@ circuit's character sheet (the 14 demand ratings, which we kept for this reason)
 `traction_importance` raises the weight of the differential. The two circuits we have agree in order with the solver: Monteluce asks for downforce 10 against
 Silverpine's 9, and the solver's best wing is 8.0 against 7.0.
 
-**Circuit sheets against the solver (recommended 5 Dec 2026).** The 14 demand ratings came from an AI draft and are unchecked; the solver is physics we tested and
+**Circuit sheets against the solver (decided 5 Dec 2026, owner agreed).** The 14 demand ratings came from an AI draft and are unchecked; the solver is physics we tested and
 cross-checked. They already agree in order (Monteluce wants more downforce than Silverpine on both), but not in number, and the two scales are not the same thing
 (a 0-10 rating against a wing level where 5 is the baseline). Rule: for anything the solver can produce, the solver is the truth. The ideal wing centre comes from the solver's
 best wing, and the demand rating shown in the game (scouting, circuit card) is derived from it so the two can never disagree. For things the solver cannot produce yet
@@ -265,7 +265,7 @@ Cost about 2 sessions, taken out of 4b, so the net cost is small.
 | 4 | Qualifying and race trim: one sheet or two? | One sheet, frozen at the start of qualifying, with front wing and pressures as the late levers (era 1 rules) |
 | 5 | Brake bias as a cockpit control: confirm for 2014-2019 cars (the differential is confirmed as a cockpit control) | Treat as a driver control until checked |
 | 6 | How much does the driver's own style move the window (a preference, a hidden trait)? | Three style traits (front-end bite, stability, aggression), set at creation, visible only as feedback |
-| 7 | Circuit demand sheets (AI-drafted, 0-10) against the solver: downforce_needed is 9 (Silverpine) and 10 (Monteluce) but the solver's best wing is 7.0 and 8.0 | **Recommended, awaiting owner:** the solver wins (section 7) |
+| 7 | Circuit demand sheets (AI-drafted, 0-10) against the solver: downforce_needed is 9 (Silverpine) and 10 (Monteluce) but the solver's best wing is 7.0 and 8.0 | **Decided 5 Dec 2026:** the solver wins (section 7); derived ratings designed in doc 10 |
 
 ## Sources
 
