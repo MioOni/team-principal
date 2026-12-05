@@ -1,6 +1,6 @@
 # 13a Drivers and the junior ladder
 
-Status: draft v1, 5 Dec 2026. Part of design round 1 (`13-season-career-world-design.md`). Nothing here is built. It answers the owner's message of 5 Dec 2026 (11:55): "make the drivers market bigger; F2 and F3 and formula supercar and formula regional are a thing but simulated in the background so we can see young drivers and their pathway to F1".
+Status: draft v2, 5 Dec 2026 (v2 records the 12:05 answers: a fixed starting cast and mandatory rookie FP1). Part of design round 1 (`13-season-career-world-design.md`). Nothing here is built. It answers the owner's message of 5 Dec 2026 (11:55): "make the drivers market bigger; F2 and F3 and formula supercar and formula regional are a thing but simulated in the background so we can see young drivers and their pathway to F1".
 
 | Tag | Meaning |
 |---|---|
@@ -61,6 +61,7 @@ No lap-by-lap racing and no car physics in the junior series. The point is the s
 
 ### 3.4 Driver records
 Doc 08 section 9 and section 5 define the person record. For the ladder:
+- **Fixed at the start, drawn per save [owner, D]:** the starting drivers are the same in every save (name, age, look, traits, **visible and current skills**, contract, series, team, history), generated once from the canonical world seed (doc 13 section 3.5). **Hidden potential and development noise are drawn from the save seed**, so a driver who looks brilliant at 17 is the same in every save and his ceiling is not.
 - **Hidden:** pace ceiling, racecraft, consistency, tyre management, wet-weather skill, feedback quality, adaptability, plus doc 08 traits (ambition, loyalty, ego, resilience, media handling). Only some are visible below F1 level.
 - **Development:** a yearly gain that depends on age (steepest in the teens, flattening in the early twenties, a late peak, a decline from the mid-thirties [D, shape only]), on the quality of the series and team, and on coaching. Some drivers are late bloomers, some plateau early.
 - **Money:** a **backing** figure, the money a driver brings. Real teams take pay drivers and the junior series cost a lot. Backing decides some seats and gives backmarkers a reason to sign weaker drivers.
@@ -69,7 +70,8 @@ Doc 08 section 9 and section 5 define the person record. For the ladder:
 
 ### 3.5 Promotion and eligibility
 - A driver can race in F1 only with a **licence**: enough points (the era table), 80% of two seasons and the minimum age [S, K]. The game shows each driver's points, when he becomes eligible and what he still needs.
-- Bonus points from clean seasons and **Friday practice running** are in. Putting an academy driver in FP1 earns the points and costs the team some practice information (doc 11), a real trade-off [D].
+- Bonus points from clean seasons and **Friday practice running** are in: 1 point for 100 km in a free practice session, at most 10 over three years, and a free-practice-only licence needs 25 points [S: Autosport, Motorsport Week]. Both numbers are era data.
+- **FP1 is mandatory [owner, 12:05].** Every team must run a rookie (two or fewer GP starts) in FP1 in each car on a set number of weekends a season (era 1: once per car; era 2: twice per car, the real 2025 rule; sprint weekends excluded; a full-time rookie covers his own car) [D, from Sporting Regulations Art. 32.4 c)]. It did not exist in 2017, so era 1 uses it by owner choice. The rookie costs the team practice information (doc 11 section 5a) and earns the driver licence points and experience, so academy drivers, reserves and test drivers all matter, and a team with no young driver must find one.
 - F1 has 20 seats (22 for a founder). Supply is larger than demand, so a good F2 driver may wait a year or two, move to the super series or get loaned out.
 - A team signs a driver only if he is eligible. Without a licence rule, juniors would flood in too early and the ladder would mean nothing.
 
@@ -79,6 +81,7 @@ New role: **head of driver development** (an optional named hire, doc 14 section
 - **Signing:** academy contracts for drivers from about 14 to 19, with length, option years, a yearly cost and a release clause. Up to three per team.
 - **Placing:** choose a series and a team for each academy driver. A seat can cost money or be free for a strong driver. The quality of the team matters to progress and to the evidence you get.
 - **Loans:** to a sister team, a rival team as reserve driver, or the super series for experience.
+- **FP1 rookie slots:** the team's obligation (doc 11 section 5a) is filled from the academy, the reserve driver or a hired rookie. Choosing which driver and which weekend is a decision with a visible cost.
 - **Promotion:** the decision to move a driver into F1, as test driver, reserve driver or full seat, depends on the licence.
 - **One-to-ones:** talk to a driver about his plan (doc 08 meetings). A promised seat that does not arrive costs trust.
 - **Rivals** do the same under the same rules, with personality: an academy hoarder, a seller, a team that ignores youth.
@@ -99,7 +102,7 @@ All values are believed values with intervals. Truth appears slowly (a driver wh
 - **Era change:** an era with a new car favours adaptable drivers, and the adaptability trait gets more weight in the first season of era 2.
 
 ### 3.9 Era data
-The licence table is **era data** (era 1: the 2016 table, era 2: the current-style table). The ladder's shape is the same in both eras. A mod can replace the table or the series list.
+The licence table is **era data** (era 1: the 2016 table, era 2: the current-style table), and so are the FP1 rookie settings (sessions per car, rookie start limit, FP licence points, the 100 km bonus rule). The ladder's shape is the same in both eras. A mod can replace the table or the series list.
 
 ## 4. Tests and acceptance
 1. The same seed gives the same ladder results and the same pathway for every driver, and removing or adding ladder detail does not change any F1 result (separate stream).
@@ -110,14 +113,17 @@ The licence table is **era data** (era 1: the 2016 table, era 2: the current-sty
 6. Estimates converge: after three seasons of results the estimate interval of a driver's pace is narrower than at the start, and team-mate comparisons narrow it faster than cross-series ones.
 7. The Talent screen never shows a true value.
 8. A team with no academy and no head of driver development still finds drivers on the market.
+9. The starting ladder and every ladder driver's visible data are identical in every save (hash check); hidden potential differs between saves and the Talent screen never shows it.
+10. Every team meets its rookie FP1 obligation each season in a 20-season run, with drivers who qualify as rookies and hold the licence.
 
 ## 5. Plan impact [D]
 
 | Item | Slice | Size |
 |---|---|---|
-| Series list, junior teams, driver generator, round model, news lines, determinism and separate stream | 5a data and slice 6 world sim | +1.0 |
+| Series list, junior teams, driver generator, round model, news lines, determinism and separate stream (the generator is the same tool as doc 13 section 3.5; the cast layer there is a separate +1.0) | 5a data and slice 6 world sim | +1.0 |
 | Talent list, pathway view, series pages, licence tracker | 5a and 5c | +0.7 |
-| Academy actions, placement, loans, FP1 licence trade-off, head of driver development | 5a and 5e | +0.3 |
+| Academy actions, placement, loans, head of driver development | 5a and 5e | +0.3 |
+| Mandatory rookie FP1 (rule, slots, cost figure; counted in doc 11 section 13) | 4b | (+0.2 there) |
 
 About **+2.0 sessions** over the plan (the driver pool in doc 13 section 8 is now inside this). It is the largest single item in round 1.
 
@@ -127,13 +133,14 @@ About **+2.0 sessions** over the plan (the driver pool in doc 13 section 8 is no
 - **Names and nationalities:** real series names are trademarks, and fictional nationalities must not map onto real people. The names are checked before release.
 - **Load:** about 150 drivers and a few thousand results a season is light. The risk is the UI, not the maths.
 
-## 7. Decisions for the owner (batch 4)
-1. **Series list.** Five series: entry (F4 type), regional, Formula Three, Formula Two and the super series (recommended), or leave out the entry series.
-2. **Super series meaning.** A Super Formula type series (recommended), or something else.
-3. **Backing money.** Pay drivers exist in the ladder and in F1 (recommended).
-4. **Head of driver development.** An optional named hire, with the sporting director covering a vacancy (recommended).
-5. **FP1 for academy drivers.** Allowed, for licence points and experience, with a practice-information cost (recommended).
-6. **Sister-team link.** Two F1 teams have a junior or sister partner (recommended).
+## 7. Decisions (batch 4, answered 5 Dec 2026, 12:05)
+1. **Series list:** five series (entry, regional, Formula Three, Formula Two, super series). Yes.
+2. **Super series:** a Super Formula type series. Yes.
+3. **Backing money:** pay drivers in the ladder and in F1. Yes.
+4. **Head of driver development:** an optional named hire. Yes.
+5. **FP1 for academy drivers:** **mandatory, not optional** ("not may, they must"). The game rule is in section 3.5 and doc 11 section 5a. Open defaults: sessions per car (era 1: one; era 2: two) and that it applies in both eras.
+6. **Sister-team link:** two F1 teams. Yes.
+7. **The starting cast is fixed** (batch 4 item 1), with hidden potential drawn per save by default (section 3.4).
 
 ## 8. Not decided here
 Pay and cost figures (doc 15), media effects of junior stories (doc 14), the exact lower-place licence points and the age rule (read from the FIA supplement), the ladder's visual design (doc 18).
@@ -141,4 +148,5 @@ Pay and cost figures (doc 15), media effects of junior stories (doc 14), the exa
 ## 9. Sources
 - F1.com, "How does the Super Licence system work and what does Sargeant need" and "The beginner's guide to the F1 Super Licence"; F1.com, "New Super Licence points system from 2016"; Wikipedia, "FIA Super Licence"; Jalopnik, "How F1 drivers actually earn their licence to race"; PlanetF1, "FIA Super Licence explained".
 - Motorsport.com, "Super Formula receives superlicence points boost"; Autosport, "How Super Formula rejoined the F1 career path"; Red Bull, "Super Formula beginner's guide"; Wikipedia, "Super Formula Championship"; The News Wheel, "Path to Formula One: Super Formula".
+- Motorsport.com, on Sporting Regulations Article 32.4 c) for 2023 (a rookie in FP1 once in each car); F1.com, rookie FP1 sessions double from 2025; Autosport and Motorsport Week, FP1 super licence bonus (1 point per 100 km, at most 10 over three years) and the 25-point free-practice licence.
 - FIA, "Race to the top: British Grand Prix reveals strength of FIA single-seater ladder"; Feeder Series, "From F4 to F1: the feeder series ladder explained"; PlanetF1, "IndyCar vs Formula 1: junior driver development series ladders compared"; Red Bull, "F1 vs F2 vs F3: the key differences"; Wikipedia, "FIA Global Pathway".

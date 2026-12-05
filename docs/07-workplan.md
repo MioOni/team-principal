@@ -253,7 +253,7 @@ Tauri build, saves on disk, licence decision, trademark and name search, data-li
 | Track | What | When |
 |---|---|---|
 | Data and calibration | Era-1 data file (slice 0). FastF1 and OpenF1 calibration scripts and fitted constants with source and date. Real fuel correction and per-stint fits, not lap number as a fuel proxy | Era 1 refinements in slices 2-3, era 2 in slice 6 |
-| World content | Fictional world: ten set teams plus a bench of four (owner 5 Dec 2026), about 150 simulated drivers across the junior ladder and F1 (`13a`),  8-12 circuits, sponsors, naming rules (nothing that matches a real person, team or trademark) | 2 circuits by slice 1, teams and drivers by slice 2, the rest by slice 5. You can lead this |
+| World content | Fictional world: ten set teams plus a bench of four (owner 5 Dec 2026), about 150 simulated drivers across the junior ladder and F1 (`13a`) and about 300 named staff, all generated once from a canonical world seed and frozen (`13` section 3.5; the starting cast is the same in every save), 8-12 circuits, sponsors, naming rules (nothing that matches a real person, team or trademark) | 2 circuits by slice 1, teams and drivers by slice 2, the rest by slice 5. You can lead this |
 | Art and UI | Your mockups, a style guide, procedural liveries | Direction by slice 5, final art in slice 8 |
 | Legal and commercial | Name search, licence choice, data-licence terms (FastF1, OpenF1, Jolpica), trademark and likeness rules | Before anything public, and again in slice 9. We are not lawyers, so the last read is a professional's |
 | Quality | Sensibility dashboards (lap time against wing level, fuel, tyre age, gap), performance budget, regression tests for known behaviours | Grows with every slice |

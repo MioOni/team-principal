@@ -53,9 +53,10 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Organisation chart | The Mercedes-style role list with about 25 named people per team | +1 session in slice 5a |
 | FIA rules import | Facts and numbers from the regulations into the era data with article references; saves research later, adds some now | about 0 net |
 | Era 1 is four seasons | Shorter than the real era; one baseline rule set is enough | saves a little in slice 6 |
+| Fixed starting cast and its generator (12:05) | Seeded world generator, naming per fictional country, burn-in, viewer, overrides, frozen data (`13` section 3.5) | +1.0, counted in the round 1 figure below |
 | Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
 
-The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+3.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, and +2.0 for the driver market and junior ladder in `13a`), which makes the release candidate about **50 to 63 sessions**. At 6 sessions a week that is about 8-11 weeks. These are placeholders until the freeze.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions**. At 6 sessions a week that is about 9-11 weeks. These are placeholders until the freeze.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -97,20 +98,22 @@ The owner's list was numbered a little differently from mine, so I recorded each
 | 12 | Chief of staff from the start | Yes | Accepted |
 | + | "Make the drivers market bigger; F2, F3, formula supercar and formula regional simulated in the background so we can see young drivers and their pathway" | New request | `13a-drivers-and-junior-ladder-design.md`: five series, about 150 simulated drivers, licence table per era, academies, a Talent list and pathway view |
 
-## 6b. Batch 4: open decisions (recommended answer in bold)
+## 6b. Batch 4: the owner's answers (5 Dec 2026, 12:05)
 
-| # | Decision | Recommended |
-|---|---|---|
-| 1 | People per save: generated from the seed inside each team's bands, or a hand-written fixed roster | **Generated from the seed** (same ten teams, different people) |
-| 2 | Bench of four and six parked designs; founders pick a bench or parked identity | **Yes** |
-| 3 | Unemployment: two seasons without an accepted offer ends the career | **Yes** |
-| 4 | The ten archetypes in doc 13 section 3.3 as the set teams (change any) | **Yes** |
-| 5 | Junior series: entry (F4 type), regional, Formula Three, Formula Two and a super series | **Yes, all five** |
-| 6 | "Formula supercar" means a Super Formula type series (senior single-seater series outside the feeder chain) | **Yes** |
-| 7 | Pay drivers (backing money) in the ladder and in F1 | **Yes** |
-| 8 | Head of driver development as an optional named hire; the sporting director covers a vacancy | **Yes** |
-| 9 | Academy drivers may run in FP1 for licence points, with a practice-information cost | **Yes** |
-| 10 | Two F1 teams have a sister or junior partner | **Yes** |
+| # | Decision | Answer | Recorded as |
+|---|---|---|---|
+| 1 | People per save | "No, each seed needs to generate all the named characters where they will be at the start of every save, for consistency" | **A fixed starting cast.** Every named person (F1 drivers, reserves, academy, the ladder drivers, about 300 staff, owners, outlets, junior teams) and where they are is the same at the start of every save. A seeded generator makes the cast once from a canonical world seed and it is frozen as data (doc 13 section 3.5). The per-save seed drives everything after the start. Default I will use unless you object: visible and current skills are fixed; **hidden potential and development are drawn per save**, so scouting stays meaningful |
+| 2 | Bench of four and six parked designs; founders pick a bench or parked identity | Yes | Accepted (doc 13 section 3) |
+| 3 | Two seasons without an accepted offer ends the career | Yes | Accepted (doc 13 section 5.3) |
+| 4 | The ten archetypes as the set teams | Yes | Accepted (doc 13 section 3.3) |
+| 5 | Five junior series | Yes | Accepted (doc 13a section 3.1) |
+| 6 | "Formula supercar" means a Super Formula type series | Yes | Accepted |
+| 7 | Pay drivers in the ladder and in F1 | Yes | Accepted (money in doc 15) |
+| 8 | Head of driver development as an optional named hire | Yes | Accepted (doc 14) |
+| 9 | Academy drivers in FP1 | "Not may, they must" | **Mandatory rookie FP1.** Each team must run a rookie in FP1 on a set number of weekends. Default count: two sessions per season, once per car, the real 2022 rule (rookie = two or fewer GP starts; sprint weekends excluded; a full-time driver who began the season as a rookie is exempt). Real rule: Sporting Regulations Art. 32.4 c) as quoted for 2023; from 2025 each car twice. It did not exist in 2017, so applying it in era 1 is your design choice. Doc 11 section 5a and doc 13a section 3.5 |
+| 10 | Two F1 teams have a sister or junior partner | Yes | Accepted (doc 13 section 3.3) |
+
+**Still open from this batch (defaults in bold):** how many mandatory sessions (**two a season, once per car**, rising to four in era 2 as in the real 2025 rule), and whether the rule applies in era 1 (**yes, you said "must" without an era qualification**). I will use these unless you change them.
 
 ## 7. Design rounds, then the freeze
 

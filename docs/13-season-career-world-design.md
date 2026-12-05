@@ -45,7 +45,7 @@ Status: draft v2, 5 Dec 2026 (revised after the owner's answers of 11:55 to batc
 1. **Pick one of the ten set teams.** Each shows its fixed challenge label (Contender, Midfield, Underdog) with plain facts: money, facilities, owner patience, driver quality, power-unit tier. No "easy" or "hard" word.
 2. **Or found a new team** as the 11th: take a bench or parked identity (or make your own), choose a power-unit supplier, and start with the smallest budget and the weakest facilities. **You get position-based prize money from the start [owner].** With no previous finish, the first year's payment is the last place's.
 3. Choose your background (doc 08 section 4). The seed is shown so a save can be shared.
-4. **People are generated from the seed** inside each team's bands (decision for batch 4), so two saves have the same teams but different drivers and staff.
+4. **The starting cast is fixed [owner].** Every named person and where they are at the start is the same in every save (section 3.5). The seed drives what happens next, and each person's hidden potential.
 5. The grid is now fixed (10 teams, or 11 for a founder).
 
 ### 3.3 Fixed teams modelled on the real 2017 grid [owner, D]
@@ -76,6 +76,28 @@ Reality check against 2017: Mercedes first, Ferrari second, Red Bull third and M
 - **Maker C:** works with team 6, customers 3 and 8.
 - **Maker D:** supplies team 7 only. Its unit is the weakest at the start, which gives the sleeping giant a reason to be down. Real 2017 had a similar case (one maker supplying one team) [K].
 A founder chooses any maker. Contracts follow doc 16.
+
+### 3.5 The starting world is fixed [owner, D]
+Owner, 5 Dec 12:05: each seed "needs to generate all the named characters where they will be at the start of every save, for consistency". My reading: **the cast is generated once, from one canonical world seed, then frozen as data.** Every save starts from that same world. The per-save seed drives everything after the start.
+
+| Fixed at the start of every save | Drawn from the save seed |
+|---|---|
+| Every named person: name, nationality, age, look, traits, current skills, contract, team or series, career history | Each person's **hidden potential** and development noise (default [D], see below) |
+| The ten set teams, bench, owners, starting money, facilities, sponsors | Race results, weather, reliability, injuries, incidents |
+| About 22 F1 drivers and reserves, about 126 ladder drivers, about 50 junior team records | New prospects who enter the ladder, retirements, market moves, AI decisions |
+| About 300 named staff (30 per team), media outlets, junior teams | Media stories, sponsor moves, board mood events |
+| The calendar | Everything the player does |
+
+**Hidden potential per save (default [D], tell me if you disagree).** If potential were fixed too, a player who has seen "the 17-year-old in Regional is a future champion" once could scout nothing afterwards, and a community list would solve the game. With visible skills fixed and potential drawn per save, a driver who looks brilliant at 17 is still brilliant at 17 in every save, which keeps the consistency you asked for, and scouting (doc 13a: estimates with intervals, team-mate comparison) stays real.
+
+**How the cast is made**
+1. A **seeded world generator** (offline tool, not shipped to players) builds the cast inside bands set per team tier: age, skill, pay, experience, so a back-of-grid team does not get a title-winning driver. It also builds the ladder, with a believable age and quality pipeline at every level.
+2. **Naming:** each fictional country has an invented naming pattern (syllable tables per country), so names sound regional but are not real people's. A **blocklist check** rejects any generated name that matches a real F1, junior-series or motorsport person, or a well-known public figure. Duplicate names inside the world are rejected.
+3. **Burn-in:** the generator simulates about three past junior seasons so drivers arrive with histories, licence points and past results. F1 team tiers and money are not burned in: they come straight from the archetypes, so the ten teams do not drift away from the design.
+4. **Review:** a cast viewer (a static page in the repo) lists every team, person and series for you to read. Fixes go into an **overrides file** applied after generation, so a name or a pairing can be changed without regenerating everyone. Changing the canonical seed itself needs a change note, because it reshuffles every person.
+5. The result is **frozen data** in `data/world/`, with a content hash the tests check. The same generator also makes new prospects and staff replacements during play, from the save seed and on its own random stream.
+
+**Risks.** Name clearance: invented names can still collide with a real person; the blocklist lowers it and a manual pass before release closes it. A fixed world gets learned: that is accepted, and it is what other manager games do. Making and reviewing about 450 people is real content work: it is the +1.0 session in section 8 plus your reading time.
 
 ## 4. The season
 
@@ -172,11 +194,13 @@ Real F1 had long dynasties and we accept that. The levers that reshuffle the ord
 | Era-change notice, next-era research split | Slice 6 | +0.5 |
 | AI economics and buy-outs with the bench | Slice 6 (already in) | +0.3 |
 | Driver market and junior ladder (`13a`) | Slices 5a and 6 | +2.0 |
+| World generator, canonical seed, naming, burn-in, cast viewer, overrides, frozen world data (section 3.5) | Slice 5a | +1.0 |
 
-About **+4 sessions** in this round; roughly half a session of it is already inside existing slice 5 and 6 lines, so the net new is about +3.5 on top of the +5 to +6 in doc 12. That moves the release candidate estimate to about **50 to 63 sessions** (it was 41 to 54 before the finalisation round). At 6 sessions a week that is about 8 to 11 weeks. These sizes are placeholders until the freeze.
+About **+5 sessions** in this round; roughly half a session of it is already inside existing slice 5 and 6 lines, so the net new is about +4.5 on top of the +5 to +6 in doc 12. That moves the release candidate estimate to about **51 to 64 sessions** (it was 41 to 54 before the finalisation round). At 6 sessions a week that is about 9 to 11 weeks. These sizes are placeholders until the freeze.
 
 ## 9. Tests and acceptance
-1. The ten set teams are identical in every save (same identities, tiers and characters). The same seed gives the same people, the same calendar and the same ladder.
+1. The ten set teams and the starting cast are identical in every save: the same frozen data, checked by a content hash. The same save seed gives the same hidden potentials, results and events.
+1a. Cast checks: every team has all 30 roles filled or marked vacant; ages, skills and pay sit inside each tier's bands; team-mate pairs are plausible; every ladder series has a full field and a believable age spread; no duplicate names; no name on the blocklist.
 2. The grid never changes in size after save creation (10 teams, or 11 for a founder). After a buy-out the entry carries a bench identity, the old identity joins the bench, and the bench still holds four.
 3. Every circuit appears across two seasons, and each season has exactly 20 distinct rounds.
 4. A headless 20-season soak test (slice 6) shows no team winning more than a set share of titles, a believable number of buy-outs, and no team stuck at the bottom without a path up.
@@ -188,11 +212,9 @@ About **+4 sessions** in this round; roughly half a session of it is already ins
 ## 10. Decisions
 **Batch 3 answered 5 Dec 2026 at 11:55** (see `12-design-finalisation.md` section 6a): fixed tiers modelled on real teams; ten set teams with a bench; offers after a sacking, with a season or two unemployed; founders get position prize money; dynasties accepted; no automatic buy-out of your team; named roles, sixth hat, four outlets, four pit-wall voices and a chief of staff from the start accepted; limited next-era research allowance accepted by default.
 
-**Open for batch 4** (my recommendation first):
-1. **People per save:** generated from the seed inside each team's bands (recommended), or a hand-written fixed roster of drivers and staff.
-2. **Bench and parked designs:** a bench of four and six parked designs; founders choose from bench or parked identities (recommended).
-3. **Unemployment limit:** two seasons, then the career ends (recommended).
-4. **Archetypes:** the ten in section 3.3 as the set teams (recommended), or change any.
+**Batch 4 answered 5 Dec 2026 at 12:05** (see `12-design-finalisation.md` section 6b): the **starting cast is fixed** and generated once from a canonical world seed (section 3.5), with hidden potential drawn per save by default; bench of four and six parked designs; two seasons unemployed ends the career; the ten archetypes; five junior series; pay drivers; a head of driver development as an optional hire; two sister teams. Mandatory rookie FP1 is in `13a` and `11`.
+
+**Open:** none in this doc beyond the hidden-potential default in section 3.5.
 
 ## 11. Not decided here
 Prize money amounts and the cost cap number (doc 15), the car development rules (doc 16), the 22 circuits' order and dates, the people in the world (doc 14), difficulty presentation and onboarding (doc 18).

@@ -115,6 +115,31 @@ The practice tyre budget is about 8 sets per car: 13 minus 2 kept new for the ra
 The planner (section 11) also obeys session rules: no long runs in FP3, no qualifying simulation in FP1, at most two qualifying simulations and one long run per session, a part
 test is not scheduled in FP3 (parc fermé is close), and a run is never shorter than three laps because a one- or two-lap gap teaches almost nothing.
 
+## 5a. Mandatory rookie FP1 sessions [owner, D]
+
+Owner, 5 Dec 2026 12:05: academy and young drivers **must** run in FP1, not only may. The rule is a team obligation, as in real F1.
+
+**The real rule [S].** From 2022 each team must run a driver with two or fewer Grand Prix starts in FP1 on one occasion in each car entered, each season (Sporting Regulations Article 32.4 c) as quoted for 2023; Motorsport.com, F1.com). From 2025 it is twice per car, four sessions a team. A weekend with a sprint cannot be used, and a full-time driver who began the season as a rookie covers the car. It did not exist in 2017; applying it in era 1 is the owner's design choice. A driver also needs a super licence or the free-practice-only licence to run, and 100 km in a Friday session earns one licence point, up to 10 over three years [S: Autosport, Motorsport Week]; doc 13a section 3.5 carries that.
+
+**The game rule (defaults [D], all in era data).**
+| Setting | Era 1 | Era 2 |
+|---|---|---|
+| Rookie FP1 sessions per car per season (`weekend.rookieFp1PerCar`) | 1 | 2 (as the real 2025 rule) |
+| Rookie means at most this many GP starts (`weekend.rookieMaxStarts`) | 2 | 2 |
+| Weekends that count | Any weekend with three practice sessions (sprint weekends excluded where an era has them) | Same |
+| Exemption | A full-time driver who started the season as a rookie covers his own car | Same |
+| Licence needed to run | Free-practice-only licence (era table, doc 13a) | Same |
+
+**What the player does.** The sporting director plans the season's slots; the player sees "FP1 rookie obligation: 1 of 2 cars done" in the weekend list and picks the driver and the weekend. The plan screen shows **the cost of running the rookie at this circuit**, as expected knowledge lost on the key items, so the choice of weekend is a real decision (a new circuit or a wet forecast costs most). Left too late, the game **forces the obligation onto the next legal weekends**; a missed obligation at season end is a fine (amount in doc 15) and a stewards' note in the news.
+
+**What it does to the information model.**
+- The rookie drives the car's FP1 instead of the regular driver, so **the regular driver gets no FP1 laps**: his driver-class items (setup comfort, driver adaptation) do not update from FP1.
+- Car-class items (parts, tyres, maps, health, evolution, pit, start, fuel, rivals) update as normal from the rookie's laps.
+- Driver-class information from the rookie's laps is scaled by the rookie's feedback quality and reaches the regular driver at half the normal transfer [D], because the rookie's preferences differ from his.
+- A rookie run carries a higher chance of an incident (about 1.5 times a regular driver's [D]), and an incident in FP1 costs the rest of the session.
+- The planner knows about the swap. For a rookie car it prefers car-class blocks (installation, part runs, tyre runs, pit-stop practice, practice starts, the long run for tyre data) and avoids setup runs that depend on driver feedback. This is the same greedy scoring, with driver-class gains discounted, so no new planner is needed.
+- AI teams meet the obligation with their own academy or reserve drivers, with the same costs.
+
 ## 6. The two-car policy
 
 | Policy | What it means | Strength | Weakness |
@@ -241,6 +266,7 @@ One planner serves every team. The player influences it through priorities, poli
   predicts a higher expected weighted knowledge than an unskilled one's over many seeds.
 - **Equal sessions.** The planner and the board run with any session lengths in `weekend.practiceSessionsMin` (60/60/60, 90/90/60, 45/45/45) and fill each to the reserve.
 - **Disruption.** A red flag that removes a fraction of the session reduces the planned yields by about the same fraction, and rain applies the invalidation multipliers.
+- **Rookie FP1.** A car with a rookie in FP1 gives the regular driver no FP1 driver-class gain; car-class items are unchanged within the rookie's feedback factor; the obligation is met exactly the era's number of times per car in a 20-season run for every team; a sprint weekend is never used; a missed obligation produces the fine and the note.
 - **Cheap against detailed.** Cheap and detailed resolution agree on K within 3 points and on setup loss within 0.03 s over 200 seeded weekends, per policy.
 
 ## 13. Plan impact
@@ -249,7 +275,9 @@ This lands in slice 4b: the model and plan loop in 4b.2, the board and plan scre
 the run-plan checks about 0.5, the two-car policies and A/B part tests about 0.25, the engineer planner (shared by the player and the AI) and cheap resolution about 0.25. Accepted: slice 4b becomes about 5.5-6.5 sessions,
 the Season playtest moves from about 28-36 to about 29-37 sessions, Living world from about 32-41 to about 33-42 and the release candidate from about 40-53 to about 41-54.
 
-Data: the era bundle gets `weekend.practiceSessionsMin` (both eras: 60, 60, 60 by the owner's equal-length rule; real era 1 was 90, 90, 60), the tyre-set allocation and session quality values; the fourteen items and their constants
+The mandatory rookie FP1 rule (section 5a) adds about 0.2 session (the rule, the weekend list entry, the cost-of-running figure and the planner discount); it sits inside the ranges above.
+
+Data: the era bundle gets `weekend.rookieFp1PerCar`, `weekend.rookieMaxStarts` and `weekend.practiceSessionsMin` (both eras: 60, 60, 60 by the owner's equal-length rule; real era 1 was 90, 90, 60), the tyre-set allocation and session quality values; the fourteen items and their constants
 go in a game-wide `data/practice-items.json`, each with {value, unit, source, confidence}, validated by `scripts/validate-data.ts`.
 
 ## 14. Decisions
