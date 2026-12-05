@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Tessaro Works". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: bright yellow (#FFC800). Second colour: midnight blue (#1D2B53). Accent colour: silver-grey (#AEB8C7).
+
+PAINT LAYOUT. Yellow upper body; midnight blue lower body and rear wing; one thin silver line along the shoulder.
+
+FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
+
+NUMBERS. Dark midnight-blue digits inside a white roundel (the base colour is light), on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Sculpted, mid rake, wide track.
+- Nose: Slim nose with a bridge-like lower keel and a delta vane under the chassis.
+- Front wing: Four elements, outer flap raised, footplate with a ridge.
+- Sidepods: Split inlet: a main mouth and a small upper intake.
+- Bargeboards: Large delta winglet and a row of small vanes.
+- Engine cover: Twin-inlet airbox with a visible roll hoop; medium fin.
+- Rear wing: Beam wing with gill-like cuts; rounded endplates.
+- Details: Wheel-arch winglets above the front tyres.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

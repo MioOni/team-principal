@@ -15,6 +15,7 @@ Status: draft v1, 6 Dec 2026, written after the owner's request at 23:58 on 5 De
 2. **Main colours for each fictional team, three each** [owner]. The old livery package had too many colours and will be redesigned later.
 3. **A prompt for each team that would make the car livery**, based on how real teams design liveries.
 4. **The prompts must also carry the shape differences** between cars (wings, sidepods and so on) [owner]. The owner will feed the AI the concept car and ask it for iterations from the prompt.
+5. **Logos and sponsors** (6 Dec, 01:24): "make the logos now and attach them to the prompts for each team", and the same for the sponsors [owner]. Section 7a.
 
 ## 2. What the research shows
 
@@ -387,9 +388,85 @@ A livery in the game is **a layout id, three colours and a finish**. The ten set
 
 ## 7. The livery prompts
 
-`assets/mockups/livery-prompts.md` has fourteen prompts (ten set teams, four bench), a common brief, and a list of tweak prompts for iterations. Each prompt tells the image AI to keep the concept car sheet's layout, gives the three colours by name and hex, says where the colour blocks fall, gives the finish and the number style, lists the shape differences for that team, and leaves the sponsor areas clean. Each prompt avoids real names, logos, flags and readable text (the existing rule in `assets/mockups/README.md`).
+`assets/mockups/livery-prompts.md` has fourteen entries (ten set teams, four bench), a common brief, and a list of tweak prompts for iterations. Prompt 1 of each entry tells the image AI to keep the concept car sheet's layout, gives the three colours by name and hex, says where the colour blocks fall, gives the finish and the number style, lists the shape differences for that team, and leaves the sponsor areas clean. Each prompt avoids real names, logos, flags and readable text (the existing rule in `assets/mockups/README.md`).
+
+Since 6 Dec each team's entry has **three steps**: this livery, then the team logo, then the sponsors, with the files to attach for each (section 7a).
 
 What comes back is **reference only**, like the earlier art. It is not shipped, and an AI image may not be protected by copyright, so it cannot be our final livery art. The final art is code recipes or your redesign.
+
+## 7a. Logos and sponsors for the kits (6 Dec, 01:24) [owner] [D]
+
+You asked for the logos and the sponsors to be made and attached to each team's prompt. They are made: **14 team logos and 227 invented sponsors**, with files to attach and two more prompts per team (`assets/livery-kits/`, `assets/mockups/livery-prompts.md`). They are drafts for the image AI to copy; the game keeps the recipes, not these pictures.
+
+### 7a.1 The team logos
+
+Each logo is a **badge** filled with the team's base colour, an **emblem** in its second and accent colours, and a **wordmark** in the darkest of its three colours. Text is turned into outlines from open-licence fonts, so the files need no font. The colour rules of section 3 already keep the second and accent colours away from the base, so the emblem reads on the badge. On a car painted in the base colour the badge blends in and only the emblem shows, which is how real nose emblems behave.
+
+| Team | The badge | The wordmark |
+|---|---|---|
+| Lyra Motorsport (LYR) | a round sand-coloured badge holding a charcoal lyre (a U-shaped harp with three thin vertical blue strings) and a small blue four-point star above it | the word LYRA in wide-spaced geometric capitals, charcoal, with MOTORSPORT beneath it in small spaced capitals |
+| Vessanti Corse (VES) | a heater-shaped claret shield with a gold band across the top (three small claret dots on it) and a large cream letter V | the word VESSANTI in classical serif capitals, claret, with CORSE beneath it in small spaced capitals |
+| Halvane Racing (HAL) | a deep-violet hexagon (point up) holding a pink letter H made of two vertical bars joined by a turquoise diagonal bar | the word HALVANE in heavy wide sans-serif capitals, deep violet, with RACING beneath it in small spaced capitals |
+| Wren Racing (WRN) | a teal arch-shaped badge holding a cream perched wren (round body, cocked tail, short beak) with a coral wing line, coral legs and a coral perch | the word wren in heavy rounded lowercase letters, teal, with racing beneath it in light spaced lowercase |
+| Penhallow Racing (PEN) | an azure round badge with a white ring, a white lighthouse with navy bands and two pale light beams, and navy waves along the bottom | the word PENHALLOW in navy slab-serif capitals, with RACING beneath it in small spaced capitals |
+| Tessaro Works (TES) | a rounded yellow square holding a slanted navy letter T with a thin silver bar under its top bar | the word TESSARO in heavy italic capitals, navy, with WORKS beneath it in small spaced capitals |
+| Ravenscar Racing (RAV) | an orange pointed shield holding a petrol-blue raven head in profile, made of flat angular facets, with a hooked beak and a small cream eye | the word RAVENSCAR in tall condensed bold capitals, petrol blue, with RACING beneath it in small spaced condensed capitals |
+| Pallas Racing (PAL) | a white round badge with a deep-violet outline, holding a violet owl face: two big lilac eyes with violet rings, an angled brow bar, two ear tufts, a small beak and two chevrons on the chest | the word PALLAS in light, wide-spaced capitals, deep violet, with RACING beneath it in small spaced capitals |
+| Brightwater Racing (BWR) | a cyan round badge with an amber sun and rays rising over two midnight-blue waves | the word brightwater in medium-weight lowercase letters, midnight blue, with racing beneath it in light spaced lowercase |
+| Dunmere Racing (DUN) | a bronze egg-shaped oval holding three bone-coloured hills above an azure lake with two reflection lines | the word DUNMERE in bold serif capitals, bronze, with RACING beneath it in small spaced capitals |
+| Aldermoor Racing (ALD) | a purple octagon holding a pale-lilac alder leaf with an apricot midrib and apricot veins | the word ALDERMOOR in bold serif capitals, purple, with RACING beneath it in small spaced capitals |
+| Auvel Automotive (AUV) | a pale-green round badge with a bottle-green ring, a bottle-green letter A and a blue crossbar | the word AUVEL in semi-bold wide-spaced capitals, bottle green, with AUTOMOTIVE beneath it in small light spaced capitals |
+| Marisol Racing (MAR) | a magenta round badge with a blush half-sun and rays over cobalt-blue waves | the word marisol in bold lowercase letters, cobalt blue, with racing beneath it in bold lowercase |
+| Tolland Grand Prix (TOL) | a plum-coloured shield with a gold laurel wreath around an off-white serif letter T | the word TOLLAND in serif capitals, plum, with GRAND PRIX beneath it in small spaced capitals |
+
+### 7a.2 The sponsors
+
+- **227 invented sponsors** in 22 categories and 40 segments (telecoms, banks, airlines, energy, sportswear and so on). Names are hand-written stems plus a plain suffix, checked against a list of about 400 real brand and team words and against near-misses of them. **That is a filter, not legal clearance** (section 9).
+- **No tobacco, betting or alcohol sponsors** [owner, doc 15]. The check rejects those words.
+- **Every sponsor logo is drawn in one colour** (white or near-black, whichever contrasts more with the car's base colour; the worst case is 5.0 to 1). You said the old livery package had too many colours, and one colour per logo keeps the car to its three. One-colour partner logos on a car is my general understanding of practice, not a source read [K].
+- **23 named spots on each car** (doc 15 section 5.2): 3 large, 7 medium and 13 small. Every team gets 3 large and 7 medium. The number of small spots filled follows the team's reach: `round(13 x clamp(reach / 0.5, 0.15, 1))` [D]. Bench identities fill none, so they keep 10 sponsors each.
+- **One sponsor per segment per car**, and no sponsor appears on two cars. The bench identity Marisol (lifestyle brand) takes no sportswear, outdoor-gear or fashion sponsors, because it sells those itself.
+- **Team-brand spots sit outside the 23** [D]: the emblem on both sides of the nose cone and on the front-wing centre section, and the full logo on the cockpit side panels under the mirror.
+
+| Size | Spots (the order used in the prompts) |
+|---|---|
+| Large (3) | left sidepod, right sidepod, engine cover |
+| Medium (7) | nose top, front-wing endplate left, front-wing endplate right, rear-wing endplate left, rear-wing endplate right, rear-wing top, airbox |
+| Small (13, by camera visibility) | halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right |
+
+| Team | Reach [D] | Sponsors on the car | Small spots filled | Small spots left plain |
+|---|---|---|---|---|
+| Lyra Motorsport (LYR) | 1.00 | 23 | 13 | 0 |
+| Vessanti Corse (VES) | 1.36 | 23 | 13 | 0 |
+| Halvane Racing (HAL) | 0.48 | 22 | 12 | 1 |
+| Wren Racing (WRN) | 0.28 | 17 | 7 | 6 |
+| Penhallow Racing (PEN) | 0.48 | 22 | 12 | 1 |
+| Tessaro Works (TES) | 0.24 | 16 | 6 | 7 |
+| Ravenscar Racing (RAV) | 0.72 | 23 | 13 | 0 |
+| Pallas Racing (PAL) | 0.12 | 13 | 3 | 10 |
+| Brightwater Racing (BWR) | 0.08 | 12 | 2 | 11 |
+| Dunmere Racing (DUN) | 0.24 | 16 | 6 | 7 |
+| Aldermoor Racing (ALD) | bench | 10 | 0 | 13 |
+| Auvel Automotive (AUV) | bench | 10 | 0 | 13 |
+| Marisol Racing (MAR) | bench | 10 | 0 | 13 |
+| Tolland Grand Prix (TOL) | bench | 10 | 0 | 13 |
+
+### 7a.3 How to use the kit
+
+Each team has a folder with `logo.png`, `emblem.png`, `sponsors.png` and its three prompts.
+1. **Livery.** Attach the concept car sheet and paste prompt 1. Keep the best image.
+2. **Logo.** Attach that image, `logo.png` and `emblem.png`, and paste prompt 2. It adds the emblem and the lockup in the places above and leaves the sponsor areas free.
+3. **Sponsors.** Attach the image from step 2 and `sponsors.png`, and paste prompt 3. It lists each sponsor by spot. Do the large and medium spots first and the small spots in a second pass if the AI struggles.
+
+Check each step against the sheet before the next. The numbers on `sponsors.png` are for you and for the prompt; the prompt tells the AI not to draw them.
+
+### 7a.4 Honest limits
+
+- Image AIs often redraw or misspell logo text. Three small steps, a sheet to copy from and one tweak at a time make that less likely; they do not remove it.
+- The 13 small spots are tiny from the aerial camera, so a second pass or leaving them to the decal board is fine.
+- The logos are first-draft geometry. A designer's logos replace them as a skin; the recipes stay.
+- The 227 sponsors are a hand-written draft pool. The real pool of about 400 comes from the world generator (doc 15). The names and logos still need a lawyer's read before release.
+- The fonts are SIL Open Font Licence. Keep each licence file with the font if anything ships.
 
 ## 8. Tests (design) [D]
 1. **Data:** the check script passes (names, codes, countries, colour distances, history lengths, car-shape entries).
@@ -398,6 +475,8 @@ What comes back is **reference only**, like the earlier art. It is not shipped, 
 4. **Kit:** each identity's parts exist for era 1 and era 2, and no two teams share the same nose, front wing and sidepod combination.
 5. **Bench:** a bench identity applied to a bought-out entry keeps that car's shape.
 6. **Rename:** a renamed team keeps its colours, history and shape unless the player changes them.
+7. **Sponsor roster:** `scripts/check-sponsors.ts` runs in `scripts/check.sh`: unique names, valid categories and countries, no banned word (tobacco, betting, alcohol), no name close to the real-brand list, 3 large and 7 medium deals per car, small deals by the reach rule, one sponsor per segment per car, one-colour logos at least 4.5 to 1 against the car's base colour, and the kit files present.
+8. **Logos at size:** every team logo and emblem stays legible at 64 pixels on a light and a dark ground (a look test, by eye, before the freeze).
 
 ## 9. Risks
 
@@ -409,9 +488,12 @@ What comes back is **reference only**, like the earlier art. It is not shipped, 
 | Ten layouts look alike from above | Players could not tell cars apart | The parts kit gives each silhouette a difference; the tower chip and code do the rest |
 | Histories feel generic | They are the first thing a player reads | Short, with one hook each; the cast generator adds people and stories |
 | Colour limits too strict or too weak | Fewer or worse choices | The limits are inputs in the data file, not hard-coded |
+| An invented sponsor name or a logo looks like a real one | Trademark and confusion | A blocklist and similarity check now; a manual pass and the lawyer before release (doc 15 section 13) |
+| Image AIs redraw logos and misspell names | The sponsor step may come back wrong | Three small steps, a sheet to copy from, and one-logo-at-a-time tweaks |
+| The small spots are too tiny to read from above | Wasted prompt effort | Do them in a second pass or leave them to the decal board |
 
 ## 10. Effect on the plan [D]
-The data file and the check script are written and run. The remaining work is part of slices already counted: the livery layout recipes (about +0.3 session on top of doc 15's livery build), the parts kit variants for the ten silhouettes (inside doc 20's car and campus work), and the names and colours in the cast file (inside doc 13's cast generator). **Net about +0.3 to +0.6 session**, so the total is about 79.3 to 102.6 (still a placeholder, rechecked with the prototype's measured build rate before the freeze).
+The data file and the check script are written and run. The remaining work is part of slices already counted: the livery layout recipes (about +0.3 session on top of doc 15's livery build), the parts kit variants for the ten silhouettes (inside doc 20's car and campus work), and the names and colours in the cast file (inside doc 13's cast generator). The logo and sponsor recipes in section 7a sit inside doc 15's logo and decal work (section 5.1), which is already counted. **Net about +0.3 to +0.6 session**, so the total is about 79.3 to 102.6 (still a placeholder, rechecked with the prototype's measured build rate before the freeze).
 
 ## 11. Decisions (batch 15, open)
 
@@ -425,6 +507,8 @@ The data file and the check script are written and run. The remaining work is pa
 | 6 | **Livery prompts:** you feed the concept sheet and a prompt, and the output is reference only; in the game a livery is a layout, three colours and a finish, and your redesign replaces a layout later as a skin | Yes |
 | 7 | **Bench identities:** four (investor rescue, road-car maker, lifestyle brand, returning heritage name) that inherit the bought team's car and change the paint only | Yes |
 | 8 | **Scope:** accept about +0.3 to +0.6 session | Yes |
+| 9 | **Team logos in code:** each team gets a badge, emblem and wordmark drawn from a recipe in its three colours (section 7a.1); your redesign replaces them later as a skin | Yes |
+| 10 | **Sponsor draft and kit:** 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and the three-step prompts with files to attach (section 7a). The real pool of about 400 is still made by the world generator (doc 15) | Yes |
 
 **Owner-side items:** your read of the names and colours; the images you get from the prompts (reference only); your later livery redesign; and who does the name and colour clearance before release.
 
@@ -436,6 +520,7 @@ The data file and the check script are written and run. The remaining work is pa
 - Autosport on livery rules and cohesion: https://www.autosport.com/f1/news/the-way-to-solve-formula-1s-livery-tedium-5110591/5110591/ and https://www.autosport.com/f1/news/the-trend-apparent-in-f1-2024s-latest-disappointing-livery-that-needs-to-change/10573354/ (excerpts).
 - rtrsports.com ranking of F1 liveries (weak source): https://rtrsports.com/en/blog/f1-liveries/ (excerpt).
 - 2017 car shapes: The Week https://www.theweek.co.uk/f1-2017/81852/f1-2017-red-bull-reveals-hollow-nose-rb13 ; motorsport.com tech analyses https://www.motorsport.com/f1/news/tech-analysis-dissecting-the-new-williams-fw40-874693/874693/ and https://www.motorsport.com/f1/news/tech-analysis-the-clever-solutions-that-divide-the-f1-grid-880644/ ; RaceFans https://www.racefans.net/?p=335378 ; Autosport https://www.autosport.com/f1/news/why-ferraris-2017-ideas-could-be-hard-to-copy-5109437/5109437/ ; EssentiallySports https://essentiallysports.com/w08-vs-rb13-vs-sf70h-technical-analysis ; The Pit Crew https://www.thepitcrewonline.net/?p=2014 ; Autoblog https://www.autoblog.com/photos/2017-formula-one-race-cars/ ; Formula1.com 2017 Mercedes gallery. All excerpts.
+- Fonts for the logos: Anton, Archivo Black, Bitter, Cardo, Crimson Text, DM Sans, Fira Sans, Gelasio, Inter, Montserrat and Poppins, all under the SIL Open Font Licence [K]. No source was read for the logo and sponsor work in section 7a; it is design and general knowledge.
 - Colour maths: CIEDE2000 (Sharma, Wu, Dalal 2005) and Machado, Oliveira, Fernandes 2009 [K]; real-team colour values are approximations from general knowledge [K].
 - Name checks: web searches for exact motorsport team names on 5 and 6 Dec 2026; no exact match turned up in the results I read for any of the fourteen. Search results were noisy and this does not cover other industries or trademarks.
 

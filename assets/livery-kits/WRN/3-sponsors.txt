@@ -1,0 +1,34 @@
+Attached: (1) the "Wren Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
+
+SPONSOR LOGOS. The sheet shows 17 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "larkspur" in a clean geometric sans-serif
+2. right sidepod: the word "Lunara" in a clean geometric sans-serif with "CONNECT" in small spaced capitals beneath, with two wave lines to its left
+3. engine cover: the word "EVARUNE" in a heavy condensed sans-serif with "OIL" in small spaced capitals beneath, with a lightning bolt to its left
+
+Medium spots:
+4. nose top: the word "KRAGEN" in a wide heavy sans-serif
+5. front-wing endplate left: the word "COLBROOK" in a wide heavy sans-serif, with a shield outline with a dot to its left
+6. front-wing endplate right: the word "Foxglove" in a slab serif with "NEWS" in small spaced capitals beneath, with four rounded squares to its left
+7. rear-wing endplate left: the word "BELLARO" in a wide heavy sans-serif with "ATHLETIC" in small spaced capitals beneath, with two stacked chevrons to its left
+8. rear-wing endplate right: the word "ashborne" in a clean geometric sans-serif with "BAKERY" in small spaced capitals beneath, with a ring with a dot to its left
+9. rear-wing top: a small sun with rays above the word "LINDHURST" in a classical serif with "TIME" in small spaced capitals beneath
+10. airbox: three slanted stripes above the word "CALVARO" in a wide heavy sans-serif with "OILS" in small spaced capitals beneath
+
+Small spots:
+11. halo: the word "Barrowick" in a clean geometric sans-serif, with a four-point star to its left
+12. shark fin left: the word "STONECROSS" in a classical serif inside a thin rounded rectangle outline
+13. shark fin right: the word "Lorimer" in a clean geometric sans-serif with "JOURNEYS" in small spaced capitals beneath, with a mountain peak to its left
+14. rear-wing beam: the word "KESTERMERE" in a clean geometric sans-serif
+15. sidepod front left: the word "IRONVALE" in a slab serif
+16. sidepod front right: the word "TARKAN" in a clean geometric sans-serif with "STORES" in small spaced capitals beneath
+17. front-wing flap left: the word "rafferty" in a clean geometric sans-serif inside a thin rounded rectangle outline
+
+LEAVE PLAIN (no sponsor): front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+
+OUTPUT. One image with all five views, framed like image (1), no watermark.

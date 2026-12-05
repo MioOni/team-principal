@@ -1,0 +1,5877 @@
+{
+ "note": "Draft sponsor roster for the livery kits (doc 21 section 7a, doc 15 section 5). Invented names filtered against a real-brand list; not legal clearance. Segments are exclusive per car. Spot counts follow doc 15: 3 large, 7 medium, 13 small. The count of small spots filled follows team reach (a design value).",
+ "rules": {
+  "spots": {
+   "L": [
+    "left sidepod",
+    "right sidepod",
+    "engine cover"
+   ],
+   "M": [
+    "nose top",
+    "front-wing endplate left",
+    "front-wing endplate right",
+    "rear-wing endplate left",
+    "rear-wing endplate right",
+    "rear-wing top",
+    "airbox"
+   ],
+   "S": [
+    "halo",
+    "front-wing flap left",
+    "front-wing flap right",
+    "sidepod front left",
+    "sidepod front right",
+    "mirror left",
+    "mirror right",
+    "shark fin left",
+    "shark fin right",
+    "rear-wing beam",
+    "rear impact structure",
+    "floor edge left",
+    "floor edge right"
+   ]
+  },
+  "smallOrder": [
+   "halo",
+   "shark fin left",
+   "shark fin right",
+   "rear-wing beam",
+   "sidepod front left",
+   "sidepod front right",
+   "front-wing flap left",
+   "front-wing flap right",
+   "mirror left",
+   "mirror right",
+   "rear impact structure",
+   "floor edge left",
+   "floor edge right"
+  ],
+  "reach": {
+   "T1": 1.0,
+   "T2": 1.36,
+   "T3": 0.48,
+   "T4": 0.28,
+   "T5": 0.48,
+   "T6": 0.24,
+   "T7": 0.72,
+   "T8": 0.12,
+   "T9": 0.08,
+   "T10": 0.24,
+   "B1": 0.5,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 0.5
+  },
+  "smallRule": "round(13 * clamp(reach / 0.5, 0.15, 1)); bench identities fill none",
+  "bannedPrefixes": [
+   "tobacco",
+   "cigar",
+   "smok",
+   "casino",
+   "gambl",
+   "poker",
+   "lotto",
+   "alcohol",
+   "whisk",
+   "vodka",
+   "liquor",
+   "lager",
+   "brewer",
+   "bookmak",
+   "wager"
+  ],
+  "bannedWords": [
+   "bet",
+   "bets",
+   "betting",
+   "gin",
+   "rum",
+   "beer",
+   "wine",
+   "spirits",
+   "brew",
+   "pub"
+  ],
+  "categories": [
+   "airlines and travel",
+   "apparel and sportswear",
+   "banking and payments",
+   "construction and engineering",
+   "consumer electronics",
+   "energy and fuel",
+   "food",
+   "games",
+   "hardware and chips",
+   "health",
+   "hotels and leisure",
+   "insurance",
+   "logistics",
+   "lubricants",
+   "media and streaming",
+   "property",
+   "retail",
+   "soft and energy drinks",
+   "software",
+   "telecoms",
+   "utilities",
+   "watches and luxury"
+  ]
+ },
+ "segments": {
+  "retail-bank": {
+   "category": "banking and payments",
+   "label": "retail bank",
+   "suffixes": [
+    "Bank",
+    "Trust",
+    "Savings"
+   ],
+   "primaryEligible": true
+  },
+  "card-network": {
+   "category": "banking and payments",
+   "label": "card network",
+   "suffixes": [
+    "Card",
+    "Pay",
+    "Network"
+   ],
+   "primaryEligible": true
+  },
+  "payments-app": {
+   "category": "banking and payments",
+   "label": "payments app",
+   "suffixes": [
+    "Pay",
+    "Wallet",
+    "Send"
+   ],
+   "primaryEligible": false
+  },
+  "insurer": {
+   "category": "insurance",
+   "label": "insurer",
+   "suffixes": [
+    "Insurance",
+    "Assure",
+    "Mutual"
+   ],
+   "primaryEligible": true
+  },
+  "mobile-network": {
+   "category": "telecoms",
+   "label": "mobile network",
+   "suffixes": [
+    "Mobile",
+    "Wireless",
+    "Connect"
+   ],
+   "primaryEligible": true
+  },
+  "telecom-infra": {
+   "category": "telecoms",
+   "label": "broadband and infrastructure",
+   "suffixes": [
+    "Telecom",
+    "Networks",
+    "Fibre"
+   ],
+   "primaryEligible": true
+  },
+  "fuel-retail": {
+   "category": "energy and fuel",
+   "label": "fuel retailer",
+   "suffixes": [
+    "Fuel",
+    "Petroleum",
+    "Oil"
+   ],
+   "primaryEligible": true
+  },
+  "renewables": {
+   "category": "energy and fuel",
+   "label": "renewable power",
+   "suffixes": [
+    "Energy",
+    "Renewables",
+    "Solar"
+   ],
+   "primaryEligible": true
+  },
+  "engine-oil": {
+   "category": "lubricants",
+   "label": "engine oil",
+   "suffixes": [
+    "Lubricants",
+    "Oils",
+    "Lube"
+   ],
+   "primaryEligible": false
+  },
+  "freight": {
+   "category": "logistics",
+   "label": "freight",
+   "suffixes": [
+    "Freight",
+    "Cargo",
+    "Logistics"
+   ],
+   "primaryEligible": true
+  },
+  "courier": {
+   "category": "logistics",
+   "label": "courier",
+   "suffixes": [
+    "Express",
+    "Couriers",
+    "Dispatch"
+   ],
+   "primaryEligible": false
+  },
+  "airline": {
+   "category": "airlines and travel",
+   "label": "airline",
+   "suffixes": [
+    "Airways",
+    "Air",
+    "Airlines"
+   ],
+   "primaryEligible": true
+  },
+  "travel-booking": {
+   "category": "airlines and travel",
+   "label": "travel booking",
+   "suffixes": [
+    "Travel",
+    "Trips",
+    "Journeys"
+   ],
+   "primaryEligible": false
+  },
+  "enterprise-soft": {
+   "category": "software",
+   "label": "enterprise software",
+   "suffixes": [
+    "Systems",
+    "Software",
+    "Works"
+   ],
+   "primaryEligible": true
+  },
+  "cloud": {
+   "category": "software",
+   "label": "cloud and data",
+   "suffixes": [
+    "Cloud",
+    "Data",
+    "Compute"
+   ],
+   "primaryEligible": true
+  },
+  "cybersecurity": {
+   "category": "software",
+   "label": "cybersecurity",
+   "suffixes": [
+    "Cyber",
+    "Secure",
+    "Guard"
+   ],
+   "primaryEligible": false
+  },
+  "chipmaker": {
+   "category": "hardware and chips",
+   "label": "chip maker",
+   "suffixes": [
+    "Semiconductor",
+    "Silicon",
+    "Micro"
+   ],
+   "primaryEligible": true
+  },
+  "computers": {
+   "category": "hardware and chips",
+   "label": "computers and devices",
+   "suffixes": [
+    "Computing",
+    "Devices",
+    "Labs"
+   ],
+   "primaryEligible": true
+  },
+  "electronics": {
+   "category": "consumer electronics",
+   "label": "consumer electronics",
+   "suffixes": [
+    "Electronics",
+    "Audio",
+    "Sound"
+   ],
+   "primaryEligible": false
+  },
+  "watchmaker": {
+   "category": "watches and luxury",
+   "label": "watchmaker",
+   "suffixes": [
+    "Watches",
+    "Horlogerie",
+    "Time"
+   ],
+   "primaryEligible": true
+  },
+  "fashion-house": {
+   "category": "watches and luxury",
+   "label": "fashion house",
+   "suffixes": [
+    "Maison",
+    "Couture",
+    "Atelier"
+   ],
+   "primaryEligible": false
+  },
+  "sportswear": {
+   "category": "apparel and sportswear",
+   "label": "sportswear",
+   "suffixes": [
+    "Sport",
+    "Athletic",
+    "Active"
+   ],
+   "primaryEligible": false
+  },
+  "outdoor-gear": {
+   "category": "apparel and sportswear",
+   "label": "outdoor gear",
+   "suffixes": [
+    "Outdoor",
+    "Gear",
+    "Expedition"
+   ],
+   "primaryEligible": false
+  },
+  "soft-drink": {
+   "category": "soft and energy drinks",
+   "label": "soft drink",
+   "suffixes": [
+    "Fizz",
+    "Soda",
+    "Drinks"
+   ],
+   "primaryEligible": false
+  },
+  "energy-drink": {
+   "category": "soft and energy drinks",
+   "label": "energy drink",
+   "suffixes": [
+    "Charge",
+    "Volt",
+    "Surge"
+   ],
+   "primaryEligible": false
+  },
+  "snacks": {
+   "category": "food",
+   "label": "snacks",
+   "suffixes": [
+    "Snacks",
+    "Bakery",
+    "Crisp"
+   ],
+   "primaryEligible": false
+  },
+  "packaged-food": {
+   "category": "food",
+   "label": "packaged food",
+   "suffixes": [
+    "Foods",
+    "Kitchen",
+    "Larder"
+   ],
+   "primaryEligible": false
+  },
+  "marketplace": {
+   "category": "retail",
+   "label": "online marketplace",
+   "suffixes": [
+    "Market",
+    "Shop",
+    "Bazaar"
+   ],
+   "primaryEligible": false
+  },
+  "supermarket": {
+   "category": "retail",
+   "label": "supermarket",
+   "suffixes": [
+    "Supermarkets",
+    "Stores",
+    "Mart"
+   ],
+   "primaryEligible": false
+  },
+  "developer": {
+   "category": "property",
+   "label": "property developer",
+   "suffixes": [
+    "Estates",
+    "Properties",
+    "Land"
+   ],
+   "primaryEligible": false
+  },
+  "construction": {
+   "category": "construction and engineering",
+   "label": "construction",
+   "suffixes": [
+    "Construction",
+    "Build",
+    "Group"
+   ],
+   "primaryEligible": false
+  },
+  "engineering": {
+   "category": "construction and engineering",
+   "label": "industrial engineering",
+   "suffixes": [
+    "Engineering",
+    "Steel",
+    "Industries"
+   ],
+   "primaryEligible": true
+  },
+  "streaming": {
+   "category": "media and streaming",
+   "label": "streaming service",
+   "suffixes": [
+    "Stream",
+    "Play",
+    "TV"
+   ],
+   "primaryEligible": false
+  },
+  "news-media": {
+   "category": "media and streaming",
+   "label": "news and media",
+   "suffixes": [
+    "News",
+    "Media",
+    "Press"
+   ],
+   "primaryEligible": false
+  },
+  "game-publisher": {
+   "category": "games",
+   "label": "game publisher",
+   "suffixes": [
+    "Games",
+    "Interactive",
+    "Studios"
+   ],
+   "primaryEligible": false
+  },
+  "hotel-group": {
+   "category": "hotels and leisure",
+   "label": "hotel group",
+   "suffixes": [
+    "Hotels",
+    "Suites",
+    "Stays"
+   ],
+   "primaryEligible": false
+  },
+  "resorts": {
+   "category": "hotels and leisure",
+   "label": "resorts and leisure",
+   "suffixes": [
+    "Resorts",
+    "Leisure",
+    "Escapes"
+   ],
+   "primaryEligible": false
+  },
+  "pharma": {
+   "category": "health",
+   "label": "pharmaceuticals",
+   "suffixes": [
+    "Pharma",
+    "Therapeutics",
+    "Labs"
+   ],
+   "primaryEligible": false
+  },
+  "health-tech": {
+   "category": "health",
+   "label": "health technology",
+   "suffixes": [
+    "Health",
+    "Care",
+    "Medical"
+   ],
+   "primaryEligible": false
+  },
+  "water-utility": {
+   "category": "utilities",
+   "label": "water and utilities",
+   "suffixes": [
+    "Water",
+    "Utilities",
+    "Power"
+   ],
+   "primaryEligible": false
+  }
+ },
+ "sponsors": [
+  {
+   "id": "S001",
+   "name": "Dorvino Connect",
+   "stem": "Dorvino",
+   "suffix": "Connect",
+   "category": "telecoms",
+   "segment": "mobile-network",
+   "country": "Skeld",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arcs",
+    "font": "montserrat-xbold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S002",
+   "name": "Lanternway Cloud",
+   "stem": "Lanternway",
+   "suffix": "Cloud",
+   "category": "software",
+   "segment": "cloud",
+   "country": "Asterra",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "inter-semibold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S003",
+   "name": "Ambrose Trust",
+   "stem": "Ambrose",
+   "suffix": "Trust",
+   "category": "banking and payments",
+   "segment": "retail-bank",
+   "country": "Asterra",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "hex",
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S004",
+   "name": "Quarrybank Gear",
+   "stem": "Quarrybank",
+   "suffix": "Gear",
+   "category": "apparel and sportswear",
+   "segment": "outdoor-gear",
+   "country": "Asterra",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S005",
+   "name": "Calder Semiconductor",
+   "stem": "Calder",
+   "suffix": "Semiconductor",
+   "category": "hardware and chips",
+   "segment": "chipmaker",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "chevrons",
+    "font": "montserrat-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S006",
+   "name": "Windermoor Airlines",
+   "stem": "Windermoor",
+   "suffix": "Airlines",
+   "category": "airlines and travel",
+   "segment": "airline",
+   "country": "Caldris",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arrow",
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S007",
+   "name": "Kynetra Soda",
+   "stem": "Kynetra",
+   "suffix": "Soda",
+   "category": "soft and energy drinks",
+   "segment": "soft-drink",
+   "country": "Caldria",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-xbold-it",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S008",
+   "name": "Galdrin Express",
+   "stem": "Galdrin",
+   "suffix": "Express",
+   "category": "logistics",
+   "segment": "courier",
+   "country": "Tavora",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S009",
+   "name": "Nalvo Games",
+   "stem": "Nalvo",
+   "suffix": "Games",
+   "category": "games",
+   "segment": "game-publisher",
+   "country": "Veloria",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "inter-black",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S010",
+   "name": "Jorsten Electronics",
+   "stem": "Jorsten",
+   "suffix": "Electronics",
+   "category": "consumer electronics",
+   "segment": "electronics",
+   "country": "Rovinia",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "montserrat-xbold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S011",
+   "name": "Mandrell Kitchen",
+   "stem": "Mandrell",
+   "suffix": "Kitchen",
+   "category": "food",
+   "segment": "packaged-food",
+   "country": "Aurelia",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "bitter-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S012",
+   "name": "Rinto Bakery",
+   "stem": "Rinto",
+   "suffix": "Bakery",
+   "category": "food",
+   "segment": "snacks",
+   "country": "Rovinia",
+   "size": "S",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S013",
+   "name": "Nitra Therapeutics",
+   "stem": "Nitra",
+   "suffix": "Therapeutics",
+   "category": "health",
+   "segment": "pharma",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "cross",
+    "font": "inter-semibold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S014",
+   "name": "Garrick Group",
+   "stem": "Garrick",
+   "suffix": "Group",
+   "category": "construction and engineering",
+   "segment": "construction",
+   "country": "Lysara",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "stripes",
+    "font": "anton",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S015",
+   "name": "Helvira Guard",
+   "stem": "Helvira",
+   "suffix": "Guard",
+   "category": "software",
+   "segment": "cybersecurity",
+   "country": "Norvale",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "inter-black",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S016",
+   "name": "Yotrel Devices",
+   "stem": "Yotrel",
+   "suffix": "Devices",
+   "category": "hardware and chips",
+   "segment": "computers",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "spark",
+    "font": "inter-black",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S017",
+   "name": "Zolta Oils",
+   "stem": "Zolta",
+   "suffix": "Oils",
+   "category": "lubricants",
+   "segment": "engine-oil",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S018",
+   "name": "Vantro Leisure",
+   "stem": "Vantro",
+   "suffix": "Leisure",
+   "category": "hotels and leisure",
+   "segment": "resorts",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "sun",
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S019",
+   "name": "Xandrel Travel",
+   "stem": "Xandrel",
+   "suffix": "Travel",
+   "category": "airlines and travel",
+   "segment": "travel-booking",
+   "country": "Rovinia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "mountain",
+    "font": "poppins-medium",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S020",
+   "name": "Aldrava Energy",
+   "stem": "Aldrava",
+   "suffix": "Energy",
+   "category": "energy and fuel",
+   "segment": "renewables",
+   "country": "Ordan",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "bolt",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S021",
+   "name": "Lanvier Oil",
+   "stem": "Lanvier",
+   "suffix": "Oil",
+   "category": "energy and fuel",
+   "segment": "fuel-retail",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S022",
+   "name": "Yarlen Supermarkets",
+   "stem": "Yarlen",
+   "suffix": "Supermarkets",
+   "category": "retail",
+   "segment": "supermarket",
+   "country": "Nivara",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "roof",
+    "font": "archivo-black",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S023",
+   "name": "Prestwick Steel",
+   "stem": "Prestwick",
+   "suffix": "Steel",
+   "category": "construction and engineering",
+   "segment": "engineering",
+   "country": "Lysara",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "ring",
+    "font": "montserrat-xbold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S024",
+   "name": "Sorvo Telecom",
+   "stem": "Sorvo",
+   "suffix": "Telecom",
+   "category": "telecoms",
+   "segment": "telecom-infra",
+   "country": "Veyra",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "grid",
+    "font": "fira-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S025",
+   "name": "Zephyra Horlogerie",
+   "stem": "Zephyra",
+   "suffix": "Horlogerie",
+   "category": "watches and luxury",
+   "segment": "watchmaker",
+   "country": "Sahari",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S026",
+   "name": "Moorfield Freight",
+   "stem": "Moorfield",
+   "suffix": "Freight",
+   "category": "logistics",
+   "segment": "freight",
+   "country": "Bellarion",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-xbold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S027",
+   "name": "Savro Send",
+   "stem": "Savro",
+   "suffix": "Send",
+   "category": "banking and payments",
+   "segment": "payments-app",
+   "country": "Ardenne",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arrow",
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S028",
+   "name": "Renko Suites",
+   "stem": "Renko",
+   "suffix": "Suites",
+   "category": "hotels and leisure",
+   "segment": "hotel-group",
+   "country": "Eldwyn",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S029",
+   "name": "Hoskel Media",
+   "stem": "Hoskel",
+   "suffix": "Media",
+   "category": "media and streaming",
+   "segment": "news-media",
+   "country": "Bellarion",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "gelasio-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S030",
+   "name": "Trevix Volt",
+   "stem": "Trevix",
+   "suffix": "Volt",
+   "category": "soft and energy drinks",
+   "segment": "energy-drink",
+   "country": "Noctis",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "spark",
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S031",
+   "name": "Vorlek Systems",
+   "stem": "Vorlek",
+   "suffix": "Systems",
+   "category": "software",
+   "segment": "enterprise-soft",
+   "country": "Bellarion",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "fira-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S032",
+   "name": "Sentoro Market",
+   "stem": "Sentoro",
+   "suffix": "Market",
+   "category": "retail",
+   "segment": "marketplace",
+   "country": "Ordan",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S033",
+   "name": "Madrigal Network",
+   "stem": "Madrigal",
+   "suffix": "Network",
+   "category": "banking and payments",
+   "segment": "card-network",
+   "country": "Noctis",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "grid",
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S034",
+   "name": "Lavendis Power",
+   "stem": "Lavendis",
+   "suffix": "Power",
+   "category": "utilities",
+   "segment": "water-utility",
+   "country": "Bellarion",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S035",
+   "name": "Corsetta Properties",
+   "stem": "Corsetta",
+   "suffix": "Properties",
+   "category": "property",
+   "segment": "developer",
+   "country": "Rovinia",
+   "size": "S",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S036",
+   "name": "Vanterra Play",
+   "stem": "Vanterra",
+   "suffix": "Play",
+   "category": "media and streaming",
+   "segment": "streaming",
+   "country": "Aurelia",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "inter-black",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S037",
+   "name": "Cantrelle Health",
+   "stem": "Cantrelle",
+   "suffix": "Health",
+   "category": "health",
+   "segment": "health-tech",
+   "country": "Rovinia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "drop",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S038",
+   "name": "Stanmere Mutual",
+   "stem": "Stanmere",
+   "suffix": "Mutual",
+   "category": "insurance",
+   "segment": "insurer",
+   "country": "Aurelia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "shield",
+    "font": "gelasio-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S039",
+   "name": "Odalys Maison",
+   "stem": "Odalys",
+   "suffix": "Maison",
+   "category": "watches and luxury",
+   "segment": "fashion-house",
+   "country": "Bellarion",
+   "size": "S",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S040",
+   "name": "Istara Athletic",
+   "stem": "Istara",
+   "suffix": "Athletic",
+   "category": "apparel and sportswear",
+   "segment": "sportswear",
+   "country": "Saharim",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "bolt",
+    "font": "anton",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S041",
+   "name": "Hollowick Airlines",
+   "stem": "Hollowick",
+   "suffix": "Airlines",
+   "category": "airlines and travel",
+   "segment": "airline",
+   "country": "Ardenne",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "tri",
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S042",
+   "name": "Brovera Therapeutics",
+   "stem": "Brovera",
+   "suffix": "Therapeutics",
+   "category": "health",
+   "segment": "pharma",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "leaf",
+    "font": "montserrat-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S043",
+   "name": "Oakhurst Dispatch",
+   "stem": "Oakhurst",
+   "suffix": "Dispatch",
+   "category": "logistics",
+   "segment": "courier",
+   "country": "Ilyon",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-xbold-it",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S044",
+   "name": "Norwell Audio",
+   "stem": "Norwell",
+   "suffix": "Audio",
+   "category": "consumer electronics",
+   "segment": "electronics",
+   "country": "Lysara",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "wave",
+    "font": "inter-black",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S045",
+   "name": "Inglemere Trust",
+   "stem": "Inglemere",
+   "suffix": "Trust",
+   "category": "banking and payments",
+   "segment": "retail-bank",
+   "country": "Caldria",
+   "size": "S",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "gelasio-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S046",
+   "name": "Upton Foods",
+   "stem": "Upton",
+   "suffix": "Foods",
+   "category": "food",
+   "segment": "packaged-food",
+   "country": "Pelagos",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "sun",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S047",
+   "name": "Dalmira Steel",
+   "stem": "Dalmira",
+   "suffix": "Steel",
+   "category": "construction and engineering",
+   "segment": "engineering",
+   "country": "Norvale",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S048",
+   "name": "Gelvina Pay",
+   "stem": "Gelvina",
+   "suffix": "Pay",
+   "category": "banking and payments",
+   "segment": "card-network",
+   "country": "Asterra",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S049",
+   "name": "Amarel Data",
+   "stem": "Amarel",
+   "suffix": "Data",
+   "category": "software",
+   "segment": "cloud",
+   "country": "Norvale",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "arcs",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S050",
+   "name": "Berrino Medical",
+   "stem": "Berrino",
+   "suffix": "Medical",
+   "category": "health",
+   "segment": "health-tech",
+   "country": "Pelagos",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "cross",
+    "font": "inter-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S051",
+   "name": "Hadley Mart",
+   "stem": "Hadley",
+   "suffix": "Mart",
+   "category": "retail",
+   "segment": "supermarket",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "leaf",
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S052",
+   "name": "Ulmerin Leisure",
+   "stem": "Ulmerin",
+   "suffix": "Leisure",
+   "category": "hotels and leisure",
+   "segment": "resorts",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "leaf",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S053",
+   "name": "Pavanto Estates",
+   "stem": "Pavanto",
+   "suffix": "Estates",
+   "category": "property",
+   "segment": "developer",
+   "country": "Meridia",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S054",
+   "name": "Ravensdale Shop",
+   "stem": "Ravensdale",
+   "suffix": "Shop",
+   "category": "retail",
+   "segment": "marketplace",
+   "country": "Veloria",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S055",
+   "name": "Draxen Renewables",
+   "stem": "Draxen",
+   "suffix": "Renewables",
+   "category": "energy and fuel",
+   "segment": "renewables",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "leaf",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S056",
+   "name": "Halvern Journeys",
+   "stem": "Halvern",
+   "suffix": "Journeys",
+   "category": "airlines and travel",
+   "segment": "travel-booking",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "sun",
+    "font": "poppins-medium",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S057",
+   "name": "Northspan Hotels",
+   "stem": "Northspan",
+   "suffix": "Hotels",
+   "category": "hotels and leisure",
+   "segment": "hotel-group",
+   "country": "Sahari",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S058",
+   "name": "Dimarra Mutual",
+   "stem": "Dimarra",
+   "suffix": "Mutual",
+   "category": "insurance",
+   "segment": "insurer",
+   "country": "Noctis",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "roof",
+    "font": "gelasio-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S059",
+   "name": "Marenzo Works",
+   "stem": "Marenzo",
+   "suffix": "Works",
+   "category": "software",
+   "segment": "enterprise-soft",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "fira-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S060",
+   "name": "Aklon Games",
+   "stem": "Aklon",
+   "suffix": "Games",
+   "category": "games",
+   "segment": "game-publisher",
+   "country": "Skeld",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S061",
+   "name": "Yardlow Expedition",
+   "stem": "Yardlow",
+   "suffix": "Expedition",
+   "category": "apparel and sportswear",
+   "segment": "outdoor-gear",
+   "country": "Ordan",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "leaf",
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S062",
+   "name": "Tamsin Fibre",
+   "stem": "Tamsin",
+   "suffix": "Fibre",
+   "category": "telecoms",
+   "segment": "telecom-infra",
+   "country": "Norvale",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S063",
+   "name": "Elmarch Fizz",
+   "stem": "Elmarch",
+   "suffix": "Fizz",
+   "category": "soft and energy drinks",
+   "segment": "soft-drink",
+   "country": "Bellarion",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-xbold-it",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S064",
+   "name": "Harborline Power",
+   "stem": "Harborline",
+   "suffix": "Power",
+   "category": "utilities",
+   "segment": "water-utility",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S065",
+   "name": "Selvara Group",
+   "stem": "Selvara",
+   "suffix": "Group",
+   "category": "construction and engineering",
+   "segment": "construction",
+   "country": "Norvale",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S066",
+   "name": "Yarvo Send",
+   "stem": "Yarvo",
+   "suffix": "Send",
+   "category": "banking and payments",
+   "segment": "payments-app",
+   "country": "Skeld",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arrow",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S067",
+   "name": "Zethbury Cargo",
+   "stem": "Zethbury",
+   "suffix": "Cargo",
+   "category": "logistics",
+   "segment": "freight",
+   "country": "Norvale",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S068",
+   "name": "Vardane Labs",
+   "stem": "Vardane",
+   "suffix": "Labs",
+   "category": "hardware and chips",
+   "segment": "computers",
+   "country": "Norvale",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "montserrat-xbold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S069",
+   "name": "Larkspur Micro",
+   "stem": "Larkspur",
+   "suffix": "Micro",
+   "category": "hardware and chips",
+   "segment": "chipmaker",
+   "country": "Skeld",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "inter-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S070",
+   "name": "Lunara Connect",
+   "stem": "Lunara",
+   "suffix": "Connect",
+   "category": "telecoms",
+   "segment": "mobile-network",
+   "country": "Skeld",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "wave",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S071",
+   "name": "Evarune Oil",
+   "stem": "Evarune",
+   "suffix": "Oil",
+   "category": "energy and fuel",
+   "segment": "fuel-retail",
+   "country": "Sahari",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "bolt",
+    "font": "anton",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S072",
+   "name": "Kragen Surge",
+   "stem": "Kragen",
+   "suffix": "Surge",
+   "category": "soft and energy drinks",
+   "segment": "energy-drink",
+   "country": "Tavora",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S073",
+   "name": "Colbrook Secure",
+   "stem": "Colbrook",
+   "suffix": "Secure",
+   "category": "software",
+   "segment": "cybersecurity",
+   "country": "Skeld",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "shield",
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S074",
+   "name": "Foxglove News",
+   "stem": "Foxglove",
+   "suffix": "News",
+   "category": "media and streaming",
+   "segment": "news-media",
+   "country": "Ardenne",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "bitter-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S075",
+   "name": "Bellaro Athletic",
+   "stem": "Bellaro",
+   "suffix": "Athletic",
+   "category": "apparel and sportswear",
+   "segment": "sportswear",
+   "country": "Caldria",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "chevrons",
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S076",
+   "name": "Ashborne Bakery",
+   "stem": "Ashborne",
+   "suffix": "Bakery",
+   "category": "food",
+   "segment": "snacks",
+   "country": "Skeld",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S077",
+   "name": "Lindhurst Time",
+   "stem": "Lindhurst",
+   "suffix": "Time",
+   "category": "watches and luxury",
+   "segment": "watchmaker",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "sun",
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S078",
+   "name": "Calvaro Oils",
+   "stem": "Calvaro",
+   "suffix": "Oils",
+   "category": "lubricants",
+   "segment": "engine-oil",
+   "country": "Caldris",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "stripes",
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S079",
+   "name": "Barrowick Stream",
+   "stem": "Barrowick",
+   "suffix": "Stream",
+   "category": "media and streaming",
+   "segment": "streaming",
+   "country": "Caldris",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "spark",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S080",
+   "name": "Stonecross Maison",
+   "stem": "Stonecross",
+   "suffix": "Maison",
+   "category": "watches and luxury",
+   "segment": "fashion-house",
+   "country": "Noctis",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S081",
+   "name": "Lorimer Journeys",
+   "stem": "Lorimer",
+   "suffix": "Journeys",
+   "category": "airlines and travel",
+   "segment": "travel-booking",
+   "country": "Skeld",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "mountain",
+    "font": "poppins-medium",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S082",
+   "name": "Kestermere Estates",
+   "stem": "Kestermere",
+   "suffix": "Estates",
+   "category": "property",
+   "segment": "developer",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S083",
+   "name": "Ironvale Engineering",
+   "stem": "Ironvale",
+   "suffix": "Engineering",
+   "category": "construction and engineering",
+   "segment": "engineering",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "bitter-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S084",
+   "name": "Tarkan Stores",
+   "stem": "Tarkan",
+   "suffix": "Stores",
+   "category": "retail",
+   "segment": "supermarket",
+   "country": "Veyra",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S085",
+   "name": "Rafferty Resorts",
+   "stem": "Rafferty",
+   "suffix": "Resorts",
+   "category": "hotels and leisure",
+   "segment": "resorts",
+   "country": "Skeld",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S086",
+   "name": "Umbrel Air",
+   "stem": "Umbrel",
+   "suffix": "Air",
+   "category": "airlines and travel",
+   "segment": "airline",
+   "country": "Tavora",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S087",
+   "name": "Evoltra Cloud",
+   "stem": "Evoltra",
+   "suffix": "Cloud",
+   "category": "software",
+   "segment": "cloud",
+   "country": "Nivara",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-medium",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S088",
+   "name": "Tolka Mutual",
+   "stem": "Tolka",
+   "suffix": "Mutual",
+   "category": "insurance",
+   "segment": "insurer",
+   "country": "Tavora",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "roof",
+    "font": "fira-semibold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S089",
+   "name": "Ilvo Press",
+   "stem": "Ilvo",
+   "suffix": "Press",
+   "category": "media and streaming",
+   "segment": "news-media",
+   "country": "Veloria",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "tri",
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S090",
+   "name": "Mirka Construction",
+   "stem": "Mirka",
+   "suffix": "Construction",
+   "category": "construction and engineering",
+   "segment": "construction",
+   "country": "Lysara",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "anton",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S091",
+   "name": "Hermina Fizz",
+   "stem": "Hermina",
+   "suffix": "Fizz",
+   "category": "soft and energy drinks",
+   "segment": "soft-drink",
+   "country": "Tavora",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "drop",
+    "font": "archivo-black",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S092",
+   "name": "Tilden Sport",
+   "stem": "Tilden",
+   "suffix": "Sport",
+   "category": "apparel and sportswear",
+   "segment": "sportswear",
+   "country": "Tavora",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "chevrons",
+    "font": "montserrat-xbold-it",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S093",
+   "name": "Gallero Oils",
+   "stem": "Gallero",
+   "suffix": "Oils",
+   "category": "lubricants",
+   "segment": "engine-oil",
+   "country": "Asterra",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "drop",
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S094",
+   "name": "Thornel Fibre",
+   "stem": "Thornel",
+   "suffix": "Fibre",
+   "category": "telecoms",
+   "segment": "telecom-infra",
+   "country": "Pelagos",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S095",
+   "name": "Kerrova Time",
+   "stem": "Kerrova",
+   "suffix": "Time",
+   "category": "watches and luxury",
+   "segment": "watchmaker",
+   "country": "Tavora",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "ring",
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S096",
+   "name": "Torrena Energy",
+   "stem": "Torrena",
+   "suffix": "Energy",
+   "category": "energy and fuel",
+   "segment": "renewables",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "sun",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S097",
+   "name": "Jaldora Works",
+   "stem": "Jaldora",
+   "suffix": "Works",
+   "category": "software",
+   "segment": "enterprise-soft",
+   "country": "Veyra",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "fira-semibold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S098",
+   "name": "Rowland Suites",
+   "stem": "Rowland",
+   "suffix": "Suites",
+   "category": "hotels and leisure",
+   "segment": "hotel-group",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S099",
+   "name": "Jarno Secure",
+   "stem": "Jarno",
+   "suffix": "Secure",
+   "category": "software",
+   "segment": "cybersecurity",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "montserrat-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S100",
+   "name": "Lumivox Fuel",
+   "stem": "Lumivox",
+   "suffix": "Fuel",
+   "category": "energy and fuel",
+   "segment": "fuel-retail",
+   "country": "Pelagos",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "anton",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S101",
+   "name": "Harrowe Play",
+   "stem": "Harrowe",
+   "suffix": "Play",
+   "category": "media and streaming",
+   "segment": "streaming",
+   "country": "Nivara",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S102",
+   "name": "Joranta Market",
+   "stem": "Joranta",
+   "suffix": "Market",
+   "category": "retail",
+   "segment": "marketplace",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arrow",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S103",
+   "name": "Jessamy Computing",
+   "stem": "Jessamy",
+   "suffix": "Computing",
+   "category": "hardware and chips",
+   "segment": "computers",
+   "country": "Rovinia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S104",
+   "name": "Wilmora Care",
+   "stem": "Wilmora",
+   "suffix": "Care",
+   "category": "health",
+   "segment": "health-tech",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "cross",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S105",
+   "name": "Gyrova Silicon",
+   "stem": "Gyrova",
+   "suffix": "Silicon",
+   "category": "hardware and chips",
+   "segment": "chipmaker",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "hex",
+    "font": "fira-semibold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S106",
+   "name": "Grayhaven Bakery",
+   "stem": "Grayhaven",
+   "suffix": "Bakery",
+   "category": "food",
+   "segment": "snacks",
+   "country": "Tavora",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S107",
+   "name": "Quentra Pay",
+   "stem": "Quentra",
+   "suffix": "Pay",
+   "category": "banking and payments",
+   "segment": "payments-app",
+   "country": "Ordan",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arrow",
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S108",
+   "name": "Galvera Card",
+   "stem": "Galvera",
+   "suffix": "Card",
+   "category": "banking and payments",
+   "segment": "card-network",
+   "country": "Lysara",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "montserrat-xbold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S109",
+   "name": "Dovenna Wireless",
+   "stem": "Dovenna",
+   "suffix": "Wireless",
+   "category": "telecoms",
+   "segment": "mobile-network",
+   "country": "Asterra",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arcs",
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S110",
+   "name": "Bevro Logistics",
+   "stem": "Bevro",
+   "suffix": "Logistics",
+   "category": "logistics",
+   "segment": "freight",
+   "country": "Norvale",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S111",
+   "name": "Marlend Power",
+   "stem": "Marlend",
+   "suffix": "Power",
+   "category": "utilities",
+   "segment": "water-utility",
+   "country": "Veyra",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "drop",
+    "font": "dmsans-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S112",
+   "name": "Ilvaro Foods",
+   "stem": "Ilvaro",
+   "suffix": "Foods",
+   "category": "food",
+   "segment": "packaged-food",
+   "country": "Eldwyn",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "roof",
+    "font": "gelasio-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S113",
+   "name": "Brakel Trust",
+   "stem": "Brakel",
+   "suffix": "Trust",
+   "category": "banking and payments",
+   "segment": "retail-bank",
+   "country": "Pelagos",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "bars",
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S114",
+   "name": "Zandora Atelier",
+   "stem": "Zandora",
+   "suffix": "Atelier",
+   "category": "watches and luxury",
+   "segment": "fashion-house",
+   "country": "Caldria",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "cardo-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.22
+   }
+  },
+  {
+   "id": "S115",
+   "name": "Ulrich Sound",
+   "stem": "Ulrich",
+   "suffix": "Sound",
+   "category": "consumer electronics",
+   "segment": "electronics",
+   "country": "Caldria",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "spark",
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S116",
+   "name": "Gravik Games",
+   "stem": "Gravik",
+   "suffix": "Games",
+   "category": "games",
+   "segment": "game-publisher",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-xbold-it",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S117",
+   "name": "Cassiva Expedition",
+   "stem": "Cassiva",
+   "suffix": "Expedition",
+   "category": "apparel and sportswear",
+   "segment": "outdoor-gear",
+   "country": "Bellarion",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "bitter-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S118",
+   "name": "Estrelle Labs",
+   "stem": "Estrelle",
+   "suffix": "Labs",
+   "category": "health",
+   "segment": "pharma",
+   "country": "Bellarion",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "hex",
+    "font": "inter-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S119",
+   "name": "Isendal Dispatch",
+   "stem": "Isendal",
+   "suffix": "Dispatch",
+   "category": "logistics",
+   "segment": "courier",
+   "country": "Pelagos",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arrow",
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S120",
+   "name": "Wenta Volt",
+   "stem": "Wenta",
+   "suffix": "Volt",
+   "category": "soft and energy drinks",
+   "segment": "energy-drink",
+   "country": "Caldria",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-xbold-it",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S121",
+   "name": "Underby Press",
+   "stem": "Underby",
+   "suffix": "Press",
+   "category": "media and streaming",
+   "segment": "news-media",
+   "country": "Pelagos",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "grid",
+    "font": "bitter-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S122",
+   "name": "Xerno Resorts",
+   "stem": "Xerno",
+   "suffix": "Resorts",
+   "category": "hotels and leisure",
+   "segment": "resorts",
+   "country": "Sahari",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S123",
+   "name": "Farrona Hotels",
+   "stem": "Farrona",
+   "suffix": "Hotels",
+   "category": "hotels and leisure",
+   "segment": "hotel-group",
+   "country": "Caldria",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S124",
+   "name": "Heldora Compute",
+   "stem": "Heldora",
+   "suffix": "Compute",
+   "category": "software",
+   "segment": "cloud",
+   "country": "Ordan",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S125",
+   "name": "Kallisto Oil",
+   "stem": "Kallisto",
+   "suffix": "Oil",
+   "category": "energy and fuel",
+   "segment": "fuel-retail",
+   "country": "Nivara",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S126",
+   "name": "Wyndham Steel",
+   "stem": "Wyndham",
+   "suffix": "Steel",
+   "category": "construction and engineering",
+   "segment": "engineering",
+   "country": "Eldwyn",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "bitter-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S127",
+   "name": "Zindo Savings",
+   "stem": "Zindo",
+   "suffix": "Savings",
+   "category": "banking and payments",
+   "segment": "retail-bank",
+   "country": "Eldwyn",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "gelasio-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S128",
+   "name": "Ionova Power",
+   "stem": "Ionova",
+   "suffix": "Power",
+   "category": "utilities",
+   "segment": "water-utility",
+   "country": "Sahari",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S129",
+   "name": "Yonder Electronics",
+   "stem": "Yonder",
+   "suffix": "Electronics",
+   "category": "consumer electronics",
+   "segment": "electronics",
+   "country": "Sahari",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "wave",
+    "font": "montserrat-xbold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S130",
+   "name": "Quillon Energy",
+   "stem": "Quillon",
+   "suffix": "Energy",
+   "category": "energy and fuel",
+   "segment": "renewables",
+   "country": "Eldwyn",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "leaf",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S131",
+   "name": "Kendrick Properties",
+   "stem": "Kendrick",
+   "suffix": "Properties",
+   "category": "property",
+   "segment": "developer",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "tri",
+    "font": "cardo-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S132",
+   "name": "Quirina Cargo",
+   "stem": "Quirina",
+   "suffix": "Cargo",
+   "category": "logistics",
+   "segment": "freight",
+   "country": "Eldwyn",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S133",
+   "name": "Hadrova Labs",
+   "stem": "Hadrova",
+   "suffix": "Labs",
+   "category": "health",
+   "segment": "pharma",
+   "country": "Ardenne",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "cross",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S134",
+   "name": "Xylora Expedition",
+   "stem": "Xylora",
+   "suffix": "Expedition",
+   "category": "apparel and sportswear",
+   "segment": "outdoor-gear",
+   "country": "Eldwyn",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "tri",
+    "font": "bitter-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S135",
+   "name": "Corvik Lube",
+   "stem": "Corvik",
+   "suffix": "Lube",
+   "category": "lubricants",
+   "segment": "engine-oil",
+   "country": "Rovinia",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S136",
+   "name": "Pulvex Telecom",
+   "stem": "Pulvex",
+   "suffix": "Telecom",
+   "category": "telecoms",
+   "segment": "telecom-infra",
+   "country": "Veloria",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arcs",
+    "font": "montserrat-semibold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S137",
+   "name": "Tessel Couture",
+   "stem": "Tessel",
+   "suffix": "Couture",
+   "category": "watches and luxury",
+   "segment": "fashion-house",
+   "country": "Noctis",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "cardo-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.22
+   }
+  },
+  {
+   "id": "S138",
+   "name": "Hanto Labs",
+   "stem": "Hanto",
+   "suffix": "Labs",
+   "category": "hardware and chips",
+   "segment": "computers",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "montserrat-xbold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S139",
+   "name": "Ostrel Works",
+   "stem": "Ostrel",
+   "suffix": "Works",
+   "category": "software",
+   "segment": "enterprise-soft",
+   "country": "Pelagos",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "hex",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S140",
+   "name": "Jarvale Insurance",
+   "stem": "Jarvale",
+   "suffix": "Insurance",
+   "category": "insurance",
+   "segment": "insurer",
+   "country": "Eldwyn",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S141",
+   "name": "Osmo Network",
+   "stem": "Osmo",
+   "suffix": "Network",
+   "category": "banking and payments",
+   "segment": "card-network",
+   "country": "Eldwyn",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "montserrat-xbold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S142",
+   "name": "Wexla Time",
+   "stem": "Wexla",
+   "suffix": "Time",
+   "category": "watches and luxury",
+   "segment": "watchmaker",
+   "country": "Eldwyn",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "inter-light",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.22
+   }
+  },
+  {
+   "id": "S143",
+   "name": "Brennick Construction",
+   "stem": "Brennick",
+   "suffix": "Construction",
+   "category": "construction and engineering",
+   "segment": "construction",
+   "country": "Eldwyn",
+   "size": "S",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S144",
+   "name": "Torvi Mart",
+   "stem": "Torvi",
+   "suffix": "Mart",
+   "category": "retail",
+   "segment": "supermarket",
+   "country": "Ilyon",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S145",
+   "name": "Ismere Connect",
+   "stem": "Ismere",
+   "suffix": "Connect",
+   "category": "telecoms",
+   "segment": "mobile-network",
+   "country": "Aurelia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S146",
+   "name": "Corvane Journeys",
+   "stem": "Corvane",
+   "suffix": "Journeys",
+   "category": "airlines and travel",
+   "segment": "travel-booking",
+   "country": "Eldwyn",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "mountain",
+    "font": "poppins-medium",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S147",
+   "name": "Tovik Silicon",
+   "stem": "Tovik",
+   "suffix": "Silicon",
+   "category": "hardware and chips",
+   "segment": "chipmaker",
+   "country": "Noctis",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "hex",
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S148",
+   "name": "Gryphel Airways",
+   "stem": "Gryphel",
+   "suffix": "Airways",
+   "category": "airlines and travel",
+   "segment": "airline",
+   "country": "Nivara",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "arcs",
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S149",
+   "name": "Norbray Pay",
+   "stem": "Norbray",
+   "suffix": "Pay",
+   "category": "banking and payments",
+   "segment": "card-network",
+   "country": "Ordan",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "inter-black",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S150",
+   "name": "Rovanta Bazaar",
+   "stem": "Rovanta",
+   "suffix": "Bazaar",
+   "category": "retail",
+   "segment": "marketplace",
+   "country": "Sahari",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S151",
+   "name": "Karnelle Athletic",
+   "stem": "Karnelle",
+   "suffix": "Athletic",
+   "category": "apparel and sportswear",
+   "segment": "sportswear",
+   "country": "Caldria",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "bolt",
+    "font": "montserrat-xbold-it",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S152",
+   "name": "Strovik Secure",
+   "stem": "Strovik",
+   "suffix": "Secure",
+   "category": "software",
+   "segment": "cybersecurity",
+   "country": "Rovinia",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S153",
+   "name": "Thistlebury Dispatch",
+   "stem": "Thistlebury",
+   "suffix": "Dispatch",
+   "category": "logistics",
+   "segment": "courier",
+   "country": "Asterra",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S154",
+   "name": "Dynatek TV",
+   "stem": "Dynatek",
+   "suffix": "TV",
+   "category": "media and streaming",
+   "segment": "streaming",
+   "country": "Veloria",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-xbold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S155",
+   "name": "Favonia Fizz",
+   "stem": "Favonia",
+   "suffix": "Fizz",
+   "category": "soft and energy drinks",
+   "segment": "soft-drink",
+   "country": "Aurelia",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "wave",
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S156",
+   "name": "Wavelor Crisp",
+   "stem": "Wavelor",
+   "suffix": "Crisp",
+   "category": "food",
+   "segment": "snacks",
+   "country": "Rovinia",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "sun",
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S157",
+   "name": "Delmara Health",
+   "stem": "Delmara",
+   "suffix": "Health",
+   "category": "health",
+   "segment": "health-tech",
+   "country": "Meridia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "drop",
+    "font": "poppins-medium",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S158",
+   "name": "Lorek Pay",
+   "stem": "Lorek",
+   "suffix": "Pay",
+   "category": "banking and payments",
+   "segment": "payments-app",
+   "country": "Rovinia",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S159",
+   "name": "Yselda Studios",
+   "stem": "Yselda",
+   "suffix": "Studios",
+   "category": "games",
+   "segment": "game-publisher",
+   "country": "Bellarion",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "spark",
+    "font": "inter-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S160",
+   "name": "Alvento Solar",
+   "stem": "Alvento",
+   "suffix": "Solar",
+   "category": "energy and fuel",
+   "segment": "renewables",
+   "country": "Veloria",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "bolt",
+    "font": "poppins-medium",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S161",
+   "name": "Esperon Devices",
+   "stem": "Esperon",
+   "suffix": "Devices",
+   "category": "hardware and chips",
+   "segment": "computers",
+   "country": "Ilyon",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S162",
+   "name": "Orsino Software",
+   "stem": "Orsino",
+   "suffix": "Software",
+   "category": "software",
+   "segment": "enterprise-soft",
+   "country": "Ardenne",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "fira-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S163",
+   "name": "Synthara Kitchen",
+   "stem": "Synthara",
+   "suffix": "Kitchen",
+   "category": "food",
+   "segment": "packaged-food",
+   "country": "Eldwyn",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "roof",
+    "font": "gelasio-bold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S164",
+   "name": "Sterling Charge",
+   "stem": "Sterling",
+   "suffix": "Charge",
+   "category": "soft and energy drinks",
+   "segment": "energy-drink",
+   "country": "Meridia",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "anton",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S165",
+   "name": "Pendray Interactive",
+   "stem": "Pendray",
+   "suffix": "Interactive",
+   "category": "games",
+   "segment": "game-publisher",
+   "country": "Pelagos",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "montserrat-xbold-it",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S166",
+   "name": "Brynex Hotels",
+   "stem": "Brynex",
+   "suffix": "Hotels",
+   "category": "hotels and leisure",
+   "segment": "hotel-group",
+   "country": "Pelagos",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "gelasio-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.22
+   }
+  },
+  {
+   "id": "S167",
+   "name": "Danvere Industries",
+   "stem": "Danvere",
+   "suffix": "Industries",
+   "category": "construction and engineering",
+   "segment": "engineering",
+   "country": "Eldwyn",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "montserrat-xbold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S168",
+   "name": "Vellana Soda",
+   "stem": "Vellana",
+   "suffix": "Soda",
+   "category": "soft and energy drinks",
+   "segment": "soft-drink",
+   "country": "Pelagos",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S169",
+   "name": "Olvera Medical",
+   "stem": "Olvera",
+   "suffix": "Medical",
+   "category": "health",
+   "segment": "health-tech",
+   "country": "Pelagos",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S170",
+   "name": "Brindle Group",
+   "stem": "Brindle",
+   "suffix": "Group",
+   "category": "construction and engineering",
+   "segment": "construction",
+   "country": "Meridia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "hex",
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S171",
+   "name": "Kalmera Therapeutics",
+   "stem": "Kalmera",
+   "suffix": "Therapeutics",
+   "category": "health",
+   "segment": "pharma",
+   "country": "Aurelia",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "leaf",
+    "font": "montserrat-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S172",
+   "name": "Quenby Watches",
+   "stem": "Quenby",
+   "suffix": "Watches",
+   "category": "watches and luxury",
+   "segment": "watchmaker",
+   "country": "Sahari",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "inter-light",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S173",
+   "name": "Lytrix Semiconductor",
+   "stem": "Lytrix",
+   "suffix": "Semiconductor",
+   "category": "hardware and chips",
+   "segment": "chipmaker",
+   "country": "Veyra",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "hex",
+    "font": "inter-semibold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S174",
+   "name": "Montrel Airways",
+   "stem": "Montrel",
+   "suffix": "Airways",
+   "category": "airlines and travel",
+   "segment": "airline",
+   "country": "Sahari",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "tri",
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S175",
+   "name": "Novaria Bakery",
+   "stem": "Novaria",
+   "suffix": "Bakery",
+   "category": "food",
+   "segment": "snacks",
+   "country": "Ordan",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S176",
+   "name": "Ulmo Cloud",
+   "stem": "Ulmo",
+   "suffix": "Cloud",
+   "category": "software",
+   "segment": "cloud",
+   "country": "Meridia",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "grid",
+    "font": "montserrat-medium",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S177",
+   "name": "Arkwell Oils",
+   "stem": "Arkwell",
+   "suffix": "Oils",
+   "category": "lubricants",
+   "segment": "engine-oil",
+   "country": "Nivara",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "anton",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S178",
+   "name": "Xentra Couriers",
+   "stem": "Xentra",
+   "suffix": "Couriers",
+   "category": "logistics",
+   "segment": "courier",
+   "country": "Ardenne",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S179",
+   "name": "Nuvex Land",
+   "stem": "Nuvex",
+   "suffix": "Land",
+   "category": "property",
+   "segment": "developer",
+   "country": "Nivara",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "mountain",
+    "font": "montserrat-semibold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S180",
+   "name": "Radvik Athletic",
+   "stem": "Radvik",
+   "suffix": "Athletic",
+   "category": "apparel and sportswear",
+   "segment": "sportswear",
+   "country": "Nivara",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "stripes",
+    "font": "archivo-black",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S181",
+   "name": "Kelburne Stores",
+   "stem": "Kelburne",
+   "suffix": "Stores",
+   "category": "retail",
+   "segment": "supermarket",
+   "country": "Nivara",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S182",
+   "name": "Fendrava Oil",
+   "stem": "Fendrava",
+   "suffix": "Oil",
+   "category": "energy and fuel",
+   "segment": "fuel-retail",
+   "country": "Nivara",
+   "size": "S",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "anton",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S183",
+   "name": "Pivra Volt",
+   "stem": "Pivra",
+   "suffix": "Volt",
+   "category": "soft and energy drinks",
+   "segment": "energy-drink",
+   "country": "Asterra",
+   "size": "S",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "anton",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S184",
+   "name": "Irenvo Fibre",
+   "stem": "Irenvo",
+   "suffix": "Fibre",
+   "category": "telecoms",
+   "segment": "telecom-infra",
+   "country": "Caldria",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "inter-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S185",
+   "name": "Foxton Resorts",
+   "stem": "Foxton",
+   "suffix": "Resorts",
+   "category": "hotels and leisure",
+   "segment": "resorts",
+   "country": "Nivara",
+   "size": "S",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "leaf",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S186",
+   "name": "Quarrel Secure",
+   "stem": "Quarrel",
+   "suffix": "Secure",
+   "category": "software",
+   "segment": "cybersecurity",
+   "country": "Nivara",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "shield",
+    "font": "fira-xbold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S187",
+   "name": "Belmora Mutual",
+   "stem": "Belmora",
+   "suffix": "Mutual",
+   "category": "insurance",
+   "segment": "insurer",
+   "country": "Nivara",
+   "size": "S",
+   "logo": {
+    "layout": "inline",
+    "emblem": "roof",
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S188",
+   "name": "Lumaro Trust",
+   "stem": "Lumaro",
+   "suffix": "Trust",
+   "category": "banking and payments",
+   "segment": "retail-bank",
+   "country": "Meridia",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S189",
+   "name": "Ormond Connect",
+   "stem": "Ormond",
+   "suffix": "Connect",
+   "category": "telecoms",
+   "segment": "mobile-network",
+   "country": "Veloria",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "orbit",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S190",
+   "name": "Arvanel Freight",
+   "stem": "Arvanel",
+   "suffix": "Freight",
+   "category": "logistics",
+   "segment": "freight",
+   "country": "Ilyon",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S191",
+   "name": "Fonti Outdoor",
+   "stem": "Fonti",
+   "suffix": "Outdoor",
+   "category": "apparel and sportswear",
+   "segment": "outdoor-gear",
+   "country": "Tavora",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "mountain",
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S192",
+   "name": "Nerovia Electronics",
+   "stem": "Nerovia",
+   "suffix": "Electronics",
+   "category": "consumer electronics",
+   "segment": "electronics",
+   "country": "Meridia",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "ring",
+    "font": "montserrat-xbold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S193",
+   "name": "Jasper Travel",
+   "stem": "Jasper",
+   "suffix": "Travel",
+   "category": "airlines and travel",
+   "segment": "travel-booking",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "dmsans-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S194",
+   "name": "Whitmoor Couture",
+   "stem": "Whitmoor",
+   "suffix": "Couture",
+   "category": "watches and luxury",
+   "segment": "fashion-house",
+   "country": "Caldria",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "leaf",
+    "font": "crimson-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.22
+   }
+  },
+  {
+   "id": "S195",
+   "name": "Perrault Wallet",
+   "stem": "Perrault",
+   "suffix": "Wallet",
+   "category": "banking and payments",
+   "segment": "payments-app",
+   "country": "Aurelia",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "spark",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S196",
+   "name": "Mirovane Foods",
+   "stem": "Mirovane",
+   "suffix": "Foods",
+   "category": "food",
+   "segment": "packaged-food",
+   "country": "Veyra",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "sun",
+    "font": "bitter-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S197",
+   "name": "Everly Utilities",
+   "stem": "Everly",
+   "suffix": "Utilities",
+   "category": "utilities",
+   "segment": "water-utility",
+   "country": "Meridia",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.08
+   }
+  },
+  {
+   "id": "S198",
+   "name": "Nesbit Mutual",
+   "stem": "Nesbit",
+   "suffix": "Mutual",
+   "category": "insurance",
+   "segment": "insurer",
+   "country": "Caldria",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S199",
+   "name": "Nelvora Oil",
+   "stem": "Nelvora",
+   "suffix": "Oil",
+   "category": "energy and fuel",
+   "segment": "fuel-retail",
+   "country": "Ilyon",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S200",
+   "name": "Gelko Industries",
+   "stem": "Gelko",
+   "suffix": "Industries",
+   "category": "construction and engineering",
+   "segment": "engineering",
+   "country": "Meridia",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S201",
+   "name": "Vickery Shop",
+   "stem": "Vickery",
+   "suffix": "Shop",
+   "category": "retail",
+   "segment": "marketplace",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S202",
+   "name": "Fluxen Press",
+   "stem": "Fluxen",
+   "suffix": "Press",
+   "category": "media and streaming",
+   "segment": "news-media",
+   "country": "Veloria",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "gelasio-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S203",
+   "name": "Morvek Stream",
+   "stem": "Morvek",
+   "suffix": "Stream",
+   "category": "media and streaming",
+   "segment": "streaming",
+   "country": "Aurelia",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "play",
+    "font": "montserrat-xbold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S204",
+   "name": "Pennyfold Mobile",
+   "stem": "Pennyfold",
+   "suffix": "Mobile",
+   "category": "telecoms",
+   "segment": "mobile-network",
+   "country": "Aurelia",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "wave",
+    "font": "dmsans-bold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S205",
+   "name": "Ivanor Oils",
+   "stem": "Ivanor",
+   "suffix": "Oils",
+   "category": "lubricants",
+   "segment": "engine-oil",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S206",
+   "name": "Valewick Fibre",
+   "stem": "Valewick",
+   "suffix": "Fibre",
+   "category": "telecoms",
+   "segment": "telecom-infra",
+   "country": "Caldris",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "hex",
+    "font": "fira-semibold",
+    "case": "lower",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S207",
+   "name": "Hexora Suites",
+   "stem": "Hexora",
+   "suffix": "Suites",
+   "category": "hotels and leisure",
+   "segment": "hotel-group",
+   "country": "Tavora",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "gelasio-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S208",
+   "name": "Iravel Airlines",
+   "stem": "Iravel",
+   "suffix": "Airlines",
+   "category": "airlines and travel",
+   "segment": "airline",
+   "country": "Eldwyn",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "arcs",
+    "font": "montserrat-semibold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S209",
+   "name": "Tavenna Semiconductor",
+   "stem": "Tavenna",
+   "suffix": "Semiconductor",
+   "category": "hardware and chips",
+   "segment": "chipmaker",
+   "country": "Caldris",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "chevrons",
+    "font": "inter-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S210",
+   "name": "Garland Systems",
+   "stem": "Garland",
+   "suffix": "Systems",
+   "category": "software",
+   "segment": "enterprise-soft",
+   "country": "Sahari",
+   "size": "L",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "orbit",
+    "font": "inter-semibold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S211",
+   "name": "Yewdale Crisp",
+   "stem": "Yewdale",
+   "suffix": "Crisp",
+   "category": "food",
+   "segment": "snacks",
+   "country": "Caldris",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "sun",
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S212",
+   "name": "Ralto Solar",
+   "stem": "Ralto",
+   "suffix": "Solar",
+   "category": "energy and fuel",
+   "segment": "renewables",
+   "country": "Rovinia",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "leaf",
+    "font": "poppins-medium",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S213",
+   "name": "Kolvi Bazaar",
+   "stem": "Kolvi",
+   "suffix": "Bazaar",
+   "category": "retail",
+   "segment": "marketplace",
+   "country": "Caldris",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "poppins-bold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S214",
+   "name": "Sundara Build",
+   "stem": "Sundara",
+   "suffix": "Build",
+   "category": "construction and engineering",
+   "segment": "construction",
+   "country": "Norvale",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S215",
+   "name": "Fallowell Studios",
+   "stem": "Fallowell",
+   "suffix": "Studios",
+   "category": "games",
+   "segment": "game-publisher",
+   "country": "Skeld",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "montserrat-xbold-it",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  },
+  {
+   "id": "S216",
+   "name": "Emberwell Drinks",
+   "stem": "Emberwell",
+   "suffix": "Drinks",
+   "category": "soft and energy drinks",
+   "segment": "soft-drink",
+   "country": "Skeld",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "archivo-black",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S217",
+   "name": "Fiorel Properties",
+   "stem": "Fiorel",
+   "suffix": "Properties",
+   "category": "property",
+   "segment": "developer",
+   "country": "Aurelia",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "cardo-bold",
+    "case": "upper",
+    "suffix": false,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S218",
+   "name": "Uvira Freight",
+   "stem": "Uvira",
+   "suffix": "Freight",
+   "category": "logistics",
+   "segment": "freight",
+   "country": "Tavora",
+   "size": "L",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "fira-xbold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S219",
+   "name": "Wexford Trust",
+   "stem": "Wexford",
+   "suffix": "Trust",
+   "category": "banking and payments",
+   "segment": "retail-bank",
+   "country": "Noctis",
+   "size": "L",
+   "logo": {
+    "layout": "inline",
+    "emblem": "bars",
+    "font": "montserrat-semibold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.14
+   }
+  },
+  {
+   "id": "S220",
+   "name": "Dunmoor Data",
+   "stem": "Dunmoor",
+   "suffix": "Data",
+   "category": "software",
+   "segment": "cloud",
+   "country": "Pelagos",
+   "size": "L",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "inter-semibold",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S221",
+   "name": "Zephiro Escapes",
+   "stem": "Zephiro",
+   "suffix": "Escapes",
+   "category": "hotels and leisure",
+   "segment": "resorts",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "sun",
+    "font": "poppins-bold",
+    "case": "title",
+    "suffix": false,
+    "tracking": 0.0
+   }
+  },
+  {
+   "id": "S222",
+   "name": "Cobaltgate TV",
+   "stem": "Cobaltgate",
+   "suffix": "TV",
+   "category": "media and streaming",
+   "segment": "streaming",
+   "country": "Bellarion",
+   "size": "M",
+   "logo": {
+    "layout": "stacked",
+    "emblem": "spark",
+    "font": "inter-black",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S223",
+   "name": "Eastmoor Devices",
+   "stem": "Eastmoor",
+   "suffix": "Devices",
+   "category": "hardware and chips",
+   "segment": "computers",
+   "country": "Skeld",
+   "size": "M",
+   "logo": {
+    "layout": "inline",
+    "emblem": "grid",
+    "font": "inter-black",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S224",
+   "name": "Senno Sport",
+   "stem": "Senno",
+   "suffix": "Sport",
+   "category": "apparel and sportswear",
+   "segment": "sportswear",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "boxed",
+    "emblem": null,
+    "font": "anton",
+    "case": "title",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S225",
+   "name": "Zentik Atelier",
+   "stem": "Zentik",
+   "suffix": "Atelier",
+   "category": "watches and luxury",
+   "segment": "fashion-house",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "rule",
+    "emblem": null,
+    "font": "crimson-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.28
+   }
+  },
+  {
+   "id": "S226",
+   "name": "Kasmer Wallet",
+   "stem": "Kasmer",
+   "suffix": "Wallet",
+   "category": "banking and payments",
+   "segment": "payments-app",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "inter-semibold",
+    "case": "lower",
+    "suffix": true,
+    "tracking": 0.04
+   }
+  },
+  {
+   "id": "S227",
+   "name": "Veltrix Gear",
+   "stem": "Veltrix",
+   "suffix": "Gear",
+   "category": "apparel and sportswear",
+   "segment": "outdoor-gear",
+   "country": "Ilyon",
+   "size": "M",
+   "logo": {
+    "layout": "wordmark",
+    "emblem": null,
+    "font": "bitter-bold",
+    "case": "upper",
+    "suffix": true,
+    "tracking": 0.1
+   }
+  }
+ ],
+ "deals": {
+  "T1": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S001",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S002",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S003",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S004",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S005",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S006",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S007",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S008",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S009",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S010",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S011",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S012",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S013",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S014",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S015",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S016",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap left",
+     "sponsor": "S017",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap right",
+     "sponsor": "S018",
+     "size": "S"
+    },
+    {
+     "spot": "mirror left",
+     "sponsor": "S019",
+     "size": "S"
+    },
+    {
+     "spot": "mirror right",
+     "sponsor": "S020",
+     "size": "S"
+    },
+    {
+     "spot": "rear impact structure",
+     "sponsor": "S021",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge left",
+     "sponsor": "S022",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge right",
+     "sponsor": "S023",
+     "size": "S"
+    }
+   ],
+   "unsold": []
+  },
+  "T2": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S024",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S025",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S026",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S027",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S028",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S029",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S030",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S031",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S032",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S033",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S034",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S035",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S036",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S037",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S038",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S039",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap left",
+     "sponsor": "S040",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap right",
+     "sponsor": "S041",
+     "size": "S"
+    },
+    {
+     "spot": "mirror left",
+     "sponsor": "S042",
+     "size": "S"
+    },
+    {
+     "spot": "mirror right",
+     "sponsor": "S043",
+     "size": "S"
+    },
+    {
+     "spot": "rear impact structure",
+     "sponsor": "S044",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge left",
+     "sponsor": "S045",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge right",
+     "sponsor": "S046",
+     "size": "S"
+    }
+   ],
+   "unsold": []
+  },
+  "T3": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S047",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S048",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S049",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S050",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S051",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S052",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S053",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S054",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S055",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S056",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S057",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S058",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S059",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S060",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S061",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S062",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap left",
+     "sponsor": "S063",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap right",
+     "sponsor": "S064",
+     "size": "S"
+    },
+    {
+     "spot": "mirror left",
+     "sponsor": "S065",
+     "size": "S"
+    },
+    {
+     "spot": "mirror right",
+     "sponsor": "S066",
+     "size": "S"
+    },
+    {
+     "spot": "rear impact structure",
+     "sponsor": "S067",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge left",
+     "sponsor": "S068",
+     "size": "S"
+    }
+   ],
+   "unsold": [
+    "floor edge right"
+   ]
+  },
+  "T4": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S069",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S070",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S071",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S072",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S073",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S074",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S075",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S076",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S077",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S078",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S079",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S080",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S081",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S082",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S083",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S084",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap left",
+     "sponsor": "S085",
+     "size": "S"
+    }
+   ],
+   "unsold": [
+    "front-wing flap right",
+    "mirror left",
+    "mirror right",
+    "rear impact structure",
+    "floor edge left",
+    "floor edge right"
+   ]
+  },
+  "T5": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S086",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S087",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S088",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S089",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S090",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S091",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S092",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S093",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S094",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S095",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S096",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S097",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S098",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S099",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S100",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S101",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap left",
+     "sponsor": "S102",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap right",
+     "sponsor": "S103",
+     "size": "S"
+    },
+    {
+     "spot": "mirror left",
+     "sponsor": "S104",
+     "size": "S"
+    },
+    {
+     "spot": "mirror right",
+     "sponsor": "S105",
+     "size": "S"
+    },
+    {
+     "spot": "rear impact structure",
+     "sponsor": "S106",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge left",
+     "sponsor": "S107",
+     "size": "S"
+    }
+   ],
+   "unsold": [
+    "floor edge right"
+   ]
+  },
+  "T6": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S108",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S109",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S110",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S111",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S112",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S113",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S114",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S115",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S116",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S117",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S118",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S119",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S120",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S121",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S122",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S123",
+     "size": "S"
+    }
+   ],
+   "unsold": [
+    "front-wing flap left",
+    "front-wing flap right",
+    "mirror left",
+    "mirror right",
+    "rear impact structure",
+    "floor edge left",
+    "floor edge right"
+   ]
+  },
+  "T7": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S124",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S125",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S126",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S127",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S128",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S129",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S130",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S131",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S132",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S133",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S134",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S135",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S136",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S137",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S138",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S139",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap left",
+     "sponsor": "S140",
+     "size": "S"
+    },
+    {
+     "spot": "front-wing flap right",
+     "sponsor": "S141",
+     "size": "S"
+    },
+    {
+     "spot": "mirror left",
+     "sponsor": "S142",
+     "size": "S"
+    },
+    {
+     "spot": "mirror right",
+     "sponsor": "S143",
+     "size": "S"
+    },
+    {
+     "spot": "rear impact structure",
+     "sponsor": "S144",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge left",
+     "sponsor": "S145",
+     "size": "S"
+    },
+    {
+     "spot": "floor edge right",
+     "sponsor": "S146",
+     "size": "S"
+    }
+   ],
+   "unsold": []
+  },
+  "T8": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S147",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S148",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S149",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S150",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S151",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S152",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S153",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S154",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S155",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S156",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S157",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S158",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S159",
+     "size": "S"
+    }
+   ],
+   "unsold": [
+    "rear-wing beam",
+    "sidepod front left",
+    "sidepod front right",
+    "front-wing flap left",
+    "front-wing flap right",
+    "mirror left",
+    "mirror right",
+    "rear impact structure",
+    "floor edge left",
+    "floor edge right"
+   ]
+  },
+  "T9": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S160",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S161",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S162",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S163",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S164",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S165",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S166",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S167",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S168",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S169",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S170",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S171",
+     "size": "S"
+    }
+   ],
+   "unsold": [
+    "shark fin right",
+    "rear-wing beam",
+    "sidepod front left",
+    "sidepod front right",
+    "front-wing flap left",
+    "front-wing flap right",
+    "mirror left",
+    "mirror right",
+    "rear impact structure",
+    "floor edge left",
+    "floor edge right"
+   ]
+  },
+  "T10": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S172",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S173",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S174",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S175",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S176",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S177",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S178",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S179",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S180",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S181",
+     "size": "M"
+    },
+    {
+     "spot": "halo",
+     "sponsor": "S182",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin left",
+     "sponsor": "S183",
+     "size": "S"
+    },
+    {
+     "spot": "shark fin right",
+     "sponsor": "S184",
+     "size": "S"
+    },
+    {
+     "spot": "rear-wing beam",
+     "sponsor": "S185",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front left",
+     "sponsor": "S186",
+     "size": "S"
+    },
+    {
+     "spot": "sidepod front right",
+     "sponsor": "S187",
+     "size": "S"
+    }
+   ],
+   "unsold": [
+    "front-wing flap left",
+    "front-wing flap right",
+    "mirror left",
+    "mirror right",
+    "rear impact structure",
+    "floor edge left",
+    "floor edge right"
+   ]
+  },
+  "B1": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S188",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S189",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S190",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S191",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S192",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S193",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S194",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S195",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S196",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S197",
+     "size": "M"
+    }
+   ],
+   "unsold": []
+  },
+  "B2": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S198",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S199",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S200",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S201",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S202",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S203",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S204",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S205",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S206",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S207",
+     "size": "M"
+    }
+   ],
+   "unsold": []
+  },
+  "B3": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S208",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S209",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S210",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S211",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S212",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S213",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S214",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S215",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S216",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S217",
+     "size": "M"
+    }
+   ],
+   "unsold": []
+  },
+  "B4": {
+   "deals": [
+    {
+     "spot": "left sidepod",
+     "sponsor": "S218",
+     "size": "L"
+    },
+    {
+     "spot": "right sidepod",
+     "sponsor": "S219",
+     "size": "L"
+    },
+    {
+     "spot": "engine cover",
+     "sponsor": "S220",
+     "size": "L"
+    },
+    {
+     "spot": "nose top",
+     "sponsor": "S221",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate left",
+     "sponsor": "S222",
+     "size": "M"
+    },
+    {
+     "spot": "front-wing endplate right",
+     "sponsor": "S223",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate left",
+     "sponsor": "S224",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing endplate right",
+     "sponsor": "S225",
+     "size": "M"
+    },
+    {
+     "spot": "rear-wing top",
+     "sponsor": "S226",
+     "size": "M"
+    },
+    {
+     "spot": "airbox",
+     "sponsor": "S227",
+     "size": "M"
+    }
+   ],
+   "unsold": []
+  }
+ },
+ "teamBrand": {
+  "emblem": [
+   "nose cone, both sides",
+   "front-wing centre section"
+  ],
+  "lockup": [
+   "cockpit side panel, both sides, under the mirror"
+  ]
+ }
+}

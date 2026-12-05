@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Vessanti Corse". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: deep claret red (#7C1A33). Second colour: cream (#E8D9B0). Accent colour: antique gold (#D4A63A).
+
+PAINT LAYOUT. Claret on nose, engine cover and sidepods; one cream stripe at a slant across each sidepod; gold pinstripe outlines and number roundels.
+
+FINISH. High-gloss clear coat with sharp reflections and bright highlights.
+
+NUMBERS. White digits on a dark claret panel, on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Broad and muscular, mid rake, a slightly short wheelbase.
+- Nose: Thumb-tip nose with a large inlet at the tip.
+- Front wing: Scalloped outer elements and a wide footplate.
+- Sidepods: Tall rectangular inlets with a moderate undercut and a curled shoulder vane.
+- Bargeboards: Dense cluster with a large delta winglet.
+- Engine cover: Big shark fin and a hooped T-wing.
+- Rear wing: Wide, scalloped endplates and a small monkey-seat winglet below.
+- Details: Cooling outlet slots behind the rear wheels.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

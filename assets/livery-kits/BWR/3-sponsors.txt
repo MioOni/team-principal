@@ -1,0 +1,29 @@
+Attached: (1) the "Brightwater Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
+
+SPONSOR LOGOS. The sheet shows 12 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: a lightning bolt above the word "Alvento" in a clean geometric sans-serif with "SOLAR" in small spaced capitals beneath
+2. right sidepod: the word "Esperon" in a clean geometric sans-serif with "DEVICES" in small spaced capitals beneath, with a ring with a dot to its left
+3. engine cover: the word "orsino" in a clean geometric sans-serif, with a ring with an orbiting dot to its left
+
+Medium spots:
+4. nose top: the word "synthara" in a classical serif, with a house shape to its left
+5. front-wing endplate left: the word "STERLING" in a heavy condensed sans-serif inside a thin rounded rectangle outline with "CHARGE" in small spaced capitals beneath
+6. front-wing endplate right: the word "PENDRAY" in a heavy italic sans-serif inside a thin rounded rectangle outline with "INTERACTIVE" in small spaced capitals beneath
+7. rear-wing endplate left: the word "Brynex" in a classical serif
+8. rear-wing endplate right: the word "DANVERE" in a wide heavy sans-serif, with a ring with a dot to its left
+9. rear-wing top: the word "vellana" in a clean geometric sans-serif with a thick underline with "SODA" in small spaced capitals beneath
+10. airbox: the word "Olvera" in a clean geometric sans-serif with "MEDICAL" in small spaced capitals beneath, with a ring with an orbiting dot to its left
+
+Small spots:
+11. halo: the word "BRINDLE" in a wide heavy sans-serif with "GROUP" in small spaced capitals beneath, with a hexagon outline with a dot to its left
+12. shark fin left: the word "kalmera" in a clean geometric sans-serif, with a leaf outline with a stem to its left
+
+LEAVE PLAIN (no sponsor): shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+
+OUTPUT. One image with all five views, framed like image (1), no watermark.

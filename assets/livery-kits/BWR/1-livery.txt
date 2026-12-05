@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Brightwater Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: cyan (#43C6F0). Second colour: deep navy (#0D2B45). Accent colour: amber (#FF9F1C).
+
+PAINT LAYOUT. Cyan from nose to tail; navy lower body and rear wing; amber on the front-wing tips and the number panel.
+
+FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
+
+NUMBERS. Dark navy digits inside a white roundel (the base colour is light), on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Clean and conservative, mid rake.
+- Nose: Standard thumb nose.
+- Front wing: Four elements, flat plain endplates.
+- Sidepods: Plain with a small inlet; narrow cooling outlets that look bought in.
+- Bargeboards: Standard two-piece set.
+- Engine cover: Plain shark fin, no T-wing.
+- Rear wing: Plain endplates and a simple mount.
+- Details: Parts that clearly came from a partner: a slightly different fairing style at the front.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

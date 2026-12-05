@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Pallas Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: white (#F3F5F8). Second colour: light violet (#8E74E6). Accent colour: deep violet (#3B1E8C).
+
+PAINT LAYOUT. White body; a light-violet diagonal wedge on the sidepods and nose tip; dark violet on the wing endplates, a family link to Halvane.
+
+FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
+
+NUMBERS. Deep-violet digits (the base colour is white), on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Borrowed and busy: a year-old, cheaper copy of a bigger team's concept, mid rake.
+- Nose: Curved finger nose with a pylon pair.
+- Front wing: Four elements, endplates with a single slot.
+- Sidepods: Narrow S-curve, with louvres cut into the flank.
+- Bargeboards: Extra small winglets stacked above the main vanes.
+- Engine cover: Curved shark fin with a rounded top and no T-wing.
+- Rear wing: Endplates with one slot; single central pillar.
+- Details: A visible seam where last year's floor meets this year's body.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

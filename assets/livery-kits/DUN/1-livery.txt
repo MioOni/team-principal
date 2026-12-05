@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Dunmere Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: chocolate brown (#8A5A2B). Second colour: sand (#E8DCC8). Accent colour: azure blue (#1E88C8).
+
+PAINT LAYOUT. Brown upper body; sand lower body and rear wing; one thin double azure stripe, an old-fashioned touch.
+
+FINISH. High-gloss clear coat with sharp reflections and bright highlights.
+
+NUMBERS. White digits, on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Old-fashioned and narrow, low rake.
+- Nose: High, narrow nose.
+- Front wing: Three elements, minimal slits, small endplates.
+- Sidepods: Short with large visible cooling louvres on top; flat flanks.
+- Bargeboards: A single simple vane.
+- Engine cover: Small shark fin; no T-wing.
+- Rear wing: Plain straight endplates; one central pillar.
+- Details: Long, flat, empty panels that suit sponsor decals.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

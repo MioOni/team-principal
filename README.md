@@ -66,7 +66,7 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/18-experience-and-business-design.md` | Experience and business: onboarding with hats handed over by delegation, challenge by team with timing-only assists, information design and UI language, accessibility against the Basic tier, full-state saves with export and Steam Auto-Cloud, **extensive modding in four tiers (data, assets with livery skins, UI as data, scripts after launch) with a Customise screen and a mod kit**, platforms and performance budget, a $20 price, a free first-season demo, name, licence and age rating (draft v1.2; no open questions) |
 | `docs/19-management-prototype-design.md` | Management prototype: a thin playable test of the between-race loop (the owner's "small moments") before slice 2, the weekend time budget (about 90 minutes), and a sacking with a way back (draft v1.1; no open questions) |
 | `docs/20-visual-world-design.md` | Visual world: living circuits (biome and signature scenery, a life layer), team campuses that show facility stars and construction, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people (draft v1.1; accepted 23:58, no open questions) |
-| `docs/21-team-identities-design.md` | Team identities: names, codes, three colours each (checked under colour-blindness simulation), histories and car-shape signatures for the ten set teams and four bench identities, and the livery prompts (draft v1, 6 Dec; batch 15 open) |
+| `docs/21-team-identities-design.md` | Team identities: names, codes, three colours each (checked under colour-blindness simulation), histories and car-shape signatures for the ten set teams and four bench identities, the livery prompts, and (section 7a) the team logos, 227 invented sponsors and the three-step prompts with files to attach (draft v1, 6 Dec; batch 15 open) |
 
 ## Layout
 
@@ -78,7 +78,12 @@ src/render3d/   3D aerial race view (default) and later the driver cameras (Thre
 src/render2d/   flat map fallback, only if the benchmark shows we need it
 src/ui/         management screens, pit wall, menus
 data/tracks/    fictional circuits as built files (track-v1); design/ holds the design sheets they are built from; drafts/ holds the 22 raw ChatGPT circuits, reference only
-assets/mockups/ concept art and UI mockups (reference only, see its README)
+assets/mockups/ concept art and UI mockups (reference only, see its README); livery-prompts.md holds the three-step prompts for each team
+assets/livery-kits/ one folder per team: logo, emblem, sponsor sheet (23 spots) and the three prompts (draft kit, doc 21 section 7a; its README lists every sponsor)
+data/world/drafts/ draft world data: team-identities.json, sponsors.json (227 invented sponsors and the deals), real-brand-blocklist.json
+scripts/brand-kit/ draws the team logos and sponsor logos in code (Python, open-licence fonts outlined) and writes the kits
+scripts/design-gen/ regenerates doc 21 and the livery prompts from the data (python3 scripts/design-gen/gen21.py [--zip file.zip])
+scripts/check-*.ts checks for the draft data (team identities, sponsors); part of scripts/check.sh
 docs/           design, research, architecture, roadmap
 ```
 

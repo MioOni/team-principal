@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Ravenscar Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: bright orange (#FF5F1F). Second colour: petrol blue (#0F4C5C). Accent colour: cream (#FFE9C7).
+
+PAINT LAYOUT. Orange upper body; petrol blue lower body, split by one long sweeping curve behind the cockpit; one cream pinstripe along the curve.
+
+FINISH. High-gloss clear coat with sharp reflections and bright highlights.
+
+NUMBERS. White digits, on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Wide and flat, very narrow tail, tall coke-bottle.
+- Nose: Short, blunt nose with a tiny tip.
+- Front wing: Plain, bold shape with large endplates and few slits.
+- Sidepods: Small round inlets high on the flank, like periscopes, with a deep undercut.
+- Bargeboards: Two tall plain vanes.
+- Engine cover: Very short, tapered like a dorsal ridge; shark fin with a Gurney-style trim.
+- Rear wing: Large central pylon and a split beam wing.
+- Details: No visible S-duct; air exits behind the front wheels.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

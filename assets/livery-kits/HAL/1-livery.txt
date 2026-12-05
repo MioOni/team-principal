@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Halvane Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: deep violet (#3B1E8C). Second colour: hot pink (#FF3D81). Accent colour: bright aqua (#12E0D0).
+
+PAINT LAYOUT. Violet body; hot-pink angular wedges on the sidepod front and the rear-wing lower plate; one thin aqua line on the wing edges.
+
+FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
+
+NUMBERS. White digits, on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Pointy and aggressive, high rake, sharp edges.
+- Nose: Hollow-tip nose with a nostril slot and two pylons.
+- Front wing: Arrow-shaped cut-outs in the endplates and a very high-downforce flap stack.
+- Sidepods: Narrow, steep, with a pronounced S-curve and twin cooling gills on the flank.
+- Bargeboards: Tall vertical fins with a notch near the floor.
+- Engine cover: Short engine cover with a tall flat-topped shark fin; no T-wing.
+- Rear wing: Twin-pillar mount with a deep central cut-out.
+- Details: Pullrod rear suspension fairings visible over the gearbox.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

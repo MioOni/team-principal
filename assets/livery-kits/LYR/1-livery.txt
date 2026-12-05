@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Lyra Motorsport". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: warm stone beige (#C9BFA9). Second colour: graphite grey (#2B2F36). Accent colour: electric blue (#2A6BFF).
+
+PAINT LAYOUT. Stone on nose top, engine cover and upper sidepods; graphite on lower sidepods, floor edge and wing endplates; one thin blue line along the sidepod shoulder and the wing edges.
+
+FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
+
+NUMBERS. Dark graphite digits inside a white roundel (the base colour is light), on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Long wheelbase, high rake, very low and smooth from nose to tail.
+- Nose: Slender tapered nose, no thumb bump, with a visible S-duct slot under the tip.
+- Front wing: Five elements with tall, curved endplates and a stack of small downwash slits.
+- Sidepods: Shallow wide inlets, extreme undercut and a very tight waist behind them.
+- Bargeboards: Tall three-piece flow conditioners, each vane curved at the top.
+- Engine cover: Very long and smooth; small low fin and a separate T-wing on its own pillar.
+- Rear wing: Low and raked, three elements, rounded endplates.
+- Details: Narrow tail, pushrod front suspension fairings, no louvres on the flanks.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

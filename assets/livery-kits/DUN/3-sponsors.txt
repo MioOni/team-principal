@@ -1,0 +1,33 @@
+Attached: (1) the "Dunmere Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
+
+SPONSOR LOGOS. The sheet shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "QUENBY" in a light, wide-spaced sans-serif
+2. right sidepod: the word "Lytrix" in a clean geometric sans-serif, with a hexagon outline with a dot to its left
+3. engine cover: the word "montrel" in a clean geometric sans-serif with "AIRWAYS" in small spaced capitals beneath, with a triangle with a cut-out to its left
+
+Medium spots:
+4. nose top: the word "Novaria" in a wide heavy sans-serif with a thick underline
+5. front-wing endplate left: four rounded squares above the word "Ulmo" in a clean geometric sans-serif
+6. front-wing endplate right: the word "ARKWELL" in a heavy condensed sans-serif inside a thin rounded rectangle outline with "OILS" in small spaced capitals beneath
+7. rear-wing endplate left: the word "XENTRA" in a wide heavy sans-serif with a thick underline
+8. rear-wing endplate right: a mountain peak above the word "NUVEX" in a clean geometric sans-serif
+9. rear-wing top: the word "Radvik" in a wide heavy sans-serif, with three slanted stripes to its left
+10. airbox: the word "KELBURNE" in a wide heavy sans-serif inside a thin rounded rectangle outline with "STORES" in small spaced capitals beneath
+
+Small spots:
+11. halo: the word "FENDRAVA" in a heavy condensed sans-serif with "OIL" in small spaced capitals beneath
+12. shark fin left: the word "PIVRA" in a heavy condensed sans-serif inside a thin rounded rectangle outline with "VOLT" in small spaced capitals beneath
+13. shark fin right: the word "Irenvo" in a clean geometric sans-serif with "FIBRE" in small spaced capitals beneath, with four rounded squares to its left
+14. rear-wing beam: a leaf outline with a stem above the word "Foxton" in a clean geometric sans-serif
+15. sidepod front left: the word "Quarrel" in a wide heavy sans-serif, with a shield outline with a dot to its left
+16. sidepod front right: the word "BELMORA" in a classical serif, with a house shape to its left
+
+LEAVE PLAIN (no sponsor): front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+
+OUTPUT. One image with all five views, framed like image (1), no watermark.

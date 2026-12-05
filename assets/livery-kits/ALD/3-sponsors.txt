@@ -1,0 +1,25 @@
+Attached: (1) the "Aldermoor Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
+
+SPONSOR LOGOS. The sheet shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "LUMARO" in a clean geometric sans-serif
+2. right sidepod: the word "Ormond" in a clean geometric sans-serif with "CONNECT" in small spaced capitals beneath, with a ring with an orbiting dot to its left
+3. engine cover: the word "ARVANEL" in a wide heavy sans-serif inside a thin rounded rectangle outline
+
+Medium spots:
+4. nose top: the word "FONTI" in a wide heavy sans-serif with "OUTDOOR" in small spaced capitals beneath, with a mountain peak to its left
+5. front-wing endplate left: the word "Nerovia" in a wide heavy sans-serif with "ELECTRONICS" in small spaced capitals beneath, with a ring with a dot to its left
+6. front-wing endplate right: the word "jasper" in a clean geometric sans-serif with "TRAVEL" in small spaced capitals beneath
+7. rear-wing endplate left: a leaf outline with a stem above the word "Whitmoor" in a classical serif
+8. rear-wing endplate right: the word "Perrault" in a clean geometric sans-serif with "WALLET" in small spaced capitals beneath, with a four-point star to its left
+9. rear-wing top: the word "mirovane" in a slab serif with "FOODS" in small spaced capitals beneath, with a small sun with rays to its left
+10. airbox: the word "Everly" in a clean geometric sans-serif with "UTILITIES" in small spaced capitals beneath
+
+LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+
+OUTPUT. One image with all five views, framed like image (1), no watermark.

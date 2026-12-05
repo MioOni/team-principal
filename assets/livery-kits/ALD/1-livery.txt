@@ -1,0 +1,15 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Aldermoor Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: purple (#7A3DB8). Second colour: pale lilac (#E9E2F2). Accent colour: amber (#FFB84D).
+
+PAINT LAYOUT. Purple body; pale lilac lower body; amber on the front-wing tips and number roundels.
+
+FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
+
+NUMBERS. White digits, on the nose and the engine cover. No other text.
+
+SHAPE. Do not change the car's shape. Only the paint changes.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

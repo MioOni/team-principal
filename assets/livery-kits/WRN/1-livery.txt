@@ -1,0 +1,24 @@
+Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Wren Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: deep teal (#0B7C79). Second colour: off-white (#F4F1E8). Accent colour: coral (#FF6B6B).
+
+PAINT LAYOUT. Teal body; a swoosh-shaped off-white block across the sidepod; coral on the nose tip and the front-wing flap edges.
+
+FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
+
+NUMBERS. White digits, on the nose and the engine cover. No other text.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Compact and tidy, short wheelbase, mild rake.
+- Nose: Short thumb nose with extended front-wing pillars that channel air under the nose.
+- Front wing: Four elements, plain rounded endplates.
+- Sidepods: Small round inlets, mild undercut, flat flanks.
+- Bargeboards: Modest, two-piece.
+- Engine cover: Low airbox; small plain shark fin, no T-wing.
+- Rear wing: Plain straight endplates, two pillars.
+- Details: No S-duct; a visible bump behind the front axle.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
