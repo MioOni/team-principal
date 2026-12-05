@@ -1,6 +1,6 @@
 # 12 Design finalisation: what is settled, what is open, and how we close it
 
-Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 04:40 with the answers to batch 2 and 11:55 with the answers to batch 3. Nothing here is built. It is the checklist for the design freeze (section 7).
+Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 04:40 with the answers to batch 2 and 11:55 with the answers to batch 3. Updated 5 Dec 19:09 with the owner's four answers to the gameplay discussion and a proposed round 7 (doc 19, a management prototype). Nothing here is built. It is the checklist for the design freeze (section 7).
 
 ## 1. What is settled
 
@@ -57,7 +57,7 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
 | Car development and power units (round 4, 5 Dec) | Twelve areas with spec levels, projects with true and predicted gains, aero testing allowance (flat in era 1, sliding scale in era 2), correlation breaks and verdicts, five facilities of one to five stars, four makers (a fifth possible in era 2, and your own power-unit programme) with contracts and an integration level, element mileage, allocations and grid penalties (`16`) | About +6 net, counted in the estimate below |
 
-The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1.1: onboarding, information components, accessibility, the save system, extensive modding with UI as data, asset packs, the Customise screen and the mod kit, determinism tests, desktop extras, the demo build and store preparation) adds about **+10.5 net** (range +8.5 to +12.5), which makes it about **71.5 to 91.5 sessions**. At 6 sessions a week that is about 12-15 weeks. These are placeholders until the freeze.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1.1: onboarding, information components, accessibility, the save system, extensive modding with UI as data, asset packs, the Customise screen and the mod kit, determinism tests, desktop extras, the demo build and store preparation) adds about **+10.5 net** (range +8.5 to +12.5), which makes it about **71.5 to 91.5 sessions**. At 6 sessions a week that is about 12-15 weeks. Round 7 (doc 19, proposed: a thin management prototype before slice 2 that folds in slice 2b) would add about **+1.0 to +1.8 net**, making it about **72.5 to 93 sessions**. These are placeholders until the freeze.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -87,7 +87,7 @@ The owner's list was numbered a little differently from mine, so I recorded each
 |---|---|---|---|
 | 1 | Identity strength | "The starting tiers should be a set thing, not drawn per save. Take the real F1 teams for example and categorise them as such" | Ten set teams, each an archetype of the real 2017 grid with a fixed starting tier (doc 13 section 3.3) |
 | 2 | Choosing the grid | "A set 10 teams with a few saved over in case a buyout happens" | No draw. Ten set teams; a **bench of four** takes over an entry in a buy-out; six designs parked; founders choose a bench or parked identity (doc 13 section 3) |
-| 3 | After a sacking | "Yes, you can still go unemployed throughout a season or two until you get an offer or not" | Offers, with up to two seasons unemployed, then the career ends (doc 13 section 5.3) |
+| 3 | After a sacking | "Yes, you can still go unemployed throughout a season or two until you get an offer or not" | Offers, with up to two seasons unemployed; the "then the career ends" part was superseded at 19:09 by a way back (section 6k) (doc 13 section 5.3) |
 | 4 | Era change allowance | Not named, so accepted as recommended | A limited next-era research allowance in seasons 3 and 4 |
 | 5 | Founder prize money | "They should get position prize money" | Founders get position-based prize money from the start; with no earlier finish the first-year payment is the last place's |
 | 6 | Dynasties | Yes | Accepted, no rubber-banding |
@@ -105,7 +105,7 @@ The owner's list was numbered a little differently from mine, so I recorded each
 |---|---|---|---|
 | 1 | People per save | "No, each seed needs to generate all the named characters where they will be at the start of every save, for consistency" | **A fixed starting cast.** Every named person (F1 drivers, reserves, academy, the ladder drivers, about 300 staff, owners, outlets, junior teams) and where they are is the same at the start of every save. A seeded generator makes the cast once from a canonical world seed and it is frozen as data (doc 13 section 3.5). The per-save seed drives everything after the start. Default I will use unless you object: visible and current skills are fixed; **hidden potential and development are drawn per save**, so scouting stays meaningful |
 | 2 | Bench of four and six parked designs; founders pick a bench or parked identity | Yes | Accepted (doc 13 section 3) |
-| 3 | Two seasons without an accepted offer ends the career | Yes | Accepted (doc 13 section 5.3) |
+| 3 | Two seasons without an accepted offer ends the career | Yes | Accepted (doc 13 section 5.3). **Superseded 5 Dec 19:09:** a sacking now has a way back and never ends the save (section 6k, doc 19 section 5) |
 | 4 | The ten archetypes as the set teams | Yes | Accepted (doc 13 section 3.3) |
 | 5 | Five junior series | Yes | Accepted (doc 13a section 3.1) |
 | 6 | "Formula supercar" means a Super Formula type series | Yes | Accepted |
@@ -228,6 +228,27 @@ Round 6 (doc 18) now has no open questions.
 | 4 | A mod kit (schemas, templates, validator, example packs, guide) under a permissive licence while the game stays all rights reserved; we neither ship, host nor promote real-name packs and the terms put responsibility on authors | Yes |
 | 5 | UI as data from slice 5: a card registry and layout files, the shipped layout is the base pack, stored text holds tokens not names, and a short list of required surfaces can be moved but not hidden (about 1.0 to 1.5 sessions in slice 5) | Yes |
 
+## 6k. Batch 13: the owner's answers to the gameplay discussion (5 Dec 2026, 19:09) and round 7 decisions (open)
+
+I asked four questions after batch 12. The answers, by number:
+
+| # | Question | Answer | Recorded as |
+|---|---|---|---|
+| 1 | The moment you picture: the pit wall on lap 40, or the quiet decisions between races? | "the small moments" | The between-race decisions are the core fantasy (doc 19 section 4); the race is the payoff |
+| 2 | How long should a race weekend take? | "the same length as an average f1 manager weekend takes" | About 90 minutes played in full, derived from F1 Manager 2022 guides because no 2024 measurement was found (doc 19 section 2) |
+| 3 | A thin playable management prototype before the full freeze? | "yes" | Doc 19 proposes it as slice 1b, before slice 2; it is built only on a separate "go prototype" |
+| 4 | What should getting sacked feel like? | "a story with a way back" | Doc 19 section 5 replaces the "two seasons unemployed ends the career" rule in doc 13 section 5.3 |
+
+Round 7 decisions (doc 19 section 8):
+
+| # | Decision | Recommended |
+|---|---|---|
+| 1 | The prototype: scope in doc 19 section 3.2, slice 1b before slice 2, folding in slice 2b, about 4.1 to 5.7 sessions, net about +1.0 to +1.8; built only on your "go prototype"; the freeze read-through waits until after its playtest | Yes |
+| 2 | Weekend length: about 90 minutes played in full, about 60 to 75 with the race-day hat delegated, with "simulate" options; please correct the number from your own play | Yes |
+| 3 | Sacking with a way back: no hard end; a short wilderness; a floor offer always arrives by the end of the first full season out; the old team can recall you; the costs stay | Yes |
+| 4 | Priority rule: if scope is cut, race-day depth goes before between-race breadth; about 60 issue templates by release | Yes |
+| 5 | After the playtest, change notes may alter numbers, the meeting catalogue and the issue mix in docs 08, 13, 14 and 17 without a new round; anything larger returns to you | Yes |
+
 ## 7. Design rounds, then the freeze
 
 | Round | Doc | Covers |
@@ -238,7 +259,8 @@ Round 6 (doc 18) now has no open questions.
 | 4 | 16 Car development and power units (**draft v3, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
 | 5 | 17 Race weekend (**draft v1.2, 5 Dec; no open questions**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
 | 6 | 18 Experience and business (**draft v1.2, 5 Dec; no open questions**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, extensive modding (data, assets, UI as data), platforms and performance budget, a $20 price, distribution and demo, name, licence, data licence, age rating |
+| 7 | 19 Management prototype (**draft v1, 5 Dec; batch 13 open**: `19-management-prototype-design.md`) | A thin playable test of the between-race loop before slice 2: slots, inbox with bands, delegation, four meetings, the debrief, the board; the weekend time budget; a sacking with a way back |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 
-**The freeze.** We call it frozen when: every area has a doc; every open question in docs 05, 07, 08, 09, 10, 11, 12 is answered or explicitly defaulted by you; a read-through finds no contradictions; the workplan has final sizes and exit criteria per slice; and you say "freeze". After that, design changes go through a written change note. Coding starts only on your "go".
+**The freeze.** We call it frozen when: every area has a doc; every open question in docs 05, 07, 08, 09, 10, 11, 12 is answered or explicitly defaulted by you; a read-through finds no contradictions; the workplan has final sizes and exit criteria per slice; and you say "freeze". After that, design changes go through a written change note. Coding starts only on your "go". **Process change proposed 5 Dec 19:09 (doc 19):** if you say yes to batch 13 item 1 and then "go prototype", the order is: build the thin management prototype (slice 1b), playtest it, write change notes, run the freeze read-through, then "freeze" and "go".

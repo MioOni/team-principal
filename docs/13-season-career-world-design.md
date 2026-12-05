@@ -17,6 +17,7 @@ Status: draft v2, 5 Dec 2026 (revised after the owner's answers of 11:55 to batc
 | The player can take over any of the ten set teams or found a new team (using a bench or parked identity) and choose its power-unit supplier; **founders get position-based prize money** | [owner] |
 | A **bigger driver market** with F2, F3, regional and a super-formula type series simulated in the background so young drivers and their pathway to F1 are visible | [owner] 11:55, see `13a` |
 | After a sacking you can stay **unemployed for a season or two** until an offer comes, or not | [owner] 11:55 |
+| **A sacking is a story with a way back**; it never ends the save (replaces the two-season end of the career) | [owner] 5 Dec 19:09, see `19` |
 | Accepted from batch 3: dynasties, no automatic buy-out of your team, named roles, a sixth hat, four media outlets, four pit-wall voices, a chief of staff from the start, a limited next-era research allowance | [owner] 11:55 |
 | No bankruptcy: a team in trouble is **bought out** and keeps racing | [owner] |
 | 20 rounds a year from 22 circuits, a fixed calendar with rotating slots | [owner] |
@@ -144,8 +145,14 @@ The real range is the same: owners who stay out of day-to-day work and owners wh
 
 **Era change.** A new era resets the objectives with one season of grace, as an owner who sees the whole grid reshuffled would expect (Williams' owner judged progress against the new rules [S]).
 
-### 5.3 After a sacking or a resignation [owner, D]
-You can be **unemployed for a season or two**. While you are, the world runs in season steps: your old team carries on under an AI principal, and you can read the news and keep your contacts, but you cannot manage a team. Offers arrive when a team has a vacancy and likes your reputation and fit; people who enjoyed working with you speak up for you, and people you treated badly do not. Your reputation drifts down slowly while you are out. You can take an offer or wait. **If no offer is taken within two seasons [D], the career ends** with its summary.
+### 5.3 After a sacking or a resignation [owner, D; revised 5 Dec 19:09]
+A sacking is **a story with a way back** [owner, 19:09]. It never ends the save; the career ends only when you retire from the menu and read the summary. Full rules in `19-management-prototype-design.md` section 5; in short:
+- **A wilderness of a season or two at most.** The world runs in season steps and your old team carries on under an AI principal. You cannot manage a team, but you read the news, keep your contacts and get a few skippable story cards a season.
+- **Offers follow reputation.** They arrive when a team has a vacancy and likes your reputation and fit. People who enjoyed working with you speak up for you; people you treated badly do not. Reputation drifts down slowly while you are out.
+- **A floor offer always comes** by the end of the first full season out: the weakest team on the grid, at a lower budget and with shorter board patience. This replaces the old rule that the career ends after two seasons without an accepted offer.
+- **The way back is earned.** Good results in a floor job rebuild reputation faster than it drifted down; your old team can call you back if its AI principal fails its objective for a set time; founding a team stays open. Staff contacts scatter on your departure, and the costs stay.
+
+*Superseded:* "If no offer is taken within two seasons [D], the career ends" (batch 4, item 3).
 
 ### 5.4 Career summary
 Titles, seasons, best finish, buy-outs seen, people you hired who went on to win, reputation, what changed the most. It is a saved record, not a score.
@@ -209,12 +216,14 @@ About **+5 sessions** in this round; roughly half a session of it is already ins
 5. Board confidence never jumps from "comfortable" to "sacked" without at least one visible step.
 6. After a buy-out the team's identity, drivers' points and staff continuity match the rules in 7.2.
 7. A founder gets position-based prize money from the first season (the last place's payment in year one) and still faces the smallest budget and weakest facilities.
-8. An unemployed player's career ends after two seasons without an accepted offer, and offers track reputation.
+8. A sacking never ends the save. After a sacking, a floor offer always exists by the end of the first full season out, better offers follow reputation, and an old-team recall is possible and not guaranteed.
 
 ## 10. Decisions
 **Batch 3 answered 5 Dec 2026 at 11:55** (see `12-design-finalisation.md` section 6a): fixed tiers modelled on real teams; ten set teams with a bench; offers after a sacking, with a season or two unemployed; founders get position prize money; dynasties accepted; no automatic buy-out of your team; named roles, sixth hat, four outlets, four pit-wall voices and a chief of staff from the start accepted; limited next-era research allowance accepted by default.
 
 **Batch 4 answered 5 Dec 2026 at 12:05** (see `12-design-finalisation.md` section 6b): the **starting cast is fixed** and generated once from a canonical world seed (section 3.5), with hidden potential drawn per save by default; bench of four and six parked designs; two seasons unemployed ends the career; the ten archetypes; five junior series; pay drivers; a head of driver development as an optional hire; two sister teams. Mandatory rookie FP1 is in `13a` and `11`.
+
+**Changed 5 Dec 2026 at 19:09** (see `12-design-finalisation.md` section 6k and `19-management-prototype-design.md` section 5): the owner asked for "a story with a way back", so the two-season end of an unemployed career (batch 4, item 3) is replaced by a floor offer and a recall chance (section 5.3, test 8).
 
 **Open:** none in this doc beyond the hidden-potential default in section 3.5.
 

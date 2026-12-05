@@ -20,6 +20,9 @@ investments, hires and strategies actually make the car faster.
 | Career start | Take over any of the ten set teams, or found a new team as the 11th using a bench or parked identity (owner 5 Dec 2026). The same ten teams race in every save, each with a fixed starting tier modelled on the real 2017 grid; a bench of four identities takes over an entry in a buy-out |
 | Regulation eras | Era 1 = the 2014-2019 hybrid turbo + DRS rules (first playable era). Era 2 = the 2022-2025 ground-effect rules (second era, built after era 1). Each era is a data bundle, not hard-coded. See "Regulation eras" below |
 | Management | Management is most of the play time (owner, 1 Dec 2026). The player stays team principal and can wear the technical-director hat or delegate it. See "Management pillars" below and `08-management-design.md` |
+| Core fantasy | **The small moments between races**: deciding what to look at, whom to talk to and whom to trust; the race is the payoff (owner, 5 Dec 2026 19:09; `19-management-prototype-design.md`) |
+| Weekend length | About the length of an F1 Manager weekend: about 90 minutes played in full, with simulate options everywhere (owner, 5 Dec 19:09; the number is derived, doc 19 section 2) |
+| Sacking | A story with a way back: it never ends the save (owner, 5 Dec 19:09; doc 13 section 5.3) |
 
 ## Management depth (target)
 
