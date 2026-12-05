@@ -1,7 +1,7 @@
 # Open questions
 
-- **Game name.** "Team Principal" is a working title.
-- **Licence.** Proprietary, source-available, or open core? Decide before the first public release.
+- **Game name.** "Team Principal" is a working title. **Proposed 5 Dec 2026 (doc 18 section 10.5, batch 11 item 10, open):** keep the working title and run a clearance shortlist at the end of slice 8; "Team Principal" is a descriptive job title and may be hard to protect.
+- **Licence.** Proprietary, source-available, or open core? Decide before the first public release. **Proposed 5 Dec 2026 (doc 18 section 10.6, batch 11 item 10, open):** all rights reserved until the first public release, repository private until a release candidate, a third-party licence list with a check.
 - **Series structure.** ~~One top series only, or a feeder ladder later?~~ **Decided 5 Dec 2026:** F1 is the only series the player manages. A feeder ladder (entry, regional, F3, F2) and a super-formula type series are **simulated in the background** so young drivers and their pathway are visible (`13a-drivers-and-junior-ladder-design.md`).
 - **Physics fidelity ceiling.** Point-mass lap-time sim (planned) versus adding transient effects (weight transfer, tyre thermal model) later.
 - **Race pace of AI cars.** Pure physics versus physics plus a fudge factor for competitive balance.
@@ -11,11 +11,11 @@
   - Do we add the 2026-style formula (active aero, bigger electric share) as era 3? Its facts rest on one magazine feature so far.
   - Era 1 inside itself: the 2017 rule step changed the cars noticeably [K], so one parameter set may not cover 2014-2019. One baseline car (the dissertation's 2017 car) plus a "slower 2014-16" variant, or two sub-eras?
   - Finance rules differ by era (a cost cap exists only in the later era [K]). Do we model the era-1 money game without a cap?
-- **Data licence for calibration.** FastF1 is MIT, but the timing data behind it comes from F1's live timing, which is unofficial. Whether constants fitted from it can ship in a commercial game is unverified. The Jolpica terms page could not be read in this session. Needs a proper check (and probably legal advice) before release. We never ship raw data.
+- **Data licence for calibration.** FastF1 is MIT, but the timing data behind it comes from F1's live timing, which is unofficial. Whether constants fitted from it can ship in a commercial game is unverified. The Jolpica terms page could not be read in this session. Needs a proper check (and probably legal advice) before release. We never ship raw data. **Doc 18 section 10.7 (5 Dec 2026):** fit offline, ship constants only, a provenance table per constant, a credits screen, and a lawyer's read in slice 9.
 - **Management design** (full list in `08-management-design.md` section 14). Decided 1 Dec 2026: structured-choice meetings (optional free-text layer parked) and a board that can sack you. Still open: power-unit supply in era 1 (works, customer or a simplified supplier); how realistic gardening leave should be; whether media and public image get their own system; how much of staff's personal life matters; whether a chief of staff can triage your inbox.
 - **Competition.** Motorsport Manager 2 (announced 25 June 2026, Steam, 2027, unlicensed, mod support) targets the same management space. Re-read its gameplay material when it is out and decide what is our edge beyond the physics link.
 - **Three.js access.** Not installed here. Playtests load it from a CDN. For local render tests and the offline or desktop build we need a copy: the owner attaches `three.module.min.js`, or allows package installs. Wanted before slice 2.
 - **Flat map fallback.** Only built if the slice 2 benchmark shows weak devices need it. Default: not built.
-- **Modding.** How open should the database be (teams, drivers, tracks)?
-- **Monetisation.** Premium price, DLC, or something else.
-- **Repository visibility.** Private until release, or public from the start?
+- **Modding.** How open should the database be (teams, drivers, tracks)? **Proposed 5 Dec 2026 (doc 18 section 8, batch 11 item 6, open):** readable data files and data packs for names, colours, calendar, tracks and strings; no code mods, no in-game editor, no Workshop at launch.
+- **Monetisation.** Premium price, DLC, or something else. **Proposed 5 Dec 2026 (doc 18 section 10.1, batch 11 item 9, open):** one premium price, about $20 to $30 with regional pricing, no add-on at launch, era 3 as the first paid expansion.
+- **Repository visibility.** Private until release, or public from the start? **Proposed 5 Dec 2026 (doc 18 section 10.6, open):** private until a release candidate. It is private now (checked 5 Dec 2026).

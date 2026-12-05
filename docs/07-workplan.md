@@ -242,13 +242,15 @@ the order and the engineer can explain why.
 Chase, cockpit and front-wing cameras on the same 3D scene as the aerial view, higher-detail car models (needs art or asset packs), simplification at high game speed (lower detail, or the flat map fallback only if the slice 2 benchmark showed weak devices need it), and a performance budget for 20 cars with close-up cameras.
 Exit: the same race can be watched from the aerial, chase, cockpit and front-wing cameras from the same snapshot data, with no state changes from rendering.
 
-### Slice 8: Art, audio and polish (3-5 sessions, ongoing)
+### Slice 8: Art, audio and polish (3-5 sessions, ongoing; plus the doc 18 work below)
 
 Your mockups applied, procedural liveries for fictional teams, sound, onboarding, accessibility, balancing from playtest notes.
 
-### Slice 9: Desktop and release prep (2-3 sessions)
+### Slice 9: Desktop and release prep (2-3 sessions; plus the doc 18 work below)
 
 Tauri build, saves on disk, licence decision, trademark and name search, data-licence review (doc 06 section 13), a lawyer's read before any public release, store page.
+
+**Proposed 5 Dec 2026 (round 6, `18-experience-and-business-design.md` v1, batch 11 open).** Slice 8 gains the guided first season (briefings, glossary, "Explain this" content), the accessibility pass (text scale, themes, reduced motion, keyboard traversal, a tested colour-blind-safe palette), data packs, and the name clearance shortlist. Slice 9 gains the WebKit test matrix, the Steam Cloud and Steamworks spike, signing and notarization, the free first-season browser demo, store pages and the IARC questionnaire, a third-party licence list and a data provenance table, and a lawyer's read. Information components (band bars, confidence words) land in slices 4 and 5; the save system starts in slice 2b and the determinism tests in slices 2 and 3. Net about +5 to +7.5 sessions, release candidate about 68 to 86.5 sessions; placeholders until the freeze.
 
 ---
 
