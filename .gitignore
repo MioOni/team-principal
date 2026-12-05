@@ -8,3 +8,5 @@ coverage/
 .env.*
 # Rust/Tauri (later)
 src-tauri/target/
+__pycache__/
+*.pyc

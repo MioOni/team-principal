@@ -79,7 +79,7 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
 | 4b | Car setup | Set the car up through the driver and the garage side: feedback, engineer estimates, run plan, parc fermé, or edit by hand | 3.5-4.5 (4.5-5.5 with platform, 5.5-6.5 with practice) | 1, 4 |
 | 5 | Team management | A full season loop with staff, money, drivers, meetings, delegation, calendar and saves (sub-steps 5a-5f) | 7-9 | 3, 4, 2b |
-| 6 | Living world + era 2 | AI teams that hire, fail and go bankrupt, and a rule change into the ground-effect era | 4-6 | 5 |
+| 6 | Living world + era 2 | AI teams that hire, struggle and are bought out (no bankruptcy), and a rule change into the ground-effect era | 4-6 | 5 |
 | 7 | Driver cameras | Chase, cockpit and front-wing cameras on the same 3D scene, higher-detail cars, high-speed simplification | 2-3 | 2, 3 |
 | 8 | Art, audio, polish | Your mockups applied, sound, onboarding, balancing | 3-5, ongoing | 5, art from you |
 | 9 | Desktop + release prep | Tauri build, saves on disk, licence and legal checks, store page | 2-3 | 6 |
@@ -210,7 +210,7 @@ reason from feedback to a better car without ever seeing the true window.
 Not chosen, still possible: a **Setup Lab** prototype (4b.1 plus a thin 4b.2 on the Lap Lab, about 2 sessions taken out of 4b) before slice 2, to test whether the loop is clear and fun.
 Decided 5 Dec 2026: circuit demand sheets against the solver (`09-setup-design.md` section 7). The solver wins; ratings are derived from it.
 **Accepted 5 Dec 2026:** the ride platform, kerb riding, kerb damage and mechanical grip (`10-platform-kerbs-grip-design.md`), about +1.5 sessions across 4b.1, 4b.2, slice 3 and slice 4. The Season playtest moves to about 28-36 sessions, Living world to about 32-41 and the release candidate to about 40-53. Slice 4b itself is about 4.5-5.5 sessions including the platform work.
-**Accepted 5 Dec 2026:** the practice programme and knowledge board (`11-practice-programme-design.md`), about +1 session inside 4b.2 and 4b.3. The engineers write the practice plan (the player sets priorities, policy and risk), and all three sessions are the same length (60 minutes). Slice 4b is about 5.5-6.5 sessions, the Season playtest about 29-37, Living world about 33-42 and the release candidate about 41-54. One refinement (new-career policy is the chief engineer's choice) waits for the owner's yes.
+**Accepted 5 Dec 2026:** the practice programme and knowledge board (`11-practice-programme-design.md`), about +1 session inside 4b.2 and 4b.3. The engineers write the practice plan (the player sets priorities, policy and risk), and all three sessions are the same length (60 minutes). Slice 4b is about 5.5-6.5 sessions, the Season playtest about 29-37, Living world about 33-42 and the release candidate about 41-54. The new-career policy is the choice of the engineering lead (trackside engineering director), which the player can override.
 
 ### Slice 5: Team management (7-9 sessions)
 
@@ -227,10 +227,10 @@ section 13 pass (bounded effects, no dominant meeting option, estimate convergen
 
 ### Slice 6: Living world and era 2 (4-6 sessions)
 
-Tasks: AI teams with personality profiles and deliberate imperfection, hiring, poaching, bankruptcy, a regulation-change event that swaps the era
+Tasks: AI teams with personality profiles and deliberate imperfection, hiring, poaching, buy-outs (a team in financial trouble changes owner and keeps racing; revised 5 Dec 2026), a regulation-change event that swaps the era
 bundle at a season boundary, the era-2 bundle (ride-height-sensitive floor, porpoising model, 18-inch tyres, smaller wake, details in doc 06 section 13),
 calibration from FastF1 and OpenF1 once installs are allowed.
-Exit: a headless 20-season soak test shows no runaway champion and a believable number of bankruptcies and recoveries. The era change reshuffles
+Exit: a headless 20-season soak test shows no runaway champion and a believable number of buy-outs and recoveries. The era change reshuffles
 the order and the engineer can explain why.
 
 ### Slice 7: Driver cameras and 3D detail (2-3 sessions)
@@ -277,7 +277,7 @@ Tauri build, saves on disk, licence decision, trademark and name search, data-li
 |---|---|---|
 | Physics tuning never ends | The game is about believable cause and effect, not decimals | Timebox. Judge shapes and sensitivities. Keep validation targets from doc 06 section 12 |
 | Lap-wise and continuous models disagree | Strategists, fast-forward and the screen would tell different stories | Cross-model test from slice 2, and it stays in the test suite |
-| AI world runs away (one team wins forever, or all go bankrupt) | Breaks the living-world pillar | Headless soak tests in slice 6 with thresholds. AI follows the player's rules, no rubber-banding |
+| AI world runs away (one team wins forever, or all end up bought out) | Breaks the living-world pillar | Headless soak tests in slice 6 with thresholds. AI follows the player's rules, no rubber-banding |
 | Scope creep | There are many good ideas | Slice task lists are the scope. Everything else goes to the parking lot |
 | Era-2 aero is invented | Real maps are confidential | Tag as [D], tune to plausible spreads, tell no one it is "real" |
 | Data licence for calibration constants is unverified | Could block commercial release | Fit offline, ship only constants, read terms (decision 8 and slice 9), get legal advice |

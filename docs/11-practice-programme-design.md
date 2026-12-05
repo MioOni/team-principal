@@ -1,6 +1,6 @@
 # 11 Practice programme and the knowledge board
 
-Status: **accepted by the owner, 5 Dec 2026** (seven of the eight open decisions answered "yes" on the same day; the eighth, the new-career policy, has a refinement waiting for a yes, section 14). Not built. Written after the owner asked for a runtime of
+Status: **accepted by the owner, 5 Dec 2026** (all eight open decisions answered on the same day; the new-career policy became "the head of trackside engineering chooses, the player can override", section 14). Not built. Written after the owner asked for a runtime of
 everything a team does across the three practice sessions (best setup, long-run data, qualifying setup, fuel usage, new-part tests and so on), each with a knowledge percentage that
 rises as data comes in, and the choice of putting both cars on the same problem or splitting their programmes.
 
@@ -122,9 +122,9 @@ test is not scheduled in FP3 (parc fermé is close), and a run is never shorter 
 | **Shared** | Both cars run the same programme at the same time | Most setup information per hour when the drivers are alike; the simplest to read | Each compound and part is covered once; tyres and parts are the thin spots |
 | **Bracket** | Setup runs on opposite sides of the engineer's best guess | Faster slope reading, so faster convergence | Needs two drivers with comparable preferences; the one who gets the worse side loses a lap or two |
 | **Split** | Different programmes on each car (one on setup, one on tyres and parts, say) | Best coverage: each compound, each part gets its own car | Setup information crosses at only 1 - mismatch, so setup converges slower |
-| **Mixed** (recommended default) | Part tests as a pair (A and B), bracketed setup runs, long runs on different compounds, qualifying work shared | Coverage and convergence together | The most planning, so it needs a good chief engineer |
+| **Mixed** (recommended default) | Part tests as a pair (A and B), bracketed setup runs, long runs on different compounds, qualifying work shared | Coverage and convergence together | The most planning, so it needs a good trackside engineering director |
 
-The policy is a rule the planner follows, not a list the player fills in. The player picks it for the weekend (or leaves the chief engineer to pick), and the planner builds
+The policy is a rule the planner follows, not a list the player fills in. The player picks it for the weekend (or leaves the trackside engineering director to pick), and the planner builds
 a plan in which the two cars' blocks are aligned in time and obey it. The same policy rules apply to the AI.
 
 ## 7. A programme the engineers wrote (mixed policy, era 1, 60/60/60)
@@ -209,7 +209,7 @@ The engineers write the programme (owner rule). The player's job is to say what 
 - **Debrief.** After each session and after the weekend: what was learned, what is still thin, the believed-against-true view after the race.
 - **Meetings (doc 08).** The principal's choice is structural: the policy, the priorities, the risk appetite.
 
-**Delegation** (doc 09 section 9): hands-on = the player can also edit the proposed plan run by run (kept as an optional override, see decision 7); supervised = the chief engineer proposes
+**Delegation** (doc 09 section 9): hands-on = the player can also edit the proposed plan run by run (kept as an optional override, see decision 7); supervised = the trackside engineering director proposes
 and the player approves or vetoes; delegated = the engineers run the programme and the player sees the board and the debrief, with priorities as the only input; autonomous = a
 summary after the weekend. In every level the plan is the engineers' work; what changes is how much the player can overrule.
 
@@ -222,7 +222,7 @@ One planner serves every team. The player influences it through priorities, poli
   health 0.3, driver 0.25, pit 0.2, evolution 0.2, start 0.15, fuel 0.12, rivals 0.1 [D]), multiplied by how much of that gain survives the later session boundaries (retention), and by a skill
   noise factor exp(sigma x z) with sigma = 0.9 x (1 - skill). It takes the best block, updates the board it expects, and repeats until the session minus its reserve (10 percent) is full or the tyre
   sets or the per-session caps (section 5) run out. It orders the blocks afterwards by the usual order for that session (installation first, qualifying simulations early in FP2 and late in FP3, and so on).
-- **Skill.** A good chief engineer has little noise and so a plan close to the greedy optimum; a weak one picks blocks nearly at random among the plausible ones. Skill also scales the information
+- **Skill.** A good trackside engineering director has little noise and so a plan close to the greedy optimum; a weak one picks blocks nearly at random among the plausible ones. Skill also scales the information
   per lap (0.7 + 0.3 x skill), because a better engineer reads more from the same data. Both effects are in the sketch (finding 4 in section 8).
 - **The policy comes from the player or, for the AI, from a team trait** (shared, split, mixed, plus risk appetite) set at creation.
 - **Mistakes and personalities.** Poor engineers skip important items (fuel and pit are cheap to neglect), over-test parts, or put the wrong compound on the wrong car. That falls out of the noise, not from a script.
@@ -261,7 +261,7 @@ go in a game-wide `data/practice-items.json`, each with {value, unit, source, co
 **Answered by the owner (5 Dec 2026, 04:04):**
 1. **Shown knowledge.** Percentages of believed values, with words and hidden as settings: **yes**.
 2. **Truth reveal.** The post-race debrief shows believed against true: **yes**.
-3. **New-career policy.** The owner asked for my view. My recommendation: the policy for a new career is **the chief engineer's choice**, not a fixed "mixed". He picks from what the weekend needs (new parts to test: mixed; nothing to test: bracketed setup with split tyre work; two very different drivers: less shared setup work), says why in one line, and the debrief shows what the choice gained and cost. The player can override at any time. Reason: the sketch says policy changes coverage and not setup, so the best policy depends on what needs covering, and a backmarker with no new parts gains nothing from A and B part tests. **Waiting for the owner's yes or no.**
+3. **New-career policy.** Owner reply (5 Dec 2026, 04:25): drop the fixed "mixed" default and let the chief engineer choose, with the player free to override; the owner also asked whether the chief engineer is the right person and wants the staff roles copied from a top team such as Mercedes. In that structure the owner of the programme is the **trackside engineering director** (doc 14, in preparation), not a "chief engineer". My recommendation: the policy for a new career is **the chief engineer's choice**, not a fixed "mixed". He picks from what the weekend needs (new parts to test: mixed; nothing to test: bracketed setup with split tyre work; two very different drivers: less shared setup work), says why in one line, and the debrief shows what the choice gained and cost. The player can override at any time. Reason: the sketch says policy changes coverage and not setup, so the best policy depends on what needs covering, and a backmarker with no new parts gains nothing from A and B part tests. **Accepted in substance; the job title follows the organisation design.**
 4. **Placement and cost.** Inside slice 4b, about +1 session: **accepted** ("sure").
 5. **Cost of testing.** Practice laps consume power-unit and gearbox life and tyre sets: **yes**.
 6. **Sprint weekends** later as format data: **yes**.
@@ -274,7 +274,7 @@ go in a game-wide `data/practice-items.json`, each with {value, unit, source, co
 - **The sketch is expected values** apart from the planner's skill noise. The real thing will have disruptions and the believed-versus-true gap. The coverage differences between policies are robust to the constants I tried; the setup differences (91, 90, 90) are not, and an earlier version of the sketch showed them in a different order.
 - The mismatch between two drivers is a single number here; in the game it comes from the style traits of doc 09 and will not be symmetric.
 - **The equal 60-minute sessions are a departure from real era 1** (90, 90, 60). It makes era 1 FP1 and FP2 a third shorter than the real ones, and the setup figure at the start of FP3 (85 percent) sits five points under the Komatsu anchor that came from the 90-minute era.
-- The planner is greedy per slot. A real chief engineer thinks across sessions; a lookahead planner might do better, and the sketch does not say how much.
+- The planner is greedy per slot. A real engineering lead thinks across sessions; a lookahead planner might do better, and the sketch does not say how much.
 - Power-unit and gearbox life per lap, tyre allocation per era and the exact era 1 session rules (for example the extra set in the first part of FP1) are not modelled yet.
 
 ## Sources

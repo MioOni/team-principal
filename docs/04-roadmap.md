@@ -11,7 +11,7 @@ Each stage ends with something you can run and judge.
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, ERS, safety car/VSC, weather, failures, team orders, radio |
 | 4 | Car and R&D | Components to parameters, wind tunnel/CFD time, correlation risk, upgrade packages |
 | 5 | Team management | People model with hidden traits, morale and culture, meetings with staff and drivers, the attention budget and delegation (TD, race, commercial, politics hats), performance reviews, contracts and retention, finance, calendar and season loop. Design in [`08-management-design.md`](08-management-design.md) |
-| 6 | Living world | AI teams that hire, develop, go bankrupt, make mistakes; regulation changes. Delivers **era 2** (ground effect) as the first real rule change |
+| 6 | Living world | AI teams that hire, develop, change owners when in trouble (no bankruptcy), make mistakes; regulation changes. Delivers **era 2** (ground effect) as the first real rule change |
 | 7 | Driver cameras | Chase, cockpit and front-wing cameras on the same 3D scene; higher-detail cars; simplification at high game speed |
 | 8 | Art, audio, polish | Owner's mockups applied, sound, onboarding, balancing |
 | 9 | Desktop + release prep | Tauri build, saves on disk, licence decision, store page |

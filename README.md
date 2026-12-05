@@ -2,7 +2,7 @@
 
 A realistic **F1-style team-principal management game**. You don't drive. You build the team that wins:
 hire the strategist and engineers, decide what to invest in, run the race weekend from the pit wall, and
-outlast rivals who hire, develop, make good decisions, make bad decisions, and sometimes go bankrupt.
+outlast rivals who hire, develop, make good decisions, make bad decisions, and sometimes get bought out.
 
 Think *F1 Manager* / *Motorsport Manager*, but with a physics-driven car model underneath, so every
 upgrade, setup choice and strategy call has a real, explainable cause and effect.
