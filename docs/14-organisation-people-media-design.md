@@ -30,7 +30,7 @@ Status: draft v1, 5 Dec 2026. Design round 2 of the finalisation plan (`12-desig
 ## 3. Our organisation chart [D]
 
 ### 3.1 Principle
-Every role in the real chart exists in every team. **Twenty-nine roles are named people** with the person record from doc 08 (skills with a hidden true value and an estimate, traits, goals, mood, relationships, contract, memory). Everyone else is in a **department**, a group with a head, a headcount, a quality number, morale, workload and a culture, not individual records. A top team has hundreds of staff and a player cannot read them all, and a sim does not need them.
+Every role in the real chart exists in every team. **Thirty roles are named people** with the person record from doc 08 (skills with a hidden true value and an estimate, traits, goals, mood, relationships, contract, memory). Everyone else is in a **department**, a group with a head, a headcount, a quality number, morale, workload and a culture, not individual records. A top team has hundreds of staff and a player cannot read them all, and a sim does not need them.
 
 ### 3.2 The named roles
 | Group | Role | Reports to | What the sim reads from them |
@@ -44,6 +44,7 @@ Every role in the real chart exists in every team. **Twenty-nine roles are named
 | | Communications director | You | Media outcomes, message discipline (section 7) |
 | | Finance director | You | Budget accuracy, cost-cap compliance in era 2 |
 | | Chief of staff (optional hire) | You | Inbox triage quality |
+| | Head of driver development (optional hire; the sporting director covers a vacancy) | You | Scouting quality, academy progress, placement and loans (doc 13a) |
 | Factory | Head of aerodynamics | Technical director | Iteration speed, tunnel and CFD correlation error |
 | | Chief designer | Technical director | Design quality, part weight, packaging |
 | | Head of simulation | Technical director | Simulator and tunnel allocation, correlation to track |
@@ -60,7 +61,7 @@ Every role in the real chart exists in every team. **Twenty-nine roles are named
 | | Trackside aero engineer | Trackside engineering director | Aero readings, ride-height and rake guidance |
 | Media | Press officer (one per driver) | Communications director | Driver's media handling, story control |
 
-That is 9 + 6 + 12 + 2 = 29. The two drivers, any reserve drivers and up to three academy drivers are separate records under doc 08 section 9.
+That is 10 + 6 + 12 + 2 = 30. (The head of driver development was added on 5 Dec 2026 after the owner asked for a bigger driver market and a simulated junior ladder, doc 13a.) The two drivers, any reserve drivers and up to three academy drivers are separate records under doc 08 section 9.
 
 ### 3.3 Departments (not individual records)
 Aerodynamics department, design office, simulation, manufacturing, test and development, race bay and garage crew, trackside controls and electronics engineers (the real cars have engineers for controls and for the engine at the track [S]), pit crew (cohesion and fatigue, doc 08), logistics and travel, facilities and hospitality, IT and data, HR, finance team, commercial team, communications team. Each has a head (a named person above, or an acting head), a headcount, a quality number, morale, workload and a culture tilt. Total staff scale with the team: roughly 250 to 350 in a back-tier team, 350 to 550 in the middle and 600 to 900 in the front tier, which matches the real 2017 range [S: Autosport] without copying a team.
@@ -84,6 +85,7 @@ The player can hold or delegate each hat (doc 08 section 4). The table shows the
 | Sponsor deals | Commercial director (primary sponsors: you, doc 15) | Approves terms | Negotiates |
 | Budget | Finance director | Approves the plan | Sets lines |
 | Press and public image | Communications director | Approves lines in a crisis | Takes the questions |
+| Scouting and academy | Head of driver development (or the sporting director) | Approves signings and placements | Chooses signings and placements |
 | Hiring and firing | You (people and culture hat) | | |
 
 Overruling a delegate has a cost (doc 08 section 4): lower autonomy and morale, and a note in their memory.
@@ -156,12 +158,12 @@ Real social-media toxicity, named journalists, free-text interviews, deepfakes o
 
 | Item | Slice | Size |
 |---|---|---|
-| Role table, departments, person records for 29 roles, vacancies | 5a and 5d | +1.0 (matches the +1 in doc 12) |
+| Role table, departments, person records for 30 roles, vacancies | 5a and 5d | +1.0 (matches the +1 in doc 12) |
 | Media system (sentiment, stories, press moments, four outlet archetypes, effects, digest) | 5c and 5f | +1.5 (matches doc 12) |
 | Sixth hat (if accepted) | 5d | +0.2 |
 | Pit-wall voices on race day | Slice 3 and doc 17 | +0.3 |
 
-The totals in doc 12 hold: the organisation chart stays at about +1 because departments are abstract and only 29 people are individuals, and media stays at about +1.5 because there are four outlet archetypes and no named journalists.
+The totals in doc 12 hold: the organisation chart stays at about +1 because departments are abstract and only 30 people are individuals, and media stays at about +1.5 because there are four outlet archetypes and no named journalists.
 
 ## 9. Tests and acceptance
 1. Every role in 3.2 exists in every team, or is marked vacant with an acting head.
@@ -172,8 +174,8 @@ The totals in doc 12 hold: the organisation chart stays at about +1 because depa
 6. The same seed gives the same stories and the same sentiment in a replay.
 7. Moving the communications director to a vacancy changes the quality of crisis handling in the expected direction.
 
-## 10. Decisions for the owner (batch 3)
-1. **Named people.** 29 named roles per team and departments for the rest (recommended), or fewer named roles, or more.
+## 10. Decisions (batch 3 answered "yes" to all five on 5 Dec 2026, 11:55; the named-role count is now 30)
+1. **Named people.** 30 named roles per team and departments for the rest (recommended), or fewer named roles, or more.
 2. **Sixth hat.** Add "Public image" as a sixth hat (recommended), or keep five hats and fold media into commercial.
 3. **Outlets.** Four fictional outlet archetypes, no named journalists (recommended), or named journalists with relationships (more work, more flavour).
 4. **Pit-wall voices.** Four named voices on race day who can disagree (recommended), or a single "race engineer's call".

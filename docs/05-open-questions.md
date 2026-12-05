@@ -2,7 +2,7 @@
 
 - **Game name.** "Team Principal" is a working title.
 - **Licence.** Proprietary, source-available, or open core? Decide before the first public release.
-- **Series structure.** One top series only, or a feeder ladder later?
+- **Series structure.** ~~One top series only, or a feeder ladder later?~~ **Decided 5 Dec 2026:** F1 is the only series the player manages. A feeder ladder (entry, regional, F3, F2) and a super-formula type series are **simulated in the background** so young drivers and their pathway are visible (`13a-drivers-and-junior-ladder-design.md`).
 - **Physics fidelity ceiling.** Point-mass lap-time sim (planned) versus adding transient effects (weight transfer, tyre thermal model) later.
 - **Race pace of AI cars.** Pure physics versus physics plus a fudge factor for competitive balance.
 - **Art style.** Concept art for era 1 received 2 Dec 2026 (`assets/mockups/`): race screen, car sheet, scenery kit. Reference only. Open: the rights position of AI-generated images (check the generator's terms; shipped art is made in code, by an artist or from licensed packs), and the same set for era 2. The race view is a 3D-rendered aerial camera like the owner's reference screenshot (decided 2 Dec 2026, notes in `03-architecture.md`). Still open: how much art we can bring in (an artist, asset packs, or the owner's own mockups) to close the gap between the procedural scenery in slice 2 and the reference, and when.

@@ -1,6 +1,6 @@
 # 13 Season, career and the AI world
 
-Status: draft v1, 5 Dec 2026. Design round 1 of the finalisation plan (`12-design-finalisation.md`). Nothing here is built. It turns the owner's answers of 5 Dec 2026 (04:25 and 04:40) into one design for how a save starts, how a year runs, how a career ends, how an era changes and how the other nine teams behave.
+Status: draft v2, 5 Dec 2026 (revised after the owner's answers of 11:55 to batch 3). Design round 1 of the finalisation plan (`12-design-finalisation.md`). Nothing here is built. It turns the owner's answers of 5 Dec 2026 (04:25 and 04:40) into one design for how a save starts, how a year runs, how a career ends, how an era changes and how the other nine teams behave.
 
 | Tag | Meaning |
 |---|---|
@@ -13,8 +13,11 @@ Status: draft v1, 5 Dec 2026. Design round 1 of the finalisation plan (`12-desig
 
 | Decision | Source |
 |---|---|
-| 20 team identities exist. **Ten race in every save, chosen when the save is created and never changed.** A founder adds an 11th team (22 cars) | [owner] 5 Dec, 04:25 and 04:40 |
-| The player can take over **any of the 20** or found a new team and choose its power-unit supplier | [owner] |
+| **Ten set teams** race in every save, the same ten each time, with **fixed tiers modelled on the real 2017 grid**. A few identities are kept in reserve (a bench) for buy-outs. A founder adds an 11th team (22 cars) | [owner] 5 Dec, 04:25, 04:40 and 11:55 |
+| The player can take over any of the ten set teams or found a new team (using a bench or parked identity) and choose its power-unit supplier; **founders get position-based prize money** | [owner] |
+| A **bigger driver market** with F2, F3, regional and a super-formula type series simulated in the background so young drivers and their pathway to F1 are visible | [owner] 11:55, see `13a` |
+| After a sacking you can stay **unemployed for a season or two** until an offer comes, or not | [owner] 11:55 |
+| Accepted from batch 3: dynasties, no automatic buy-out of your team, named roles, a sixth hat, four media outlets, four pit-wall voices, a chief of staff from the start, a limited next-era research allowance | [owner] 11:55 |
 | No bankruptcy: a team in trouble is **bought out** and keeps racing | [owner] |
 | 20 rounds a year from 22 circuits, a fixed calendar with rotating slots | [owner] |
 | Era 1 lasts **four seasons**, then the rules change to era 2; announced two seasons ahead | [owner] |
@@ -33,29 +36,46 @@ Status: draft v1, 5 Dec 2026. Design round 1 of the finalisation plan (`12-desig
 
 ## 3. The roster and the save
 
-### 3.1 Twenty team identities [D]
-Each identity is a data record, not a performance promise:
-
-| Field | What it does |
-|---|---|
-| Name, short name, colours, livery recipe | Shown in the game. Liveries are drawn in code from the recipe. The 20-design sheet is reference art only |
-| Home country and base | Flavour, travel, staff market |
-| Heritage | A long-standing identity can carry a heritage payment, as Ferrari's long-standing-team payment did [S: Jalopnik]. At most two identities per world have one [D] |
-| Owner type | Owner-manager, corporate parent, investor consortium, billionaire (section 5.2) |
-| Starting budget band, facilities band | Ranges, not fixed numbers |
-| Culture tag | Blame or no-blame lean (doc 08 section 5) |
-| Typical tier range | Where the identity usually sits (front, middle, back) |
-| Starting supplier | Which of the four fictional power-unit makers supplies it |
+### 3.1 Ten set teams and a bench [owner, D]
+- **Ten set teams** race in every save: always the same ten, with a fixed tier and a fixed character, so a player learns the teams as in other manager games. There is no draw.
+- **A bench of four** [D] identities waits in the world file. When a team is bought out, a bench identity takes over its entry and rebrands it (new name, colours, owner), as real entries have changed identity: Force India became Racing Point in 2019 [S: Wikipedia] and there are other cases [K]. The old identity goes to the bench and can return at a later buy-out.
+- Of the 20 livery designs, 10 go to the set teams, 4 to the bench and 6 are parked (kept for founders, mods and later). The art is reference only; shipped liveries are generated from recipes.
 
 ### 3.2 Starting a save [D]
-1. Pick your team from the 20. Each shows a **challenge label** (Contender, Midfield, Underdog, Founder) with plain facts: money, facilities, owner patience, driver quality, power-unit tier. No "easy/hard" word.
-2. The other nine places are drawn from the remaining 19 by the save's seed. A button lets you pick all ten yourself.
-3. **Founding a team:** the ten above, plus yours as the 11th. You choose name, colours and power-unit supplier. Smallest budget, weakest facilities, and **no position-based prize money for the first two seasons**, as Haas had in 2017 [S: MEGA notes]. A new entry fee is a design option for doc 15.
-4. Choose your background (doc 08 section 4). The seed is shown so a save can be shared.
-5. The grid is now fixed. The ten identities not drawn play no part in that save.
+1. **Pick one of the ten set teams.** Each shows its fixed challenge label (Contender, Midfield, Underdog) with plain facts: money, facilities, owner patience, driver quality, power-unit tier. No "easy" or "hard" word.
+2. **Or found a new team** as the 11th: take a bench or parked identity (or make your own), choose a power-unit supplier, and start with the smallest budget and the weakest facilities. **You get position-based prize money from the start [owner].** With no previous finish, the first year's payment is the last place's.
+3. Choose your background (doc 08 section 4). The seed is shown so a save can be shared.
+4. **People are generated from the seed** inside each team's bands (decision for batch 4), so two saves have the same teams but different drivers and staff.
+5. The grid is now fixed (10 teams, or 11 for a founder).
 
-### 3.3 Starting tiers [D]
-The ten teams get tiers **3 front, 4 middle, 3 back**. Each identity is drawn into a tier within its typical range, so a team keeps its character but not always its rank. Its actual car, staff and money are generated inside the tier's band. Real 2017 had about three front runners and seven others [K].
+### 3.3 Fixed teams modelled on the real 2017 grid [owner, D]
+The real 2017 grid had exactly ten teams and covers the types we need: a dominant works team, a heritage giant, a rich private challenger, small independents and a sleeping giant. **Each fixed team is an archetype**, with its own name, colours and history in the game. Tiers are **starting** tiers. Development, money, owners and the era change move teams afterwards.
+
+| # | Archetype (the real team the idea comes from) | Start tier | Resources | Owner type | Power unit | Suggested design |
+|---|---|---|---|---|---|---|
+| 1 | Dominant works team (Mercedes) | Front | High | Corporate parent | Own, maker A | 01 |
+| 2 | Heritage giant under pressure (Ferrari) | Front | Highest, plus heritage payment | Corporate parent | Own, maker B | 02 |
+| 3 | Rich private challenger (Red Bull) | Front | High | Billionaire | Customer, maker C | 05 |
+| 4 | Lean overachiever (Force India) | Middle | Low to middle | Owner-manager | Customer, maker A | 18 |
+| 5 | Heritage independent (Williams) | Middle | Middle, plus a small heritage payment | Owner-manager | Customer, maker A | 19 |
+| 6 | Returning works team (Renault) | Middle, rising | High | Corporate parent | Own, maker C | 08 |
+| 7 | Sleeping giant (McLaren) | Middle, underperforming its means | High | Investor consortium | Customer, maker D (weakest unit) | 04 |
+| 8 | Junior sister team (Toro Rosso) | Back | Low | Same owner as team 3 | Customer, maker C | 20 |
+| 9 | Newcomer with outsourced parts (Haas) | Back | Low | Owner-manager | Customer, maker B | 10 |
+| 10 | Struggling independent (Sauber) | Back | Low | Investor consortium | Customer, maker B | 03 |
+
+Reality check against 2017: Mercedes first, Ferrari second, Red Bull third and McLaren ninth [S: gptoday table of the 2017 order], Force India fourth [S: RaceFans]. The rest of the order (Williams fifth, Renault sixth, Toro Rosso seventh, Haas eighth, Sauber tenth) is from general knowledge [K]. Two teams show why **resources and tier are separate**: a rich team that underperforms (the sleeping giant, whose 2017 budget was about £175m [S: Autosport]) is a rebuild project, and a poor team that overperforms (the lean overachiever, £97m [S: Autosport]) is a team to protect from poaching.
+
+**The bench (four identities) [D]:** an investor rescue consortium (the kind that bought Force India [S]), a road-car manufacturer entering the sport, a lifestyle-brand buyer and a heritage name returning. Suggested designs 07, 14, 13 and 09.
+
+**Parked:** designs 06, 11, 12, 15, 16 and 17. Several designs echo real team colours; the real-colour check before release decides, and the numbers above are only suggestions.
+
+### 3.4 Four power-unit makers [D]
+- **Maker A:** works with team 1, customers 4 and 5.
+- **Maker B:** works with team 2, customers 9 and 10.
+- **Maker C:** works with team 6, customers 3 and 8.
+- **Maker D:** supplies team 7 only. Its unit is the weakest at the start, which gives the sleeping giant a reason to be down. Real 2017 had a similar case (one maker supplying one team) [K].
+A founder chooses any maker. Contracts follow doc 16.
 
 ## 4. The season
 
@@ -100,8 +120,8 @@ The real range is the same: owners who stay out of day-to-day work and owners wh
 
 **Era change.** A new era resets the objectives with one season of grace, as an owner who sees the whole grid reshuffled would expect (Williams' owner judged progress against the new rules [S]).
 
-### 5.3 After a sacking or a resignation [D, owner to confirm]
-Teams make you offers, ranked by your reputation, from the same world. You can take one (the staff remember how you left your last team) or retire. If none is offered, or you retire, the career ends with a summary.
+### 5.3 After a sacking or a resignation [owner, D]
+You can be **unemployed for a season or two**. While you are, the world runs in season steps: your old team carries on under an AI principal, and you can read the news and keep your contacts, but you cannot manage a team. Offers arrive when a team has a vacancy and likes your reputation and fit; people who enjoyed working with you speak up for you, and people you treated badly do not. Your reputation drifts down slowly while you are out. You can take an offer or wait. **If no offer is taken within two seasons [D], the career ends** with its summary.
 
 ### 5.4 Career summary
 Titles, seasons, best finish, buy-outs seen, people you hired who went on to win, reputation, what changed the most. It is a saved record, not a score.
@@ -129,15 +149,12 @@ Each AI team has a principal with a personality profile and deliberate flaws (do
 - Revenue: era 1 prize money follows the previous year's order, with unequal payments (section 2) and heritage payments for at most two identities. Costs: wages, facilities, development, power-unit contract, travel. Detail in doc 15.
 - **Distress** shows early: wage arrears, development cuts, staff leaving, sponsors withdrawing. These feed the media system as stories.
 - **Trigger:** debt above a limit (about 1.5 times a year's revenue [D]) at two consecutive season ends, or an owner who withdraws. Investor-owned teams sell sooner.
-- **The buy-out** happens in a window at season end. A new owner (a generated person or group, never one of the unused identities) takes the team over.
-- **Effects, modelled on Force India's 2018 sale [S]:** the team keeps racing under the same identity; the season's **constructors' points reset** if it happens mid-season (a season-end sale loses none); the team **keeps its prize money** (the real vote was unanimous and the game applies it automatically); about a tenth of the staff leave and the budget is rebuilt around the new owner's plan; owner type and patience change.
+- **The buy-out** happens in a window at season end. A **bench identity takes the entry over and rebrands it** (new name, colours, owner type; the power-unit contract changes at the next renewal), and the old identity goes to the bench. The bench stays at four.
+- **Effects, modelled on Force India's 2018 sale [S]:** the entry keeps racing under the new identity; the season's **constructors' points reset** if it happens mid-season (a season-end sale loses none); the team **keeps its prize money** (the real vote was unanimous and the game applies it automatically); about a tenth of the staff leave and the budget is rebuilt around the new owner's plan; owner type and patience change.
 - The **player's team is never bought out automatically.** Money trouble reaches you as board pressure (section 5.2), because the player must always be able to act.
 
-### 7.3 Drivers [D]
-- **Pool:** 24 race-ready drivers at the start (20 seats, 4 spare), 16 academy prospects, and about 6 new prospects generated each season. Careers run roughly from 18 to 40, with a pace curve, fitness and an end.
-- **Contracts:** multi-year, with options and performance clauses (doc 08 section 9). Top drivers sign **early**, so for most seats the market opens one to two seasons before expiry [S].
-- **Academies:** each team can hold up to three academy drivers. They can be loaned to another team as reserve or developed in an unsimulated feeder step, which advances them by a progress curve plus coaching. A promotion is a decision, not a free upgrade [S: Red Bull and Ferrari examples].
-- **Seat count:** 20 race seats (22 if you found a team). A founder's two seats come from the spare pool, so the market is tighter for the others.
+### 7.3 Drivers
+The driver market and the junior ladder (F2, F3, regional and a super-formula type series, simulated in the background, about 150 drivers) are in `13a-drivers-and-junior-ladder-design.md`. This doc keeps the seat counts: 20 race seats, 22 for a founder, whose two seats come from the spare pool, so the market is tighter for the others.
 
 ### 7.4 Staff market
 Same pool approach with named people for the roles in doc 14. Gardening leave and poaching rules follow doc 08 section 8.
@@ -149,32 +166,33 @@ Real F1 had long dynasties and we accept that. The levers that reshuffle the ord
 
 | Item | Where | Size |
 |---|---|---|
-| Twenty identities, save creation, grid draw, challenge labels, founding rules | Slice 5a | +0.5 session |
+| Ten set teams, archetypes, bench, four power-unit makers, save creation, founder rules | Slice 5a | +0.4 session |
 | Calendar and season loop with rotating slots | Slice 5b (already in) | +0.2 |
-| Board objectives, owners, escalation, offers after sacking, career summary | Slice 5 | +0.5 |
-| Driver pool, academy, early market | Slice 5a | +0.5 |
+| Board objectives, owners, escalation, unemployment and offers, career summary | Slice 5 | +0.6 |
 | Era-change notice, next-era research split | Slice 6 | +0.5 |
-| AI economics and buy-outs | Slice 6 (already in) | +0.3 |
+| AI economics and buy-outs with the bench | Slice 6 (already in) | +0.3 |
+| Driver market and junior ladder (`13a`) | Slices 5a and 6 | +2.0 |
 
-About **+2.5 sessions** over the plan before round 1; a part of it is already inside the +5 to +6 in doc 12, so the total moves by about +1 on top.
+About **+4 sessions** in this round; roughly half a session of it is already inside existing slice 5 and 6 lines, so the net new is about +3.5 on top of the +5 to +6 in doc 12. That moves the release candidate estimate to about **50 to 63 sessions** (it was 41 to 54 before the finalisation round). At 6 sessions a week that is about 8 to 11 weeks. These sizes are placeholders until the freeze.
 
 ## 9. Tests and acceptance
-1. The same seed gives the same grid, the same calendar and the same starting tiers.
-2. A grid never changes after save creation (10 teams, or 11 for a founder), including after buy-outs.
+1. The ten set teams are identical in every save (same identities, tiers and characters). The same seed gives the same people, the same calendar and the same ladder.
+2. The grid never changes in size after save creation (10 teams, or 11 for a founder). After a buy-out the entry carries a bench identity, the old identity joins the bench, and the bench still holds four.
 3. Every circuit appears across two seasons, and each season has exactly 20 distinct rounds.
 4. A headless 20-season soak test (slice 6) shows no team winning more than a set share of titles, a believable number of buy-outs, and no team stuck at the bottom without a path up.
 5. Board confidence never jumps from "comfortable" to "sacked" without at least one visible step.
 6. After a buy-out the team's identity, drivers' points and staff continuity match the rules in 7.2.
-7. A founder's first two seasons show reduced prize money and still allow a playable path.
+7. A founder gets position-based prize money from the first season (the last place's payment in year one) and still faces the smallest budget and weakest facilities.
+8. An unemployed player's career ends after two seasons without an accepted offer, and offers track reputation.
 
-## 10. Decisions for the owner (batch 3)
-1. **Identity strength.** Fixed character plus a tier drawn per save within the identity's range (recommended), or fixed strength forever, or fully random each save.
-2. **Choosing the grid.** You pick one team and the other nine are drawn, with an option to pick all ten (recommended), or you always pick all ten.
-3. **After a sacking.** Offers from other teams in the same world (recommended), or the career ends.
-4. **Era change preparation.** A limited allowance in seasons 3 and 4 that you can spend on next-era research (recommended), or no preparation, or a free choice with no limit.
-5. **Founder rules.** Reduced prize money for two seasons as Haas had (recommended), plus an entry fee? Yes or no.
-6. **Dynasties.** Accept them, no rubber-banding (recommended).
-7. **Buy-out of the player's team.** Never automatic; money trouble reaches you as board pressure (recommended).
+## 10. Decisions
+**Batch 3 answered 5 Dec 2026 at 11:55** (see `12-design-finalisation.md` section 6a): fixed tiers modelled on real teams; ten set teams with a bench; offers after a sacking, with a season or two unemployed; founders get position prize money; dynasties accepted; no automatic buy-out of your team; named roles, sixth hat, four outlets, four pit-wall voices and a chief of staff from the start accepted; limited next-era research allowance accepted by default.
+
+**Open for batch 4** (my recommendation first):
+1. **People per save:** generated from the seed inside each team's bands (recommended), or a hand-written fixed roster of drivers and staff.
+2. **Bench and parked designs:** a bench of four and six parked designs; founders choose from bench or parked identities (recommended).
+3. **Unemployment limit:** two seasons, then the career ends (recommended).
+4. **Archetypes:** the ten in section 3.3 as the set teams (recommended), or change any.
 
 ## 11. Not decided here
 Prize money amounts and the cost cap number (doc 15), the car development rules (doc 16), the 22 circuits' order and dates, the people in the world (doc 14), difficulty presentation and onboarding (doc 18).
@@ -185,4 +203,6 @@ Prize money amounts and the cost cap number (doc 15), the car development rules 
 - AP via Fox Sports, "Force India to remain in F1 under new name after takeover"; Racer, "Force India allowed to keep prize money after consent from rivals"; Autosport, "Why Force India's rescue deal is still under fire"; Motor Sport, "Racing Point Force India enters F1 at the bottom of the pile"; Telegraph via PressReader.
 - Motor Sport, "F1's brutal axe: the team bosses who were ruthlessly sacked"; RacingNews365, "The most shocking team boss exits in F1 history"; GrandPrix.com, "F1 takes the football approach to lack of results"; Motorsport.com, "What's triggered F1's team boss merry-go-round"; Autosport (Mark Gallagher), "How Steiner's exit underlines the changed role of F1's team bosses".
 - Racer, "Why has F1's silly season been pushed back to 2025?"; Motorsport.com and Sky Sports driver-contract trackers; Autosport and Motorsport.com on the Red Bull and Ferrari academies.
+- Wikipedia, "Racing Point Force India" and "Force India"; RaceFans, "2018 prize money" (Force India's fourth place in 2017); gptoday.net, "F1 teams' 2018 prize money revealed" (2017 order and payments); TNT Sports, "Formula 1 team payments for 2017 revealed" (heritage payments).
 - FIA 2017 Sporting Regulations (extract in `06a`).
+- Driver market and junior ladder sources: see `13a`.

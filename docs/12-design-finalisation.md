@@ -1,6 +1,6 @@
 # 12 Design finalisation: what is settled, what is open, and how we close it
 
-Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 and 04:40 with the answers to batch 2. Nothing here is built. It is the checklist for the design freeze (section 7).
+Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 04:40 with the answers to batch 2 and 11:55 with the answers to batch 3. Nothing here is built. It is the checklist for the design freeze (section 7).
 
 ## 1. What is settled
 
@@ -24,7 +24,7 @@ Status: working register, started 5 Dec 2026 04:04 after the owner asked to **fi
 | 1 | Grid | Yes, but **no bankruptcy**: teams can be bought out; "we will cut the cars to 10 teams later" | Buy-outs replace bankruptcy (docs 01, 04, 07 edited). Grid size settled in batch 2: ten teams, fixed when the save is created |
 | 2 | Season | Yes | 20 rounds a year from the 22 converted circuits, fixed calendar with two rotating slots |
 | 3 | Era change | **Four seasons** (was six) | Fixed rule change after season 4; announced after season 2 with the draft rules visible; no vote |
-| 4 | Career start | Yes, and the player can **manage any of the 20 teams** | Take over any team, or found a new one; see batch 2, item 1 |
+| 4 | Career start | Yes, and the player can **manage any of the 20 teams** | Take over any of the ten set teams, or found an 11th using a bench or parked identity (revised 5 Dec 11:55, section 6a) |
 | 5 | Career end | Yes | Open-ended, board objectives, can be sacked, career summary |
 | 6 | Small management questions | **A media system that affects your drivers' and staff's morale and what they think of you** | Replaces "no media system". The rest accepted: short gardening leave, no staff personal life beyond goals, chief of staff as a hire |
 | 7 | Money | Yes | Era 1 no cap; era 2 cost cap as the rule change; buy-out instead of folding |
@@ -53,8 +53,9 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Organisation chart | The Mercedes-style role list with about 25 named people per team | +1 session in slice 5a |
 | FIA rules import | Facts and numbers from the regulations into the era data with article references; saves research later, adds some now | about 0 net |
 | Era 1 is four seasons | Shorter than the real era; one baseline rule set is enough | saves a little in slice 6 |
+| Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
 
-Together that is about **+5 to +6 sessions** on the release candidate (from about 41-54 to about 46-60). At 6 sessions a week that is about 8-10 weeks to a release candidate. These are placeholders until the freeze.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+3.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, and +2.0 for the driver market and junior ladder in `13a`), which makes the release candidate about **50 to 63 sessions**. At 6 sessions a week that is about 8-11 weeks. These are placeholders until the freeze.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -68,7 +69,7 @@ Proposal (batch 2, item 3): the full chart exists in every team. About 25 roles 
 
 | # | Question | Answer | How I read it, and what follows |
 |---|---|---|---|
-| 1 | Team identities and the grid | "Keep the 10 teams fixed at the start of the save" | **Ten teams race in every save, chosen when the save is created and not changed afterwards.** The player picks any of the 20 identities (doc 13 section 3); the other 9 grid places are filled from the remaining 19 by a seeded draw or by the player's choice. A buy-out changes a team's owner and leaves it on the grid, so the grid stays ten. The ten identities left out play no part in that save. A player who founds a new team makes the 11th (22 cars). |
+| 1 | Team identities and the grid | "Keep the 10 teams fixed at the start of the save" | **Ten teams race in every save, chosen when the save is created and not changed afterwards.** **Superseded at 11:55 (section 6a): the ten are a fixed set, with a bench of four for buy-outs.** (Earlier reading: the player picks any of the 20 identities and the other nine are drawn.) A buy-out changes a team's owner and leaves it on the grid, so the grid stays ten. The ten identities left out play no part in that save. A player who founds a new team makes the 11th (22 cars). |
 | 2 | Era 1 start-tyre rule | "Use the 2022 rules" | **No start-tyre rule in either era.** Every car chooses its race-start tyre freely. Everything else in era 1 stays on the 2017 issue. If you meant something wider (for example, the 2022 sporting regulations in era 1), tell me. The 2022 issue is read for era 2 anyway. |
 | 3 | Sponsors: logos drawn in code (you may supply AI-made ones for primary sponsors), no tobacco, betting or alcohol categories, primary sponsors appear when something is at stake, decals and overalls first | "Sure" | Accepted as proposed (doc 15 will carry the detail) |
 | 4 | Media: communications director, press officer per driver, structured press moments, sentiment feeding morale, trust, sponsors, board | "Yes" | Accepted as proposed (doc 14) |
@@ -76,28 +77,46 @@ Proposal (batch 2, item 3): the full chart exists in every team. About 25 roles 
 
 Proposed in my reply and not contradicted, so taken as defaults unless you object: the Mercedes-style chart with about 25 named people per team and the rest as departments (doc 14); the 2017 issues as the single era 1 baseline with a full read and an article check of every constant, and the 2022 issue for era 2; rain scope as in section 4; allowing package installs (or attaching Three.js) before slice 2.
 
-## 6a. Batch 3: decisions from docs 13 and 14 (recommended answer in bold)
+## 6a. Batch 3: the owner's answers (5 Dec 2026, 11:55)
+
+The owner's list was numbered a little differently from mine, so I recorded each answer by its content.
+
+| # | Decision | Answer | Recorded as |
+|---|---|---|---|
+| 1 | Identity strength | "The starting tiers should be a set thing, not drawn per save. Take the real F1 teams for example and categorise them as such" | Ten set teams, each an archetype of the real 2017 grid with a fixed starting tier (doc 13 section 3.3) |
+| 2 | Choosing the grid | "A set 10 teams with a few saved over in case a buyout happens" | No draw. Ten set teams; a **bench of four** takes over an entry in a buy-out; six designs parked; founders choose a bench or parked identity (doc 13 section 3) |
+| 3 | After a sacking | "Yes, you can still go unemployed throughout a season or two until you get an offer or not" | Offers, with up to two seasons unemployed, then the career ends (doc 13 section 5.3) |
+| 4 | Era change allowance | Not named, so accepted as recommended | A limited next-era research allowance in seasons 3 and 4 |
+| 5 | Founder prize money | "They should get position prize money" | Founders get position-based prize money from the start; with no earlier finish the first-year payment is the last place's |
+| 6 | Dynasties | Yes | Accepted, no rubber-banding |
+| 7 | Player never bought out automatically | Yes | Accepted |
+| 8 | Named people per team | Yes | Accepted; now 30 with the head of driver development (doc 14) |
+| 9 | Sixth hat "Public image" | Yes | Accepted |
+| 10 | Four media outlet archetypes | Yes | Accepted |
+| 11 | Four pit-wall voices | Yes | Accepted |
+| 12 | Chief of staff from the start | Yes | Accepted |
+| + | "Make the drivers market bigger; F2, F3, formula supercar and formula regional simulated in the background so we can see young drivers and their pathway" | New request | `13a-drivers-and-junior-ladder-design.md`: five series, about 150 simulated drivers, licence table per era, academies, a Talent list and pathway view |
+
+## 6b. Batch 4: open decisions (recommended answer in bold)
 
 | # | Decision | Recommended |
 |---|---|---|
-| 1 | Identity strength: fixed character plus a tier drawn per save within a typical range, fixed forever, or fully random | **Fixed character, tier drawn per save** |
-| 2 | Choosing the grid: you pick one team and nine are drawn, with an option to pick all ten | **Yes** |
-| 3 | After a sacking or resignation: offers from other teams in the same world, or the career ends | **Offers** |
-| 4 | Era change preparation: a limited next-era research allowance in seasons 3 and 4 | **Limited allowance** |
-| 5 | Founder rules: no position-based prize money for two seasons (as Haas had in 2017); also an entry fee? | **Two seasons without; no fee yet (doc 15)** |
-| 6 | Dynasties accepted, no rubber-banding | **Yes** |
-| 7 | The player's team is never bought out automatically; money trouble reaches you as board pressure | **Yes** |
-| 8 | Named people: 29 roles per team, departments for the rest | **Yes** |
-| 9 | A sixth hat, "Public image", delegable to the communications director | **Yes** |
-| 10 | Media outlets: four fictional archetypes, no named journalists | **Yes** |
-| 11 | Pit wall: four named voices on race day who can disagree | **Yes** |
-| 12 | Chief of staff available from the start | **Yes** |
+| 1 | People per save: generated from the seed inside each team's bands, or a hand-written fixed roster | **Generated from the seed** (same ten teams, different people) |
+| 2 | Bench of four and six parked designs; founders pick a bench or parked identity | **Yes** |
+| 3 | Unemployment: two seasons without an accepted offer ends the career | **Yes** |
+| 4 | The ten archetypes in doc 13 section 3.3 as the set teams (change any) | **Yes** |
+| 5 | Junior series: entry (F4 type), regional, Formula Three, Formula Two and a super series | **Yes, all five** |
+| 6 | "Formula supercar" means a Super Formula type series (senior single-seater series outside the feeder chain) | **Yes** |
+| 7 | Pay drivers (backing money) in the ladder and in F1 | **Yes** |
+| 8 | Head of driver development as an optional named hire; the sporting director covers a vacancy | **Yes** |
+| 9 | Academy drivers may run in FP1 for licence points, with a practice-information cost | **Yes** |
+| 10 | Two F1 teams have a sister or junior partner | **Yes** |
 
 ## 7. Design rounds, then the freeze
 
 | Round | Doc | Covers |
 |---|---|---|
-| 1 | 13 Season, career and AI world (**draft v1 written 5 Dec**: `13-season-career-world-design.md`) | Calendar, career start and end, board objectives, era change, team identities, driver market, AI team economics and buy-outs |
+| 1 | 13 Season, career and AI world (**draft v2, 5 Dec**: `13-season-career-world-design.md`) and 13a Drivers and the junior ladder (**draft v1**: `13a-drivers-and-junior-ladder-design.md`) | Calendar, career start and end, board objectives, era change, team identities, driver market, AI team economics and buy-outs |
 | 2 | 14 Organisation and people (**draft v1 written 5 Dec**: `14-organisation-people-media-design.md`) | The Mercedes-style chart, who decides what, media system, communications |
 | 3 | 15 Money and sponsors | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
 | 4 | 16 Car development and power units | Components, tunnel and CFD limits, correlation, upgrade packages, supply contracts, mileage and penalties |

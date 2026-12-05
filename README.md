@@ -57,8 +57,9 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/10-platform-kerbs-grip-design.md` | Ride platform, kerb riding, kerb damage, plank wear, mechanical grip and design choices (accepted 5 Dec 2026) |
 | `docs/11-practice-programme-design.md` | Practice programme: knowledge board with 14 items and percentages, run types, two-car policies (shared, bracket, split, mixed), engineer-written plans, equal 60-minute sessions, believed against true knowledge (accepted) |
 | `docs/12-design-finalisation.md` | Design finalisation register: what is settled, what has no design yet, answered batches 1 and 2, batch 3 with recommended answers, the design rounds and the freeze rule (working document) |
-| `docs/13-season-career-world-design.md` | Season, career and AI world: 20 team identities with ten per save fixed at creation, calendar of 20 from 22 circuits, board and owners, era change after four seasons, buy-outs modelled on Force India 2018, driver pool and academies (draft v1) |
-| `docs/14-organisation-people-media-design.md` | Organisation chart (29 named roles per team, departments for the rest), who decides what, media system (sentiment, stories, press moments) (draft v1) |
+| `docs/13-season-career-world-design.md` | Season, career and AI world: ten set teams with fixed tiers modelled on the real 2017 grid plus a four-team bench for buy-outs, calendar of 20 from 22 circuits, board and owners, era change after four seasons, buy-outs modelled on Force India 2018, driver pool and academies (draft v1) |
+| `docs/13a-drivers-and-junior-ladder-design.md` | Drivers and the junior ladder: five simulated background series (about 150 drivers), licence points per era, academies, scouting with uncertainty, Talent list and pathway view (draft v1) |
+| `docs/14-organisation-people-media-design.md` | Organisation chart (30 named roles per team, departments for the rest), who decides what, media system (sentiment, stories, press moments) (draft v1) |
 
 ## Layout
 

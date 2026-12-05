@@ -17,7 +17,7 @@ investments, hires and strategies actually make the car faster.
 | Views | The main race view is a **3D-rendered aerial camera** (elevated, tilted, with scenery) like the owner's reference screenshot (decided 2 Dec 2026; the owner first asked for a Motorsport Manager-style top-down view). Spec in `03-architecture.md`. Later: cockpit, rear/chase and **front-wing** cameras on the same 3D scene. The view simplifies at high game speed |
 | Art | Mockups to come from the owner (still researching). Placeholder/procedural until then |
 | AI teams | Rivals hire, develop, get into financial trouble and are bought out (no team folds; revised 5 Dec 2026), and make both good and bad decisions |
-| Career start | Take over any of the 20 team identities, or found a new team as the 11th (owner 5 Dec 2026). Ten teams race in every save, fixed when the save is created; buy-outs change owners and never remove a team |
+| Career start | Take over any of the ten set teams, or found a new team as the 11th using a bench or parked identity (owner 5 Dec 2026). The same ten teams race in every save, each with a fixed starting tier modelled on the real 2017 grid; a bench of four identities takes over an entry in a buy-out |
 | Regulation eras | Era 1 = the 2014-2019 hybrid turbo + DRS rules (first playable era). Era 2 = the 2022-2025 ground-effect rules (second era, built after era 1). Each era is a data bundle, not hard-coded. See "Regulation eras" below |
 | Management | Management is most of the play time (owner, 1 Dec 2026). The player stays team principal and can wear the technical-director hat or delegate it. See "Management pillars" below and `08-management-design.md` |
 
