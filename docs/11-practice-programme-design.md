@@ -1,6 +1,6 @@
 # 11 Practice programme and the knowledge board
 
-Status: design proposal, 5 Dec 2026, revised the same day for two owner rules. Not built; six decisions still open (section 14). Written after the owner asked for a runtime of
+Status: design proposal, 5 Dec 2026, revised the same day for two owner rules. Not built; eight decisions still open, each with a default (section 14). Written after the owner asked for a runtime of
 everything a team does across the three practice sessions (best setup, long-run data, qualifying setup, fuel usage, new-part tests and so on), each with a knowledge percentage that
 rises as data comes in, and the choice of putting both cars on the same problem or splitting their programmes.
 
