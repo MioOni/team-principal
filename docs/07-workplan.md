@@ -171,10 +171,12 @@ Tasks
 Exit: after a race you can read why you lost time, talk to a driver, and see the next race's scatter shift inside its allowed band. In the playtest
 you say whether the loop is interesting. If not, we change the design before building slice 5.
 
-### Slice 3: Race sim v2, "Race day" (4-6 sessions)
+### Slice 3: Race sim v2, "Race day" (4-6 sessions; about 9-12 with doc 17)
 
 Sub-steps (each ends playable): 3a overtaking, DRS, slipstream, dirty air, with a real lateral position per car so cars can run side by side and the aerial view shows it. 3b safety car, VSC, accidents, failures. 3c energy deployment and
 lift and coast. 3d weather and track evolution (dry first, wet later). 3e team orders, radio and the first "why am I slow?" diagnostics.
+
+**Proposed 5 Dec 2026 (round 5, `17-race-weekend-design.md` v1, batch 9 pending):** qualifying run plans written by the engineers with a policy card, evolution and traffic (1.0); the start and the formation lap (0.3); a race director with safety car, VSC and red flag from incident causes (0.9); a rule-based steward with licence points (0.6); the layered rain model (counted in doc 12, +2.5); team orders with a compliance model (0.4); radio with a message catalogue and the truth rule (0.8); the ablation "why am I slow?" with ten causes (0.9); race-day decision cards, delegation levels and the four pit-wall voices (0.8); and the race-day screens (1.0). Net about +5.5 over the earlier plan (range +4.5 to +7). The slice exit below still holds and gains tests for the steward, the wet-tyre crossovers and the radio truth rule.
 
 Exit, measured over 200 simulated races against doc 06 section 7 targets (2014-2019 statistics):
 - Safety cars per race: 0 in about 45.5%, 1 in 41.3%, 2 in 9.9%, 3 or more in 3.3%. About 36.4% of safety cars start on lap 1.

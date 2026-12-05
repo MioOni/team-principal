@@ -32,7 +32,7 @@ Status: started 5 Dec 2026 at the owner's request ("import all the FIA rules fro
 | Race distance | Fewest complete laps over 305 km (260 km at Monaco); two-hour limit | 5.3 | Race laps from lap length (already in the circuit data) |
 | Cars withdrawn | Event may be cancelled if fewer than 12 cars are available | 5.7 | Not needed |
 
-Not yet read: Article 38 (penalties), the safety car and race start articles, the pit-lane articles, the second and third chunks of the document. A second pass will read them.
+Read in the second pass (5 Dec 2026, for doc 17): Articles 36 and 38 to 42 and 45, in the table below. Not yet read: the pit-lane articles, licence points, and the tyre declaration rules for wet races.
 
 ## Technical Regulations 2017 (April 2017 issue, file 56348; October 2016 issue, file 49071)
 
@@ -75,6 +75,30 @@ Our era 1 data file already holds the dissertation's 2017 car sheet (mass, power
 | Gearbox, era 2 | A pool of five appears in a recent explainer; 5 places for each extra; not firmly read for 2022 | F1.com | `pu.gearboxPool` (to verify) |
 
 Still unread: Appendix 8 (aerodynamic testing) in the sporting regulations, the 2017 energy store and control electronics allowance (the 2017 row above says four of each; general knowledge says two), the 15-place rule in 2017, and Article 38.
+
+## Rows for the race weekend (read for doc 17, 5 Dec 2026)
+
+**Read from the regulation text through a summarising tool** (chunk 100,000 to 200,000 of the 2017 Sporting Regulations, issue of 9 March 2017). Tag S. A second pass should read the text itself.
+
+| Topic | Rule as read | Article | Game use |
+|---|---|---|---|
+| Pit-lane exit before the start | Closes 20 minutes before the formation lap (warning at 22); late cars start from the pit exit, behind those already there after the 5-minute signal; a car that cannot reach the grid under its own power cannot start from it | 36.1, 36.2 | Start procedure, doc 17 section 5 |
+| Start signals | 10, 5, 3 and 1 minutes and 15 seconds before the formation lap; wheels fitted by the 3-minute signal; engines at the 1-minute signal; personnel off the grid by the 15-second signal | 36.3 to 36.5 | Same |
+| Formation lap | Green lights start it; pit-lane speed limit until pole; no practice starts; overtaking only to restore order | 36.6 to 36.8 | Same |
+| Standing start | Five lights, then 4, 3, 2, 1 seconds; start at any point after the 1-second light; two people on the pit wall at the start | 36.9, 36.10 | Same |
+| Aborted start | Each extra formation lap shortens the race by one lap; the race still counts | 36.11, 36.12 | Same |
+| False start | Judged by transponder; penalty under 38.3(c) or (d) | 36.13 | False start, 10 s stop-and-go as the default |
+| Wet start | Only rain-related or standing-water variations; ten minutes' warning for a water-related delay | 36.14 | Rain, doc 17 section 8 |
+| Safety car, general | Leaves the pit lane 50 minutes before the formation lap; cars within ten car lengths of each other; leader within ten car lengths of the safety car | 39.2, 39.7, 39.10 | Doc 17 section 6 |
+| Safety car, overtaking | Banned until the first safety-car line on return, with exceptions (a) to (h); lapped cars may overtake only after the "LAPPED CARS" message; the safety car returns at the end of the following lap | 39.8, 39.12 | Same |
+| Safety car, laps | Each safety-car lap counts as a race lap (except the first under 39.16); on the last lap the cars take the flag without overtaking; a formation lap behind the safety car starts at ten car lengths | 39.14 to 39.16 | Same |
+| Virtual safety car | A minimum sector time; no pit entry except for tyre changes (as summarised); overtaking exceptions (a) to (d); ends with green lights 10 to 15 seconds after the message; every lap counts as a race lap | 40.4 to 40.8 | Same |
+| Red flag | Overtaking forbidden; pit exit closed; cars return in their previous order; suspension time added to the two-hour maximum; permitted work list (i) to (viii) | 41.1 to 41.4 | Same |
+| Restart after a red flag | At least 10 minutes' warning; signals at 10, 5, 3, 1 minutes and 15 seconds; wheels fitted by the 3-minute signal; restart behind the safety car, which enters after one lap unless excluded (a wet resumption may need more); unnecessary overtaking on the restart lap is penalised; if the race cannot resume the result is taken at the end of the penultimate lap | 42.1 to 42.8 | Same |
+| Penalties | A penalty only if the driver was wholly or predominantly to blame; (a) 5 s stop-and-go or 5 s added, (b) 10 s stop-and-go or 10 s added, (c) drive-through, (d) 10 s stop-and-go; (e to g) time penalty, reprimand, grid drop at the next event (not appealable); (h, i) disqualification, suspension; a penalty not served because of retirement becomes a grid penalty; in the last three laps or after the race seconds are added (+5, +10, +20, +30 by penalty) | 38.2, 38.3 | Steward table, doc 17 section 7 |
+| Classification | Two hours or more under Art. 5.3; cars under 90% of the winner's laps not classified | 45.1, 45.2 | Race result |
+
+**Not found in the chunks read:** licence points and the 12-point ban, the pit-lane speed limit and unsafe release articles, tyre declaration for wet races, the mandatory two dry compounds, the time limit after a red flag, short-race points, the rules on driver aids and radio. The values for these in doc 17 are tagged [K] or [D]. The chunk from 200,000 characters on is the end of the power-unit supply appendix and holds none of these.
 
 ## Sources
 
