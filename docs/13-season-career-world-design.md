@@ -217,7 +217,7 @@ About **+5 sessions** in this round; roughly half a session of it is already ins
 **Open:** none in this doc beyond the hidden-potential default in section 3.5.
 
 ## 11. Not decided here
-Prize money amounts and the cost cap number (doc 15), the car development rules (doc 16), the 22 circuits' order and dates, the people in the world (doc 14), difficulty presentation and onboarding (doc 18).
+Prize money amounts and the cost cap number (now in doc 15, draft v1), the car development rules (doc 16), the 22 circuits' order and dates, the people in the world (doc 14), difficulty presentation and onboarding (doc 18).
 
 ## 12. Sources
 - f1i.com, "Ferrari takes largest slice of 2017 prize payout"; Autosport, "Why Ferrari must no longer be F1's favourite"; The Drive, "How much money do Formula One teams really make"; Jalopnik, "Here's a short video to explain how Formula One money is distributed"; MEGA/motor1 notes on the 2017 payments (Haas eligibility).

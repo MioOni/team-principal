@@ -115,13 +115,27 @@ The owner's list was numbered a little differently from mine, so I recorded each
 
 **Still open from this batch (defaults in bold):** how many mandatory sessions (**two a season, once per car**, rising to four in era 2 as in the real 2025 rule), and whether the rule applies in era 1 (**yes, you said "must" without an era qualification**). I will use these unless you change them.
 
+## 6c. Batch 5: open decisions from doc 15 (recommended answer in bold, used unless you change it)
+
+| # | Decision | Recommended |
+|---|---|---|
+| 1 | Show money in dollars, or invent a currency | **Dollars** |
+| 2 | Era 1 uses the real 2017 lopsided prize structure (equal share, position scale, heritage and bonus contracts); era 2 a flatter single pot | **Yes** |
+| 3 | The title partner's name can appear in the team's broadcast name | **Yes** |
+| 4 | Sponsor clauses: only a result bonus and a result floor | **Yes** |
+| 5 | Cost cap breaches: fine, development allocation cut, points for material breaches, an accepted breach agreement for cooperating teams | **Yes** |
+| 6 | Money trouble: overdraft with interest and owner top-ups, no bank-loan mini-game | **Yes** |
+| 7 | Next year's prize money shown exactly in era 1, estimated in era 2 | **Yes** |
+
+Also open from batch 4: the number of mandatory rookie FP1 sessions (**one per car in era 1, two in era 2**) and that the rule applies in both eras (section 6b).
+
 ## 7. Design rounds, then the freeze
 
 | Round | Doc | Covers |
 |---|---|---|
 | 1 | 13 Season, career and AI world (**draft v2, 5 Dec**: `13-season-career-world-design.md`) and 13a Drivers and the junior ladder (**draft v1**: `13a-drivers-and-junior-ladder-design.md`) | Calendar, career start and end, board objectives, era change, team identities, driver market, AI team economics and buy-outs |
 | 2 | 14 Organisation and people (**draft v1 written 5 Dec**: `14-organisation-people-media-design.md`) | The Mercedes-style chart, who decides what, media system, communications |
-| 3 | 15 Money and sponsors | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
+| 3 | 15 Money and sponsors (**draft v1 written 5 Dec**: `15-money-and-sponsors-design.md`) | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
 | 4 | 16 Car development and power units | Components, tunnel and CFD limits, correlation, upgrade packages, supply contracts, mileage and penalties |
 | 5 | 17 Race weekend | Qualifying run plans, penalties, wet weather, team orders, radio, "why am I slow?" |
 | 6 | 18 Experience and business | Onboarding, difficulty, information design, UI language, saves, modding, platforms, licence |

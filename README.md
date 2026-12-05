@@ -60,6 +60,7 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/13-season-career-world-design.md` | Season, career and AI world: ten set teams with fixed tiers modelled on the real 2017 grid plus a four-team bench for buy-outs, calendar of 20 from 22 circuits, board and owners, era change after four seasons, buy-outs modelled on Force India 2018, driver pool and academies (draft v1) |
 | `docs/13a-drivers-and-junior-ladder-design.md` | Drivers and the junior ladder: five simulated background series (about 150 drivers), licence points per era, academies, scouting with uncertainty, Talent list and pathway view, mandatory rookie FP1 (draft v2) |
 | `docs/14-organisation-people-media-design.md` | Organisation chart (30 named roles per team, departments for the rest), who decides what, media system (sentiment, stories, press moments) (draft v1) |
+| `docs/15-money-and-sponsors-design.md` | Money and sponsors: the 2017 prize fund reproduced, the ledger, 23 sponsors and spots on the car, a pool of about 400, pay drivers, the era 2 cost cap, starting money for the ten set teams (draft v1) |
 
 ## Layout
 
