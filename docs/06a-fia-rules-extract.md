@@ -56,6 +56,26 @@ Not yet read: Article 38 (penalties), the safety car and race start articles, th
 
 Our era 1 data file already holds the dissertation's 2017 car sheet (mass, power, aero). The next pass will check each of its values against these articles and add the article reference to every constant that has one.
 
+## Rows for era 2 and for development limits (read for doc 16, 5 Dec 2026)
+
+**Read from secondary sources, not from the regulation text** (F1.com, Motorsport.com, Autosport, The Race, Jalopnik and others, many through a summarising tool). A second pass should read the FIA text and replace each row's source.
+
+| Topic | Rule as read | Source | Game use |
+|---|---|---|---|
+| Aero testing, 2014 | Eight-week period; wind-on hours and CFD teraflops count as one unit each, cap of 30 units per period in any mix; tunnel up to 80 runs and 60 hours a week; one model | Autosport 2014 analysis | Era 1 combined cap, `dev.atr` |
+| Aero testing, later era 1 | Model at 60% scale, 50 m/s, 65 runs a week (earlier search, summarised) | Earlier searches | Era 1 base of 520 units a period [D from this] |
+| Aero testing, 2021 | Sliding scale by previous constructors' position: 5th is 100%, champion 90%, last 112.5%, 2.5% steps | F1.com, Brawn | Not used (era 2 starts at 2022 values) |
+| Aero testing, 2022-2025 | Champion 70%, 5% a place, 7th 100%, last 115%; base 320 runs and 2,000 CFD items per eight-week period (40 runs a week); positions from the previous season until 30 June, then the standings; a new entrant gets last place's allowance | Motorsport.com, The Race, Crash.net, F1.com | Era 2 base of 320 units and the scale |
+| Cost-cap breach and testing | Red Bull's 2021 breach cost 10% of its allowance (70% became 63%) | The Race | Breach cuts of 10% (minor) and 20% (material, design value) |
+| PU allocation, 2022 | Three ICE, three turbochargers, three MGU-H, three MGU-K, two energy stores, two control electronics per driver; an exhaust allowance of 8 is general knowledge, not read | Jalopnik, Planet F1 | `pu.allocation` era 2 |
+| PU penalties | 10 places for the first element over the limit, 5 for each further one; several at one event add up; above 15 places the driver starts from the back | F1.com, Jalopnik | `pu.penalty*` |
+| PU freeze | ICE, turbo, MGU-H, exhaust, fuel and oil specifications frozen by 1 March 2022, other elements later; from 2023 to 2025 no performance upgrades, with exceptions for reliability and cost saving and minimal incidental changes | Motorsport.com, Autosport, F1.com | `pu.freeze` |
+| Customer PU price | Supply to customers capped at about 15 million euros in the freeze period; power-unit bench hours restricted | Race Engine Suppliers | `pu.customerPriceCapUSD` (about $16m) |
+| Works and customer equality | Identical control software, fuel and oil unless a customer prefers another supplier | Motorsport.com | Spec parity in doc 16 section 8.2 |
+| Gearbox, era 2 | A pool of five appears in a recent explainer; 5 places for each extra; not firmly read for 2022 | F1.com | `pu.gearboxPool` (to verify) |
+
+Still unread: Appendix 8 (aerodynamic testing) in the sporting regulations, the 2017 energy store and control electronics allowance (the 2017 row above says four of each; general knowledge says two), the 15-place rule in 2017, and Article 38.
+
 ## Sources
 
 - FIA, 2017 Formula One Sporting Regulations, published 9 March 2017. https://www.fia.com/es/file/54256/download/18381

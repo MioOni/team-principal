@@ -198,7 +198,7 @@ About 15% to 20% of smaller deals end each season, and primaries average three s
 ## 7. Costs, the budget and the cost cap
 
 ### 7.1 Where the money goes [D]
-For a mid-field team, a starting split to calibrate against section 2.4: wages about 35% to 40%, development about 20% to 25%, race operations and travel about 10% to 12%, power unit supply (customers) about 12% to 15%, facilities about 5%, marketing and hospitality about 4%, other about 4%. These are guesses; the real splits are not public.
+For a mid-field team, a starting split to calibrate against section 2.4: wages about 35% to 40%, development about 20% to 25%, race operations and travel about 10% to 12%, power unit supply (customers) about 7% to 9% (a capped price of about $13.5m in era 1, `16` section 8.4), facilities about 5%, marketing and hospitality about 4%, other about 4%. These are guesses; the real splits are not public.
 
 ### 7.2 Era 1: no cap [owner]
 Spending is limited by cash and by what the owner will fund (section 3.2). A front team at about $370m to $450m and a back team at about $125m to $145m of 2017 money is the real spread [S].

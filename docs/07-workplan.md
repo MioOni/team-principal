@@ -76,7 +76,7 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 | 2 | Race sim v1 and aerial view | Watch a 10-car race from the 3D aerial camera (procedural scenery), call pit stops, read a timing tower | 5-6 | 0, 1 |
 | 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
-| 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
+| 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 (about 6 with doc 16; about 2 more in slices 5a, 5c and 6) | 1, 3 |
 | 4b | Car setup | Set the car up through the driver and the garage side: feedback, engineer estimates, run plan, parc fermé, or edit by hand | 3.5-4.5 (4.5-5.5 with platform, 5.5-6.5 with practice) | 1, 4 |
 | 5 | Team management | A full season loop with staff, money, drivers, meetings, delegation, calendar and saves (sub-steps 5a-5f) | 7-9 | 3, 4, 2b |
 | 6 | Living world + era 2 | AI teams that hire, struggle and are bought out (no bankruptcy), and a rule change into the ground-effect era | 4-6 | 5 |
@@ -185,12 +185,14 @@ Exit, measured over 200 simulated races against doc 06 section 7 targets (2014-2
 
 First full playtest. This is where we decide if slice 7 (3D) moves earlier.
 
-### Slice 4: Car and R&D (3 sessions)
+### Slice 4: Car and R&D (3 sessions; about 6 with doc 16)
 
 Tasks: component tree mapped to the parameter sheet (doc 06 section 10), design time, wind-tunnel and CFD allowances with the testing
 restrictions and sliding scale from doc 06 section 9, correlation risk (predicted gain versus track result), upgrade packages that carry
 a build time and a risk, the lab screen turned into an engineer's room.
 Exit: an upgrade changes a real parameter and the lap time follows. A bad correlation produces a visible, explainable surprise.
+
+**Proposed 5 Dec 2026 (round 4, `16-car-development-power-units-design.md`, answers to batch 6 pending):** twelve development areas with a spec level and diminishing returns; a project pipeline (idea, research, design, manufacture, delivery, fit, verdict) limited by aero units, design-office capacity, factory capacity and money; the aero allowance in both eras (flat in era 1, the 70%-115% sliding scale in era 2); correlation with a hidden bias and a verdict from the practice `parts` row; the four power-unit makers' strengths and development. About +5 net over the earlier plan, of which about 3 more sessions land in this slice, about 0.4 in slice 3 (element mileage and penalties) and about 2 in slices 5a, 5c and 6 (facilities, supply contracts, supplier and PU screens, the AI development planner).
 
 ### Slice 4b: Car setup (3.5-4.5 sessions; about 5.5-6.5 with the accepted platform and practice work)
 
