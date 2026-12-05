@@ -1,6 +1,6 @@
 # 12 Design finalisation: what is settled, what is open, and how we close it
 
-Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1. Nothing here is built. It is the checklist for the design freeze (section 7).
+Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 and 04:40 with the answers to batch 2. Nothing here is built. It is the checklist for the design freeze (section 7).
 
 ## 1. What is settled
 
@@ -21,7 +21,7 @@ Status: working register, started 5 Dec 2026 04:04 after the owner asked to **fi
 | # | Question | Answer | Recorded as |
 |---|---|---|---|
 | P | New-career practice policy | Engineering lead chooses, player can override; copy Mercedes' staff roles | The lead is the trackside engineering director (section 5); doc 14 will hold the org chart |
-| 1 | Grid | Yes, but **no bankruptcy**: teams can be bought out; "we will cut the cars to 10 teams later" | Buy-outs replace bankruptcy (docs 01, 04, 07 edited). The grid size needs one clarification (batch 2, item 1) |
+| 1 | Grid | Yes, but **no bankruptcy**: teams can be bought out; "we will cut the cars to 10 teams later" | Buy-outs replace bankruptcy (docs 01, 04, 07 edited). Grid size settled in batch 2: ten teams, fixed when the save is created |
 | 2 | Season | Yes | 20 rounds a year from the 22 converted circuits, fixed calendar with two rotating slots |
 | 3 | Era change | **Four seasons** (was six) | Fixed rule change after season 4; announced after season 2 with the draft rules visible; no vote |
 | 4 | Career start | Yes, and the player can **manage any of the 20 teams** | Take over any team, or found a new one; see batch 2, item 1 |
@@ -30,7 +30,7 @@ Status: working register, started 5 Dec 2026 04:04 after the owner asked to **fi
 | 7 | Money | Yes | Era 1 no cap; era 2 cost cap as the rule change; buy-out instead of folding |
 | 8 | Power units | Yes; a **new team becomes the 11th team and picks its supplier** | Four fictional suppliers; the founder chooses one, a successor inherits the contract |
 | 9 | Sponsors | **Three primary sponsors you manage and give time to, up to 20 smaller ones; as many sponsors on the car as a real team; each sponsor has a spot on the car; about 400 sponsors in total with a generated logo each** | Sponsor system with car decals (section 4) |
-| 10 | Qualifying | Yes; **any tyre in qualifying, real session lengths** (the medium may last longer than the soft, a team may save a set) | 18 / 15 / 12 minutes, free tyre choice (06a); the Q2 start-tyre rule needs a decision (batch 2, item 2) |
+| 10 | Qualifying | Yes; **any tyre in qualifying, real session lengths** (the medium may last longer than the soft, a team may save a set) | 18 / 15 / 12 minutes, free tyre choice (06a); no Q2 start-tyre rule in either era (batch 2, 04:40) |
 | 11 | Penalties | Yes | Simple rule-based steward |
 | 12 | Weather | **Make rain more complex** | A fuller wet-weather model (section 4); its own design round |
 | 13 | Difficulty | "No selector, like a rogue-lite; use what F1 Manager 26 uses?" | I found no F1 Manager 26; thoughts and a proposal in batch 2, item 8 |
@@ -64,24 +64,41 @@ A trade guide adds the factory side: a design office led by a director of engine
 
 Proposal (batch 2, item 3): the full chart exists in every team. About 25 roles per team are **named people** with traits, contracts and moods (the principal's direct reports, the trackside leads, the two race and performance engineers per car, the number one mechanics, the chief strategist, the commercial and communications leads, the head of aero, the chief designer, the chief mechanic, the pit crew chief). The rest (factory sub-teams, mechanics, pit crew, hospitality) are **departments** with a head, a headcount and a quality number. Mercedes has more than a thousand people, so individuals for all of them are neither affordable nor readable.
 
-## 6. Batch 2 (recommended answer in bold)
+## 6. Batch 2: the owner's answers (5 Dec 2026, 04:40)
 
-1. **Team identities and the grid.** Your answers can be read two ways. (A) 10 teams on the grid (20 cars), you manage any of them or found an 11th (22 cars), teams in trouble are bought out and stay on the grid. (D) 20 team identities exist; each career puts 10 of them on the grid, always including the one you pick, and you can manage any of the 20; a team you did not pick is a reserve identity that can buy a struggling team or enter later; founding a new team makes the 11th. **I recommend D.** It uses all 20 liveries, and it matches "any of the 20 teams" and "cut to 10 later". Which did you mean?
-2. **Era 1 start-tyre rule.** In the 2017 rules a car that reaches Q3 must start the race on the tyres of its fastest Q2 lap, and that rule disappeared for 2022. **Keep it in era 1, drop it in era 2.** It is what makes "save the softs" a real choice.
-3. **Organisation.** The Mercedes-style chart for every team: about 25 named people, the rest departments; the practice programme owned by the trackside engineering director. **Yes.**
-4. **FIA import.** The 2017 issues as the one baseline for all four era 1 seasons; read the rest of both documents; check every constant in the era data file against an article; the governing body gets a fictional name (working name "the Federation"). **Yes.**
-5. **Sponsors.** (a) logos drawn in code, so we own them, with names from a generator checked against a blocklist of real brands; you can still send AI-made logos for the primary sponsors; (b) no tobacco, betting or alcohol categories, to avoid store and age-rating trouble; (c) primary sponsors appear when something is at stake (a target, a demand, a renewal), not on a timer; (d) start with decals on the car and the drivers' overalls, and add hoardings, garage and pit crew later. **Yes to all four.**
-6. **Media.** A communications director, a press officer per driver, structured press moments, sentiment per person feeding morale, trust, sponsors and the board. **Yes.**
-7. **Rain.** The scope in section 4, with the engineer saying where the numbers are design values. **Yes.**
-8. **Difficulty.** No selector. The challenge is the team you take (each shows a plain challenge label), the board's objectives and patience follow from the team, the AI never cheats, and delegation level and how knowledge is shown (percentages, words, hidden) are ways of playing and not difficulty names. This is how F1 Manager 22 worked (team choice instead of levels); F1 Manager 23 later added separate settings for race AI and development pace. **Yes.**
-9. **Your side:** enabling package installs (or attaching Three.js) before slice 2.
+| # | Question | Answer | How I read it, and what follows |
+|---|---|---|---|
+| 1 | Team identities and the grid | "Keep the 10 teams fixed at the start of the save" | **Ten teams race in every save, chosen when the save is created and not changed afterwards.** The player picks any of the 20 identities (doc 13 section 3); the other 9 grid places are filled from the remaining 19 by a seeded draw or by the player's choice. A buy-out changes a team's owner and leaves it on the grid, so the grid stays ten. The ten identities left out play no part in that save. A player who founds a new team makes the 11th (22 cars). |
+| 2 | Era 1 start-tyre rule | "Use the 2022 rules" | **No start-tyre rule in either era.** Every car chooses its race-start tyre freely. Everything else in era 1 stays on the 2017 issue. If you meant something wider (for example, the 2022 sporting regulations in era 1), tell me. The 2022 issue is read for era 2 anyway. |
+| 3 | Sponsors: logos drawn in code (you may supply AI-made ones for primary sponsors), no tobacco, betting or alcohol categories, primary sponsors appear when something is at stake, decals and overalls first | "Sure" | Accepted as proposed (doc 15 will carry the detail) |
+| 4 | Media: communications director, press officer per driver, structured press moments, sentiment feeding morale, trust, sponsors, board | "Yes" | Accepted as proposed (doc 14) |
+| 5 | Difficulty: no selector; the challenge is the team you take, its challenge label, board patience, AI that never cheats; delegation and how knowledge is shown are ways of playing | "I confirm" | Accepted. The Rookie/Standard/Hardcore presets are dropped |
+
+Proposed in my reply and not contradicted, so taken as defaults unless you object: the Mercedes-style chart with about 25 named people per team and the rest as departments (doc 14); the 2017 issues as the single era 1 baseline with a full read and an article check of every constant, and the 2022 issue for era 2; rain scope as in section 4; allowing package installs (or attaching Three.js) before slice 2.
+
+## 6a. Batch 3: decisions from docs 13 and 14 (recommended answer in bold)
+
+| # | Decision | Recommended |
+|---|---|---|
+| 1 | Identity strength: fixed character plus a tier drawn per save within a typical range, fixed forever, or fully random | **Fixed character, tier drawn per save** |
+| 2 | Choosing the grid: you pick one team and nine are drawn, with an option to pick all ten | **Yes** |
+| 3 | After a sacking or resignation: offers from other teams in the same world, or the career ends | **Offers** |
+| 4 | Era change preparation: a limited next-era research allowance in seasons 3 and 4 | **Limited allowance** |
+| 5 | Founder rules: no position-based prize money for two seasons (as Haas had in 2017); also an entry fee? | **Two seasons without; no fee yet (doc 15)** |
+| 6 | Dynasties accepted, no rubber-banding | **Yes** |
+| 7 | The player's team is never bought out automatically; money trouble reaches you as board pressure | **Yes** |
+| 8 | Named people: 29 roles per team, departments for the rest | **Yes** |
+| 9 | A sixth hat, "Public image", delegable to the communications director | **Yes** |
+| 10 | Media outlets: four fictional archetypes, no named journalists | **Yes** |
+| 11 | Pit wall: four named voices on race day who can disagree | **Yes** |
+| 12 | Chief of staff available from the start | **Yes** |
 
 ## 7. Design rounds, then the freeze
 
 | Round | Doc | Covers |
 |---|---|---|
-| 1 | 13 Season, career and AI world | Calendar, career start and end, board objectives, era change, team identities, driver market, AI team economics and buy-outs |
-| 2 | 14 Organisation and people | The Mercedes-style chart, who decides what, media system, communications |
+| 1 | 13 Season, career and AI world (**draft v1 written 5 Dec**: `13-season-career-world-design.md`) | Calendar, career start and end, board objectives, era change, team identities, driver market, AI team economics and buy-outs |
+| 2 | 14 Organisation and people (**draft v1 written 5 Dec**: `14-organisation-people-media-design.md`) | The Mercedes-style chart, who decides what, media system, communications |
 | 3 | 15 Money and sponsors | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
 | 4 | 16 Car development and power units | Components, tunnel and CFD limits, correlation, upgrade packages, supply contracts, mileage and penalties |
 | 5 | 17 Race weekend | Qualifying run plans, penalties, wet weather, team orders, radio, "why am I slow?" |
