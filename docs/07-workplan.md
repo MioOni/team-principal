@@ -264,6 +264,8 @@ Exit: the same race can be watched from the aerial, chase, cockpit and front-win
 
 ### Slice 8: Art, audio and polish (3-5 sessions, ongoing; plus the doc 18 work below)
 
+**Proposed 5 Dec 2026 20:55 (round 8, `20-visual-world-design.md`, batch 14 open):** biome and signature scenery sets, a life layer, team campuses with facility tiers, room backdrops and a face generator with fixed starting faces. Net about +6.5 to +9.0 sessions across slices 5a, 6 and 8 (about 79 to 102 sessions in total, a placeholder). The face numbers must exist before the cast is frozen (slice 5a).
+
 Your mockups applied, procedural liveries for fictional teams, sound, onboarding, accessibility, balancing from playtest notes.
 
 ### Slice 9: Desktop and release prep (2-3 sessions; plus the doc 18 work below)
