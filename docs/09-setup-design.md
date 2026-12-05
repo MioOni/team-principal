@@ -41,7 +41,7 @@ percentage is the last run's reading with a range (our information pillar, doc 0
 - **Small steps near a good balance.** Sweeping package changes make the driver relearn the car. [S: Autosport, how to work with your engineer]
 - **Simulator first, track second.** Teams run a driver-in-the-loop simulator for a baseline and quick tests, but it does not predict the track perfectly (wind, tyre behaviour and new-part correlation differ), so the team adapts in FP1. [S: F1.com; TechRound]
 - **Drivers differ.** Identical setups are rare because drivers prefer different handling; one tolerates instability and loads the front tyres, another wants a stable, understeering car. [S: TechRound]
-- **Practice is three sessions** on a traditional weekend: FP1 and FP2 on Friday, FP3 on Saturday. In the 2014-2019 period they were 90, 90 and 60 minutes; from 2021 all three are 60 minutes (corrected 5 Dec 2026, I had written 60 for all; sources in `11-practice-programme-design.md`). Mechanics change suspension and aero settings,
+- **Practice is three sessions** on a traditional weekend: FP1 and FP2 on Friday, FP3 on Saturday. In the 2014-2019 period they were 90, 90 and 60 minutes; from 2021 all three are 60 minutes (sources in `11-practice-programme-design.md`). **In the game all three are 60 minutes in both eras** (owner rule, 5 Dec 2026), a deliberate simplification of real era 1. Mechanics change suspension and aero settings,
   some in session and the bigger ones between sessions. [S: Motorsport.com]
 - **Parc fermé** starts when the cars first leave the pit lane in qualifying and lasts until the race. Setup is frozen. Allowed: tyre changes, tyre pressure
   checks, brake bleeding and minor front wing adjustment with existing parts. The front wing angle is the one adjustable piece of bodywork. [S: Motorsport.com; Red Bull]
@@ -158,9 +158,8 @@ cost almost nothing. [S: Autosport]
 
 ## 8. Time, tyres and the weekend
 
-- **Sessions.** Era 1: practice of 90, 90 and 60 minutes; era 2: 60, 60 and 60 (`weekend.practiceSessionsMin` in the era bundle, see section 3 and doc 11). The programme is a list of runs. Each run has tyres, fuel, a number of laps and a
-  purpose (setup test, tyre evaluation, long run, qualifying simulation, race simulation). The run plan shows total time and warns when it does not fit the session,
-  as in the reference.
+- **Sessions.** Three of 60 minutes in both eras, by the owner's equal-length rule (`weekend.practiceSessionsMin` in the era bundle, see section 3 and doc 11). The programme is a list of runs. Each run has tyres, fuel, a number of laps and a
+  purpose (setup test, tyre evaluation, long run, qualifying simulation, race simulation). **The engineers write the programme** (owner rule, 5 Dec 2026): the player sets priorities, the two-car policy and the risk appetite, and the plan screen shows the proposed run list with total time against the session, as in the reference. Doc 11 section 10 has what the player can edit at each delegation level.
 - **Change time classes** [D, to tune]: quick (wing flap angle, tyre pressures, and the cockpit controls brake bias and differential), short (anti-roll, toe),
   long (camber, ride height), heavy (springs and dampers, between sessions only). Crew speed scales the times.
 - **Tyre sets are limited.** Setup testing competes with tyre learning and long runs for the same sets, the real trade-off.

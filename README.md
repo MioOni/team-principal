@@ -55,7 +55,7 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/08-management-design.md` | Management design: what team principals and technical directors really do, lessons from rival games' reviews, people model, meetings, delegation, performance, build-plan changes |
 | `docs/09-setup-design.md` | Car setup design: driver and garage side pipeline, hidden ideal window, feedback channels, run plan, parc fermé, delegation, slice 4b |
 | `docs/10-platform-kerbs-grip-design.md` | Ride platform, kerb riding, kerb damage, plank wear, mechanical grip and design choices (accepted 5 Dec 2026) |
-| `docs/11-practice-programme-design.md` | Practice programme: knowledge board with 14 items and percentages, run types, two-car policies (shared, bracket, split, mixed), believed against true knowledge (proposal) |
+| `docs/11-practice-programme-design.md` | Practice programme: knowledge board with 14 items and percentages, run types, two-car policies (shared, bracket, split, mixed), engineer-written plans, equal 60-minute sessions, believed against true knowledge (proposal) |
 
 ## Layout
 

@@ -1,24 +1,32 @@
 # 11 Practice programme and the knowledge board
 
-Status: design proposal, 5 Dec 2026. Not built, not yet accepted (decisions in section 14). Written after the owner asked for a runtime of everything a team does across the
-three practice sessions (best setup, long-run data, qualifying setup, fuel usage, new-part tests and so on), each with a knowledge percentage that rises as data comes in, and
-the choice of putting both cars on the same problem or splitting their programmes.
+Status: design proposal, 5 Dec 2026, revised the same day for two owner rules. Not built; six decisions still open (section 14). Written after the owner asked for a runtime of
+everything a team does across the three practice sessions (best setup, long-run data, qualifying setup, fuel usage, new-part tests and so on), each with a knowledge percentage that
+rises as data comes in, and the choice of putting both cars on the same problem or splitting their programmes.
+
+**Two owner rules (5 Dec 2026, decided):**
+1. **The engineers write the practice programme.** The player does not place laps. The player sets priorities, the two-car policy and the risk appetite, and the engineers turn that
+   into a run plan. The same planner serves the player's team and the AI teams.
+2. **All three practice sessions are the same length.** The default is 60 minutes each, in both eras. This departs on purpose from real 2014-2019 practice (90, 90, 60) so that
+   the three sessions read the same on screen and the planner has one shape to fill; the length is data (`weekend.practiceSessionsMin`), so it can change later without code.
 
 Companion to doc 09 (setup loop, the hidden ideal window, the engineer's estimate band) and doc 10 (platform, kerbs, wear). Doc 09 designed one item, setup. This doc generalises
 it: setup is one row of a **knowledge board** with fourteen rows, and the practice programme is how a team spends a fixed amount of track time on them.
 
 ## 1. The idea in one paragraph
 
-Practice is a budget, not a list of laps. A weekend has 240 minutes of track time per car (era 1: 90 + 90 + 60), a limited number of tyre sets, and a garage that needs minutes
+Practice is a budget, not a list of laps. A weekend has 180 minutes of track time per car (three sessions of 60, the owner's equal-length rule), a limited number of tyre sets, and a garage that needs minutes
 between runs. The team wants to know a dozen different things by Saturday afternoon, and every run teaches a few of them a little. Each thing the team wants to know is a **knowledge
 item** with a percentage. The percentage is the share of the team's initial uncertainty about that item that the data has already removed. The percentage rises with laps of the right
 kind, falls when the conditions or the car change under it, and is worth something because every item improves a specific decision (a lap time, a fuel margin, a stint length,
-whether a new part goes on the car). With two cars the team chooses a **policy**: same problem on both cars, split programmes, or a mix. The sketch in section 8 says the choice
-matters more for coverage (tyres, parts) than for the setup itself.
+whether a new part goes on the car). The engineers choose the runs; the player chooses what matters most and how the two cars share the work: a **policy** of same problem on both
+cars, split programmes, or a mix. The sketch in section 8 says the choice matters for coverage (tyres, parts), and that the setup converges to about 90 percent whichever way the
+engineers split it.
 
 ## 2. What real teams do (facts)
 
 - **Three sessions.** In 2014-2019 FP1 and FP2 were 90 minutes and FP3 was 60. From 2021 all three are 60 minutes. [S: Formula1.com start times; Crash.net sporting regulations]
+  The game uses 60 minutes for all three in both eras (owner rule). For era 1 that is a deliberate simplification: real FP1 and FP2 had half as much time again.
   The shorter Friday made teams reluctant to run tests that need 20-30 minutes of downtime in the garage. [S: McLaren Q&A on Formula1.com]
 - **FP1** is for checking the car works, aero and suspension, tyre temperatures and pressures, one long run on high fuel, only fundamental setup changes because the green track is poor,
   and brake-by-wire mapping per driver. [S: Autosport, Komatsu]
@@ -94,15 +102,18 @@ Information per lap (expected value, before session quality, D). Minutes per run
 |---|---|---|---|
 | Installation | 2 | Health, driver, a little tyre data | 0 |
 | Part run (A) / control run (B) | 4 | Parts (x2.5 with control), driver, a little setup | 0.25 |
-| Setup run | 4-6 | Setup 3.0 per lap, maps, evolution | 0.25 |
-| Bracketed setup run | 4-6 | Same, but the two cars run opposite sides | 0.25 |
-| Long run | 9-16 | Fuel 1.4, setup 1.0, maps, rivals, tyre data 2.0 | 1.0 |
+| Setup run | 3-6 | Setup 3.0 per lap, maps, evolution | 0.25 |
+| Bracketed setup run | 3-6 | Same, but the two cars run opposite sides | 0.25 |
+| Long run | 8-14 | Fuel 1.4, setup 1.0, maps, rivals, tyre data 2.0 | 1.0 |
 | Qualifying simulation | 3 | Quali setup 3.0, maps, evolution, driver | 1.0 |
-| Tyre run | 4-6 | Tyre data 2.2, a little setup | 0.5 |
+| Tyre run | 3-4 | Tyre data 2.2, a little setup | 0.5 |
 | Pit stop practice | per stop | Pit 3.0 | 0 |
 | Practice start | per start | Start 2.0 | 0 |
 
 The practice tyre budget is about 8 sets per car: 13 minus 2 kept new for the race minus 3 for qualifying [D, derived from section 2]; scrubbed sets can be reused.
+
+The planner (section 11) also obeys session rules: no long runs in FP3, no qualifying simulation in FP1, at most two qualifying simulations and one long run per session, a part
+test is not scheduled in FP3 (parc fermé is close), and a run is never shorter than three laps because a one- or two-lap gap teaches almost nothing.
 
 ## 6. The two-car policy
 
@@ -113,54 +124,60 @@ The practice tyre budget is about 8 sets per car: 13 minus 2 kept new for the ra
 | **Split** | Different programmes on each car (one on setup, one on tyres and parts, say) | Best coverage: each compound, each part gets its own car | Setup information crosses at only 1 - mismatch, so setup converges slower |
 | **Mixed** (recommended default) | Part tests as a pair (A and B), bracketed setup runs, long runs on different compounds, qualifying work shared | Coverage and convergence together | The most planning, so it needs a good chief engineer |
 
-The policy is a property of the plan (a plan is the list of runs per car per session, with the two cars' blocks aligned in time). The player can set it per session, per item
-("fuel and tyres: split; setup: shared"), or let the engineer choose. The same policy rules apply to the AI.
+The policy is a rule the planner follows, not a list the player fills in. The player picks it for the weekend (or leaves the chief engineer to pick), and the planner builds
+a plan in which the two cars' blocks are aligned in time and obey it. The same policy rules apply to the AI.
 
-## 7. Default programme (mixed policy, era 1)
+## 7. A programme the engineers wrote (mixed policy, era 1, 60/60/60)
 
-This is the sketch's mixed plan for Silverpine (lap time 94 s). Times are minutes into the session. The sketch plans about 75-92 percent of each session (FP1 92, FP2 74, FP3 92), because red flags, traffic,
-repairs and reruns take the rest; a team that fills 100 percent of the plan has no slack.
+This is the planner's output for Silverpine (lap time 94 s) with good engineers and the mixed policy, not a hand-written plan. Times are minutes into the session. The planner
+fills 52-54 of 60 minutes (10 percent held back for red flags, traffic and reruns) and uses 6.2 of the 8 practice tyre sets per car.
 
 | Session | Car 1 | Car 2 |
 |---|---|---|
-| **FP1** (90) | 0-7 installation (2 laps) · 7-32 two part runs (A) · 32-60 two bracketed setup runs on mediums · 60-79 long run, mediums, 9 laps · 79-83 pit practice, start | 0-7 installation · 7-30 two control runs (B) · 30-58 two bracketed setup runs on mediums · 58-77 long run, **hards**, 9 laps · 77-81 pit practice, start |
-| **FP2** (90) | 0-10 qualifying simulation, softs · 10-24 bracketed setup run · 24-36 part run (A) · 36-63 long run, mediums, 14 laps · 63-67 pit practice, start | 0-10 qualifying simulation, softs · 10-24 bracketed setup run · 24-35 control run (B) · 35-62 long run, **hards**, 14 laps · 62-66 pit practice, start |
-| **FP3** (60) | 0-23 two setup runs · 23-34 tyre run, **softs** · 34-54 two qualifying simulations · start practice | 0-23 two setup runs · 23-34 tyre run, **hards** · 34-54 two qualifying simulations · start practice |
+| **FP1** | 0-7 installation (2 laps) · 7-19 new part A (4 laps) · 19-35 bracketed setup run, mediums (6) · 35-52 long run, mediums (8) · 52-54 practice start | 0-7 installation · 7-18 control car B (4) · 18-34 bracketed setup run, mediums (6) · 34-51 long run, **hards** (8) · 51-53 practice start |
+| **FP2** | 0-10 qualifying simulation, softs (3) · 10-24 bracketed setup run, mediums (5) · 24-35 control car B (4) · 35-52 long run, hards (8) | 0-10 qualifying simulation, softs (3) · 10-24 bracketed setup run, mediums (5) · 24-36 new part A (4) · 36-53 long run, **mediums** (8) |
+| **FP3** | 0-15 bracketed setup run (6) · 15-27 tyre run, softs (4) · 27-38 tyre run, mediums (4) · 38-48 qualifying simulation, softs (3) · 48-51 pit stop practice · 51-52 start | 0-15 bracketed setup run (6) · 15-27 tyre run, **hards** (4) · 27-38 tyre run, softs (4) · 38-48 qualifying simulation, softs (3) · 48-51 pit stop practice · 51-52 start |
 
-The runtime on screen is the same table as a timeline per car with the knowledge board beside it (section 10).
+What the planner did without being told: the part test is an A and B pair that swaps cars between FP1 and FP2 (so each car has been the control once), the long runs put the cars on
+different compounds, the bracketed setup runs sit in every session, and the qualifying work is on both cars. The runtime on screen is this table as a timeline per car with the knowledge board
+beside it (section 10).
 
 ## 8. What the sketch says
 
-`python/practice_model_sketch.py` encodes sections 3-6 with the constants above and no randomness (expected values). It is a design sketch, not the implementation, and every number in it is D.
-Mixed policy, car 1 (car 2 within 2 points unless shown):
+`python/practice_model_sketch.py` encodes sections 3-6 and 11 with the constants above. The plan is chosen by the engineer planner (section 11); the sketch's numbers are expected
+values with skill noise in the planner only. It is a design sketch, not the implementation, and every number in it is D.
+Mixed policy, car 1 (car 2 within 2 points):
 
 | Item | Start | After FP1 | After FP2 | After FP3 |
 |---|---|---|---|---|
-| Race setup | 50% | 80% | 87% | 90% |
-| Quali setup | 33% | 33% | 57% | 77% |
-| Tyres soft / medium / hard | 23 / 23 / 23% | 23 / 61 / 51% | 45 / 76 / 70% | 73 / 78 / 75% |
-| Fuel | 38% | 77% | 89% | 89% |
-| New part (A/B pair) | 29% | 65% | 73% | 73% |
-| Maps | 38% | 58% | 72% | 78% |
-| Driver acclimatisation | 60% | 74% | 82% | 85% |
-| Pit crew | 67% | 76% | 82% | 82% |
-| Track evolution | 23% | 46% | 56% | 74% |
-| Rivals | 33% | 48% | 63% | 63% |
+| Race setup | 50% | 77% | 85% | 90% |
+| Quali setup | 33% | 33% | 59% | 73% |
+| Tyres soft / medium / hard | 23 / 23 / 23% | 23 / 57 / 49% | 45 / 69 / 64% | 72 / 76 / 70% |
+| Fuel | 38% | 75% | 85% | 85% |
+| New part (A/B pair) | 29% | 53% | 65% | 65% |
+| Maps | 38% | 54% | 68% | 73% |
+| Driver acclimatisation | 60% | 71% | 79% | 83% |
+| Pit crew | 67% | 67% | 67% | 77% |
+| Track evolution | 23% | 40% | 54% | 69% |
+| Rivals | 33% | 47% | 56% | 56% |
 
 Findings:
 
-1. **Race setup lands at about 87 percent at the start of FP3 and 90 percent at the end**, close to the Komatsu anchor ("90% set up" at the start of FP3). The constants were tuned to it, so
-   this is a calibration, not a result.
-2. **Policy changes setup by 1-3 points and coverage by 8-16.** At the end of FP3 (mismatch 0.35): setup 91 percent shared, 90 mixed, 88 split; hard tyre 57 shared against 75-78
-   mixed and split; soft tyre 67 against 73; the new part 65 against 73 (car 1). Shared is good at the thing everyone thinks about and thin everywhere else.
-3. **The more the two drivers differ, the more split costs on setup.** Mismatch 0.15: setup 91 / 89 / 91 (shared / split / mixed). Mismatch 0.60: 89 / 86 / 88. Shared and mixed hold up;
-   split pays.
-4. **A weak engineer pairing (quality 0.7)** costs about 3 points of race setup and 5 of qualifying setup; poor factory correlation costs about 1 point by the end of FP3 because the
-   on-track data overwhelms the carry-in. Correlation hurts early, and most of all when it is believed (section 9).
-5. **Time is the scarce input and is not all used.** The plan uses 83/81, 67/66 and 55/55 minutes of 90/90/60 on the mixed plan. Adding runs adds information, but every run costs tyre
-   sets (7.5 of 8 used), and the reserve is what absorbs a red flag.
+1. **Race setup is 85 percent at the start of FP3 and 90 percent at the end.** The Komatsu anchor is 90 percent at the start of FP3, but that came from the 90-minute era; with
+   60-minute Friday sessions the sketch sits five points under it, which I think is the right direction (less time, less knowledge) and have not tuned away. The anchor is a calibration, not a result.
+2. **Policy changes coverage, not setup.** At the end of FP3 (mismatch 0.35): setup 91 percent shared, 90 split, 90 mixed; the hard tyre 64, 71, 70; the soft tyre 59, 72, 72;
+   the new part 59, 55, 65. Shared plays safe on setup and is thin on tyres. Split covers the compounds best and is thinner on parts. Mixed is the best on parts and level
+   on tyres. **Earlier I reported shared > mixed > split on setup; with the engineers choosing the runs that ordering no longer holds, and the 1-point gaps are inside what the constants could change.** Only the coverage differences are robust.
+3. **The more the two drivers differ, the more setup falls.** Mismatch 0.15: setup 91 whichever way; mismatch 0.60: 89 shared, 89 split, 88 mixed. The cost of a mismatch is small
+   here because the planner puts a bracketed setup run on both cars in every session, which does not need the drivers to agree.
+4. **Engineer skill matters at the margins.** Good, average and weak engineers (skill 1.0, 0.6, 0.2, averaged over 20 seeds): race setup 90, 90, 87; quali setup 73, 71, 68;
+   parts 65, 59, 55; hard tyre 70, 64, 57; fuel 85, 82, 76. A weak engineer is a **plan** problem (poor choices and less information per lap, skill 0.7 + 0.3 x skill), so the cost shows in the cheap-to-neglect items, not in race setup.
+5. **Poor factory correlation (0.5)** costs 1 point of race setup at the end of FP3 and 2 on qualifying, but takes the start of FP1 setup from 50 percent to 33. It hurts early and most when
+   it is believed (section 9).
+6. **Time is the scarce input and is not all used.** Mixed plans 52-54 of 60 minutes per session and 6.2 of 8 practice tyre sets. Shared plans 45 minutes in FP3 because
+   it runs out of useful identical blocks; split plans 53.
 
-Not in the sketch yet: the believed-versus-true split, disruptions (red flags, rain), invalidation events, per-part items, power-unit and gearbox mileage per lap, randomness, the AI's plan chooser.
+Not in the sketch yet: the believed-versus-true split, disruptions (red flags, rain), invalidation events, per-part items, power-unit and gearbox mileage per lap, and the skill noise on information that the real game will add.
 
 ## 9. Believed against true knowledge
 
@@ -180,22 +197,36 @@ a decision made on thin data shows up as a cost. The cheap AI resolution (sectio
 
 ## 10. Screens and what the player does
 
-- **Practice plan (before each session).** A run list per car, with total time against the session (the reference game does the same), tyre sets used against the budget, and the
-  predicted board at the end of the session for the plan as it stands. The policy chooser sits at the top. Hands-on editing is allowed; the plan can be changed during the session
-  from the pit wall when it is hands-on or supervised.
-- **Knowledge board.** Fourteen rows, per car, with the percentage (or word), the arrow since the session started, and the decision it feeds. A row can be pinned as a priority. A
-  falling percentage carries its reason ("track evolution", "new floor fitted").
+The engineers write the programme (owner rule). The player's job is to say what matters, how the cars share the work and how much risk to take, then to read the result.
+
+- **Practice brief (before the weekend and before each session).** Priorities (pin any of the fourteen items as "must be good by Saturday"), the policy (shared, bracket, split,
+  mixed, or "engineer's choice"), the risk appetite (how much of the session to hold back for disruption, how many tyre sets to spend, whether to test a new part at all).
+- **Proposed plan.** The planner's run list per car as a timeline with the total time against the session, tyre sets against the budget, and the board it predicts at the end of
+  the session. At the supervised level the player approves, vetoes a run, or changes a priority and asks for a new plan; the player does not drag runs around.
+- **Knowledge board.** Fourteen rows, per car, with the percentage (or word), the arrow since the session started, and the decision it feeds. A pinned row gets more weight in
+  the planner. A falling percentage carries its reason ("track evolution", "new floor fitted").
+- **During the session.** The engineers replan after a red flag, a crash or a surprise, within the policy. At supervised level the player sees the new plan and can veto it.
 - **Debrief.** After each session and after the weekend: what was learned, what is still thin, the believed-against-true view after the race.
-- **Meetings (doc 08).** The principal's choice is structural: the policy, the priorities, the risk appetite. Engineers propose plans; the player does not have to place every lap.
+- **Meetings (doc 08).** The principal's choice is structural: the policy, the priorities, the risk appetite.
 
-**Delegation** (doc 09 section 9): hands-on = the player edits the run list; supervised = the chief engineer proposes the plan, the player approves or edits; delegated = the engineers run the programme and the player sees the board and the debrief, with priorities as the only input; autonomous = a summary after the weekend.
+**Delegation** (doc 09 section 9): hands-on = the player can also edit the proposed plan run by run (kept as an optional override, see decision 7); supervised = the chief engineer proposes
+and the player approves or vetoes; delegated = the engineers run the programme and the player sees the board and the debrief, with priorities as the only input; autonomous = a
+summary after the weekend. In every level the plan is the engineers' work; what changes is how much the player can overrule.
 
-## 11. AI teams
+## 11. The planner, for the player's engineers and the AI
 
-- **Plan chooser (detailed resolution).** The AI team builds the plan by a greedy rule: at each point, pick the run type with the highest value per minute (value = the decision-gain of the lowest-K items it improves,
-  from the table in section 3) subject to the session time, tyre sets and policy. The policy comes from a team trait (shared, split, mixed, plus risk appetite) set at creation, and the chief engineer's quality decides how well the plan fits.
-- **Mistakes and personalities.** Poor engineers skip important items (fuel and pit are cheap to neglect), over-test parts, or put the wrong compound on the wrong car. Under-funded teams have fewer new parts to test and less tunnel time behind their carry-in (doc 08), so their part items start lower and there are fewer of them.
-- **Cheap resolution.** For AI teams off screen the simulator does not run laps. It applies the same yields and transfers per block, with the noise terms, and returns the board. A consistency test (section 12) holds the cheap and detailed paths together.
+One planner serves every team. The player influences it through priorities, policy, risk appetite, hiring and the delegation level; the AI teams have the same inputs as team traits.
+
+- **How it chooses.** For each session and each car it fills the time greedily. It scores every candidate block (or pair of blocks for the two cars, under the policy's pairing rules) by the
+  decision-weighted knowledge gain per minute: the gain in each item times the item's decision value from section 3 (setup_race 1.4, setup_quali 1.0, parts 0.8, tyre medium 0.5, tyre soft and hard 0.35, maps 0.3,
+  health 0.3, driver 0.25, pit 0.2, evolution 0.2, start 0.15, fuel 0.12, rivals 0.1 [D]), multiplied by how much of that gain survives the later session boundaries (retention), and by a skill
+  noise factor exp(sigma x z) with sigma = 0.9 x (1 - skill). It takes the best block, updates the board it expects, and repeats until the session minus its reserve (10 percent) is full or the tyre
+  sets or the per-session caps (section 5) run out. It orders the blocks afterwards by the usual order for that session (installation first, qualifying simulations early in FP2 and late in FP3, and so on).
+- **Skill.** A good chief engineer has little noise and so a plan close to the greedy optimum; a weak one picks blocks nearly at random among the plausible ones. Skill also scales the information
+  per lap (0.7 + 0.3 x skill), because a better engineer reads more from the same data. Both effects are in the sketch (finding 4 in section 8).
+- **The policy comes from the player or, for the AI, from a team trait** (shared, split, mixed, plus risk appetite) set at creation.
+- **Mistakes and personalities.** Poor engineers skip important items (fuel and pit are cheap to neglect), over-test parts, or put the wrong compound on the wrong car. That falls out of the noise, not from a script.
+- **Cheap resolution.** For AI teams off screen the simulator does not run laps. It applies the same planner and the same yields and transfers per block, with the noise terms, and returns the board. A consistency test (section 12) holds the cheap and detailed paths together.
 
 ## 12. Tests
 
@@ -204,34 +235,46 @@ a decision made on thin data shows up as a cost. The cheap AI resolution (sectio
 - **Transfer limits.** With mismatch 0, shared and one car with double the laps give the same setup K; with mismatch 1, a driver-class item gets nothing from the other car; part runs with and without a control car differ by the A/B multiplier.
 - **Knowledge to lap time.** A Monte Carlo on the solver draws setup errors with variance (1 - K) x uninformed variance and checks that the mean lap-time loss is about (1 - K) times the uninformed loss within a tolerance (the quadratic-loss assumption holds in the solver).
 - **Calibration.** Over many seeded weekends, items the engineer shows at 80-90 percent have true remaining uncertainty near 10-20 percent for a normal engineer, and above that for an overconfident one.
-- **Budgets.** The plan's minutes do not exceed the session, tyre sets do not exceed the budget, and the UI warns before the player runs out.
+- **Budgets.** The plan's minutes do not exceed the session minus the reserve, tyre sets do not exceed the budget, and the UI warns before the player runs out.
+- **Planner.** The same seed gives the same plan; the plan obeys the session rules and per-session caps (no long run in FP3, no qualifying simulation in FP1, no run under three laps);
+  the policy rules hold (shared: identical blocks; bracket: opposite sides; part tests as an A and B pair); a pinned priority raises that item's final K; a skilled engineer's plan
+  predicts a higher expected weighted knowledge than an unskilled one's over many seeds.
+- **Equal sessions.** The planner and the board run with any session lengths in `weekend.practiceSessionsMin` (60/60/60, 90/90/60, 45/45/45) and fill each to the reserve.
 - **Disruption.** A red flag that removes a fraction of the session reduces the planned yields by about the same fraction, and rain applies the invalidation multipliers.
 - **Cheap against detailed.** Cheap and detailed resolution agree on K within 3 points and on setup loss within 0.03 s over 200 seeded weekends, per policy.
 
 ## 13. Plan impact
 
 This lands in slice 4b: the model and plan loop in 4b.2, the board and plan screens in 4b.3. Estimated **about +1 session** (plus or minus 50 percent): the knowledge model and
-the run-plan checks about 0.5, the two-car policies and A/B part tests about 0.25, the AI plan chooser and cheap resolution about 0.25. If accepted, slice 4b becomes about 5.5-6.5 sessions,
+the run-plan checks about 0.5, the two-car policies and A/B part tests about 0.25, the engineer planner (shared by the player and the AI) and cheap resolution about 0.25. If accepted, slice 4b becomes about 5.5-6.5 sessions,
 the Season playtest moves from about 28-36 to about 29-37 sessions, Living world from about 32-41 to about 33-42 and the release candidate from about 40-53 to about 41-54.
 
-Data: the era bundle gets `weekend.practiceSessionsMin` (era 1: 90, 90, 60; era 2: 60, 60, 60), the tyre-set allocation and session quality values; the fourteen items and their constants
+Data: the era bundle gets `weekend.practiceSessionsMin` (both eras: 60, 60, 60 by the owner's equal-length rule; real era 1 was 90, 90, 60), the tyre-set allocation and session quality values; the fourteen items and their constants
 go in a game-wide `data/practice-items.json`, each with {value, unit, source, confidence}, validated by `scripts/validate-data.ts`.
 
-## 14. Decisions for the owner (each has a default)
+## 14. Decisions
 
+**Decided by the owner (5 Dec 2026):**
+- The engineers write the practice programme; the player sets priorities, policy and risk appetite.
+- All three practice sessions are the same length.
+
+**Open, each with a default:**
 1. **Shown knowledge.** Percentages for all items, believed values (the engineer's), with words and hidden as settings (default: percentages).
 2. **Truth reveal.** The post-race debrief shows believed against true (default: yes).
 3. **New-career policy.** Mixed, chosen by the chief engineer at the supervised level, the player free to change (default: yes).
 4. **Placement and cost.** Inside slice 4b, about +1 session (default: accept).
 5. **Cost of testing.** Practice laps consume power-unit and gearbox life and tyre sets, so over-testing has a price (default: yes, to be designed in 4b.2 with the era's component limits).
 6. **Sprint weekends** (one practice session) are left for later as format data (default: later).
+7. **Hands-on override.** At the hands-on level the player may edit the proposed plan run by run (default: keep; the alternative is that even a hands-on player only sets priorities).
+8. **The equal length.** 60 minutes for all three sessions in both eras (default: 60; the data field makes 45 or 90 a one-line change).
 
 ## 15. Honest limits
 
 - **The yields, retentions and transfer shares are all D.** The only anchors are the session lengths and Komatsu's 90 percent. The sketch was tuned to that anchor, so the setup number is a calibration and not evidence.
-- **The sketch is expected values.** The real thing will have noise, disruptions and the believed-versus-true gap; the policy findings (coverage over setup) are robust to the constants I tried, but I have not tested every combination, and the gap of 1-3 points on setup is small enough that tuning could flip its sign.
+- **The sketch is expected values** apart from the planner's skill noise. The real thing will have disruptions and the believed-versus-true gap. The coverage differences between policies are robust to the constants I tried; the setup differences (91, 90, 90) are not, and an earlier version of the sketch showed them in a different order.
 - The mismatch between two drivers is a single number here; in the game it comes from the style traits of doc 09 and will not be symmetric.
-- Era 2 session lengths (60 minutes each) cut the plan by a third; the board and the policy rules are data-driven, but the era 2 yields are not yet tuned.
+- **The equal 60-minute sessions are a departure from real era 1** (90, 90, 60). It makes era 1 FP1 and FP2 a third shorter than the real ones, and the setup figure at the start of FP3 (85 percent) sits five points under the Komatsu anchor that came from the 90-minute era.
+- The planner is greedy per slot. A real chief engineer thinks across sessions; a lookahead planner might do better, and the sketch does not say how much.
 - Power-unit and gearbox life per lap, tyre allocation per era and the exact era 1 session rules (for example the extra set in the first part of FP1) are not modelled yet.
 
 ## Sources

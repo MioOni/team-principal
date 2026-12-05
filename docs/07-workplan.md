@@ -210,7 +210,7 @@ reason from feedback to a better car without ever seeing the true window.
 Not chosen, still possible: a **Setup Lab** prototype (4b.1 plus a thin 4b.2 on the Lap Lab, about 2 sessions taken out of 4b) before slice 2, to test whether the loop is clear and fun.
 Decided 5 Dec 2026: circuit demand sheets against the solver (`09-setup-design.md` section 7). The solver wins; ratings are derived from it.
 **Accepted 5 Dec 2026:** the ride platform, kerb riding, kerb damage and mechanical grip (`10-platform-kerbs-grip-design.md`), about +1.5 sessions across 4b.1, 4b.2, slice 3 and slice 4. The Season playtest moves to about 28-36 sessions, Living world to about 32-41 and the release candidate to about 40-53. Slice 4b itself is about 4.5-5.5 sessions including the platform work.
-Proposed, not accepted: the practice programme and knowledge board (`11-practice-programme-design.md`), about +1 session inside 4b.2 and 4b.3. If accepted, slice 4b is about 5.5-6.5, the Season playtest about 29-37, Living world about 33-42 and the release candidate about 41-54.
+Proposed, not accepted: the practice programme and knowledge board (`11-practice-programme-design.md`), about +1 session inside 4b.2 and 4b.3. Two owner rules are decided: the engineers write the practice plan (the player sets priorities, policy and risk), and all three sessions are the same length (60 minutes). If accepted, slice 4b is about 5.5-6.5, the Season playtest about 29-37, Living world about 33-42 and the release candidate about 41-54.
 
 ### Slice 5: Team management (7-9 sessions)
 
