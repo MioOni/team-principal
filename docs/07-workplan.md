@@ -77,7 +77,7 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 | 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 | 1, 3 |
-| 4b | Car setup | Set the car up through the driver and the garage side: feedback, engineer estimates, run plan, parc fermé, or edit by hand | 3.5-4.5 (4.5-5.5 with platform) | 1, 4 |
+| 4b | Car setup | Set the car up through the driver and the garage side: feedback, engineer estimates, run plan, parc fermé, or edit by hand | 3.5-4.5 (4.5-5.5 with platform, 5.5-6.5 with practice) | 1, 4 |
 | 5 | Team management | A full season loop with staff, money, drivers, meetings, delegation, calendar and saves (sub-steps 5a-5f) | 7-9 | 3, 4, 2b |
 | 6 | Living world + era 2 | AI teams that hire, fail and go bankrupt, and a rule change into the ground-effect era | 4-6 | 5 |
 | 7 | Driver cameras | Chase, cockpit and front-wing cameras on the same 3D scene, higher-detail cars, high-speed simplification | 2-3 | 2, 3 |
@@ -192,7 +192,7 @@ restrictions and sliding scale from doc 06 section 9, correlation risk (predicte
 a build time and a risk, the lab screen turned into an engineer's room.
 Exit: an upgrade changes a real parameter and the lap time follows. A bad correlation produces a visible, explainable surprise.
 
-### Slice 4b: Car setup (3.5-4.5 sessions; about 4.5-5.5 with the accepted platform work)
+### Slice 4b: Car setup (3.5-4.5 sessions; about 5.5-6.5 with the accepted platform and practice work)
 
 Status: **accepted by the owner, 5 Dec 2026** (placement, the nine version 1 parameters, supervised as the default control level for a first season). Design: `09-setup-design.md`. Owner's request, 5 Dec 2026: players can set the car up by hand, but setup is done by
 the driver and their side of the garage. This pulls a minimal practice-session model out of the parking lot.
@@ -210,7 +210,7 @@ reason from feedback to a better car without ever seeing the true window.
 Not chosen, still possible: a **Setup Lab** prototype (4b.1 plus a thin 4b.2 on the Lap Lab, about 2 sessions taken out of 4b) before slice 2, to test whether the loop is clear and fun.
 Decided 5 Dec 2026: circuit demand sheets against the solver (`09-setup-design.md` section 7). The solver wins; ratings are derived from it.
 **Accepted 5 Dec 2026:** the ride platform, kerb riding, kerb damage and mechanical grip (`10-platform-kerbs-grip-design.md`), about +1.5 sessions across 4b.1, 4b.2, slice 3 and slice 4. The Season playtest moves to about 28-36 sessions, Living world to about 32-41 and the release candidate to about 40-53. Slice 4b itself is about 4.5-5.5 sessions including the platform work.
-Proposed, not accepted: the practice programme and knowledge board (`11-practice-programme-design.md`), about +1 session inside 4b.2 and 4b.3. Two owner rules are decided: the engineers write the practice plan (the player sets priorities, policy and risk), and all three sessions are the same length (60 minutes). If accepted, slice 4b is about 5.5-6.5, the Season playtest about 29-37, Living world about 33-42 and the release candidate about 41-54.
+**Accepted 5 Dec 2026:** the practice programme and knowledge board (`11-practice-programme-design.md`), about +1 session inside 4b.2 and 4b.3. The engineers write the practice plan (the player sets priorities, policy and risk), and all three sessions are the same length (60 minutes). Slice 4b is about 5.5-6.5 sessions, the Season playtest about 29-37, Living world about 33-42 and the release candidate about 41-54. One refinement (new-career policy is the chief engineer's choice) waits for the owner's yes.
 
 ### Slice 5: Team management (7-9 sessions)
 

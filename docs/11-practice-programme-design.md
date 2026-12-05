@@ -1,6 +1,6 @@
 # 11 Practice programme and the knowledge board
 
-Status: design proposal, 5 Dec 2026, revised the same day for two owner rules. Not built; eight decisions still open, each with a default (section 14). Written after the owner asked for a runtime of
+Status: **accepted by the owner, 5 Dec 2026** (seven of the eight open decisions answered "yes" on the same day; the eighth, the new-career policy, has a refinement waiting for a yes, section 14). Not built. Written after the owner asked for a runtime of
 everything a team does across the three practice sessions (best setup, long-run data, qualifying setup, fuel usage, new-part tests and so on), each with a knowledge percentage that
 rises as data comes in, and the choice of putting both cars on the same problem or splitting their programmes.
 
@@ -246,7 +246,7 @@ One planner serves every team. The player influences it through priorities, poli
 ## 13. Plan impact
 
 This lands in slice 4b: the model and plan loop in 4b.2, the board and plan screens in 4b.3. Estimated **about +1 session** (plus or minus 50 percent): the knowledge model and
-the run-plan checks about 0.5, the two-car policies and A/B part tests about 0.25, the engineer planner (shared by the player and the AI) and cheap resolution about 0.25. If accepted, slice 4b becomes about 5.5-6.5 sessions,
+the run-plan checks about 0.5, the two-car policies and A/B part tests about 0.25, the engineer planner (shared by the player and the AI) and cheap resolution about 0.25. Accepted: slice 4b becomes about 5.5-6.5 sessions,
 the Season playtest moves from about 28-36 to about 29-37 sessions, Living world from about 32-41 to about 33-42 and the release candidate from about 40-53 to about 41-54.
 
 Data: the era bundle gets `weekend.practiceSessionsMin` (both eras: 60, 60, 60 by the owner's equal-length rule; real era 1 was 90, 90, 60), the tyre-set allocation and session quality values; the fourteen items and their constants
@@ -258,15 +258,15 @@ go in a game-wide `data/practice-items.json`, each with {value, unit, source, co
 - The engineers write the practice programme; the player sets priorities, policy and risk appetite.
 - All three practice sessions are the same length.
 
-**Open, each with a default:**
-1. **Shown knowledge.** Percentages for all items, believed values (the engineer's), with words and hidden as settings (default: percentages).
-2. **Truth reveal.** The post-race debrief shows believed against true (default: yes).
-3. **New-career policy.** Mixed, chosen by the chief engineer at the supervised level, the player free to change (default: yes).
-4. **Placement and cost.** Inside slice 4b, about +1 session (default: accept).
-5. **Cost of testing.** Practice laps consume power-unit and gearbox life and tyre sets, so over-testing has a price (default: yes, to be designed in 4b.2 with the era's component limits).
-6. **Sprint weekends** (one practice session) are left for later as format data (default: later).
-7. **Hands-on override.** At the hands-on level the player may edit the proposed plan run by run (default: keep; the alternative is that even a hands-on player only sets priorities).
-8. **The equal length.** 60 minutes for all three sessions in both eras (default: 60; the data field makes 45 or 90 a one-line change).
+**Answered by the owner (5 Dec 2026, 04:04):**
+1. **Shown knowledge.** Percentages of believed values, with words and hidden as settings: **yes**.
+2. **Truth reveal.** The post-race debrief shows believed against true: **yes**.
+3. **New-career policy.** The owner asked for my view. My recommendation: the policy for a new career is **the chief engineer's choice**, not a fixed "mixed". He picks from what the weekend needs (new parts to test: mixed; nothing to test: bracketed setup with split tyre work; two very different drivers: less shared setup work), says why in one line, and the debrief shows what the choice gained and cost. The player can override at any time. Reason: the sketch says policy changes coverage and not setup, so the best policy depends on what needs covering, and a backmarker with no new parts gains nothing from A and B part tests. **Waiting for the owner's yes or no.**
+4. **Placement and cost.** Inside slice 4b, about +1 session: **accepted** ("sure").
+5. **Cost of testing.** Practice laps consume power-unit and gearbox life and tyre sets: **yes**.
+6. **Sprint weekends** later as format data: **yes**.
+7. **Hands-on override.** Kept: **yes**.
+8. **The equal length.** 60 minutes for all three sessions in both eras: **yes**.
 
 ## 15. Honest limits
 
