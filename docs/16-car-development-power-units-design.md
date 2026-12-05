@@ -1,6 +1,6 @@
 # 16 Car development and power units
 
-Status: draft v3, 5 Dec 2026 (v3 records the batch 7 answers of 13:02: your own power unit is paid by saving, a standing allocation and top-ups, and the parts a customer buys with the engine are all in the package. v2 recorded the owner's batch 6 answers of 12:47: facilities as one to five stars with a mixed start by grid standing, a possible fifth maker in era 2, and teams building their own power unit and parts). Design round 4. Nothing here is built. It carries out the owner's earlier answers on research and development, power-unit suppliers and the era 2 rules (section 1), and it replaces the one-paragraph "slice 4" in `07-workplan.md` and the "doc 16 will carry the detail" promises in docs 12, 13, 14 and 15.
+Status: draft v3, 5 Dec 2026, all batches answered (v3 records the batch 7 answers of 13:02: your own power unit is paid by saving, a standing allocation and top-ups, and the parts a customer buys with the engine are all in the package. v2 recorded the owner's batch 6 answers of 12:47: facilities as one to five stars with a mixed start by grid standing, a possible fifth maker in era 2, and teams building their own power unit and parts). Design round 4. Nothing here is built. It carries out the owner's earlier answers on research and development, power-unit suppliers and the era 2 rules (section 1), and it replaces the one-paragraph "slice 4" in `07-workplan.md` and the "doc 16 will carry the detail" promises in docs 12, 13, 14 and 15.
 
 | Tag | Meaning |
 |---|---|
@@ -438,7 +438,7 @@ Slice 4 already holds 3 sessions for a first version of this area, so the net ne
 
 If the plan has to shrink, **the first cuts are**, in order: the supplier relationship (section 8.5), your own power-unit programme (keeping the AI and external fifth maker, section 8.6), pit equipment as a separate area, facility upgrades (fixed stars instead), the correlation study (keep bias and verdicts), and the gearbox-only programme.
 
-## 15. Decisions (batch 6 answered 12:47, batch 7 answered 13:02, batch 8 awaiting answers)
+## 15. Decisions (batch 6 answered 12:47, batch 7 answered 13:02, batch 8 answered 13:08; doc 16 has no open questions)
 **Batch 6: the owner answered yes to all eleven, with these additions**
 1. **Development model:** yes.
 2. **Aero testing pool and methods:** yes.
@@ -460,7 +460,7 @@ If the plan has to shrink, **the first cuts are**, in order: the supplier relati
 5. **"Necessary parts":** "all the parts that customer teams buy with the PU", so the whole package, not only the transmission (section 8.6).
 6. **Facility prices, times and starting stars:** **Yes.**
 
-**Batch 8: questions raised by those answers (each has a recommended default)**
+**Batch 8 (answered 5 Dec 2026, 13:08: yes, yes, as listed)**
 1. **Progress model.** Money buys progress at the planned rate (1.0 programme-season for $45m of development a season, after a $90m plant); extra money adds 0.6 per extra $45m up to 1.6 a season; progress is capped at 4. So a late start cannot be fully bought back. **Recommended: yes.**
 2. **Owner's say.** A pitch card at the start; the odds rise with the share of the plan already in the fund; the owner can say no and be asked again next season, but never forces a stop (only the board ladder does); a billionaire or parent may also offer money. **Recommended: yes.**
 3. **Package scope.** Customer package = power unit, transmission, installation kit and cooling, energy software and controls (areas 8, 9, 10). Rear suspension and brakes stay yours. **Do you want suspension or anything else in the package? Recommended: as listed.**

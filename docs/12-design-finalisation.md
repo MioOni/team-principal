@@ -162,11 +162,11 @@ Answers 1, 2, 3 and 6 were yes; 4 and 5 came with changes (recorded in `16-car-d
 | 5 | "Necessary parts" | **Changed:** "all the parts that customer teams buy with the PU", so the whole package (power unit, transmission, installation kit and cooling, energy software), not only the gearbox |
 | 6 | Facility upgrade prices and times and the starting stars by team | Yes |
 
-## 6f. Batch 8: questions raised by the batch 7 answers (5 Dec 2026, awaiting the owner's answers)
+## 6f. Batch 8: questions raised by the batch 7 answers (answered 5 Dec 2026, 13:08: yes, yes, as listed)
 
-Each has a recommended default from `16-car-development-power-units-design.md` section 15.
+Round 4 (doc 16) now has no open questions.
 
-| # | Decision | Recommended |
+| # | Decision | Answer |
 |---|---|---|
 | 1 | Progress model: 1.0 programme-season for $45m of development a season after a $90m plant, 0.6 for each extra $45m up to 1.6 a season, capped at 4; money cannot fully buy back a late start | Yes |
 | 2 | Owner's say: a pitch card at the start, better odds when the fund already covers the plan, a refusal can be asked again, an owner never forces a stop | Yes |
