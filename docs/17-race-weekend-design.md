@@ -1,6 +1,6 @@
 # 17 Race weekend: qualifying, the start, neutralisations, stewards, rain, orders, radio and "why am I slow?"
 
-Status: draft v1.1, 5 Dec 2026 (batch 9 answered 13:29: yes to items 1 to 8; in item 9 the owner asked for **a human steward panel**, now designed in 7.5, and asked whether **radio voices** are possible, answered in 10.5 and put to batch 10). Design round 5. Nothing here is built. It carries out the owner's earlier answers on qualifying, penalties and complex rain (doc 12, batch 1, items 10 to 12), fills in the race-day parts of the pit wall that doc 14 section 6 left to this doc, and replaces the one-line "3b safety car, 3d weather, 3e team orders, radio and diagnostics" in `07-workplan.md` slice 3 with a full design.
+Status: draft v1.2, 5 Dec 2026, **all batches answered; doc 17 has no open questions** (batch 10 answered 13:34: yes to the steward panel, "sure" to the radio voice plan; batch 9 answered 13:29: yes to items 1 to 8; in item 9 the owner asked for **a human steward panel**, now designed in 7.5, and asked whether **radio voices** are possible, answered in 10.5 and put to batch 10). Design round 5. Nothing here is built. It carries out the owner's earlier answers on qualifying, penalties and complex rain (doc 12, batch 1, items 10 to 12), fills in the race-day parts of the pit wall that doc 14 section 6 left to this doc, and replaces the one-line "3b safety car, 3d weather, 3e team orders, radio and diagnostics" in `07-workplan.md` slice 3 with a full design.
 
 | Tag | Meaning |
 |---|---|
@@ -516,7 +516,7 @@ Net new work is about **+6.2 sessions** (range +5 to +7.5; v1 said +5.5 before t
 
 If the plan has to shrink, **the first cuts are**, in order: the evidence card (7.4), licence points and the ban (7.3), rain cells that move across the circuit (use one global rain for the whole track and keep the water film per sector), the two-lateral-band drying model, the catalogue size (60 messages down to 30), the optional read-aloud, the steward panel (back to the one rule-based steward), the qualifying tow between team-mates, and the third and tenth causes of the diagnosis (keep the six).
 
-## 16. Decisions (batch 9 answered 5 Dec 2026, 13:29; batch 10 awaiting answers)
+## 16. Decisions (batch 9 answered 5 Dec 2026, 13:29; batch 10 answered 13:34; doc 17 has no open questions)
 
 **Batch 9: the owner answered "yes" to items 1 to 8.** Item 9 came back as "a human steward panel, can you do radio voices?": the panel is now designed (7.5), and the voices are answered in 10.5 and asked in batch 10. The rest of item 9 (sprint weekends, appeals and protests, video review) is treated as accepted, since the owner named only the panel and the voices. The text of the questions follows.
 
@@ -530,7 +530,7 @@ If the plan has to shrink, **the first cuts are**, in order: the evidence card (
 8. **"Why am I slow?"** Ablation attribution with ten causes (the six of the slice exit plus four), each with seconds, band and confidence, an always-visible unexplained remainder, and actions per cause. **Recommended: yes.**
 9. **Sprint weekends and the other version 1 limits.** Not modelled in version 1: sprint weekends, appeals and protests, forensic video review (a data flag keeps the door open). **Changed by the owner: a human steward panel is in (7.5), and radio voices are asked (10.5, batch 10).**
 
-**Batch 10: questions raised by the batch 9 answers (each has a recommended default)**
+**Batch 10 (answered 5 Dec 2026, 13:34: 1 yes, 2 sure)**
 1. **The steward panel.** Sixteen named stewards in the fixed cast, a panel of four per race (chair, two members, a driver steward) with hidden strictness, harshness, consistency, speed and openness; a vote decides; clear cases are the same under every panel; borderline cases depend on the panel; no bias towards any team or driver; the player sees names, record and reputation in words. **Recommended: yes.**
 2. **Radio voices.** Version 1 has text with radio sound effects and an optional read-aloud with the system voice (off by default); a bundled neural voice pack is a post-launch candidate after a listening test and a licence check; recorded voice actors are not planned; real team-radio recordings are never used. **Recommended: yes.** If you want spoken voices in version 1 that sound the same on every machine, say so and I will size option C (about +0.8 session) before the freeze.
 

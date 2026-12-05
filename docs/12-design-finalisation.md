@@ -188,9 +188,11 @@ Items 1 to 8 were answered "yes". In item 9 the owner wrote "a human steward pan
 | 8 | "Why am I slow?": ablation attribution with ten causes (the six of the slice exit plus four), seconds, band, confidence, an always-visible unexplained remainder, actions per cause | Yes |
 | 9 | Not in version 1: sprint weekends, appeals and protests, video review (a data flag keeps the door open) | **Changed:** a human steward panel is in; radio voices asked |
 
-## 6h. Batch 10: questions raised by the batch 9 answers (5 Dec 2026, awaiting the owner's answers)
+## 6h. Batch 10: questions raised by the batch 9 answers (answered 5 Dec 2026, 13:34: yes, sure)
 
-| # | Decision | Recommended |
+Round 5 (doc 17) now has no open questions.
+
+| # | Decision | Answer |
 |---|---|---|
 | 1 | Steward panel: 16 named stewards (5 chairs, 7 members, 4 driver stewards) in the fixed cast, four per race chosen by a seeded rotation, hidden strictness, harshness, consistency, speed and openness, a vote decides, clear cases are the same under every panel, no bias towards any team or driver, the player sees names, record and reputation in words | Yes |
 | 2 | Radio voices: version 1 has text with radio sound effects and an optional read-aloud with the system voice (off by default); a bundled neural voice pack is a post-launch candidate after a listening test and a licence check; recorded actors not planned; real team radio never used | Yes |
@@ -203,7 +205,7 @@ Items 1 to 8 were answered "yes". In item 9 the owner wrote "a human steward pan
 | 2 | 14 Organisation and people (**draft v1 written 5 Dec**: `14-organisation-people-media-design.md`) | The Mercedes-style chart, who decides what, media system, communications |
 | 3 | 15 Money and sponsors (**draft v2, 5 Dec**: `15-money-and-sponsors-design.md`) | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
 | 4 | 16 Car development and power units (**draft v3, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
-| 5 | 17 Race weekend (**draft v1.1, 5 Dec; batch 9 answered, batch 10 pending**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
+| 5 | 17 Race weekend (**draft v1.2, 5 Dec; no open questions**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
 | 6 | 18 Experience and business | Onboarding, difficulty, information design, UI language, saves, modding, platforms, licence |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
