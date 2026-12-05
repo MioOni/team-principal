@@ -1,6 +1,6 @@
 # 12 Design finalisation: what is settled, what is open, and how we close it
 
-Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 04:40 with the answers to batch 2 and 11:55 with the answers to batch 3. Updated 5 Dec 19:09 with the owner's four answers to the gameplay discussion and a proposed round 7 (doc 19, a management prototype); updated 20:55 with the owner's visual-side request and a proposed round 8 (doc 20). Nothing here is built. It is the checklist for the design freeze (section 7).
+Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 04:40 with the answers to batch 2 and 11:55 with the answers to batch 3. Updated 5 Dec 19:09 with the owner's four answers to the gameplay discussion and a proposed round 7 (doc 19, a management prototype); updated 20:55 with the owner's visual-side request and a proposed round 8 (doc 20); updated 6 Dec with the owner's 23:58 answer (yes to all seven in batch 14) and a proposed round 9 (doc 21, team identities and livery prompts, batch 15 open). Nothing here is built. It is the checklist for the design freeze (section 7).
 
 ## 1. What is settled
 
@@ -57,7 +57,7 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
 | Car development and power units (round 4, 5 Dec) | Twelve areas with spec levels, projects with true and predicted gains, aero testing allowance (flat in era 1, sliding scale in era 2), correlation breaks and verdicts, five facilities of one to five stars, four makers (a fifth possible in era 2, and your own power-unit programme) with contracts and an integration level, element mileage, allocations and grid penalties (`16`) | About +6 net, counted in the estimate below |
 
-The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1.1: onboarding, information components, accessibility, the save system, extensive modding with UI as data, asset packs, the Customise screen and the mod kit, determinism tests, desktop extras, the demo build and store preparation) adds about **+10.5 net** (range +8.5 to +12.5), which makes it about **71.5 to 91.5 sessions**. At 6 sessions a week that is about 12-15 weeks. Round 7 (doc 19, accepted 19:48: a thin management prototype before slice 2 that folds in slice 2b) adds about **+1.0 to +1.8 net**, making it about **72.5 to 93 sessions**. Round 8 (doc 20, proposed: living circuits, team campuses and a face generator with fixed starting faces) would add about **+6.5 to +9.0 net**, making it about **79 to 102 sessions**, about 13 to 17 weeks at 6 sessions a week. These are placeholders until the freeze, and the prototype's measured build rate is meant to settle them.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1.1: onboarding, information components, accessibility, the save system, extensive modding with UI as data, asset packs, the Customise screen and the mod kit, determinism tests, desktop extras, the demo build and store preparation) adds about **+10.5 net** (range +8.5 to +12.5), which makes it about **71.5 to 91.5 sessions**. At 6 sessions a week that is about 12-15 weeks. Round 7 (doc 19, accepted 19:48: a thin management prototype before slice 2 that folds in slice 2b) adds about **+1.0 to +1.8 net**, making it about **72.5 to 93 sessions**. Round 8 (doc 20, accepted 23:58: living circuits, team campuses and a face generator with fixed starting faces) adds about **+6.5 to +9.0 net**, making it about **79 to 102 sessions**, about 13 to 17 weeks at 6 sessions a week. Round 9 (doc 21, proposed: team names, three colours each, histories, car shapes and the livery prompts) would add about **+0.3 to +0.6 net**, making it about **79.3 to 102.6 sessions**. These are placeholders until the freeze, and the prototype's measured build rate is meant to settle them.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -249,19 +249,36 @@ Round 7 decisions (doc 19 section 8), answered 5 Dec 2026 at 19:48 with "yes" to
 | 4 | Priority rule: if scope is cut, race-day depth goes before between-race breadth; about 60 issue templates by release | Yes |
 | 5 | After the playtest, change notes may alter numbers, the meeting catalogue and the issue mix in docs 08, 13, 14 and 17 without a new round; anything larger returns to you | Yes |
 
-## 6l. Batch 14: the owner's visual-side request (5 Dec 2026, 20:55) and round 8 decisions (open)
+## 6l. Batch 14: the owner's visual-side request (5 Dec 2026, 20:55) and round 8 decisions (answered 23:58: yes to all seven)
 
 The owner asked for (1) more assets to bring each track alive, (2) assets for each team's facilities, (3) an in-game generator for the faces of staff and drivers based on their ethnicity, and (4) the same faces for everyone who starts at a team in every seed, with new faces when a new young driver or staff member is spawned.
 
-| # | Decision (doc 20 section 10) | Recommended |
+| # | Decision (doc 20 section 10) | Answer |
 |---|---|---|
 | 1 | Living circuits: five layers, ten biome sets, 22 signature sets from about 25 generators and 110 recipes; version 1 target: all biome sets and three landmarks per circuit | Yes |
 | 2 | Team campuses: a diorama per team from 12 module generators, five star tiers, two style families at launch, visible construction, plus eight room backdrops | Yes |
 | 3 | Face generator: a heritage-mix model with about 40 continuous parameters, age and five expressions, stored as numbers and drawn in code; heritage is cosmetic only | Yes |
-| 4 | Style A, B or C, and a throwaway style sheet of about twelve faces to judge before the freeze (design aid, not game code) | Yes to the sheet; B |
+| 4 | Style A, B or C, and a throwaway style sheet of about twelve faces to judge before the freeze (design aid, not game code) | Yes to the sheet; style B is the working choice |
 | 5 | The ten heritage components and a mix per fictional country, with contact sheets for the owner to read | Yes |
 | 6 | The starting cast's faces are frozen world data (same in every seed, fixable by overrides); new people get faces from the save seed; faces age; a face editor in Customise | Yes |
 | 7 | Scope: net +6.5 to +9.0 sessions, the cut list in doc 20 section 7, and a recheck of the total with the prototype's measured build rate | Yes |
+
+Answered 5 Dec 2026 at 23:58 with "yes to all". In the same message the owner asked for team histories, three main colours per team (the 20-livery sheet had too many colours and will be redesigned by the owner later), and image-generation prompts that describe how each team's car looks, to be used on the concept car sheet. That is round 9 (section 6m and doc 21).
+
+## 6m. Batch 15: round 9 decisions (team identities and livery prompts, proposed 6 Dec 2026; open)
+
+Proposed from the owner's 23:58 request. Detail in doc 21; the prompts are in `assets/mockups/livery-prompts.md`. A plain "yes" takes every recommendation.
+
+| # | Decision (doc 21 section 11) | Recommended | Answer |
+|---|---|---|---|
+| 1 | Names and codes for the ten set teams and four bench identities, as working names with a full clearance before release; players can rename in Customise | Yes | Open |
+| 2 | Three colours per team (base, second, accent), the tower chip rule and the colour limits (closest pair 13.3 among the set teams, 11.7 among all fourteen) | Yes | Open |
+| 3 | Accept the five real-colour warnings (Pallas white, Tessaro yellow, Penhallow azure, Wren teal) for now; settle them at the pre-release check, Pallas first | Yes | Open |
+| 4 | Short invented histories with milestones stored as seasons before the start; no named people; calendar years computed from a start year that defaults to 2017 (placeholder) | Yes | Open |
+| 5 | Each team's car shape built from a parts kit chosen to read from the aerial camera, plus an era 2 sidepod idea | Yes | Open |
+| 6 | Livery prompts: the output is reference only; in the game a livery is a layout, three colours and a finish; your redesign replaces a layout later as a skin | Yes | Open |
+| 7 | Four bench identities that inherit the bought team's car and change the paint only | Yes | Open |
+| 8 | Scope: about +0.3 to +0.6 session | Yes | Open |
 
 ## 7. Design rounds, then the freeze
 
@@ -274,7 +291,8 @@ The owner asked for (1) more assets to bring each track alive, (2) assets for ea
 | 5 | 17 Race weekend (**draft v1.2, 5 Dec; no open questions**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
 | 6 | 18 Experience and business (**draft v1.2, 5 Dec; no open questions**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, extensive modding (data, assets, UI as data), platforms and performance budget, a $20 price, distribution and demo, name, licence, data licence, age rating |
 | 7 | 19 Management prototype (**draft v1.1, 5 Dec; no open questions**: `19-management-prototype-design.md`) | A thin playable test of the between-race loop before slice 2: slots, inbox with bands, delegation, four meetings, the debrief, the board; the weekend time budget; a sacking with a way back |
-| 8 | 20 Visual world (**draft v1, 5 Dec; batch 14 open**: `20-visual-world-design.md`) | Living circuits (biome and signature sets, a life layer, light and weather), team campuses with facility tiers and construction, room backdrops, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people |
+| 8 | 20 Visual world (**draft v1.1, 5 Dec; no open questions**: `20-visual-world-design.md`) | Living circuits (biome and signature sets, a life layer, light and weather), team campuses with facility tiers and construction, room backdrops, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people |
+| 9 | 21 Team identities (**draft v1, 6 Dec; batch 15 open**: `21-team-identities-design.md`) | Names, codes, three colours, histories and car-shape signatures for the ten set teams and four bench identities; colour checks under colour-vision simulation; the livery prompts for the concept car sheet |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 

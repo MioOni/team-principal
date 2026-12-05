@@ -1,6 +1,6 @@
 # 20 The visual world: living circuits, team campuses and faces
 
-Status: draft v1, 5 Dec 2026, written after the owner's request at 20:55. Design round 8. Nothing here is built and nothing will be until the freeze and "go" (and the slice 1b prototype in doc 19 comes first). It adds three things the earlier docs left thin: more life on each circuit, a place for each team's facilities, and a face generator for every driver and staff member.
+Status: draft v1.1, 5 Dec 2026, written after the owner's request at 20:55. Design round 8. **Batch 14 answered 5 Dec 23:58 with "yes to all" (all seven items); no open questions.** Nothing here is built and nothing will be until the freeze and "go" (and the slice 1b prototype in doc 19 comes first). It adds three things the earlier docs left thin: more life on each circuit, a place for each team's facilities, and a face generator for every driver and staff member.
 
 | Tag | Meaning |
 |---|---|
@@ -172,17 +172,19 @@ About 1.3 to 1.6 sessions of that overlap work already inside slice 2.5c (base s
 | Near-copies of real people by chance | Likeness claims | No photos; distinctness test; the lawyer's read |
 | Faces added after the cast is frozen would reshuffle everyone | The owner wants the same faces in every seed | Faces are part of the frozen cast from the start |
 
-## 10. Decisions (batch 14)
+## 10. Decisions (batch 14, answered 5 Dec 2026, 23:58: yes to all seven)
 
-| # | Decision | Recommended |
+| # | Decision | Answer |
 |---|---|---|
 | 1 | **Living circuits:** five layers (base kit, ten biome sets, 22 signature sets, a life layer, light and weather looks), built from about 25 generators and 110 recipes, CC0 packs or an artist as the upgrade path. Version 1 target: all biome sets and three landmarks per circuit | Yes |
 | 2 | **Team campuses:** a diorama per team from 12 module generators with five star tiers, two style families at launch, visible construction and click-through, plus eight room backdrops | Yes |
 | 3 | **Face generator:** a heritage-mix model (about ten components per country mix, about 40 continuous parameters, age and five expressions), stored as numbers and drawn in code; heritage is cosmetic only | Yes |
-| 4 | **Style and a style sheet:** choose style A, B or C. May I make a throwaway sheet of about twelve faces in styles A and B as a design aid before you decide? I recommend B | Yes to the sheet; B |
+| 4 | **Style and a style sheet:** choose style A, B or C. May I make a throwaway sheet of about twelve faces in styles A and B as a design aid before you decide? I recommend B | Yes: the throwaway sheet is approved, and style B is the working choice (the owner judges the sheet before the freeze) |
 | 5 | **Heritage list and country mixes:** I propose the ten components in section 6.2 and a mix for each fictional country, and you read the contact sheets. Tell me if you want a different list, or to write the mixes yourself | Yes |
 | 6 | **Fixed and new faces:** the starting cast's faces are part of the frozen world data (same in every seed, fixable by overrides); new people get faces from the save seed when they spawn; faces age; the Customise screen gets a face editor | Yes |
 | 7 | **Scope:** accept the net +6.5 to +9.0 sessions (about 79 to 102 in total, still a placeholder) and the cut list in section 7, and recheck the total with the prototype's measured build rate before the freeze | Yes |
+
+The owner added a request at 23:58 that is not part of this doc: team identities (names, three colours, histories, car shapes) and livery prompts. It is written in doc 21 and `assets/mockups/livery-prompts.md`.
 
 **Owner-side items:** your concept art for circuits and facilities (reference only), any style you like for faces (examples, not copies); the Three.js add-ons or package installs, which now also matter for glTF models; and who reviews the faces before release.
 

@@ -15,6 +15,8 @@ echo "== types (src/sim: no DOM, no Node)"
 tsc -p tsconfig.sim.json
 echo "== data"
 node scripts/validate-data.ts
+echo "== team identities (draft data)"
+node scripts/check-team-identities.ts | tail -4
 echo "== tests"
 node --test --test-reporter=spec "src/**/*.test.ts"
 echo "== cross-check (Python reference vs TypeScript solver)"

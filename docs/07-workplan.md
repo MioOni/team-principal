@@ -264,7 +264,9 @@ Exit: the same race can be watched from the aerial, chase, cockpit and front-win
 
 ### Slice 8: Art, audio and polish (3-5 sessions, ongoing; plus the doc 18 work below)
 
-**Proposed 5 Dec 2026 20:55 (round 8, `20-visual-world-design.md`, batch 14 open):** biome and signature scenery sets, a life layer, team campuses with facility tiers, room backdrops and a face generator with fixed starting faces. Net about +6.5 to +9.0 sessions across slices 5a, 6 and 8 (about 79 to 102 sessions in total, a placeholder). The face numbers must exist before the cast is frozen (slice 5a).
+**Accepted 5 Dec 2026 23:58 (round 8, `20-visual-world-design.md`, batch 14: yes to all seven):** biome and signature scenery sets, a life layer, team campuses with facility tiers, room backdrops and a face generator with fixed starting faces. Net about +6.5 to +9.0 sessions across slices 5a, 6 and 8 (about 79 to 102 sessions in total, a placeholder). The face numbers must exist before the cast is frozen (slice 5a).
+
+**Proposed 6 Dec 2026 (round 9, `21-team-identities-design.md` v1; batch 15 open):** a name, code, three colours (base, second, accent), history and car-shape signature for the ten set teams and four bench identities, with colour limits checked under colour-vision simulation by `scripts/check-team-identities.ts` (now part of `scripts/check.sh`), and fourteen livery prompts in `assets/mockups/livery-prompts.md` for the owner's concept car sheet. The livery layout recipes (about +0.3 session) land with the livery build in slice 8; the parts kit for the ten silhouettes is inside the car and campus work of doc 20; the names and colours go into the cast file (slice 5a). Net about +0.3 to +0.6 session, about 79.3 to 102.6 in total (a placeholder).
 
 Your mockups applied, procedural liveries for fictional teams, sound, onboarding, accessibility, balancing from playtest notes.
 

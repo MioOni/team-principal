@@ -40,7 +40,7 @@ Status: draft v2, 5 Dec 2026 (revised after the owner's answers of 11:55 to batc
 ### 3.1 Ten set teams and a bench [owner, D]
 - **Ten set teams** race in every save: always the same ten, with a fixed tier and a fixed character, so a player learns the teams as in other manager games. There is no draw.
 - **A bench of four** [D] identities waits in the world file. When a team is bought out, a bench identity takes over its entry and rebrands it (new name, colours, owner), as real entries have changed identity: Force India became Racing Point in 2019 [S: Wikipedia] and there are other cases [K]. The old identity goes to the bench and can return at a later buy-out.
-- Of the 20 livery designs, 10 go to the set teams, 4 to the bench and 6 are parked (kept for founders, mods and later). The art is reference only; shipped liveries are generated from recipes.
+- **Superseded 6 Dec 2026 (doc 21):** the 20 livery designs are not used. The owner found them too busy and will redesign them later. Each of the ten set teams and four bench identities now has a name, a code and **three colours**, in `data/world/drafts/team-identities.json`. The art is reference only; shipped liveries are generated from recipes.
 
 ### 3.2 Starting a save [D]
 1. **Pick one of the ten set teams.** Each shows its fixed challenge label (Contender, Midfield, Underdog) with plain facts: money, facilities, owner patience, driver quality, power-unit tier. No "easy" or "hard" word.
@@ -50,26 +50,26 @@ Status: draft v2, 5 Dec 2026 (revised after the owner's answers of 11:55 to batc
 5. The grid is now fixed (10 teams, or 11 for a founder).
 
 ### 3.3 Fixed teams modelled on the real 2017 grid [owner, D]
-The real 2017 grid had exactly ten teams and covers the types we need: a dominant works team, a heritage giant, a rich private challenger, small independents and a sleeping giant. **Each fixed team is an archetype**, with its own name, colours and history in the game. Tiers are **starting** tiers. Development, money, owners and the era change move teams afterwards.
+The real 2017 grid had exactly ten teams and covers the types we need: a dominant works team, a heritage giant, a rich private challenger, small independents and a sleeping giant. **Each fixed team is an archetype**, with its own name, colours and history in the game. The names, three colours and histories below are proposed in `21-team-identities-design.md` (6 Dec 2026, batch 15 open). Tiers are **starting** tiers. Development, money, owners and the era change move teams afterwards.
 
-| # | Archetype (the real team the idea comes from) | Start tier | Resources | Owner type | Power unit | Suggested design |
+| # | Team (archetype, the real team the idea comes from) | Start tier | Resources | Owner type | Power unit | Colours (base, second, accent) |
 |---|---|---|---|---|---|---|
-| 1 | Dominant works team (Mercedes) | Front | High | Corporate parent | Own, maker A | 01 |
-| 2 | Heritage giant under pressure (Ferrari) | Front | Highest, plus heritage payment | Corporate parent | Own, maker B | 02 |
-| 3 | Rich private challenger (Red Bull) | Front | High | Billionaire | Customer, maker C | 05 |
-| 4 | Lean overachiever (Force India) | Middle | Low to middle | Owner-manager | Customer, maker A | 18 |
-| 5 | Heritage independent (Williams) | Middle | Middle, plus a small heritage payment | Owner-manager | Customer, maker A | 19 |
-| 6 | Returning works team (Renault) | Middle, rising | High | Corporate parent | Own, maker C | 08 |
-| 7 | Sleeping giant (McLaren) | Middle, underperforming its means | High | Investor consortium | Customer, maker D (weakest unit) | 04 |
-| 8 | Junior sister team (Toro Rosso) | Back | Low | Same owner as team 3 | Customer, maker C | 20 |
-| 9 | Newcomer with outsourced parts (Haas) | Back | Low | Owner-manager | Customer, maker B | 10 |
-| 10 | Struggling independent (Sauber) | Back | Low | Investor consortium | Customer, maker B | 03 |
+| 1 | **Lyra Motorsport** (LYR), Dominant works team (Mercedes) | Front | High | Corporate parent | Own, maker A | #C9BFA9 #2B2F36 #2A6BFF |
+| 2 | **Vessanti Corse** (VES), Heritage giant under pressure (Ferrari) | Front | Highest, plus heritage payment | Corporate parent | Own, maker B | #7C1A33 #E8D9B0 #D4A63A |
+| 3 | **Halvane Racing** (HAL), Rich private challenger (Red Bull) | Front | High | Billionaire | Customer, maker C | #3B1E8C #FF3D81 #12E0D0 |
+| 4 | **Wren Racing** (WRN), Lean overachiever (Force India) | Middle | Low to middle | Owner-manager | Customer, maker A | #0B7C79 #F4F1E8 #FF6B6B |
+| 5 | **Penhallow Racing** (PEN), Heritage independent (Williams) | Middle | Middle, plus a small heritage payment | Owner-manager | Customer, maker A | #2F8FE5 #F3F5F8 #0A2A66 |
+| 6 | **Tessaro Works** (TES), Returning works team (Renault) | Middle, rising | High | Corporate parent | Own, maker C | #FFC800 #1D2B53 #AEB8C7 |
+| 7 | **Ravenscar Racing** (RAV), Sleeping giant (McLaren) | Middle, underperforming its means | High | Investor consortium | Customer, maker D (weakest unit) | #FF5F1F #0F4C5C #FFE9C7 |
+| 8 | **Pallas Racing** (PAL), Junior sister team (Toro Rosso) | Back | Low | Same owner as team 3 | Customer, maker C | #F3F5F8 #8E74E6 #3B1E8C |
+| 9 | **Brightwater Racing** (BWR), Newcomer with outsourced parts (Haas) | Back | Low | Owner-manager | Customer, maker B | #43C6F0 #0D2B45 #FF9F1C |
+| 10 | **Dunmere Racing** (DUN), Struggling independent (Sauber) | Back | Low | Investor consortium | Customer, maker B | #8A5A2B #E8DCC8 #1E88C8 |
 
 Reality check against 2017: Mercedes first, Ferrari second, Red Bull third and McLaren ninth [S: gptoday table of the 2017 order], Force India fourth [S: RaceFans]. The rest of the order (Williams fifth, Renault sixth, Toro Rosso seventh, Haas eighth, Sauber tenth) is from general knowledge [K]. Two teams show why **resources and tier are separate**: a rich team that underperforms (the sleeping giant, whose 2017 budget was about £175m [S: Autosport]) is a rebuild project, and a poor team that overperforms (the lean overachiever, £97m [S: Autosport]) is a team to protect from poaching.
 
-**The bench (four identities) [D]:** an investor rescue consortium (the kind that bought Force India [S]), a road-car manufacturer entering the sport, a lifestyle-brand buyer and a heritage name returning. Suggested designs 07, 14, 13 and 09.
+**The bench (four identities) [D]:** an investor rescue consortium (the kind that bought Force India [S]), a road-car manufacturer entering the sport, a lifestyle-brand buyer and a heritage name returning. Now named Aldermoor, Auvel, Marisol and Tolland (doc 21).
 
-**Parked:** designs 06, 11, 12, 15, 16 and 17. Several designs echo real team colours; the real-colour check before release decides, and the numbers above are only suggestions.
+**Real-colour check:** a few of the new base colours sit near real team colours (doc 21 section 3); the pre-release check decides.
 
 ### 3.4 Four power-unit makers [D]
 - **Maker A:** works with team 1, customers 4 and 5.
