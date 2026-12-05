@@ -1,6 +1,6 @@
 # 17 Race weekend: qualifying, the start, neutralisations, stewards, rain, orders, radio and "why am I slow?"
 
-Status: draft v1, 5 Dec 2026. Design round 5. Nothing here is built. It carries out the owner's earlier answers on qualifying, penalties and complex rain (doc 12, batch 1, items 10 to 12), fills in the race-day parts of the pit wall that doc 14 section 6 left to this doc, and replaces the one-line "3b safety car, 3d weather, 3e team orders, radio and diagnostics" in `07-workplan.md` slice 3 with a full design.
+Status: draft v1.1, 5 Dec 2026 (batch 9 answered 13:29: yes to items 1 to 8; in item 9 the owner asked for **a human steward panel**, now designed in 7.5, and asked whether **radio voices** are possible, answered in 10.5 and put to batch 10). Design round 5. Nothing here is built. It carries out the owner's earlier answers on qualifying, penalties and complex rain (doc 12, batch 1, items 10 to 12), fills in the race-day parts of the pit wall that doc 14 section 6 left to this doc, and replaces the one-line "3b safety car, 3d weather, 3e team orders, radio and diagnostics" in `07-workplan.md` slice 3 with a full design.
 
 | Tag | Meaning |
 |---|---|
@@ -21,6 +21,8 @@ Three honest limits up front. First, **rain has no public calibration data**: no
 | **The engineers write the run plan** and the player sets priorities (practice rule, extended to qualifying here) | [owner] 5 Dec 03:12, doc 09 and doc 11 |
 | **Penalties: a simple rule-based steward** | [owner] batch 1 item 11 |
 | **Weather: make rain more complex**: water film per track sector, drying, a racing line that dries first, inter and wet tyres with a crossover, aquaplaning risk, spray and visibility, a forecast with uncertainty and radar, red flags and restarts, a wet-weather driver trait | [owner] batch 1 item 12, doc 12 section 4 |
+| **Batch 9 (13:29): yes to run plans, steward, licence points, rain, race-day cards, team orders, radio, "why am I slow?"** | [owner] |
+| **A human steward panel** (named people, not only a rule): added in 7.5 | [owner] 13:29 |
 | Four pit-wall voices on race day (sporting director, trackside engineering director, chief strategist, chief engineer) each give an opinion; the player can overrule | [owner] batch 3 item 11, doc 14 section 6 |
 | Four delegation levels (Hands-on, Supervise, Delegate, Autonomous); every engineer message is generated from true sim state (radio truth) | Doc 08 sections 4 and 13 |
 | Parc fermé from the first time the car leaves the pit lane in qualifying until the race | Doc 09 section 6, `06a` Art. 34 |
@@ -194,7 +196,7 @@ The **calibration targets** are the doc 06 numbers: 45.5% of races with no safet
 ## 7. Stewards and penalties
 
 ### 7.1 The rule-based steward [owner, D]
-Every incident gets a **blame fraction** from the overtake resolver and the lap sim: who had the line, the overlap at the apex, the braking point, whether the cars were side by side, and whether the car that was hit had somewhere to go. The steward is a function of the blame fraction, the severity (damage, time lost by the victim, a retirement) and the incident class, plus **small noise** controlled by an era parameter `steward.consistency` (default 0.9: the same incident gets the same penalty about nine times in ten). A decision uses the race's own random stream, so a fixed seed gives the same decisions with or without a driver talk.
+Every incident gets a **blame fraction** from the overtake resolver and the lap sim: who had the line, the overlap at the apex, the braking point, whether the cars were side by side, and whether the car that was hit had somewhere to go. The steward is a function of the blame fraction, the severity (damage, time lost by the victim, a retirement) and the incident class, to give a **reference ruling**. The panel of named stewards (7.5) then judges each incident with its own strictness and noise around that ruling; the average noise of a panel matches `steward.consistency` (default 0.9: the same incident gets the same penalty about nine times in ten). A decision uses the race's own random stream, so a fixed seed gives the same decisions with or without a driver talk.
 
 | Incident | Test | Penalty (default) | Source |
 |---|---|---|---|
@@ -219,7 +221,7 @@ The values are **era data** (`steward.table`), so the table can be tuned or repl
 - **Late penalties:** given in the last three laps or after the race, seconds are added: values 5, 10, 20 and 30 seconds by the penalty (a drive-through becomes +20 s and a 10 s stop-and-go +30 s by default; the mapping is to be confirmed on the second read).
 - **Warnings and reprimands:** each driver has a count; three reprimands in a season lead to a grid drop (era data) [K].
 - **Grid penalties** are applied at the grid builder (4.6).
-- **Not modelled in version 1:** appeals and the right of review, protests by rivals, fines as a money system beyond a small team fine (doc 15), forensic video review, and a steward panel of named people.
+- **Not modelled in version 1:** appeals and the right of review, protests by rivals, fines as a money system beyond a small team fine (doc 15), and forensic video review.
 
 ### 7.3 Licence points and a ban [K, D]
 Every steward penalty above adds licence points to the driver (a time penalty 1 or 2 points, a drive-through 2, a grid drop 2, a collision 2 as in the table). Points expire 12 months after they were given. **Twelve points in a rolling 12 months is a race ban** (era data `steward.banPoints`, `steward.banMonths`). The driver screen shows the count and the oldest expiry date. The AI drivers' points are tracked the same way and appear in the news. (The points table is the weakest row here: I did not read it, so it is a design table until the second read.)
@@ -228,6 +230,18 @@ Every steward penalty above adds licence points to the driver (a time penalty 1 
 - **The sporting director** is the team's diplomat to the stewards (doc 08 section 2). When an incident is under investigation the sporting director can **submit evidence** (one card per incident, at most once per weekend that costs a little goodwill with the race director): the odds of a reduced penalty rise a little with the director's skill and the weight of the evidence (the blame fraction is closer to the middle than the first reading). It never overturns a clear case.
 - **Serving a penalty:** the strategist proposes the lap to serve it (usually at the planned stop, or at a safety car). The player can decide otherwise.
 - **After the race:** the penalty feeds the driver's morale and the media story (doc 14 section 7), and the 'unfair penalty' story is a seed for a press moment.
+
+### 7.5 The steward panel [owner, 13:29, D]
+The owner asked for a human steward panel. The rule table stays as the **reference ruling**; the panel is made of people who each lean a little differently.
+
+- **Who:** a pool of **16 named stewards** in the fixed starting cast (doc 13 section 3.5): 5 chairs, 7 members and 4 driver stewards (former drivers). Each is a fictional person with a fictional nationality, and they retire and are replaced slowly by the world sim (about one every two seasons). They are not team staff and belong to the Federation.
+- **A panel per race:** the Federation appoints four stewards for each race weekend by a seeded rotation: one **chair**, two **members** and one **driver steward** [K, 2017 panel size to verify]. The panel is shown on the weekend screen at the start of the weekend.
+- **Traits (hidden, 0 to 100):** **strictness** (shifts the blame threshold, so a strict steward penalises borderline cases a lenient one lets go), **harshness** (shifts the penalty one step up or down: 5 s against 10 s), **consistency** (the size of their personal noise), **speed** (how many laps an investigation takes), and **openness** to the sporting director's evidence. A driver steward has a higher tolerance for racing incidents. **No trait refers to a team, a driver or a sponsor**: stewards are not biased towards anybody (test 20).
+- **How a decision is made:** each of the four forms a personal verdict from the reference ruling (blame fraction, severity, class) shifted by their traits and noise. The panel penalises if at least three of four agree, or two of four including the chair; the penalty is the median step of those who voted to penalise. A clear case (blame above 0.85 or below 0.3) comes out the same under every panel; **only the borderline cases (blame about 0.45 to 0.75) depend on who is on the panel**, by up to one step (5 s) or a no-penalty against a 5 s.
+- **What the player knows:** the panel's names, their record at this series (penalties per race, how often they penalised racing incidents) and a **reputation in words** (strict, lenient, quick, slow, listens) that the sporting director estimates from experience with a band. The player never sees the true traits. A sporting director who has seen a steward often reads them better.
+- **The evidence card (7.4)** weighs the panel's openness: a driver steward answers best to a "racing incident" case, a strict chair to a clear video-style case. It still never overturns a clear case.
+- **Stories:** the media system (doc 14) writes stories about decisions that look inconsistent and about a named steward ("the stewards have given three penalties in two races"). Stories change morale and sponsor mood, not the decisions.
+- **Same seed, same panel, same decisions:** the panel for a race and its personal noise come from the race's own random stream.
 
 ## 8. Complex rain
 
@@ -329,7 +343,7 @@ The result is clamped to 0.15 to 0.98. A refusal has levels: **comply at once**,
 ## 10. Radio
 
 ### 10.1 What radio is [D]
-Radio is the channel between the pit wall and the driver. It has **three directions**: the **engineer to the driver** (information and instructions), the **driver to the engineer** (feedback and complaints), and the **player to the driver** through the engineer. The rules are as in 2.7: unrestricted in both eras, text only at launch.
+Radio is the channel between the pit wall and the driver. It has **three directions**: the **engineer to the driver** (information and instructions), the **driver to the engineer** (feedback and complaints), and the **player to the driver** through the engineer. The rules are as in 2.7: unrestricted in both eras. At launch the radio is **text with radio sound effects**; spoken voices are an option (10.5).
 
 ### 10.2 The message catalogue [D]
 About **60 message types** in eight families. Each is a template filled from the true sim state plus the engineer's belief; there is no free text invented by a language model.
@@ -355,6 +369,18 @@ About **60 message types** in eight families. Each is a template filled from the
 - **Driver radio:** feedback during the race, "the rear is going", "I am losing the front" (doc 09's feedback loop), complaints about an order, and moods. Rarely a driver's angry message becomes a media item (doc 14).
 - **Radio log:** a filterable log of the whole race, kept in the save and used by the post-race debrief.
 - **Rival radio:** a few messages per race are "broadcast", so that you can read the other teams' plans in the media; they carry no hidden information beyond what the sim says they would reveal.
+
+### 10.5 Radio voices [owner asked, 13:29]
+The owner asked whether radio voices are possible. Yes, in several ways, and the design does not depend on which. Every line is already a template filled from true sim state (10.3), so any of the options below speaks exactly the text the log shows. A small `RadioVoice` interface with a silent default keeps the choice open; each named engineer and driver gets a **voice id** in the cast (a pitch and rate for system voices, a preset for a bundled model).
+
+| Option | What it is | Strengths | Limits | Placement |
+|---|---|---|---|---|
+| **A. Text with radio sound effects** | Squelch on and off, a short blip per message, crackle that rises in heavy rain | No licence, no assets beyond a few sounds, identical everywhere | No speech | **Version 1** |
+| **B. Optional read-aloud with the system voice** | The browser's speech synthesis, or a native text-to-speech plugin in the desktop build; the engineer and driver differ by pitch and rate | No assets, no download, no licence, works offline | Quality and the list of voices differ by machine and operating system; on some Linux setups there may be no voices at all; off by default [S] | **Version 1, off by default** |
+| **C. Bundled offline neural voices** | A small open model with a fixed set of preset voices, run on the player's machine | The same voices everywhere, more natural, no network | The licence of each voice must be checked (our rule is permissive licences only), an added download and load time, and I cannot test quality here; some popular engines moved to a GPL licence or have voices with restrictions [S] | **Post-launch candidate**, after a listening test and a licence check |
+| **D. Recorded voice actors** | Recorded lines for each role | Best quality | A large number of lines (about 60 templates with many number variants), recording and licence cost (doc 15) | Not planned |
+
+**Real team-radio recordings are never used** (copyright, and not our world). Language is English at launch (doc 12 batch 1, item 15). The radio truth rule is unchanged: a spoken line says what the text says. Recommended: **A and B in version 1, C later, D not planned** (batch 10, item 2).
 
 ## 11. "Why am I slow?"
 
@@ -443,7 +469,7 @@ True sim values: the real water depth, the true weather path, the true damage, t
 ## 14. Era data, tests and acceptance
 
 ### 14.1 Era data fields
-`quali.*` (section 4.1), `grid.slotGrip`, `start.*` (signals, aborted-start rule, false-start chance), `sc.pitClosedUntilBunched`, `sc.lengthTable`, `sc.dRSOffLaps`, `vsc.pitEntryTyresOnly`, `redflag.*`, `race.maxTotalTimeMin`, `race.pointsIfShort`, `race.minTwoDryCompounds`, `steward.table`, `steward.consistency`, `steward.banPoints`, `steward.banMonths`, `steward.latePenaltyMap`, `rain.climate` (per circuit), `rain.cells`, `rain.film.*` (drainage, evaporation, depths), `rain.tyreCurves` (the three curves and their drainage capacity), `rain.aquaplane.*`, `rain.drsEnableDepth`, `rain.forecastError`, `orders.compliance.*`, `radio.catalogue`, `radio.budgetPerLap`, `diag.terms`, `diag.reportThreshold`, `diag.order`, `cards.deadlines`, `delegation.raceDay.*`.
+`quali.*` (section 4.1), `grid.slotGrip`, `start.*` (signals, aborted-start rule, false-start chance), `sc.pitClosedUntilBunched`, `sc.lengthTable`, `sc.dRSOffLaps`, `vsc.pitEntryTyresOnly`, `redflag.*`, `race.maxTotalTimeMin`, `race.pointsIfShort`, `race.minTwoDryCompounds`, `steward.table`, `steward.consistency`, `steward.banPoints`, `steward.banMonths`, `steward.panel.pool` (5 chairs, 7 members, 4 driver stewards), `steward.panel.size`, `steward.panel.vote`, `steward.traits`, `radio.voice.mode`, `radio.voice.ids`, `steward.latePenaltyMap`, `rain.climate` (per circuit), `rain.cells`, `rain.film.*` (drainage, evaporation, depths), `rain.tyreCurves` (the three curves and their drainage capacity), `rain.aquaplane.*`, `rain.drsEnableDepth`, `rain.forecastError`, `orders.compliance.*`, `radio.catalogue`, `radio.budgetPerLap`, `diag.terms`, `diag.reportThreshold`, `diag.order`, `cards.deadlines`, `delegation.raceDay.*`.
 
 ### 14.2 Tests and acceptance
 1. **Qualifying:** eliminations match the table for 20 and 22 cars; a car cannot start a new lap after time except by crossing the line first; the 107% flag works; penalties are applied after the order, in the order they occurred; the same seed gives the same grid.
@@ -464,6 +490,8 @@ True sim values: the real water depth, the true weather path, the true damage, t
 16. **Cards and delegation:** a card with no answer falls to the delegate by the level; Hands-on pauses the game; Supervise lets the strategist act inside policy; delegating a card type never blocks the race.
 17. **Information:** true weather, true water depth, true damage and the steward's blame fraction are never in the player's view; a debug flag shows them.
 18. **Determinism:** the same seed with and without a driver talk gives the same race (people events use their own random streams, doc 08 section 12).
+20. **Steward panel:** every race has four stewards (one chair, two members, one driver steward) from the pool; the same seed gives the same panel and decisions; a clear case gets the same ruling under any panel; a borderline case differs between panels by at most one step; no steward trait or decision depends on the team, driver or sponsor involved; the player never sees the true traits.
+21. **Radio voice:** with the voice off the game is silent apart from the effects; with a voice on, the text spoken equals the text logged; a missing voice list (no system voices) falls back to text without an error.
 19. **Soak (slice 6):** 20 seasons with the AI teams making the same decisions through the same cards: no impossible strategies, penalties in a believable range, no radio spam.
 
 ## 15. Plan impact [D]
@@ -480,15 +508,17 @@ True sim values: the real water depth, the true weather path, the true damage, t
 | "Why am I slow?": the ablation attribution and the ten terms, pace card, debrief | 3e, 2b | 0.9 (0.4 already in slice 2b and 3e) |
 | Decision cards, delegation on race day, the four voices | 3, 5c | 0.8 |
 | Race-day screens: tower, strategy, weather, car, race control, cards | 3, 5c | 1.0 |
-| **Total (excluding rain, which is already counted)** | | about 6.7, of which about 1.2 was already in the plan (0.5 in 3b, 0.3 in radio, 0.4 in the diagnosis) |
+| Steward panel: 16 named stewards in the cast, appointment, traits, panel vote, panel screen (7.5) | 3, 5a | 0.4 |
+| Radio sound effects and the optional read-aloud with system voices (10.5, options A and B) | 3e | 0.3 |
+| **Total (excluding rain, which is already counted)** | | about 7.4, of which about 1.2 was already in the plan (0.5 in 3b, 0.3 in radio, 0.4 in the diagnosis) |
 
-Net new work is about **+5.5 sessions** (range +4.5 to +7). Slice 3 roughly doubles, from 4 to 6 sessions to about 9 to 12 with the rain already counted. The release candidate estimate becomes about **63 to 78 sessions** (was 58 to 71), or about 10.5 to 13 weeks at six sessions a week. These sizes stay placeholders until the freeze.
+Net new work is about **+6.2 sessions** (range +5 to +7.5; v1 said +5.5 before the steward panel and the radio sound). Slice 3 roughly doubles, from 4 to 6 sessions to about 9 to 12 with the rain already counted. The release candidate estimate becomes about **63 to 79 sessions** (was 58 to 71), or about 10.5 to 13 weeks at six sessions a week. These sizes stay placeholders until the freeze.
 
-If the plan has to shrink, **the first cuts are**, in order: the evidence card (7.4), licence points and the ban (7.3), rain cells that move across the circuit (use one global rain for the whole track and keep the water film per sector), the two-lateral-band drying model, the catalogue size (60 messages down to 30), the qualifying tow between team-mates, and the third and tenth causes of the diagnosis (keep the six).
+If the plan has to shrink, **the first cuts are**, in order: the evidence card (7.4), licence points and the ban (7.3), rain cells that move across the circuit (use one global rain for the whole track and keep the water film per sector), the two-lateral-band drying model, the catalogue size (60 messages down to 30), the optional read-aloud, the steward panel (back to the one rule-based steward), the qualifying tow between team-mates, and the third and tenth causes of the diagnosis (keep the six).
 
-## 16. Decisions (batch 9, awaiting answers)
+## 16. Decisions (batch 9 answered 5 Dec 2026, 13:29; batch 10 awaiting answers)
 
-Each has a recommended default. A plain "yes" takes the recommendation.
+**Batch 9: the owner answered "yes" to items 1 to 8.** Item 9 came back as "a human steward panel, can you do radio voices?": the panel is now designed (7.5), and the voices are answered in 10.5 and asked in batch 10. The rest of item 9 (sprint weekends, appeals and protests, video review) is treated as accepted, since the owner named only the panel and the voices. The text of the questions follows.
 
 1. **Run plans.** The engineers write the qualifying plan; you set the policy card (risk appetite, tyre use, second push lap, team-mates, Q1 aim) and answer live cards. A reserved Q3 tyre set in era 1 only. **Recommended: yes.**
 2. **Steward.** A rule-based steward with blame fractions, the penalty table in section 7.1 as era data, consistency 0.9, late penalties as seconds added, the sporting director's evidence card, and no appeals in version 1. **Recommended: yes.**
@@ -498,7 +528,11 @@ Each has a recommended default. A plain "yes" takes the recommendation.
 6. **Team orders.** Allowed in both eras; compliance from traits, status, promises and stakes; trust and media costs; refusal can happen; AI teams use the same model. **Recommended: yes.**
 7. **Radio.** Unrestricted in both eras; text only at launch (no voices); about 60 message types in eight families; every message from true state with a stated band; a per-lap budget and a driver radio preference. **Recommended: yes.**
 8. **"Why am I slow?"** Ablation attribution with ten causes (the six of the slice exit plus four), each with seconds, band and confidence, an always-visible unexplained remainder, and actions per cause. **Recommended: yes.**
-9. **Sprint weekends and the other version 1 limits.** Not modelled in version 1: sprint weekends, appeals and protests, a human steward panel, voices on the radio, forensic video review. A data flag keeps the door open. **Recommended: yes.**
+9. **Sprint weekends and the other version 1 limits.** Not modelled in version 1: sprint weekends, appeals and protests, forensic video review (a data flag keeps the door open). **Changed by the owner: a human steward panel is in (7.5), and radio voices are asked (10.5, batch 10).**
+
+**Batch 10: questions raised by the batch 9 answers (each has a recommended default)**
+1. **The steward panel.** Sixteen named stewards in the fixed cast, a panel of four per race (chair, two members, a driver steward) with hidden strictness, harshness, consistency, speed and openness; a vote decides; clear cases are the same under every panel; borderline cases depend on the panel; no bias towards any team or driver; the player sees names, record and reputation in words. **Recommended: yes.**
+2. **Radio voices.** Version 1 has text with radio sound effects and an optional read-aloud with the system voice (off by default); a bundled neural voice pack is a post-launch candidate after a listening test and a licence check; recorded voice actors are not planned; real team-radio recordings are never used. **Recommended: yes.** If you want spoken voices in version 1 that sound the same on every machine, say so and I will size option C (about +0.8 session) before the freeze.
 
 ## 17. Risks
 - **Rain calibration:** no public data; the values are design values fitted to behaviours. The risk is a model that feels arbitrary. The answer is the crossover test, the wet curve screen in the Lap Lab and honesty on screen.
@@ -508,9 +542,12 @@ Each has a recommended default. A plain "yes" takes the recommendation.
 - **Radio spam or silence:** the message budget and the radio preference trait are the tuning points.
 - **Scope:** this is the largest race-day block since the race sim itself; the cut order is in section 15.
 - **Weak sources:** the FIA article values came through a summarising tool; the licence points table, the late-penalty mapping, the pit-lane closure under a safety car, the era time limits, the two dry compounds rule and the radio rules were not read in the text and need a second pass (`06a`).
+- **Steward panel:** a panel can feel arbitrary if the borderline band is too wide; the borderline band and the one-step limit are the tuning points, and the reputation words must be true to the traits.
+- **Radio voices:** system voices differ by machine (and may be missing on some Linux setups); a bundled voice pack needs a licence check and a listening test I cannot do in this workspace.
 - **Not built:** driver changes of helmet visors and other cockpit detail, tyre blankets, safety-car driver errors, a medical car, weather-station sensors, pit-lane debris, and the sprint format.
 
 ## 18. Sources
 - FIA, 2017 Formula One Sporting Regulations, published 9 March 2017 (Articles 36, 38, 39, 40, 41, 42 and 45, read through a summarising tool for this round): https://www.fia.com/es/file/54256/download/18381. Articles 5.3, 6.5, 24, 33, 34 and 35 were read in the first pass of `06a`.
 - Doc 06 sections 7 and 8 and its dissertation tables (safety car, VSC, accident and failure statistics, pit loss, overtake resolver steps, track evolution, first wet model); docs 08, 09, 10, 11, 13, 14, 15 and 16 for the decisions this doc builds on.
+- Speech: MDN and a browser-support summary on the Web Speech API (speech synthesis in Chrome, Edge, Firefox and Safari; voice quality varies by operating system); a Firefox bug report that the voice list can be empty on some Linux setups; Tauri's webview documentation (WebView2 on Windows, WebKit on macOS and Linux); the MIT-licensed `tauri-plugin-tts` (Windows speech API, macOS speech synthesiser, Linux speech-dispatcher); 2026 surveys of open-source text-to-speech (Kokoro: Apache-licensed code and weights with preset voices; Piper's code moved to GPL-3.0 and some voices have restrictive licences; open code with non-commercial weights is common). All tagged [S]; licences must be checked file by file before any bundling.
 - Secondary sources read this round through the search and fetch tools: qualifying planning and track evolution, the wet-tyre crossovers (about 110% to 112% and 116% to 118% of the dry lap and the 5 to 6 second cost of a wrong tyre), weather forecasting and radar in F1 strategy, the history of team orders and of the radio restrictions, the penalty guidelines, and strategy Monte Carlo. **The titles were not kept after a context reset, so every row taken from them is tagged [S] or [K] and is on the second-read list in `06a`.** No quotation is reproduced.

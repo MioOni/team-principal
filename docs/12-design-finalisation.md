@@ -57,7 +57,7 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
 | Car development and power units (round 4, 5 Dec) | Twelve areas with spec levels, projects with true and predicted gains, aero testing allowance (flat in era 1, sliding scale in era 2), correlation breaks and verdicts, five facilities of one to five stars, four makers (a fifth possible in era 2, and your own power-unit programme) with contracts and an integration level, element mileage, allocations and grid penalties (`16`) | About +6 net, counted in the estimate below |
 
-The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+5.5 net** (range +4.5 to +7), which makes it about **63 to 78 sessions**. At 6 sessions a week that is about 10.5-13 weeks. These are placeholders until the freeze.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. At 6 sessions a week that is about 10.5-13 weeks. These are placeholders until the freeze.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -172,9 +172,9 @@ Round 4 (doc 16) now has no open questions.
 | 2 | Owner's say: a pitch card at the start, better odds when the fund already covers the plan, a refusal can be asked again, an owner never forces a stop | Yes |
 | 3 | Package scope: power unit, transmission, installation kit and cooling, energy software; rear suspension and brakes stay yours | As listed |
 
-## 6g. Batch 9: round 5 decisions (5 Dec 2026, awaiting the owner's answers)
+## 6g. Batch 9: round 5 decisions (answered 5 Dec 2026, 13:29: yes to 1 to 8; item 9 changed)
 
-Each has a recommended default from `17-race-weekend-design.md` section 16. A plain "yes" takes the recommendation.
+Items 1 to 8 were answered "yes". In item 9 the owner wrote "a human steward panel, can you do radio voices?": a named steward panel is now in (doc 17 section 7.5), and radio voices are answered in section 10.5 and asked in batch 10. The rest of item 9 (sprint weekends, appeals and protests, video review) stays out of version 1.
 
 | # | Decision | Recommended |
 |---|---|---|
@@ -186,7 +186,14 @@ Each has a recommended default from `17-race-weekend-design.md` section 16. A pl
 | 6 | Team orders allowed in both eras, compliance from traits, status, promises and stakes, trust and media costs, refusals possible, AI uses the same model | Yes |
 | 7 | Radio: unrestricted in both eras, text only at launch, about 60 message types, every message from true state with a stated band, a per-lap budget | Yes |
 | 8 | "Why am I slow?": ablation attribution with ten causes (the six of the slice exit plus four), seconds, band, confidence, an always-visible unexplained remainder, actions per cause | Yes |
-| 9 | Not in version 1: sprint weekends, appeals and protests, a human steward panel, voices on the radio, video review (a data flag keeps the door open) | Yes |
+| 9 | Not in version 1: sprint weekends, appeals and protests, video review (a data flag keeps the door open) | **Changed:** a human steward panel is in; radio voices asked |
+
+## 6h. Batch 10: questions raised by the batch 9 answers (5 Dec 2026, awaiting the owner's answers)
+
+| # | Decision | Recommended |
+|---|---|---|
+| 1 | Steward panel: 16 named stewards (5 chairs, 7 members, 4 driver stewards) in the fixed cast, four per race chosen by a seeded rotation, hidden strictness, harshness, consistency, speed and openness, a vote decides, clear cases are the same under every panel, no bias towards any team or driver, the player sees names, record and reputation in words | Yes |
+| 2 | Radio voices: version 1 has text with radio sound effects and an optional read-aloud with the system voice (off by default); a bundled neural voice pack is a post-launch candidate after a listening test and a licence check; recorded actors not planned; real team radio never used | Yes |
 
 ## 7. Design rounds, then the freeze
 
@@ -196,7 +203,7 @@ Each has a recommended default from `17-race-weekend-design.md` section 16. A pl
 | 2 | 14 Organisation and people (**draft v1 written 5 Dec**: `14-organisation-people-media-design.md`) | The Mercedes-style chart, who decides what, media system, communications |
 | 3 | 15 Money and sponsors (**draft v2, 5 Dec**: `15-money-and-sponsors-design.md`) | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
 | 4 | 16 Car development and power units (**draft v3, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
-| 5 | 17 Race weekend (**draft v1, 5 Dec**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
+| 5 | 17 Race weekend (**draft v1.1, 5 Dec; batch 9 answered, batch 10 pending**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
 | 6 | 18 Experience and business | Onboarding, difficulty, information design, UI language, saves, modding, platforms, licence |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.

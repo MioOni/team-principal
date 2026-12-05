@@ -87,7 +87,7 @@ Owner, 5 Dec 12:05: each seed "needs to generate all the named characters where 
 | Every named person: name, nationality, age, look, traits, current skills, contract, team or series, career history | Each person's **hidden potential** and development noise (default [D], see below) |
 | The ten set teams, bench, owners, starting money, facilities, sponsors | Race results, weather, reliability, injuries, incidents |
 | About 22 F1 drivers and reserves, about 126 ladder drivers, about 50 junior team records | New prospects who enter the ladder, retirements, market moves, AI decisions |
-| About 300 named staff (30 per team), media outlets, junior teams | Media stories, sponsor moves, board mood events |
+| About 300 named staff (30 per team), 16 Federation stewards (doc 17 section 7.5), media outlets, junior teams | Media stories, sponsor moves, board mood events |
 | The calendar | Everything the player does |
 
 **Hidden potential per save (default [D], tell me if you disagree).** If potential were fixed too, a player who has seen "the 17-year-old in Regional is a future champion" once could scout nothing afterwards, and a community list would solve the game. With visible skills fixed and potential drawn per save, a driver who looks brilliant at 17 is still brilliant at 17 in every save, which keeps the consistency you asked for, and scouting (doc 13a: estimates with intervals, team-mate comparison) stays real.
