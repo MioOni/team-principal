@@ -1,6 +1,6 @@
 # 19 Management prototype: a thin playable test of the between-race loop
 
-Status: draft v1, 5 Dec 2026, written after the owner's four answers of 19:09. Design round 7. **Nothing here is built, and nothing will be built until you say "go" on the prototype itself.** It also carries out one owner decision that changes an accepted rule: a sacking now has a way back (section 5), which replaces the "two seasons unemployed ends the career" rule in doc 13 section 5.3.
+Status: draft v1.1, 5 Dec 2026. **Batch 13 was answered at 19:48: yes to all five; doc 19 has no open questions.** Written after the owner's four answers of 19:09. Design round 7. **Nothing here is built, and nothing will be built until you say "go prototype".** It also carries out one owner decision that changes an accepted rule: a sacking now has a way back (section 5), which replaces the "two seasons unemployed ends the career" rule in doc 13 section 5.3.
 
 | Tag | Meaning |
 |---|---|
@@ -112,7 +112,7 @@ The main verb is **deciding what to look at, whom to talk to and whom to trust**
 ### 4.2 Where the content budget goes [D]
 - The between-race content gets the larger share: a library of **about 60 issue templates** by release (the prototype has about 24), the meeting catalogue, the people events and the debrief causes.
 - When scope is cut, **race-day depth goes before between-race breadth**: the steward panel, radio voices and the longer race-day card list (doc 17) before any meeting, issue or people feature. The rain model stays because you asked for it.
-- This is a recommendation in batch 13, item 4. It changes no accepted rule.
+- Accepted as batch 13, item 4 (19:48). It changes no earlier accepted rule.
 
 ### 4.3 The race
 Default to a fast, decision-card race with fast-forward and auto-pause on cards. A player who wants the pit wall at full attention can play it that way. The race-day hat can be delegated at no loss of access to the debrief.
@@ -153,15 +153,17 @@ This replaces doc 13 section 5.3 ("if no offer is taken within two seasons, the 
 | Prototype numbers harden into rules | Five slots against doc 08's ten is a test value | Every value is [D] and sits in a data file |
 | The time budget is a derived number | I found no direct measurement | You correct it from your own play; the prototype measures ours |
 
-## 8. Decisions (batch 13)
+## 8. Decisions (batch 13, answered 5 Dec 2026, 19:48: yes to all five)
 
-| # | Decision | Recommended |
+| # | Decision | Answer |
 |---|---|---|
 | 1 | **The prototype:** the scope in section 3.2, slice 1b before slice 2, folding in slice 2b, about 4.1 to 5.7 sessions, net about +1.0 to +1.8. We build it only on your "go prototype", and the full freeze read-through waits until after its playtest | Yes |
 | 2 | **Weekend length:** about 90 minutes played in full and about 60 to 75 with the race-day hat delegated, with the budget table in section 2.1 and "simulate" options everywhere. Please correct the number if your F1 Manager weekends differ | Yes |
 | 3 | **Sacking with a way back:** section 5, replacing the two-season end of the career | Yes |
 | 4 | **Priority rule:** if scope is cut, race-day depth goes before between-race breadth; about 60 issue templates by release | Yes |
 | 5 | **After the playtest:** change notes may alter numbers, the meeting catalogue and the issue mix in docs 08, 13, 14 and 17 without a new round; anything larger returns to you | Yes |
+
+The prototype is **accepted but not started**: item 1 keeps the rule that it is built only on a separate "go prototype".
 
 **Owner-side items:** who plays the prototype (at least three people besides you, if you can); your own typical F1 Manager weekend length; the Three.js copy and the slice 0 frame-rate reading are still wanted before slice 2.
 

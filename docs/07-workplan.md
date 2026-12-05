@@ -74,7 +74,7 @@ More management questions (power-unit supply in era 1, gardening-leave rules, me
 | 0 | Setup | Repo builds, tests run, one command makes a playable HTML file, era-1 data bundle loads | 1 | none |
 | 1 | Track + lap-time sim | Change wing level on a fictional circuit and see lap time, speed trace and sensitivities | 2-3 | 0 |
 | 2 | Race sim v1 and aerial view | Watch a 10-car race from the 3D aerial camera (procedural scenery), call pit stops, read a timing tower | 5-6 | 0, 1 |
-| 1b | Management prototype (proposed, doc 19) | A thin playable test of the between-race loop on the two built circuits: slots, inbox with bands, three delegated hats, four meetings, the debrief, the board and a sacking with a way back | 4-6 | 1 |
+| 1b | Management prototype (accepted 5 Dec 19:48; built on "go prototype"; doc 19) | A thin playable test of the between-race loop on the two built circuits: slots, inbox with bands, three delegated hats, four meetings, the debrief, the board and a sacking with a way back | 4-6 | 1 |
 | 2b | Debrief loop | After a race the engineer names the causes, you hold one driver one-to-one, and the next race shows the effect | 1-2 | 2 |
 | 3 | Race sim v2 | Slipstream, dirty air, DRS, overtakes, safety car/VSC, failures, ERS, team orders, race engineer explains why you are slow | 4-6 | 2 |
 | 4 | Car and R&D | Spend design time on components and watch real parameters change, with correlation risk | 3 (about 6 with doc 16; about 2 more in slices 5a, 5c and 6) | 1, 3 |
@@ -134,9 +134,9 @@ explains it.
 Risks: tuning rabbit hole. Timebox it and aim for believable shapes, not decimals. Optional: a private validation run on a real circuit
 centreline to reproduce the dissertation's 91.5 s Shanghai lap, if we can get the data legally for private tests only.
 
-### Slice 1b: Management prototype (proposed 5 Dec 2026, 4.1 to 5.7 sessions; net +1.0 to +1.8)
+### Slice 1b: Management prototype (accepted 5 Dec 2026 19:48, 4.1 to 5.7 sessions; net +1.0 to +1.8)
 
-**Proposed in `19-management-prototype-design.md` (owner said yes to the idea at 19:09; built only on a separate "go prototype").** A thin, playable test of the between-race loop, placed before slice 2 so the answer can still change the design. It folds in slice 2b. The code is reused by slices 2, 2b, 5 and the doc 18 UI-as-data item (about 70 percent); the abstract race and placeholder screens are thrown away.
+**Designed in `19-management-prototype-design.md` and accepted by the owner at 19:48 (batch 13, yes to all five); built only on a separate "go prototype".** A thin, playable test of the between-race loop, placed before slice 2 so the answer can still change the design. It folds in slice 2b. The code is reused by slices 2, 2b, 5 and the doc 18 UI-as-data item (about 70 percent); the abstract race and placeholder screens are thrown away.
 
 Tasks (sizes are in doc 19 section 3.4)
 - [ ] 1b.1 Data and keyed streams: ten teams, about eight named staff, two circuits as a six-round mini-season; save by export and import
@@ -173,7 +173,7 @@ run in a time we set when we measure it. The race is watchable from the aerial c
 
 ### Slice 2b: Debrief loop (1-2 sessions)
 
-**If doc 19 batch 13 item 1 is yes, this slice is absorbed into slice 1b** (tasks 2b.1 to 2b.5 become 1b.2, 1b.5 and the debrief; 2b.6 becomes the 1b playtest).
+**This slice is absorbed into slice 1b (accepted 5 Dec 19:48)** (tasks 2b.1 to 2b.5 become 1b.2, 1b.5 and the debrief; 2b.6 becomes the 1b playtest).
 
 The thin version of the management loop (race, explain, talk, adjust, race), built before the big management slice so we learn early whether it is
 interesting. Design: `08-management-design.md` sections 6 and 12.
@@ -308,7 +308,7 @@ Tauri build, saves on disk, licence decision, trademark and name search, data-li
 | Era-2 aero is invented | Real maps are confidential | Tag as [D], tune to plausible spreads, tell no one it is "real" |
 | Data licence for calibration constants is unverified | Could block commercial release | Fit offline, ship only constants, read terms (decision 8 and slice 9), get legal advice |
 | Browser performance with 20 cars and Monte Carlo | Fast-forward and 3D need headroom | Worker, fixed timestep, headless benchmarks from slice 2, a performance budget |
-| Management turns into menu chores (the rivals' most visible complaint, doc 08 section 3) | Management is most of the play time, so this would sink the game | Delegation by default, few consequential meetings, no dominant option, skip-rate logging, early debrief loop (slice 2b, proposed to move into the slice 1b prototype, doc 19), attention slots as the core limit |
+| Management turns into menu chores (the rivals' most visible complaint, doc 08 section 3) | Management is most of the play time, so this would sink the game | Delegation by default, few consequential meetings, no dominant option, skip-rate logging, early debrief loop (slice 2b, moved into the slice 1b prototype, doc 19), attention slots as the core limit |
 | The aerial look costs more than a flat map, and procedural scenery will look basic next to the reference screenshot | The reference looks like an art-heavy production | Procedural low-poly scenery in slice 2 so the camera, track and pipeline work. Scenery is data-driven, so better art swaps in without touching the sim. Budget the final look in slice 8 with an artist or asset packs |
 | Browser 3D performance across devices | 20 cars, scenery, overlays and a worker sim at once | Benchmark in slice 2, instancing, a quality setting, fast-forward simplification, flat map fallback only if needed |
 | Three.js is not installed here and playtests depend on a CDN | A CDN outage or a version change would break the playtest page | Pin the version, prove it in the slice 0 spike, get a vendored copy (attach the file or allow installs) before slice 2 |
