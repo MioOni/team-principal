@@ -55,9 +55,9 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Era 1 is four seasons | Shorter than the real era; one baseline rule set is enough | saves a little in slice 6 |
 | Fixed starting cast and its generator (12:05) | Seeded world generator, naming per fictional country, burn-in, viewer, overrides, frozen data (`13` section 3.5) | +1.0, counted in the round 1 figure below |
 | Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
-| Car development and power units (round 4, 5 Dec) | Twelve areas with spec levels, projects with true and predicted gains, aero testing allowance (flat in era 1, sliding scale in era 2), correlation breaks and verdicts, five facilities, four makers with contracts and an integration level, element mileage, allocations and grid penalties (`16`) | About +5 net, counted in the estimate below |
+| Car development and power units (round 4, 5 Dec) | Twelve areas with spec levels, projects with true and predicted gains, aero testing allowance (flat in era 1, sliding scale in era 2), correlation breaks and verdicts, five facilities of one to five stars, four makers (a fifth possible in era 2, and your own power-unit programme) with contracts and an integration level, element mileage, allocations and grid penalties (`16`) | About +6 net, counted in the estimate below |
 
-The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16) about **+5** (it replaces a 3-session slice 4 with about 8 sessions of work spread over slices 3 to 6), which makes it about **57 to 70 sessions**. At 6 sessions a week that is about 10-12 weeks. These are placeholders until the freeze.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. At 6 sessions a week that is about 10-12 weeks. These are placeholders until the freeze.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -131,23 +131,36 @@ The owner's list was numbered a little differently from mine, so I recorded each
 | 9 | Hidden potential per save | Yes | Accepted |
 | + | Rookie FP1 information | "Can still provide the team information like long run data and tyre degradation" | Doc 11 section 5a: car-class information at close to full value |
 
-## 6d. Batch 6: round 4 decisions (5 Dec 2026, awaiting the owner's answers)
+## 6d. Batch 6: round 4 decisions (answered 5 Dec 2026, 12:47)
+
+All eleven were answered yes; items 3, 4 and 7 came with additions (recorded in `16-car-development-power-units-design.md` section 15).
+
+| # | Decision | Answer |
+|---|---|---|
+| 1 | Twelve development areas, projects with true and predicted gains, verdicts from the practice `parts` row | Yes |
+| 2 | One pool of aero units, a method per project (tunnel-led, balanced, CFD-led), era 1 flat and era 2 the real 70%-115% scale, breach cut 10% minor and 20% material | Yes |
+| 3 | Technical director sets the next-year-car share (15% to 100% over the year); carry-over 90% in a stable era, 25% at the era change | Yes, "and the team principal can also do that" |
+| 4 | Five facilities with capital projects approved at the owner meeting | Yes, as **one to five stars**: better facilities mean better results in their fields; each team starts with a mixture that follows its grid standing; upgrades cost money and time |
+| 5 | Hidden correlation break with bias, engineers overconfident until a study or three bad verdicts | Yes |
+| 6 | Upgrades can be reverted until parc ferme; the manufacturing cost is lost | Yes |
+| 7 | Four makers converging in era 1, redrawn with persistence 0.6 and a halved spread at the era change, frozen in era 2 with reliability fixes only | Yes: "4 makers with a potential of 5th joining in era two. Teams can have the ability to build their own engine and necessary parts but its mighty expensive and have massive downsides at the start" |
+| 8 | Contracts of 1 to 3 seasons at capped prices ($13.5m, then $16m), fewest-customers maker must supply a new team, supplier locked at week 4 of the off-season, integration level 60 after a switch | Yes |
+| 9 | Supplier relationship in five words (spec delay, spare priority, renewal) | Yes (first cut if scope grows) |
+| 10 | Tactical penalties allowed; policy Protect, Balanced (default) or Stretch; era 1 allocation four of each element, to be verified | Yes |
+| 11 | Default delegation for the TD hat: Supervise | Yes |
+
+## 6e. Batch 7: questions raised by the batch 6 answers (5 Dec 2026, awaiting the owner's answers)
 
 Each has a recommended default from `16-car-development-power-units-design.md` section 15.
 
 | # | Decision | Recommended |
 |---|---|---|
-| 1 | Twelve development areas, projects with true and predicted gains, verdicts from the practice `parts` row | Yes |
-| 2 | One pool of aero units, a method per project (tunnel-led, balanced, CFD-led), era 1 flat and era 2 the real 70%-115% scale, breach cut 10% minor and 20% material | Yes |
-| 3 | Technical director sets the next-year-car share (15% to 100% over the year); carry-over 90% in a stable era, 25% at the era change | Yes |
-| 4 | Five facilities with capital projects approved at the owner meeting | Yes (first cut if the plan overruns) |
-| 5 | Hidden correlation break with bias, engineers overconfident until a study or three bad verdicts | Yes |
-| 6 | Upgrades can be reverted until parc ferme; the manufacturing cost is lost | Yes |
-| 7 | Four makers converging in era 1, redrawn with persistence 0.6 and a halved spread at the era change, frozen in era 2 with reliability fixes only | Yes |
-| 8 | Contracts of 1 to 3 seasons at capped prices ($13.5m, then $16m), fewest-customers maker must supply a new team, supplier locked at week 4 of the off-season, integration level 60 after a switch | Yes |
-| 9 | Supplier relationship in five words (spec delay, spare priority, renewal) | Yes (first cut if scope grows) |
-| 10 | Tactical penalties allowed; policy Protect, Balanced (default) or Stretch; era 1 allocation four of each element, to be verified | Yes |
-| 11 | Default delegation for the TD hat: Supervise | Yes |
+| 1 | Own power-unit programme can start at the start of any of seasons 1 to 4, first racing season in era 2 (a data flag opens era 1) | Yes |
+| 2 | One fifth-maker slot: your programme first if started before the era notice, else a seed draw at the notice (external maker 40%, team 3 20%, nobody 40%); a late programme needs the slot open | Yes |
+| 3 | Newcomer is unfrozen for its first two racing seasons, closing 30% of its gap each, then frozen | Yes |
+| 4 | Only a billionaire or corporate-parent owner can fund a programme (about $275m to $365m through the first racing season, then about $95m a year, outside the team cap) | Yes |
+| 5 | "Necessary parts" means the transmission: customers buy it with the PU package, works teams and gearbox-programme teams make their own | Transmission only |
+| 6 | Facility upgrade prices and times and the starting stars by team | Yes |
 
 ## 7. Design rounds, then the freeze
 
@@ -156,7 +169,7 @@ Each has a recommended default from `16-car-development-power-units-design.md` s
 | 1 | 13 Season, career and AI world (**draft v2, 5 Dec**: `13-season-career-world-design.md`) and 13a Drivers and the junior ladder (**draft v1**: `13a-drivers-and-junior-ladder-design.md`) | Calendar, career start and end, board objectives, era change, team identities, driver market, AI team economics and buy-outs |
 | 2 | 14 Organisation and people (**draft v1 written 5 Dec**: `14-organisation-people-media-design.md`) | The Mercedes-style chart, who decides what, media system, communications |
 | 3 | 15 Money and sponsors (**draft v2, 5 Dec**: `15-money-and-sponsors-design.md`) | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
-| 4 | 16 Car development and power units (**draft v1 written 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, facilities, four makers, supply contracts, elements, mileage and penalties |
+| 4 | 16 Car development and power units (**draft v2, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
 | 5 | 17 Race weekend | Qualifying run plans, penalties, wet weather, team orders, radio, "why am I slow?" |
 | 6 | 18 Experience and business | Onboarding, difficulty, information design, UI language, saves, modding, platforms, licence |
 

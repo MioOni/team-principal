@@ -1,6 +1,6 @@
 # 16 Car development and power units
 
-Status: draft v1, 5 Dec 2026. Design round 4. Nothing here is built. It carries out the owner's earlier answers on research and development, power-unit suppliers and the era 2 rules (section 1), and it replaces the one-paragraph "slice 4" in `07-workplan.md` and the "doc 16 will carry the detail" promises in docs 12, 13, 14 and 15.
+Status: draft v2, 5 Dec 2026 (v2 records the owner's batch 6 answers of 12:47: facilities as one to five stars with a mixed start by grid standing, a possible fifth maker in era 2, and teams building their own power unit and parts). Design round 4. Nothing here is built. It carries out the owner's earlier answers on research and development, power-unit suppliers and the era 2 rules (section 1), and it replaces the one-paragraph "slice 4" in `07-workplan.md` and the "doc 16 will carry the detail" promises in docs 12, 13, 14 and 15.
 
 | Tag | Meaning |
 |---|---|
@@ -25,6 +25,10 @@ Two honest limits up front. No source gives the size of a typical upgrade in ten
 | The practice knowledge board has a `parts` row (one per part), run as part run (A) against control run (B) | Doc 11 section 3 |
 | Reliability is physical state: stress and mileage against design life; the Beta-Bernoulli model is the AI's and the player's belief | Doc 06 section 7 |
 | Chief engineer trackside decides reliability calls (when to turn an engine down); head of power-unit integration links the team to the supplier | Doc 14 section 3.2 |
+| **Batch 6, all eleven answered yes** (5 Dec, 12:47): development model, one pool of aero units with a method per project, next-year-car share, correlation break, revert until parc fermé, contracts, supplier relationship, tactical penalties, Supervise as the default delegation | [owner] |
+| The **team principal can also set the next-car share** (and any other technical-review choice at Hands-on) | [owner] 12:47 |
+| **Facilities are one to five stars**; a better facility means better results in its field; each team starts with a mixture of ratings that follows its grid standing at the start of the save; upgrades cost money and time | [owner] 12:47 |
+| **Four makers, with a potential fifth joining in era 2.** A team can build its own power unit and the necessary parts, which is very expensive and has big downsides at the start | [owner] 12:47 |
 
 ## 2. What real F1 shows
 
@@ -55,6 +59,11 @@ The Race lists the causes of the gap between simulation and track in the ground-
 - **Era 2 allocation and penalties:** three ICE, three turbochargers, three MGU-H, three MGU-K, two energy stores and two control electronics per driver per season; the first extra element of any type costs 10 places, each further one 5; penalties at one event add up; a total above 15 places means starting from the back (F1.com, Jalopnik, Planet F1). The exhaust allowance and the gearbox rules in era 2 are not firmly read (a pool of five gearboxes appears in a recent explainer).
 - **Tactics:** in 2022 there were 137 power-unit penalties; Ferrari took 16 and Mercedes 3. Teams use penalties as a strategic tool, taking them where overtaking is easy (Autosport, Symonds).
 
+### 2.5 Newcomers: what real F1 shows [S]
+- **Honda's return in 2015** (with McLaren) is the model of a bad start. Honda says the development period was under two years and far too short, and that the power unit's durability and reliability suffered (Honda's own season page). The team was at times about 200 bhp or more behind on parts of the lap (The Race; Motorsport.com's analysis put the worst case near 240 bhp). It used up its permitted allowance of elements before the halfway point (Sky Sports). At Spa it took a record 105 places of grid penalties across the two cars (Jalopnik), and 310 places over the season (Motorsport.com).
+- **Red Bull's own engine** is the model of a well-funded start. Work began in early 2022 on a purpose-built engine hall, the first ICE fired in August 2022, the first single-cylinder engine ran in under 55 weeks, and the race debut was four years later in 2026 (Autosport, Motorsport.com, Racer). The investment was described as in the hundreds of millions of dollars (Autosport), and the power-unit cost cap, separate from the team cap, made the gamble possible: $95m a year for 2023-2025 and $130m from 2026 (Racer). The team was reported to win races in its first year as a maker (The Race, 2026). So a good start is possible, and the game keeps that as a lucky draw.
+- **The 2026 catch-up rule (ADUO)** lets a maker whose ICE is 2% or more behind the best get one extra upgrade this season and one next, and 4% or more behind gets two and two, with extra development money outside the cap (F1.com, Motorsport.com, F1technical). It is the real precedent for a newcomer catch-up (section 8.6).
+
 ## 3. The car as development areas [D]
 
 A car has **twelve development areas**. Each has a **spec** (a number from 0 to 100), a **ceiling** set by the car's concept (80 to 100), and weights that turn spec into changes on rows of the parameter sheet. The lap-time sim, not a table, turns those changes into seconds, so the predicted gain of a project is computed in the Lap Lab way: change the parameters, rerun the lap sim at a reference circuit set, take the difference.
@@ -68,7 +77,7 @@ A car has **twelve development areas**. Each has a **spec** (a number from 0 to 
 | 5 | Suspension and platform | Mechanical grip, platform control, kerb tolerance (doc 10) | Design office; manufacturing |
 | 6 | Chassis and mass | Car mass above the minimum, CoM height, stiffness | **Next car only** (monocoque) |
 | 7 | Brakes and cooling ducts | Brake fade and cooling | Design office |
-| 8 | Transmission | Gearbox reliability, shift quality | Long lead time |
+| 8 | Transmission | Gearbox reliability, shift quality | Long lead time; customers buy it with the power-unit package (section 8.6) |
 | 9 | PU installation and cooling | Cooling drag, power available in heat, integration level | The maker's data |
 | 10 | Energy software and controls | Deployment efficiency, drivability, differential control | Software time only |
 | 11 | Reliability programme | Component margins, early-warning quality (doc 06 section 7) | Test and development |
@@ -86,7 +95,7 @@ Notes:
 ### 4.1 Stages
 **Idea** (head of aero or chief designer proposes, with a predicted gain) → **Research** (tunnel and CFD, uses aero units) → **Design** (design office hours) → **Manufacture** (factory slots, cost) → **Delivery** (at the next race hall) → **Fit** → **Verdict** (section 6) → **Keep or revert**.
 
-Each stage is limited by a different resource: aero units (the rule limit), design-office capacity (headcount times quality, doc 14), factory capacity (slots, manufacturing level) and money (section 9). The technical director arbitrates, and a team can run only a limited number of projects at once (the **work-in-progress limit**, about 6 for a front team and 3 for a back team at the start).
+Each stage is limited by a different resource: aero units (the rule limit), design-office capacity (headcount times quality, doc 14), factory capacity (slots, manufacturing stars) and money (section 9). The technical director arbitrates, and a team can run only a limited number of projects at once (the **work-in-progress limit**, about 6 for a front team and 3 for a back team at the start).
 
 ### 4.2 Project sizes and lead times (design values, in weeks)
 
@@ -123,7 +132,7 @@ A **package** is the set of parts the plan delivers to one race. The technical r
 - **Revert** is allowed until parc fermé. A reverted part keeps its design (the area learns from the measurement) and loses the manufacturing cost; the spare set is scrap.
 
 ### 4.6 The next-year car
-From the first week of the season the team can start the next car. The technical director sets a **share of the aero units that goes to next year's car**, starting at 15% and rising to 100% by the last period (doc 13 calls this "next year's car competes for resources with this year's"). The AI follows the same rule.
+From the first week of the season the team can start the next car. The technical director **or you** (at Hands-on, the team principal can set it directly [owner]) sets a **share of the aero units that goes to next year's car**, starting at 15% and rising to 100% by the last period (doc 13 calls this "next year's car competes for resources with this year's"). The AI follows the same rule.
 - **Carry-over:** in a stable era the next car starts at 90% of this car's spec in each area. At the era change (doc 13 section 6) only 25% carries over, so every team starts from a lower base, and what is left is knowledge, not parts.
 - The next car's concept can change; the technical director proposes it at the technical review in the summer.
 
@@ -154,7 +163,7 @@ From the first week of the season the team can start the next car. The technical
 
   sigma = sigma(era) x S(area) x (1.3 - 0.6 F) x (1.15 - 0.3 Q) x (1 - 0.4 K) x method factor
 
-  F is the facility score (tunnel, CFD and simulator levels, 0 to 1); Q is the head of aero's and the head of simulation's skill (0 to 1); K is the **learned correlation** in this area (0 to 1); S is a sensitivity per area (floor 1.5, front wing 1.0, rear wing 0.7, suspension 0.6, others 0.6 to 1.0). sigma(era) is **0.30 in era 1 and 0.50 in era 2** (the ground-effect cars are more sensitive, section 2.3).
+  F is the facility score (the mean of tunnel, CFD and simulator stars, rescaled so one star is 0 and five stars is 1); Q is the head of aero's and the head of simulation's skill (0 to 1); K is the **learned correlation** in this area (0 to 1); S is a sensitivity per area (floor 1.5, front wing 1.0, rear wing 0.7, suspension 0.6, others 0.6 to 1.0). sigma(era) is **0.30 in era 1 and 0.50 in era 2** (the ground-effect cars are more sensitive, section 2.3).
 - Examples: a mid team in era 1 at F = 0.5, Q = 0.5, K = 0.3 has noise of about 26% of the nominal size on a front-wing prediction; the best team about 14%, the worst about 37%. In era 2 the worst team's floor prediction is off by about as much as the whole gain (about 93%).
 - **Bias:** normally zero. When correlation **breaks** (below), bias becomes +0.3 to +0.6 for the affected areas, meaning the tunnel over-promises, and the team does not know.
 
@@ -172,27 +181,60 @@ The `parts` row on the practice knowledge board (doc 11) is the measurement. A p
 - If the verdict is "wrong way", the planner recommends **revert** (section 4.5).
 - If a part never gets enough running (a rained-out Friday), the verdict waits and the decision is made on the prediction, which is the real dilemma.
 
-## 7. Facilities [D]
+## 7. Facilities [owner, D]
 
-Five facilities, each a **level from 1 to 10** with a condition that falls slowly with age:
+Five facilities, each **one to five stars** [owner]. A better facility gives better results in its own field, a team can hold a **mixture** of ratings, upgrading costs money and time, and an owner decides how much to fund.
 
-| Facility | What it moves | Change |
+### 7.1 What each star does [D]
+| Facility | What more stars give | Per star |
 |---|---|---|
-| Wind tunnel | Yield per tunnel unit, the F score (correlation), research speed | A new tunnel takes about 2 to 3 seasons and $60m to $120m (Aston Martin's Silverstone tunnel is the real example [S]) |
-| CFD cluster | Yield per CFD item, the F score | About 1 season, $5m to $15m |
-| Driving simulator | Setup carry-in (doc 11 section 4), driver familiarity, the F score | About 1 season, $10m to $25m |
-| Rigs and test equipment | Reliability programme, PU integration | About 1 season, $5m to $15m |
-| Manufacturing | Manufacturing capacity, defect rate, lead times (about 5% per level) | About 1.5 seasons, $20m to $50m |
+| Wind tunnel | Yield per tunnel unit; part of the facility score F (correlation); research speed | Yield 0.8 + 0.08 x stars (0.88 at one star, 1.20 at five) |
+| CFD cluster | Yield per CFD item; part of F | Same formula; CFD-led research uses these stars, tunnel-led uses the tunnel's, balanced uses the mean |
+| Driving simulator | Setup carry-in at the start of a weekend (doc 11 section 4), driver familiarity, part of F | Carry-in knowledge +3 points per star above one |
+| Rigs and test equipment | Yield of reliability and PU-installation projects; element life; narrower early-warning bands | Element life +3% per star above one; bands 8% narrower per star |
+| Manufacturing | Number of parts being made at once; lead times; chance a part arrives defective (a week lost) | Capacity slots 2 + stars; manufacture weeks x (1.3 - 0.1 x stars); defect chance 14% - 2% x stars |
 
-- The yield of a unit is **0.8 plus 0.04 times the level**, so a level-10 tunnel is 20% more effective than a level-5 tunnel.
-- **Capital projects** are approved at the annual owner meeting (doc 15, owner types decide how much they will fund). In era 2 capital spending runs through the plant and machinery allowance of about $45m over four years, then counts against the cap (doc 15 section 2.7 [S]).
-- Starting levels follow each archetype's resources (doc 13 section 3.3). The ten set teams start between level 3 (smallest teams) and level 8 (the dominant works team).
-- The AI follows the same rules at a slower cadence.
+F is (stars - 1) / 4, averaged over tunnel, CFD and simulator, so three stars everywhere is F = 0.5.
+
+### 7.2 Upgrading a facility: money and time [D]
+One star at a time. The money is paid in instalments over the build time. The old rating applies until the work finishes.
+
+| Facility | One to two | Two to three | Three to four | Four to five |
+|---|---|---|---|---|
+| Wind tunnel | $15m, 60 weeks | $30m, 80 weeks | $50m, 104 weeks | $80m, 130 weeks |
+| CFD cluster | $4m, 20 weeks | $8m, 30 weeks | $14m, 40 weeks | $22m, 52 weeks |
+| Driving simulator | $6m, 30 weeks | $12m, 40 weeks | $20m, 52 weeks | $30m, 65 weeks |
+| Rigs and test equipment | $4m, 30 weeks | $8m, 40 weeks | $14m, 52 weeks | $22m, 65 weeks |
+| Manufacturing | $10m, 40 weeks | $20m, 60 weeks | $35m, 80 weeks | $55m, 104 weeks |
+
+- Taking everything from one star to five costs about $460m, so no team does it quickly. The last tunnel step is the real analogue of a new wind tunnel, which takes years (Aston Martin's new tunnel is the real example [S]).
+- A project that costs more than about 20% of the year's budget needs the **owner's agreement** at the annual capital meeting (doc 15 owner types: a billionaire or a corporate parent says yes more easily than an investor group).
+- In era 2 capital spending runs through the plant and machinery allowance of about $45m over four years and then counts against the cap (doc 15 section 2.7 [S]).
+- **Neglect:** if the upkeep inside the facilities budget line stays unpaid for two seasons, a facility loses one star. Nothing else ages in version 1.
+- The AI follows the same rules at a slower cadence, and a team that needs more tunnel runs than its rating allows is told so.
+
+### 7.3 Starting stars by grid standing [D]
+The ten set teams start with a mixture that follows their standing and archetype (doc 13 section 3.3). The front teams are strong nearly everywhere, the back teams weak nearly everywhere, and each has a gap or a strength that tells a story.
+
+| # | Archetype | Tunnel | CFD | Simulator | Rigs | Manufacturing | Mean |
+|---|---|---|---|---|---|---|---|
+| 1 | Dominant works team | 5 | 5 | 5 | 4 | 5 | 4.8 |
+| 2 | Heritage giant | 4 | 4 | 4 | 5 | 5 | 4.4 |
+| 3 | Rich private challenger | 4 | 5 | 5 | 3 | 4 | 4.2 |
+| 7 | Sleeping giant | 4 | 4 | 5 | 4 | 4 | 4.2 |
+| 6 | Returning works team | 3 | 3 | 3 | 4 | 4 | 3.4 |
+| 5 | Heritage independent | 3 | 3 | 3 | 3 | 4 | 3.2 |
+| 4 | Lean overachiever | 2 | 3 | 2 | 2 | 3 | 2.4 |
+| 10 | Struggling independent | 3 | 2 | 2 | 2 | 3 | 2.4 |
+| 8 | Junior sister team | 2 | 2 | 2 | 2 | 3 | 2.2 |
+| 9 | Newcomer, outsourced parts | 2 | 2 | 1 | 1 | 1 | 1.4 |
+
+A team that founds as the 11th starts at one star everywhere except where it takes over a bench identity's facilities (doc 13 section 3.1), and a buy-out keeps the facilities.
 
 ## 8. Power units
 
-### 8.1 The four makers [D]
-Maker names come with the fixed-world content (doc 13 section 3.5). Starting strengths for era 1, with the 2017 world as the guide [K]:
+### 8.1 The makers [D]
+Four makers at the start; **a fifth may join in era 2** [owner] (section 8.6). Maker names come with the fixed-world content (doc 13 section 3.5). Starting strengths for era 1, with the 2017 world as the guide [K]:
 
 | Maker | Works team | Customers | Power (kW below the best) | Energy recovery and efficiency | Element life (ICE, km) | Cooling need (drag) | Development rate |
 |---|---|---|---|---|---|---|---|
@@ -212,6 +254,7 @@ Maker names come with the fixed-world content (doc 13 section 3.5). Starting str
 ### 8.3 The freeze (era 2)
 - At the era change the makers **homologate** a new frozen spec: new strength is 0.6 times the old (rescaled) plus 0.4 times a fresh draw, and the **spread between makers is compressed by half**, as in the real 2022 field (the makers were close [K]).
 - During the freeze only **reliability fixes and "minimal incidental changes"** are allowed; the relative performance stays unchanged [S]. Reliability improves a little each season through those fixes (element life +3% a year [D]).
+- A **newcomer** (a fifth maker) is not frozen for its first two racing seasons (section 8.6).
 - Era 2 supply price is capped at about **$16m** (about €15m [S]); bench-hour limits are not modelled.
 
 ### 8.4 Supply contracts [D]
@@ -224,7 +267,7 @@ Maker names come with the fixed-world content (doc 13 section 3.5). Starting str
 | Supplier staff | Power-unit engineers are the supplier's people (doc 14 section 3.2) | Same |
 | Obligation to supply | The maker with the fewest customers must supply a team with none [S] | Same |
 
-- **A new team** (the 11th) asks all four makers. The maker with the fewest customers (at the start, D) **must** offer a contract; the others may refuse if they would exceed four customers [D].
+- **A new team** (the 11th) asks every maker on the grid. The maker with the fewest customers (at the start, D) **must** offer a contract; the others may refuse if they would exceed four customers [D]. A newcomer maker has no such duty until its third racing season [D].
 - **Contract talks** open at the summer break and in the off-season. The supplier for next season is **locked at the end of week 4** (the car is designed around it); a forced change later (a maker leaves) is out of scope for v1.
 - **Switching** costs a lower **integration level**: a team that changes maker starts at 60 out of 100 and gains 15 a season to a cap of 90; a works team is always 100; a customer that stays starts the next season where it ended. Integration moves cooling drag and weight by up to about 0.15 s a lap at level 60 and nothing at 100 [D].
 - The price is an expense in the ledger (doc 15) and is **outside the era 2 cost cap** [S].
@@ -235,6 +278,43 @@ A 0-to-100 number shown in five words (Warm, Good, Neutral, Cool, Cold) per supp
 - **Spare priority** when supply is short (a new spec exists in limited sets, works first).
 - **Willingness to renew** and to discount.
 At a works team the relationship is with the maker's head, and it also sets how much say the player has on the maker's priorities (power against reliability) at the **annual PU programme meeting**. A customer can only ask.
+
+### 8.6 A fifth maker and your own power unit [owner, D]
+The owner's 12:47 answer: the field has four makers, **a fifth may join in era 2**, and a team can **build its own engine and the parts it needs**, which is "mighty expensive" and has "massive downsides at the start". Built here as follows.
+
+**The slot.** Era 1 has four maker slots and era 2 has five (data `pu.makerSlots`). Slot E is filled once, at the first claim:
+1. **Your own programme** (below), if you start one **before the era notice** (the start of season 1 or season 2, a lead of four or three seasons). It claims the slot and no draw is made.
+2. If not, at the era notice after season 2, one draw from the save seed: an **external manufacturer** joins (40% [D]), **team 3** (the billionaire-owned challenger) has started its own programme (20% [D]), or **nobody** joins (40% [D]). The external maker is a fixed fifth fictional name in the world data, as the other four are, so the world stays the same in every save and only the draw changes. It signs, as its works partner, the team whose supply contract ends at the era change and whose supplier relationship is the lowest.
+3. A programme you start **after** the notice (the start of season 3 or 4, a lead of two or one) can claim the slot only if the draw left it open ("nobody"). Starting early is the safe way to get it, and the late start is a gamble.
+
+**Your programme.**
+- **Start window:** at the start of any of seasons 1 to 4, so the first PU runs in the first season of era 2 (season 5). The earlier you start, the longer the **lead** (L, in whole seasons: four at the start of season 1, one at the start of season 4). If you want programmes in era 1 as well, `pu.programme.openFromEra` is a one-line data change; the default is a first racing season in era 2 only.
+- **Who can fund it:** only an owner who can carry it. A billionaire or a corporate parent can say yes at the owner meeting; an owner-manager or an investor group refuses. The pitch is a structured card with the total commitment, and the answer depends on owner patience and cash (doc 15 section 3.2).
+- **Money [D]:** a plant of about $90m (engine hall, dyno cells, machining), about $45m a year in the lead seasons, then about $95m a year once racing (the real 2023-2025 power-unit cap [S]). That is about **$275m through the first racing season with two seasons of lead, and about $365m with four**, then about $95m a year. It sits in the **maker company's own ledger**, funded by the owner, **outside the team cost cap** and under the power-unit cap [S].
+- **People:** a named **managing director of the power-unit company** is hired when the programme starts (a 31st named role, doc 14), and a department of engineers is built on the same rules as other departments.
+- **Milestones** (board objectives, doc 13 section 5.2): first fire-up of the engine (about 55 weeks after the start for a well-funded programme [S]), a full power unit on the dyno, homologation at the start of era 2, first race, first finish, first points. Missing them hurts the owner's patience.
+- **Contract rule:** your supply contract cannot run past the start of era 2, so you are not left without an engine.
+- **Cancelling** is possible at any time; the money is written off, the staff leave and the owner's mood drops.
+
+**Downsides at the start [owner, D, modelled on Honda 2015 (section 2.5)].**
+- **Power gap** to the best maker: 70 - 12 x L kW, with a draw of about 12 kW either way (22 kW at L = 4, 58 kW at L = 1). The draw is the Red Bull case: now and then a programme starts close to the pack.
+- **Reliability:** element life is 35% + 10% x L of the best maker's (75% at four seasons of lead, 45% at one), and failure hazard is 1.6 to 2.0 times as high.
+- **Grid penalties:** expect an element a race or two in the first season and a heavy count of penalties (Honda took 310 places in 2015 [S]).
+- **Packaging:** cooling need 1.15 and weaker drivability (the energy-software area starts 10 spec points lower).
+- **Under-funding makes it worse:** each 10% below the planned spend adds 3 kW to the gap.
+- **No customers at first:** a newcomer maker has no duty to supply anyone until its third racing season and does not attract customers while it is weak.
+- **Story and pressure:** the media covers an "engine crisis" (doc 14), sponsors read it as brand risk, and the sunk cost shows in every owner meeting.
+
+**Catch-up [D, modelled on the 2026 ADUO rule (section 2.5)].** A newcomer is **not frozen for its first two racing seasons**: it closes 30% of its remaining gap each season, and is then frozen like the others. Era data `pu.catchUp.mode`: `newcomerOnly` (default), `aduo` (any maker 2% or more behind gets one extra upgrade this season and next, 4% or more two and two) or `none`. So the gap at the end of the two seasons is about half of the start, and a newcomer is likely still the weakest of five for the rest of era 2.
+
+**Upsides.** Your team becomes a **works team**: no customer fee (about $16m a year), integration 100, first call on new spec, a say in the maker's priorities (power against reliability), the maker's costs off the team's books, the option to supply others once the unit is competitive (income at the price cap), and board and owner prestige.
+
+**An external or AI maker obeys every rule above.** The AI never gets a better start than the formula plus its draw.
+
+**Your own parts.** "The necessary parts" is read as the **transmission** (gearbox and hydraulics) [D, to confirm]:
+- A **customer team buys the transmission with the power-unit package** by default. Its area 8 follows the supplier's spec and it runs no area 8 projects.
+- **Works teams, and any team that starts a gearbox programme, make their own.** A gearbox programme takes two seasons and about $12m; the first season has gearbox reliability 30% lower and about 2 kg more mass; after that area 8 projects are open.
+- The maker E partner team and your own programme team make their own from the start of era 2.
 
 ## 9. Elements, mileage and penalties
 
@@ -269,7 +349,7 @@ New elements join a **pool** and can be swapped without a penalty [S]. A team st
 - **Era 1:** development is limited by cash and what the owner funds (doc 15 section 7.2). A front team spends about 20% to 25% of its budget on development, a back team about 12%.
 - **Era 2:** every project, spare set and capital item counts against the cap, except the lines doc 15 section 2.7 excludes. The planner shows **cap headroom** and "what this package costs against the cap". The pattern to expect is a late-season pinch: teams that spent early cut development in the last periods, as in the real 2022-2023 seasons [S: The Race on the cost cap limiting production].
 - **Breach consequences** touch this doc: the aero allowance cut (section 5) and a points deduction for a material breach (doc 15).
-- **Customer supply fees** and **PU manufacture** are outside the cap [S].
+- **Customer supply fees** and **PU manufacture** are outside the cap [S]. A team's own power-unit programme runs in a separate maker ledger funded by the owner and is limited by the power-unit cap, not the team cap (section 8.6).
 - Doc 15 section 7.1 guessed 12% to 15% of a mid-field budget for power-unit supply; at a capped price of about $13.5m that is about 7% to 9% of a $150m to $195m budget, so I changed the guess there.
 
 ## 11. What the season should feel like (calibration targets) [D]
@@ -286,13 +366,13 @@ These are design targets for the Lap Lab and the soak test, not facts.
 - **Technical review (the TD hat):** one slot, about every four weeks. Three to five **proposal cards** from the head of aero and chief designer, each with the gain and error bar, confidence word, units, method, lead time, cost, mass change and the earliest race. The player approves, changes method or staging, or turns it down. Delegation levels: **Hands-on** (you decide every card), **Supervise** (you approve a plan; the default [D]), **Delegate** (a summary with escalation triggers: cost above a limit, a large project, mass change) and **Autonomous**.
 - **Inbox items:** part delivered, verdict, "correlation looks off", facility project complete, supplier spec arrives, element age warning.
 - **Power-unit screen:** each element's age and error band, the planner, policy, contract and offers, supplier relationship and spec timeline.
-- **Meetings added or filled in:** the annual PU programme meeting (works) or supplier review (customer), the owner's capital meeting, and the correlation post-mortem.
+- **Meetings added or filled in:** the annual PU programme meeting (works) or supplier review (customer), the owner's capital meeting (facility upgrades and the pitch for your own power-unit programme, section 8.6), and the correlation post-mortem.
 - The player never sees true effects before the verdict, and never sees a rival's spec except through the media and the pace analysis (doc 11, doc 14 section 7).
 
 ## 13. Era data, tests and exit criteria
 
 ### 13.1 Era data fields
-`dev.areas` (list with era-specific names and weights), `dev.sigma`, `dev.sensitivity` by area, `dev.projectClasses` (gain, units, weeks, cost, mass), `dev.methodFactors`, `dev.atr.baseUnitsPerPeriod`, `dev.atr.periodWeeks`, `dev.atr.scaleByPosition` (empty in era 1), `dev.atr.resetWeek`, `dev.atr.cutMinor`, `dev.atr.cutMaterial`, `dev.atr.separateCaps`, `dev.cfdItemsPerUnit` (6.25), `dev.carryOver` (stable and era change), `pu.allocation` by element, `pu.penaltyFirst`, `pu.penaltyNext`, `pu.backOfGridAbove`, `pu.gearboxPool`, `pu.gearboxPenalty`, `pu.customerPriceCapUSD`, `pu.freeze` (homologation week, allowed changes), `pu.makerStart` (power, efficiency, life, cooling, drive), `pu.eraChangePersistence` (0.6), `pu.eraChangeCompression` (0.5), `pu.kmPerWeekend`, `pu.qualifyingModeAllowed`.
+`dev.areas` (list with era-specific names and weights), `dev.sigma`, `dev.sensitivity` by area, `dev.projectClasses` (gain, units, weeks, cost, mass), `dev.methodFactors`, `dev.atr.baseUnitsPerPeriod`, `dev.atr.periodWeeks`, `dev.atr.scaleByPosition` (empty in era 1), `dev.atr.resetWeek`, `dev.atr.cutMinor`, `dev.atr.cutMaterial`, `dev.atr.separateCaps`, `dev.cfdItemsPerUnit` (6.25), `dev.carryOver` (stable and era change), `pu.allocation` by element, `pu.penaltyFirst`, `pu.penaltyNext`, `pu.backOfGridAbove`, `pu.gearboxPool`, `pu.gearboxPenalty`, `pu.customerPriceCapUSD`, `pu.freeze` (homologation week, allowed changes), `pu.makerStart` (power, efficiency, life, cooling, drive), `pu.eraChangePersistence` (0.6), `pu.eraChangeCompression` (0.5), `pu.kmPerWeekend`, `pu.qualifyingModeAllowed`, `fac.stars` (five facilities, 1 to 5), `fac.yield`, `fac.upgradeSteps` (cost and weeks), `fac.startStars` (per set team), `pu.makerSlots` (4 in era 1, 5 in era 2), `pu.slotE` (draw weights), `pu.programme` (start window, plant, yearly costs, gap formula, life formula, openFromEra), `pu.catchUp.mode`, `pu.catchUp.rate`, `pu.catchUp.seasons`, `pu.transmission.boughtIn`.
 
 ### 13.2 Tests and acceptance
 1. **Allowance:** the era 2 scale reproduces the real table for 10 teams (70% to 115%; 224 to 368 units a period; 28 to 46 runs a week) and stretches evenly for 11; a new team gets last place's; a minor breach turns 70% into 63%; no team ever uses more than its allowance in a 20-season soak.
@@ -302,13 +382,15 @@ These are design targets for the Lap Lab and the soak test, not facts.
 5. **Verdict:** a verdict appears only after the knowledge row reaches the threshold; a rained-out Friday leaves the part unverified; the engineer's explanation names predicted and measured.
 6. **Fit and revert:** a part is never used before delivery; parc fermé blocks changes; a revert refunds nothing but keeps the learning.
 7. **Next car:** carry-over is 90% in a stable era and 25% at the era change.
-8. **Facilities:** unit yield follows 0.8 + 0.04 x level; a capital project lands after its lead time; an owner who will not fund it blocks it.
+8. **Facilities:** every facility is one to five stars; start stars match section 7.3; unit yield follows 0.8 + 0.08 x stars; an upgrade costs and takes what the table says and lands after its time; an owner who will not fund it blocks it; two seasons of unpaid upkeep drop a star; the old rating applies during the work.
 9. **Makers:** in era 1 the gap between maker D and maker A shrinks by about a third over four seasons; at the era swap the spread is halved; in era 2 the relative order never changes except through reliability fixes.
 10. **Contracts:** the price never exceeds the cap; a new team always gets at least one offer; the supplier cannot change after the lock week; a switch resets integration to 60 and it rises 15 a season.
 11. **Elements:** the allocation and penalty tables hold in both eras; penalties at one event add up; more than 15 places gives the back of the grid; pool swaps are free; hazard rises with age and an element past its life fails more often than a fresh one.
 12. **Cost cap (era 2):** a project that would breach the cap is flagged; fines do not count; customer fees and PU manufacture are excluded.
 13. **Information:** true gains and true bias are never in the player's save view or the UI, and a debug flag shows them for testers.
-14. **Soak (slice 6):** over 20 seasons the leaders' development advantage fades and returns, no team's car improves without bound, and the order of makers matches the freeze.
+14. **Fifth maker:** slot E is filled at most once; your programme claims it before any draw; the draw reproduces from the seed; the start gap, element life and hazard follow the formulas within the draw's range; a newcomer is unfrozen for two racing seasons and then frozen; programme money flows through the maker ledger and never counts against the team cap; a newcomer has no supply duty before its third racing season; a customer's transmission follows its supplier unless an in-house programme exists.
+15. **Team principal:** the next-car share can be set by you at Hands-on and by the technical director otherwise, with the same effect.
+16. **Soak (slice 6):** over 20 seasons the leaders' development advantage fades and returns, no team's car improves without bound, and the order of makers matches the freeze.
 
 ## 14. Plan impact [D]
 
@@ -323,25 +405,36 @@ These are design targets for the Lap Lab and the soak test, not facts.
 | Supply contracts, price caps, new-team offers, integration, relationship | 5a, 6 | 0.8 |
 | Elements, mileage, hazard, allocations, penalties, planner and policy | 3, 4 | 0.4 net (reliability as state is already in slice 3) |
 | Screens: parts, technical review cards, PU and supplier screens | 4, 5c | 1.2 |
-| AI development planner for ten teams and four makers | 6 | 0.6 |
-| **Total** | | about 7.8 |
+| AI development planner for ten teams and the makers | 6 | 0.6 |
+| Fifth maker slot and your own power-unit programme: owner pitch, maker ledger, milestones, start strength, catch-up, the AI and external paths | 5a, 6 | 1.2 |
+| Bought-in against in-house transmission, gearbox programme | 4, 6 | 0.3 |
+| **Total** | | about 9.3 |
 
-Slice 4 already holds 3 sessions for a first version of this area, so the net new work is about **+5 sessions** (range +4 to +6). The release candidate estimate becomes about **57 to 70 sessions** (was 52 to 65), or about 10 to 12 weeks at six sessions a week. These sizes stay placeholders until the freeze.
+Slice 4 already holds 3 sessions for a first version of this area, so the net new work is about **+6 sessions** (range +5 to +8; v1 said +5 before the fifth maker and the own-engine programme). The release candidate estimate becomes about **58 to 71 sessions** (was 52 to 65), or about 10 to 12 weeks at six sessions a week. These sizes stay placeholders until the freeze.
 
-If the plan has to shrink, **the first cuts are**, in order: the supplier relationship (section 8.5), pit equipment as a separate area, facility capital projects (fixed levels instead), the correlation study (keep bias and verdicts), and the gearbox rule.
+If the plan has to shrink, **the first cuts are**, in order: the supplier relationship (section 8.5), your own power-unit programme (keeping the AI and external fifth maker, section 8.6), pit equipment as a separate area, facility upgrades (fixed stars instead), the correlation study (keep bias and verdicts), and the gearbox rule.
 
-## 15. Decisions (batch 6, awaiting answers; each has a recommended default)
-1. **Development model:** twelve areas with a spec level, projects with a true and a predicted gain, verdicts from the practice `parts` row. **Recommended: yes.**
-2. **Aero testing:** one pool of aero units, a research method per project (tunnel-led, balanced, CFD-led); era 1 flat, era 2 the real 70%-115% scale reset at the summer break; breach cut 10% minor and 20% material. **Recommended: yes.**
-3. **Next car:** the technical director sets the share of units for next year's car, from 15% to 100% over the year; carry-over 90% in a stable era and 25% at the era change. **Recommended: yes.**
-4. **Facilities:** five levels with capital projects approved at the owner meeting. **Recommended: yes** (first cut if the plan overruns).
-5. **Correlation:** a hidden team-level break with bias, the engineers overconfident until a study or three bad verdicts. **Recommended: yes.**
-6. **Reverting:** upgrades can be reverted until parc fermé; the manufacturing cost is lost. **Recommended: yes.**
-7. **Makers:** four fixed makers converging toward a ceiling in era 1, redrawn with persistence 0.6 and a halved spread at the era change, frozen in era 2 with reliability fixes only. **Recommended: yes.**
-8. **Contracts:** 1 to 3 seasons, price at the cap ($13.5m, then $16m), the fewest-customers maker must supply a new team, supplier locked at week 4 of the off-season, integration level 60 after a switch. **Recommended: yes.**
-9. **Supplier relationship** in five words, moving spec delay, spare priority and renewal. **Recommended: yes** (first cut if scope grows).
-10. **Penalties:** tactical penalties are allowed and planned by the chief engineer trackside; the policy is Protect, Balanced (default) or Stretch; era 1 allocation is four of each element for all four seasons as read, to be verified. **Recommended: yes.**
-11. **Default delegation for the TD hat:** Supervise (you approve the plan at each technical review). **Recommended: yes.**
+## 15. Decisions (batch 6 answered 5 Dec 2026, 12:47; batch 7 awaiting answers)
+**Batch 6: the owner answered yes to all eleven, with these additions**
+1. **Development model:** yes.
+2. **Aero testing pool and methods:** yes.
+3. **Next car:** yes, **and the team principal can also set the share** (section 4.6).
+4. **Facilities:** yes, as **one to five stars**: a better facility means better results in its field; each team starts with a mixture of ratings that follows its standing on the grid at the start of the save; upgrading costs money and time (section 7).
+5. **Correlation break:** yes.
+6. **Reverting:** yes.
+7. **Makers:** yes, **four makers with a potential fifth joining in era 2; teams can build their own engine and the necessary parts, which is very expensive and has massive downsides at the start** (section 8.6).
+8. **Contracts:** yes.
+9. **Supplier relationship:** yes.
+10. **Penalties and policy:** yes.
+11. **Default delegation Supervise:** yes.
+
+**Batch 7: questions raised by those answers (each has a recommended default)**
+1. **When can a team start its own power unit?** My default: at the start of any of seasons 1 to 4, so the first racing season is in era 2 (the era notice comes after season 2, so an early start gets a longer lead, a smaller gap and a guaranteed slot, while a late start must hope the draw left the slot open). The alternative is to allow a start only after the notice. **Recommended: seasons 1 to 4.**
+2. **Slot E:** one slot only; your programme first if started before the notice, else a seed draw at the era notice (external maker 40%, team 3 20%, nobody 40%), and a late programme needs the slot to be open. **Recommended: yes.**
+3. **Newcomer catch-up:** unfrozen for two racing seasons, closing 30% of the gap each, then frozen. **Recommended: yes.**
+4. **Funding:** only a billionaire or a corporate-parent owner can fund a programme, at about $275m to $365m through the first racing season, then about $95m a year. **Recommended: yes.**
+5. **"Necessary parts":** I read it as the **transmission** (gearbox and hydraulics): customers buy it with the power-unit package, works teams and teams with a two-season gearbox programme make their own. **Is that what you meant, or did you mean other parts as well? Recommended: transmission only.**
+6. **Facility upgrade prices and times (section 7.2) and the starting stars (section 7.3).** **Recommended: yes.**
 
 ## 16. Risks
 - **Calibration:** no public data gives upgrade sizes or prediction error. The numbers are tuned to produce a believable season and will need Lap Lab and soak passes.
@@ -350,7 +443,8 @@ If the plan has to shrink, **the first cuts are**, in order: the supplier relati
 - **Scope:** development, facilities and the supplier layer together are the largest new block since sponsors. The cut order is in section 14.
 - **Fairness of the sliding scale:** the player at the front gets less allowance; if playtests feel punishing the answer is the scale, not the code.
 - **Names:** maker names and brand names must be invented and cleared; no real engine brand names are used.
-- **Not built:** a fifth maker, a maker leaving the sport, copying a rival's design from photos, previous-car testing, spare-parts logistics, hour-by-hour dyno time, and rival spying.
+- **Own power unit:** the numbers (gap formula, life formula, costs, catch-up) are design values shaped on two real cases (Honda 2015, Red Bull 2026) that went very differently; a programme can feel either hopeless or trivial, so the draw and the funding multiplier are the first things to tune. The 2026 catch-up rule is a precedent, not an era 2 rule.
+- **Not built:** a sixth maker, a maker leaving the sport, selling a programme to another team, copying a rival's design from photos, previous-car testing, spare-parts logistics, hour-by-hour dyno time, and rival spying.
 
 ## 17. Sources
 - Autosport, "Analysis: Formula 1's new aero restrictions for 2014" (30 units, 80 runs and 60 hours, eight-week period); Autosport, "Explaining the key timelines in building a Formula 1 car" (monocoque, current versus next car, front-loaded upgrades).
@@ -358,4 +452,5 @@ If the plan has to shrink, **the first cuts are**, in order: the supplier relati
 - Motorsport.com, "How F1's aero handicap system works" (percentages and runs a week); Motorsport.com and Autosport on the engine freeze; Motorsport.com, "137 penalties" (2022 count); Motorsport.com, "How F1 stopped insane engine spending war" (identical specification for works and customers); Motorsport Magazine, "Fight for championship places or finish lower for extra aero testing?"
 - The Race, "Why F1 teams can't trust their car upgrades any more", "What Red Bull's aero testing penalty really is", "Mercedes bids to completely offset aero testing handicap" and "F1's first attempt at performance balancing"; Crash.net on the new-entrant allowance.
 - Autosport (Symonds), "The tactical engine penalty problem"; Jalopnik and Planet F1 on the power-unit allocation and penalty rules; Race Engine Suppliers, "Frozen promise" (customer price cap and bench hours).
+- Newcomers: Honda's 2015 season page (development period, reliability); The Race, Motorsport.com and Sky Sports on the 2015 power deficit and penalties; Jalopnik, ESPN and Motorsport.com on the Spa 2015 grid penalties and the season total; Autosport, Motorsport.com and Racer on Red Bull Powertrains (facility from scratch, first fire-up, 55 weeks, cost, power-unit cap of $95m and $130m); The Race (2026) on its first-year results; F1.com, Motorsport.com, F1technical, ESPN and The Race on the 2026 catch-up rule (ADUO).
 - Earlier searches this round (tunnel model scale and wind speed, 2017 customer price, supply obligation, token system) came through summaries and are tagged [S, earlier searches]. Doc 06 sections 7, 9 and 10, docs 08, 09, 11, 13, 14 and 15, and `06a` for the 2017 regulation rows.

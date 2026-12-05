@@ -77,6 +77,8 @@ Reality check against 2017: Mercedes first, Ferrari second, Red Bull third and M
 - **Maker D:** supplies team 7 only. Its unit is the weakest at the start, which gives the sleeping giant a reason to be down. Real 2017 had a similar case (one maker supplying one team) [K].
 A founder chooses any maker. Contracts follow doc 16.
 
+**A fifth maker may join in era 2** [owner, 5 Dec 12:47]: an external maker, a team's own programme (team 3 is the AI candidate), or nobody, drawn once at the era notice unless the player starts their own programme first. Rules and numbers are in doc 16 section 8.6.
+
 ### 3.5 The starting world is fixed [owner, D]
 Owner, 5 Dec 12:05: each seed "needs to generate all the named characters where they will be at the start of every save, for consistency". My reading: **the cast is generated once, from one canonical world seed, then frozen as data.** Every save starts from that same world. The per-save seed drives everything after the start.
 

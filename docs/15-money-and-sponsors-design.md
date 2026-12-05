@@ -103,7 +103,7 @@ Every team has a **ledger**: a cash balance, a debt balance, and postings with a
 
 **Timing [D].** Prize money in ten instalments across the season [S]; sponsor fees by instalment (monthly or quarterly per contract); wages monthly; development when work orders are placed. A team can run short of cash in the middle of a season even when the year balances.
 
-**Works teams [D].** A works team's power unit cost sits in the maker's own company (doc 16), as Autosport's Mercedes figure excludes engines [S]. Its budget shown here is the chassis team. Customers pay a supply fee (about $20m to $25m a year in 2017 [K, weak; checked in doc 16]).
+**Works teams [D].** A works team's power unit cost sits in the maker's own company (doc 16), as Autosport's Mercedes figure excludes engines [S]. Its budget shown here is the chassis team. A team that starts its **own power-unit programme** funds it through the owner into the maker company's separate ledger, outside the team cost cap and under the power-unit cap (doc 16 section 8.6), and only a billionaire or corporate-parent owner can carry it (section 3.2). Customers pay a supply fee (about $20m to $25m a year in 2017 [K, weak; checked in doc 16]).
 
 ### 3.2 Owners and cash [D]
 - **Owner-manager:** tops up losses from personal funds up to a stated limit, then asks for results.
