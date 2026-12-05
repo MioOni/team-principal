@@ -1,6 +1,6 @@
 # 15 Money and sponsors
 
-Status: draft v1, 5 Dec 2026. Design round 3. Nothing here is built. It carries out the owner's money, sponsor and cost-cap answers (section 1) and replaces the "doc 15 will carry the detail" promises in docs 12, 13 and 14.
+Status: draft v2, 5 Dec 2026 (v2 records the owner's batch 5 answers of 12:25: the flatter prize pot from the start in both eras, a display-currency setting). Design round 3. Nothing here is built. It carries out the owner's money, sponsor and cost-cap answers (section 1) and replaces the "doc 15 will carry the detail" promises in docs 12, 13 and 14.
 
 | Tag | Meaning |
 |---|---|
@@ -9,7 +9,7 @@ Status: draft v1, 5 Dec 2026. Design round 3. Nothing here is built. It carries 
 | **[K]** | General knowledge, not taken from a source read this round |
 | **[D]** | Our design proposal. Numbers marked [D] are starting values for playtests, not facts |
 
-Money is shown in **dollars** [D] (section 12, decision 1). The sources quote pounds for team accounts and dollars for prize money; I converted pounds at 1.29 dollars [K, the 2017 average rate].
+Money is stored in dollars and shown in dollars by default; **a setting changes the display currency** (dollars, euros, pounds, at fixed rates kept in the data, no live rates) [owner, D]. The sources quote pounds for team accounts and dollars for prize money; I converted pounds at 1.29 dollars [K, the 2017 average rate].
 
 ## 1. What is decided
 
@@ -24,6 +24,11 @@ Money is shown in **dollars** [D] (section 12, decision 1). The sources quote po
 | Primary sponsors need your time when something is at stake; decals and overalls come first in the art | accepted at 04:40 |
 | Pay drivers (backing money) exist in the ladder and in F1 | [owner] |
 | No difficulty selector; the challenge is the team you take. The AI never cheats | [owner] |
+| **One flatter prize pot from the start, in both eras** (not the lopsided 2017 columns) | [owner] 12:25 |
+| Money in dollars, with a display-currency setting | [owner] 12:25 |
+| The title partner's name can appear in the team's broadcast name; sponsor clauses limited to a result bonus and a result floor | [owner] 12:25 |
+| Cost cap breaches: fine, development cut and points, with an accepted breach agreement; money trouble is an overdraft with owner top-ups, no loan mini-game | [owner] 12:25 |
+| Next year's prize money shown exactly in era 1 and as an estimate in era 2 (display only) | [owner] 12:25 |
 
 ## 2. What real F1 shows
 
@@ -32,6 +37,7 @@ Money is shown in **dollars** [D] (section 12, decision 1). The sources quote po
 - **Prize money followed last year's finish.** The 2017 payments were for 2016 results, paid in ten instalments through 2017 [S: Motorsport.com, Autosport]. The total was about $940m, about 68% of projected underlying revenue [S: Motorsport.com]. In 2022 the pot was about $1.15bn of $2.57bn revenue [S: City AM].
 
 ### 2.2 The 2017 prize fund, exactly [S: Motorsport.com]
+This is the real, lopsided structure. The owner chose the flatter pot for the game from the start (section 4), so this table is kept as an **optional data profile** for tests and mods, not the default.
 | Part | Amount | Rule |
 |---|---|---|
 | **Column 1**, equal share | $36m to each of nine teams ($324.5m) | Only teams with enough history; **Haas, with one finished season, got none**; Manor's share was redistributed after it closed |
@@ -43,6 +49,7 @@ Money is shown in **dollars** [D] (section 12, decision 1). The sources quote po
 Total paid in 2017, by team: Ferrari $180m, Mercedes $171m, Red Bull $161m, McLaren $97m, Williams $79m, Force India $72m, Toro Rosso $59m, Renault $52m, Sauber $49m, Haas $19m. The best-paid team received nearly ten times the lowest.
 
 ### 2.3 The 2021 agreement made the money flatter [S, partly]
+This is the model for the game's pot (section 4).
 The new agreement merged the columns into one pot with a sliding scale: the champion about 14% and the last team about 6% (about 0.9 points per place), with a reduced bonus for Ferrari as a legacy team and bonuses for recent winners and high finishers [S: The Race, Sportskeeda, f1chronicle]. The team pot is about half of F1's commercial profit, and the bonuses are estimated at about a quarter of it [S: Motorsport.com, 2023]. **The terms are confidential**; all of this is leaked or estimated [S: The Race]. Sources also disagree on whether there is an equal share too.
 
 ### 2.4 Team accounts for 2017 (Autosport estimates, pounds, from out-of-date filings)
@@ -108,21 +115,32 @@ A **credit limit** (a multiple of annual revenue) lets a team overdraw at an int
 ### 3.3 The budget plan [D]
 The finance director builds a yearly plan with lines for wages, development, operations, facilities and academy; you approve it with a ceiling and the **finance director forecasts the result**. Spending past the plan needs your decision (a structured choice, not a slider). In era 1 the only limit is cash. In era 2 it is the cap (section 7).
 
-## 4. Prize money
+## 4. Prize money [owner, S, D]
 
-### 4.1 Era 1: the 2017 structure, reproduced [S, D]
-- The fund is about **$940m** (era data, with a yearly growth setting).
-- **Column 1:** an equal share to every team with two completed seasons ($36m). The two-season rule comes from Haas's case [S] and is my reading of "enough history".
-- **Column 2:** the position scale from the previous season's constructors' table: 19, 16, 13, 11, 10, 9, 7, 6, 5, 4 percent of $324.5m. For 11 teams the scale has an extra last place, with the scale re-normalised [D].
-- **Special payments are contracts by identity** (era data): the long-standing payment to the heritage giant ($68m), the championship bonus to four identities (about $32m to $38m each), a one-off pair for two teams, and a small heritage payment for one independent ($10m). They are the **archetypes' fixed contracts**, not results-based. The set teams in doc 13 section 3.3 that carry them are teams 1, 2, 3, 7 (bonus), team 2 (long-standing) and team 5 (heritage).
-- Payments are fixed at season end and **paid in ten instalments over the next season**. The table is published, so the game shows next year's payment exactly.
-- **Founders** get Column 2 from the first season at the last place's rate, as you decided, and Column 1 after two completed seasons. A buy-out keeps the entry's money (doc 13 section 7.2).
+**One flatter pot from the start, in both eras** [owner, 12:25]. The game does not use the 2017 columns as its default.
 
-### 4.2 Era 2: a flatter pot [S weak, D]
-One pot from a larger fund (about $1.15bn in the first era 2 season [S]), a sliding scale from about 14% to about 6%, a legacy payment for the heritage giant of about 5% of the pot, and bonuses to recent champions and top finishers of about a quarter of the pot [S, estimates]. The structure is era data. **The era change flattens the money as well as the car**, which is part of why it reshuffles the order (doc 13 section 6).
+### 4.1 The structure [D, shaped on the real 2021 agreement]
+| Part | Share of the fund F | Rule |
+|---|---|---|
+| **Position pot** | 84% | One pot divided by last season's constructors' finish: a scale from about 14% for first place down by about 0.9 points a place to about 6% for tenth, normalised to 100% [S] |
+| **Performance bonus** | 10% | Paid to last season's top five finishers: 40, 25, 18, 10 and 7 percent of the bonus pot [D, shaped on the real bonus for recent winners and high finishers] |
+| **Legacy payment** | 5% | The heritage giant (team 2 in doc 13 section 3.3) [S: the real reduced payment for Ferrari] |
+| **Heritage payment** | 1% | A second heritage identity (team 5), a small payment [S: Williams, 2017] |
 
-### 4.3 What this does [D]
-At the start of era 1 the best-paid team gets about $180m and the worst about $19m, which is the lopsided world you asked to be real. The player of a back team knows from day one that the money will not close the gap and that the era change and the cost cap are the chance.
+The scale matches the published estimates: on a $1bn pot, 12.9% is $129m for second place and 11.3% is $113m for fourth, against Autosport's estimates of $131m and $113m for 2023 [S: Motorsport.com]. The bonus, legacy and heritage numbers are data and can change.
+
+### 4.2 Era data
+- **Fund F:** about **$940m** at the start of era 1 (the real 2017 total [S]), about **$1.15bn** in the first season of era 2 (the real 2022 pot [S]), with a yearly growth setting.
+- **Payments** are fixed at season end from the final constructors' order and **paid in ten instalments over the next season** [S].
+- **Display:** era 1 shows next year's payment exactly; era 2 shows an estimate, because the 2021 agreement's terms are confidential and the figures leak [S: The Race]. The structure is the same in both eras; only the display differs [owner].
+- **The real 2017 structure** (equal share, position scale, special contracts) exists as an optional data profile, tested and available to mods.
+
+### 4.3 Founders and buy-outs
+- A founder gets the **last place's** position share in year one [owner]. With 11 teams the scale has an eleventh step and is normalised again [D].
+- A buy-out keeps the entry's prize money (doc 13 section 7.2).
+
+### 4.4 What this does [D]
+At the start of era 1 the best team gets about **$150m** and the worst about **$47m**: a ratio of about 3.4, against about 9.5 in real 2017 [S]. A back team is poor but not hopeless. The money gap still exists, so the big teams' lead comes from sponsors and parents, which is where a good commercial director matters.
 
 ## 5. Sponsors
 
@@ -195,22 +213,22 @@ Spending is limited by cash and by what the owner will fund (section 3.2). A fro
 
 ## 8. Starting money for the ten set teams [S, D]
 
-Starting incomes in millions of dollars from the Autosport figures converted at 1.29, with prize money from the exact 2017 payments [S], rounded to the nearest $5m. The sponsor column covers the primaries, smaller sponsors and (for Williams and Sauber) driver-linked money; **backing is split out in the world data**. Budgets are the chassis team (works teams without power unit cost, Ferrari with engines).
+Starting incomes in millions of dollars. **Sponsors and owner or parent money** come from the Autosport 2017 estimates converted at 1.29 [S]. **Prize money comes from the flatter pot** (section 4) using the 2016 order as last season's finish, so it differs from the real 2017 payments. **Budget is the sum**, except at teams 2 and 7, which spend more than they earn in the source and keep their real budget, with the gap covered by the parent or the investors. Rounded to the nearest $5m. Budgets are the chassis team (works teams without power unit cost; team 2 with engines).
 
-| # | Archetype | Budget | Sponsors | Prize money | Owner or parent | Reach |
-|---|---|---|---|---|---|---|
-| 1 | Dominant works team | 375 | 160 | 170 | 40 | 1.00 |
-| 2 | Heritage giant | 450 | 220 | 180 | n/a, covers the rest | 1.36 |
-| 3 | Rich private challenger | 275 | 75 | 160 | 45 | 0.48 |
-| 4 | Lean overachiever | 125 | 45 | 70 | 10 | 0.28 |
-| 5 | Heritage independent | 155 | 75 | 80 | 0 | 0.48 |
-| 6 | Returning works team | 195 | 40 | 50 | 105 | 0.24 |
-| 7 | Sleeping giant | 225 | 115 | 95 | 0 (cash drain) | 0.72 |
-| 8 | Junior sister team | 140 | 20 | 60 | 65 | 0.12 |
-| 9 | Newcomer, outsourced parts | 130 | 15 | 20 | 95 | 0.08 |
-| 10 | Struggling independent | 135 | 40 | 50 | 15 (and 30 third-party) | 0.24 |
+| # | Archetype | Budget | Sponsors | Prize money | Owner or parent | Reach | Budget against real 2017 |
+|---|---|---|---|---|---|---|---|
+| 1 | Dominant works team | 350 | 160 | 150 | 40 | 1.00 | -6% |
+| 2 | Heritage giant | 450 | 220 | 160 | 70 (balance) | 1.36 | same |
+| 3 | Rich private challenger | 250 | 75 | 125 | 45 | 0.48 | -10% |
+| 4 | Lean overachiever | 155 | 45 | 100 | 10 | 0.28 | +24% |
+| 5 | Heritage independent | 175 | 75 | 100 | 0 | 0.48 | +13% |
+| 6 | Returning works team | 195 | 40 | 55 | 105 | 0.24 | same |
+| 7 | Sleeping giant | 225 | 115 | 75 | 35 (investors cover the gap) | 0.72 | same |
+| 8 | Junior sister team | 150 | 20 | 70 | 65 | 0.12 | +6% |
+| 9 | Newcomer, outsourced parts | 170 | 15 | 60 | 95 | 0.08 | +32% |
+| 10 | Struggling independent | 135 | 40 | 45 | 50 | 0.24 | same |
 
-These make the structure plain: team 9 lives on its owner, team 6 on its parent, team 5 on sponsors and a small heritage payment, team 7 on sponsors and a large expense. The numbers are estimates from out-of-date filings [S: Autosport]; the world data keeps them as starting values and the race results move everything afterwards. Starting cash and debt are in the world data and are [D] (about 15% of budget in cash, a debt for team 10).
+The flatter pot lifts the back and middle teams a little and trims the front ones, so budgets run from about $135m to $450m, a spread of 3.3 against 3.5 in real 2017. Starting tiers stay as designed in doc 13 section 3.3: the tier comes from the car, not the budget, and budgets then move it. Team 9 now lives on its owner and a small prize, team 6 on its parent, team 5 on sponsors and prize money, and team 7 on sponsors with a cash drain. Starting cash and debt are in the world data and are [D] (about 15% of budget in cash, a debt for team 10). The sponsor and owner numbers are estimates from out-of-date filings [S: Autosport].
 
 ## 9. Link to buy-outs and the board
 - The buy-out trigger in doc 13 section 7.2 uses the ledger: **debt above about 1.5 times a year's revenue at two consecutive season ends**, or an owner who withdraws. The board's budget objective (doc 13 section 5) reads the same ledger.
@@ -218,9 +236,9 @@ These make the structure plain: team 9 lives on its owner, team 6 on its parent,
 - **The player's team is never bought out automatically** [owner]. Cash trouble reaches the player as an owner meeting and a board confidence drop.
 
 ## 10. Tests and acceptance
-1. **Prize money:** the 2017 table reproduces exactly (Column 1 $36m to nine teams, the Column 2 scale, the special payments, $940m total, each team's total within $1m) from a 2016 order input; a founder gets the last place's payment in year one; the total paid never differs from the fund by more than rounding; the 11-team scale sums to 100%.
+1. **Prize money:** the scale sums to 100% for 10 and for 11 teams; the parts sum to the fund; a founder gets the last place's payment in year one; payments go out in ten instalments; era 1 shows the exact figure and era 2 an estimate; the optional 2017 profile reproduces the real table (each team's total within $1m, $940m total) from a 2016 order input.
 2. **Ledger:** postings sum to the balance; no money appears or disappears; the same seed gives the same ledger; the AI uses the same functions as the player.
-3. **Starting money:** each archetype's starting revenue is within 5% of the section 8 table and the set teams' totals match the real 2017 spread (the best team's income about three times the lowest).
+3. **Starting money:** each archetype's starting revenue is within 5% of the section 8 table and the set teams' totals match the real 2017 spread (the best team's income about 2.8 times the lowest).
 4. **Sponsors:** every car has at most 23 sponsors, one per spot, no two in a market segment, none from a banned category; the pool never runs out in a 20-season soak; sponsor logos and names pass the blocklist.
 5. **Value:** a team with higher reach gets higher offers for the same spot; the three large, seven medium and thirteen small spots at team 1 sum to about $160m.
 6. **Mood:** a team that finishes below a floor clause for a season sees its sponsor's mood fall at least one band; a brand-safety story from doc 14 moves only sponsors that care.
@@ -237,20 +255,21 @@ These make the structure plain: team 9 lives on its owner, team 6 on its parent,
 
 About **+0.7 session** over the plan. Sponsors stay at the +2 already counted. The release candidate estimate is then about **52 to 65 sessions** (was 51 to 64), still a placeholder until the freeze.
 
-## 12. Decisions for the owner (batch 5)
-Recommended answers are in bold and used unless you change them.
-1. **Currency:** show dollars (**recommended**), or invent a currency. Dollars read well and avoid conversion confusion.
-2. **Era 1 money:** the real 2017 lopsided structure (equal share, position scale, heritage and bonus contracts to named identities); era 2 a flatter single pot (**recommended**), or a flatter structure in both eras.
-3. **Title partner in the team's broadcast name** (real teams often carry the title partner's name after the maker's name): **yes** (recommended), or keep team names clean.
-4. **Sponsor clauses:** only the two (result bonus and result floor) (**recommended**), or add exposure guarantees and driver clauses.
-5. **Cost cap breaches:** fine, development allocation cut and points, with an accepted breach agreement for teams that cooperate (**recommended**), or a simpler flat fine.
-6. **Money trouble:** an overdraft with interest and owner top-ups by owner type, no bank-loan mini-game (**recommended**), or a loan system.
-7. **Next year's prize money shown exactly in era 1** (the real table was leaked and published) and as an estimate in era 2 (**recommended**), or estimates in both.
+## 12. Decisions (batch 5, answered 5 Dec 2026, 12:25)
+1. **Currency:** dollars, **with a setting to change the display currency**. Yes.
+2. **Prize structure:** **the flatter pot from the start, in both eras** (the owner changed my recommendation of a lopsided era 1). Section 4.
+3. **Title partner in the broadcast name:** yes.
+4. **Sponsor clauses:** a result bonus and a result floor only. Yes.
+5. **Cost cap breaches:** fine, development cut, points for material breaches, an accepted breach agreement. Yes.
+6. **Money trouble:** overdraft with interest and owner top-ups, no loan mini-game. Yes.
+7. **Prize display:** exact in era 1, estimate in era 2. Yes (display only, since the structure is the same).
+8. **Rookie FP1 count:** "use the real life structure": one session per car in the first three seasons of era 2 and two from the fourth (the real 2022 to 2025 timeline); era 1 uses one per car because the owner's "must" had no era limit (doc 11 section 5a). A one-line data change if era 1 should have none, as in real 2017.
+9. **Hidden potential drawn per save:** yes.
 
 ## 13. Risks
 - **Name and logo clearance** for about 400 invented sponsors. A blocklist plus a manual pass before release; primaries whose logos you supply are your responsibility to clear.
 - **Calibration:** real sponsor prices are not public. The spot values are tuned to reproduce 2017 team incomes, not to claim each spot's price.
-- **Weak sources:** several figures here come from summarised pages and secondary posts. The prize fund, the sponsor and income table and the cap rules are from reasonably solid articles; the era 2 prize structure is leaked and may be wrong.
+- **Weak sources:** several figures here come from summarised pages and secondary posts. The prize fund, the sponsor and income table and the cap rules are from reasonably solid articles; the shape of the 2021 prize structure is leaked or estimated, and the bonus, legacy and heritage shares are design values.
 - **Scope:** sponsors are the biggest item. If the plan overruns, the first cuts are exposure detail, clauses, and the generator's category count, not the decal board.
 - **Pay drivers:** media and morale effects can feel punishing; the effect size is a playtest question.
 

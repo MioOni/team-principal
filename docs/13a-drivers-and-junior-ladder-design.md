@@ -71,7 +71,7 @@ Doc 08 section 9 and section 5 define the person record. For the ladder:
 ### 3.5 Promotion and eligibility
 - A driver can race in F1 only with a **licence**: enough points (the era table), 80% of two seasons and the minimum age [S, K]. The game shows each driver's points, when he becomes eligible and what he still needs.
 - Bonus points from clean seasons and **Friday practice running** are in: 1 point for 100 km in a free practice session, at most 10 over three years, and a free-practice-only licence needs 25 points [S: Autosport, Motorsport Week]. Both numbers are era data.
-- **FP1 is mandatory [owner, 12:05].** Every team must run a rookie (two or fewer GP starts) in FP1 in each car on a set number of weekends a season (era 1: once per car; era 2: twice per car, the real 2025 rule; sprint weekends excluded; a full-time rookie covers his own car) [D, from Sporting Regulations Art. 32.4 c)]. It did not exist in 2017, so era 1 uses it by owner choice. The rookie costs the team practice information (doc 11 section 5a) and earns the driver licence points and experience, so academy drivers, reserves and test drivers all matter, and a team with no young driver must find one.
+- **FP1 is mandatory [owner, 12:05].** Every team must run a rookie (two or fewer GP starts) in FP1 in each car on a set number of weekends a season (era 1: once per car; era 2: once per car for three seasons and twice in the fourth, the real 2022 to 2025 timeline; sprint weekends excluded; a full-time rookie covers his own car) [D, from Sporting Regulations Art. 32.4 c)]. It did not exist in 2017, so era 1 uses it by owner choice. The rookie's laps still give the team car information such as long run data and tyre degradation (owner, 12:25); the cost is the regular driver's lost FP1 and weaker driver feedback (doc 11 section 5a). The session earns the driver licence points and experience, so academy drivers, reserves and test drivers all matter, and a team with no young driver must find one.
 - F1 has 20 seats (22 for a founder). Supply is larger than demand, so a good F2 driver may wait a year or two, move to the super series or get loaned out.
 - A team signs a driver only if he is eligible. Without a licence rule, juniors would flood in too early and the ladder would mean nothing.
 
@@ -138,7 +138,7 @@ About **+2.0 sessions** over the plan (the driver pool in doc 13 section 8 is no
 2. **Super series:** a Super Formula type series. Yes.
 3. **Backing money:** pay drivers in the ladder and in F1. Yes.
 4. **Head of driver development:** an optional named hire. Yes.
-5. **FP1 for academy drivers:** **mandatory, not optional** ("not may, they must"). The game rule is in section 3.5 and doc 11 section 5a. Open defaults: sessions per car (era 1: one; era 2: two) and that it applies in both eras.
+5. **FP1 for academy drivers:** **mandatory, not optional** ("not may, they must"). The game rule is in section 3.5 and doc 11 section 5a. Count settled at 12:25 as "the real life structure": see doc 11 section 5a (era 1 one per car; era 2 one, one, one, two).
 6. **Sister-team link:** two F1 teams. Yes.
 7. **The starting cast is fixed** (batch 4 item 1), with hidden potential drawn per save by default (section 3.4).
 

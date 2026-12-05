@@ -124,7 +124,7 @@ Owner, 5 Dec 2026 12:05: academy and young drivers **must** run in FP1, not only
 **The game rule (defaults [D], all in era data).**
 | Setting | Era 1 | Era 2 |
 |---|---|---|
-| Rookie FP1 sessions per car per season (`weekend.rookieFp1PerCar`) | 1 | 2 (as the real 2025 rule) |
+| Rookie FP1 sessions per car per season (`weekend.rookieFp1PerCar`, a list by season) | 1 every season | 1, 1, 1, 2 over the four seasons (the real 2022 to 2025 timeline) |
 | Rookie means at most this many GP starts (`weekend.rookieMaxStarts`) | 2 | 2 |
 | Weekends that count | Any weekend with three practice sessions (sprint weekends excluded where an era has them) | Same |
 | Exemption | A full-time driver who started the season as a rookie covers his own car | Same |
@@ -132,12 +132,12 @@ Owner, 5 Dec 2026 12:05: academy and young drivers **must** run in FP1, not only
 
 **What the player does.** The sporting director plans the season's slots; the player sees "FP1 rookie obligation: 1 of 2 cars done" in the weekend list and picks the driver and the weekend. The plan screen shows **the cost of running the rookie at this circuit**, as expected knowledge lost on the key items, so the choice of weekend is a real decision (a new circuit or a wet forecast costs most). Left too late, the game **forces the obligation onto the next legal weekends**; a missed obligation at season end is a fine (amount in doc 15) and a stewards' note in the news.
 
-**What it does to the information model.**
+**What it does to the information model.** Owner, 12:25: **the rookie's FP1 still gives the team information such as long run data and tyre degradation.**
 - The rookie drives the car's FP1 instead of the regular driver, so **the regular driver gets no FP1 laps**: his driver-class items (setup comfort, driver adaptation) do not update from FP1.
-- Car-class items (parts, tyres, maps, health, evolution, pit, start, fuel, rivals) update as normal from the rookie's laps.
+- **Car-class items update at close to full value from the rookie's laps**: tyres (degradation, compound data), fuel, parts, maps, health, evolution, pit and start, and the long run itself. The rookie's consistency trims the yield a little (a factor of 0.9 plus 0.1 times his consistency [D]).
 - Driver-class information from the rookie's laps is scaled by the rookie's feedback quality and reaches the regular driver at half the normal transfer [D], because the rookie's preferences differ from his.
 - A rookie run carries a higher chance of an incident (about 1.5 times a regular driver's [D]), and an incident in FP1 costs the rest of the session.
-- The planner knows about the swap. For a rookie car it prefers car-class blocks (installation, part runs, tyre runs, pit-stop practice, practice starts, the long run for tyre data) and avoids setup runs that depend on driver feedback. This is the same greedy scoring, with driver-class gains discounted, so no new planner is needed.
+- The planner knows about the swap. It schedules the long run and tyre runs on the rookie's car as it would for a regular driver, and avoids setup runs that depend on driver feedback. This is the same greedy scoring, with driver-class gains discounted, so no new planner is needed.
 - AI teams meet the obligation with their own academy or reserve drivers, with the same costs.
 
 ## 6. The two-car policy
@@ -266,7 +266,7 @@ One planner serves every team. The player influences it through priorities, poli
   predicts a higher expected weighted knowledge than an unskilled one's over many seeds.
 - **Equal sessions.** The planner and the board run with any session lengths in `weekend.practiceSessionsMin` (60/60/60, 90/90/60, 45/45/45) and fill each to the reserve.
 - **Disruption.** A red flag that removes a fraction of the session reduces the planned yields by about the same fraction, and rain applies the invalidation multipliers.
-- **Rookie FP1.** A car with a rookie in FP1 gives the regular driver no FP1 driver-class gain; car-class items are unchanged within the rookie's feedback factor; the obligation is met exactly the era's number of times per car in a 20-season run for every team; a sprint weekend is never used; a missed obligation produces the fine and the note.
+- **Rookie FP1.** A car with a rookie in FP1 gives the regular driver no FP1 driver-class gain; car-class items, including long run and tyre degradation data, come at close to full value (within the consistency factor); the obligation is met exactly the era's number of times per car in a 20-season run for every team; a sprint weekend is never used; a missed obligation produces the fine and the note.
 - **Cheap against detailed.** Cheap and detailed resolution agree on K within 3 points and on setup loss within 0.03 s over 200 seeded weekends, per policy.
 
 ## 13. Plan impact
@@ -277,7 +277,7 @@ the Season playtest moves from about 28-36 to about 29-37 sessions, Living world
 
 The mandatory rookie FP1 rule (section 5a) adds about 0.2 session (the rule, the weekend list entry, the cost-of-running figure and the planner discount); it sits inside the ranges above.
 
-Data: the era bundle gets `weekend.rookieFp1PerCar`, `weekend.rookieMaxStarts` and `weekend.practiceSessionsMin` (both eras: 60, 60, 60 by the owner's equal-length rule; real era 1 was 90, 90, 60), the tyre-set allocation and session quality values; the fourteen items and their constants
+Data: the era bundle gets `weekend.rookieFp1PerCar` (a list by season), `weekend.rookieMaxStarts` and `weekend.practiceSessionsMin` (both eras: 60, 60, 60 by the owner's equal-length rule; real era 1 was 90, 90, 60), the tyre-set allocation and session quality values; the fourteen items and their constants
 go in a game-wide `data/practice-items.json`, each with {value, unit, source, confidence}, validated by `scripts/validate-data.ts`.
 
 ## 14. Decisions

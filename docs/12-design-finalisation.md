@@ -113,21 +113,22 @@ The owner's list was numbered a little differently from mine, so I recorded each
 | 9 | Academy drivers in FP1 | "Not may, they must" | **Mandatory rookie FP1.** Each team must run a rookie in FP1 on a set number of weekends. Default count: two sessions per season, once per car, the real 2022 rule (rookie = two or fewer GP starts; sprint weekends excluded; a full-time driver who began the season as a rookie is exempt). Real rule: Sporting Regulations Art. 32.4 c) as quoted for 2023; from 2025 each car twice. It did not exist in 2017, so applying it in era 1 is your design choice. Doc 11 section 5a and doc 13a section 3.5 |
 | 10 | Two F1 teams have a sister or junior partner | Yes | Accepted (doc 13 section 3.3) |
 
-**Still open from this batch (defaults in bold):** how many mandatory sessions (**two a season, once per car**, rising to four in era 2 as in the real 2025 rule), and whether the rule applies in era 1 (**yes, you said "must" without an era qualification**). I will use these unless you change them.
+**Settled at 12:25:** the session count is "the real life structure": one per car in each of the first three seasons of era 2 and two in the fourth (the real 2022 to 2025 timeline); era 1 uses one per car, because "must" had no era limit (a one-line data change if you want none in era 1). Hidden potential is drawn per save (yes). The rookie's FP1 still gives the team long run data and tyre degradation (doc 11 section 5a).
 
-## 6c. Batch 5: open decisions from doc 15 (recommended answer in bold, used unless you change it)
+## 6c. Batch 5: the owner's answers (5 Dec 2026, 12:25)
 
-| # | Decision | Recommended |
-|---|---|---|
-| 1 | Show money in dollars, or invent a currency | **Dollars** |
-| 2 | Era 1 uses the real 2017 lopsided prize structure (equal share, position scale, heritage and bonus contracts); era 2 a flatter single pot | **Yes** |
-| 3 | The title partner's name can appear in the team's broadcast name | **Yes** |
-| 4 | Sponsor clauses: only a result bonus and a result floor | **Yes** |
-| 5 | Cost cap breaches: fine, development allocation cut, points for material breaches, an accepted breach agreement for cooperating teams | **Yes** |
-| 6 | Money trouble: overdraft with interest and owner top-ups, no bank-loan mini-game | **Yes** |
-| 7 | Next year's prize money shown exactly in era 1, estimated in era 2 | **Yes** |
-
-Also open from batch 4: the number of mandatory rookie FP1 sessions (**one per car in era 1, two in era 2**) and that the rule applies in both eras (section 6b).
+| # | Decision | Answer | Recorded as |
+|---|---|---|---|
+| 1 | Currency | "Yes but in settings there is an option to change that" | Dollars by default with a display-currency setting (doc 15 intro) |
+| 2 | Era 1 prize structure | "Let us use the flatter pot from the start" | **Changed from my recommendation:** one flatter pot in both eras; the real 2017 structure stays only as an optional data profile (doc 15 section 4) |
+| 3 | Title partner in the broadcast name | Yes | Accepted |
+| 4 | Sponsor clauses: result bonus and result floor | Yes | Accepted |
+| 5 | Cost cap breaches | Yes | Accepted |
+| 6 | Money trouble: overdraft and top-ups, no loan game | Yes | Accepted |
+| 7 | Prize display exact in era 1, estimated in era 2 | Yes | Accepted (display only) |
+| 8 | Rookie FP1 count | "Use the real life structure" | One per car for three seasons then two in era 2; era 1 one per car (section 6b) |
+| 9 | Hidden potential per save | Yes | Accepted |
+| + | Rookie FP1 information | "Can still provide the team information like long run data and tyre degradation" | Doc 11 section 5a: car-class information at close to full value |
 
 ## 7. Design rounds, then the freeze
 
