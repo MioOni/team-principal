@@ -218,6 +218,8 @@ Decided 5 Dec 2026: circuit demand sheets against the solver (`09-setup-design.m
 
 ### Slice 5: Team management (7-9 sessions)
 
+**Proposed 5 Dec 2026 (round 6, doc 18 section 8.7):** build every management screen as a layout in data over a card registry, with the shipped layout as the base pack, stored text holding tokens instead of names, and a list of required surfaces. About 1.0 to 1.5 sessions in this slice, far dearer to add later. This is what makes UI mods, the density settings and the 200% text scale one mechanism.
+
 Design: `08-management-design.md`. Sub-steps, each ends playable:
 - **5a People and contracts.** Person record (skills, hidden traits, goals, mood components, contract), estimates with uncertainty, staff and driver contracts with gardening leave, scouting and hiring, era-1 finance (sponsors and prize money, no cap).
 - **5b Calendar, attention and inbox.** Weekly rhythm with slots (factory week, race week, off-season), issue inbox with escalation, auto-pause rules, separate random streams for people events.
@@ -250,7 +252,7 @@ Your mockups applied, procedural liveries for fictional teams, sound, onboarding
 
 Tauri build, saves on disk, licence decision, trademark and name search, data-licence review (doc 06 section 13), a lawyer's read before any public release, store page.
 
-**Proposed 5 Dec 2026 (round 6, `18-experience-and-business-design.md` v1, batch 11 open).** Slice 8 gains the guided first season (briefings, glossary, "Explain this" content), the accessibility pass (text scale, themes, reduced motion, keyboard traversal, a tested colour-blind-safe palette), data packs, and the name clearance shortlist. Slice 9 gains the WebKit test matrix, the Steam Cloud and Steamworks spike, signing and notarization, the free first-season browser demo, store pages and the IARC questionnaire, a third-party licence list and a data provenance table, and a lawyer's read. Information components (band bars, confidence words) land in slices 4 and 5; the save system starts in slice 2b and the determinism tests in slices 2 and 3. Net about +5 to +7.5 sessions, release candidate about 68 to 86.5 sessions; placeholders until the freeze.
+**Proposed 5 Dec 2026 (round 6, `18-experience-and-business-design.md` v1.1; batch 11 answered, batch 12 open).** Slice 8 gains the guided first season (briefings, glossary, "Explain this" content), the accessibility pass (text scale, themes, reduced motion, keyboard traversal, a tested colour-blind-safe palette), asset packs and the livery skin path, the Customise screen, and the name clearance shortlist. Slice 9 gains the WebKit test matrix, the Steam Cloud and Steamworks spike (and the Workshop spike), signing and notarization, the mod kit, the free first-season browser demo, store pages and the IARC questionnaire, a third-party licence list and a data provenance table, and a lawyer's read. Information components (band bars, confidence words) land in slices 4 and 5; the save system starts in slice 2b and the determinism tests in slices 2 and 3. Net about +8.5 to +12.5 sessions, release candidate about 71.5 to 91.5 sessions; placeholders until the freeze.
 
 ---
 

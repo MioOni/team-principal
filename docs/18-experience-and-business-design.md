@@ -1,6 +1,6 @@
 # 18 Experience and business: onboarding, challenge, information design, accessibility, saves, modding, platforms, price and licence
 
-Status: draft v1, 5 Dec 2026, **batch 11 is open** (section 13, 11 items, each with a recommended answer). Design round 6, the last one before the freeze read-through. Nothing here is built. It carries out the owner's earlier answers on difficulty, saves and business (doc 12, batch 1, items 13 to 15), and fills in what those answers left open in `05-open-questions.md` (name, licence, modding, monetisation, repository visibility, data licence) and in `07-workplan.md` (slice 8 onboarding and accessibility, slice 9 desktop and release).
+Status: draft v1.1, 5 Dec 2026. **Batch 11 was answered at 17:11** (yes to 1 to 8, 10 and 11; item 9 came back as "$20"; the owner added item 12, **extensive modding**). v1.1 redesigns section 8 around it, fixes the price, and opens **batch 12** (section 13, 5 items) for what the modding answer raises. Design round 6, the last one before the freeze read-through. Nothing here is built. It carries out the owner's earlier answers on difficulty, saves and business (doc 12, batch 1, items 13 to 15), and fills in what those answers left open in `05-open-questions.md` (name, licence, modding, monetisation, repository visibility, data licence) and in `07-workplan.md` (slice 8 onboarding and accessibility, slice 9 desktop and release).
 
 | Tag | Meaning |
 |---|---|
@@ -33,6 +33,7 @@ Four honest limits up front.
 | Permissive-licence code only; no copying from GPL, LGPL or AGPL projects; AI-generated drafts and other studios' artwork are reference only | Doc 02, README |
 | 6 sessions a week is the build pace, used when sizes become dates (after the freeze) | [owner] batch 1 |
 | The name, the code licence, modding openness, monetisation details, repository visibility and the data licence for calibration constants were still open | `05-open-questions.md` |
+| **Batch 11 (17:11): yes to onboarding, challenge and assists, information and language, accessibility, saves, platforms, distribution with a free first-season demo, name and licence, age rating; price $20; modding to be extensive: rename teams, import livery skins, change UI screens "and etc"** | [owner] |
 
 ## 2. What the research shows
 
@@ -70,6 +71,12 @@ The last item collides with the owner's "no difficulty selector". Section 4.4 sa
 - On macOS, signing and notarization are needed to avoid the "damaged" warning on a downloaded app [S]. Windows signing is separate; unsigned Windows installers can be blocked by SmartScreen [S, a developer's account].
 - Steam integration from Rust: the `steamworks` crate (bindings to the Steamworks SDK, MIT and Apache, loading the SDK library at run time) exists, version 0.13.0 dated 14 April 2026 [S]. **We have not tested it inside a Tauri app.**
 - The project's tests run in Chromium. That matches Windows only. macOS and Linux builds run WebKit, so the same page can behave differently there [S, K].
+
+### 2.6 What modding looks like in comparable games [S, excerpts]
+- **Motorsport Manager (the first game)** added Steam Workshop support in 2017. Mods could change drivers and teams, the look of cars and buildings, liveries, logos and portraits, but had to be authored in Unity and exported as asset bundles [S]. A livery template was offered on its Workshop page [S]. The studio also sold a paid add-on, "Create Your Own Team", for the team name, colours and livery [S]. Whole-season F1 packs with real names are among the Workshop's popular mods [S]. Lessons: players want database edits and liveries; needing an engine editor to author is a high barrier; customisation is something people pay for, so we give it free.
+- **Football Manager skins** are folders of XML panel files and graphics that players copy from a base skin and edit [S]. When FM26 changed engine, the older skins stopped working and the community built a new tool around CSS variables and UXML layout files [S]. Some skin mods clash when they replace the same file [S]. Lessons: publish stable theme tokens; layer overrides by id instead of replacing whole files; version the UI interface so old packs refuse cleanly.
+- **Content Security Policy** is a browser feature that lists the sources a page may load, with separate directives for images, connections, fonts and scripts [S]. It is how we keep packs from loading anything outside themselves.
+- **Steam Workshop** needs the `ISteamUGC` interface integrated in the game, a switch in Steamworks, and tools for authors to upload; Valve moderation staff approve some content types before they appear [S].
 
 ## 3. Onboarding and the first season [D]
 
@@ -186,6 +193,7 @@ Additions:
 - **Keyboard-only play** of every management screen; a visible focus ring; a logical focus order. A test walks every screen by keyboard.
 - **Screen readers.** Management screens, the timing tower and the radio log are DOM text with labels, so a screen reader can read them. **The 3D race view cannot be made fully accessible in version 1**, and we say so on the store page rather than imply otherwise [D].
 - **Photosensitivity.** The race start lights and any flash effects stay under the flash threshold [K, to verify].
+- **UI packs can break accessibility.** The shipped base layout and theme pass every accessibility test in section 12; a pack's author owns the result. A **Reset UI** button on the title screen and in settings restores the base pack, and safe mode starts with no packs (section 8.9).
 
 ## 7. Saves [owner decided the core; the rest D]
 
@@ -226,25 +234,79 @@ Size budget: a save after ten seasons stays under about 5 MB compressed [D]. Per
 - No video replays. A **race replay** is the seed plus the player's decisions plus a checkpoint every few laps. It is exact on the same build and engine (section 7.3).
 - The new-career screen shows the seed as a short code. A **challenge code** is the seed plus the team plus the build. There are no leaderboards, because there is no backend.
 
-## 8. Modding and data openness [D]
+## 8. Modding [owner: extensive; design D]
 
-### 8.1 Position
-Everything in the game is fictional and we ship no real names. We do not stop players making data packs for their own copy, and we do not host or distribute them in version 1 (no Workshop). Whether a pack with real names is lawful is the pack author's matter, and the terms say so [K; a lawyer reads the terms in slice 9].
+### 8.1 What the owner asked for
+At 17:11 on 5 Dec the owner answered the modding item with yes and added that **modding should be extensive: players should be able to rename teams, import livery skins, change UI screens and so on.** That replaces the narrower "data packs only" plan of v1. The design below keeps the safety rules (no loading from the network, no hidden code) and opens everything that can be data.
 
-### 8.2 What is open in version 1
-- **Data files are readable JSON** (owner, batch 1 item 15). Era bundles, tracks, name lists, livery colours, sponsor lists, the calendar and the glossary strings sit in a `data/` tree.
-- **Data packs.** A folder (desktop) or a dropped file (browser) overrides items by id. The pack goes through the same validation as our own data (`validate-data`), and errors appear in plain words with the file and the field.
-- **Open and cosmetic:** names, colours, liveries, calendar, track files (with the track conversion tool documented), sponsor and media-outlet lists, strings.
-- **Open but marked:** physics and balance constants can be read and edited. A save made with edited rules is labelled **Modified rules** in the career summary. The label does not change anything else.
-- **Not open:** code. No scripts, no plug-ins in version 1. A script could break determinism, read or write what it should not, or call the network.
-- **No in-game editor.** Football Manager sells one as a paid add-on and the add-on's reviews are overwhelmingly negative [S]; editing a live save would also undo the information model and the "AI never cheats" promise. A developer-only sandbox editor for the owner stays outside the game.
-- **Steam Workshop** is a post-launch candidate; Football Manager uses it for tactics and for league and data updates [S].
+### 8.2 Position and real names
+Everything we ship is fictional and we ship no real names. Players may make packs for their own copy; **we do not ship, host or promote packs with real names**, we do not mention them on the store page, and the terms put responsibility for a pack on its author [K; a lawyer reads this in slice 9, section 10.10]. If Steam Workshop is added (section 8.11), a takedown process for infringing items comes with it.
 
-### 8.3 Safety of packs [D]
-Packs are data only. Strings are plain text and always escaped on display. A pack cannot fetch anything. Images come from the pack folder with a size limit. The loader parses in a worker with limits on file size and depth. A pack that fails validation is not loaded.
+### 8.3 Four tiers
+| Tier | A pack can change | Version 1? |
+|---|---|---|
+| **1 Data** | Names of teams, drivers, staff, media outlets, sponsors and circuits; short names and codes; colours; nationalities and flags; the calendar; **track packs** (our track format, checked by the same validator); the frozen cast (replaced by id); strings, which makes **language packs** possible; glossary text. Rule data (era constants, the penalty table, points, tyre curves) is readable and editable, and the pack is flagged `affectsRules` | Yes |
+| **2 Assets** | **Livery skins**, helmets, overalls and pit-crew kit, team logos, driver portraits, sponsor logos, flags, icons, backgrounds, sound effects, music and fonts | Yes |
+| **3 UI** | Theme tokens (colours, fonts, spacing, radii, density), **screen layouts** (which cards appear on a screen, their order, size and columns), navigation order, labels and icons, **extra screens built from the existing cards**, and an optional style sheet limited to documented hooks | Yes |
+| **4 Scripts** | New logic: cards with new calculations, new events, AI changes | **No.** The first step after launch, in a sandbox (batch 12, item 1) |
 
-### 8.4 Market note
-Motorsport Manager 2 promises full mod support from day one (doc 08). We will not match that in version 1. Data packs and readable files give the customisation players expect, at a cost we can carry.
+### 8.4 Packs: how they combine
+- A pack is a folder or a `.tppack` zip with a `pack.json`: id, name, version, author, licence, the `gameApi` and `uiApi` ranges it supports, dependencies, `affectsRules`, and a note on real names if the author used them.
+- **Layered overrides by id and slot.** Two packs that touch different things do not clash. When two touch the same id, the later one in the **load order** wins and the **mod manager lists the conflict**, as a replace-the-file scheme cannot (section 2.6).
+- **Cosmetic packs** (names, art, sound, UI) can be switched on and off at any time without touching a career, because a save stores ids, not pack content. **Rule packs** are bound to the career at its start.
+- A save records the pack list and hashes (section 7.5). A missing cosmetic pack falls back to the base content with a notice; a missing rule pack stops the load with a clear message.
+- Validation is the same code as ours (`validate-data`), with plain-language errors naming the file and the field. A pack that fails is not loaded.
+
+### 8.5 Rename anything
+Every entity has an id and the UI shows the pack's name for it. **Stored text never holds a literal name**: news, history, radio logs and press stories store tokens such as the id of a team, and fill the name at display time. Renaming a team halfway through a career therefore updates the old news too. Names are plain text, with a length limit, and are escaped on display.
+
+### 8.6 Livery skins and other art
+- The mod kit (section 8.10) publishes the **car texture template**: the unwrapped layout of the car with guides for the 23 sponsor spots (doc 15) and the safe areas.
+- A skin is a base layer. **By default the game still draws sponsor decals on top, in their spots** (`sponsorMode: game`), so the sponsor system and the decal board work. A skin can set `sponsorMode: baked` when it carries its own logos; the game then does not draw decals on that car, and the sponsor deals pay exactly as before, because exposure is a rule, not a picture.
+- A pack gives each team's two UI colours explicitly, so the interface does not guess from the picture. The UI never relies on livery colour alone (section 6).
+- Slots and limits (starting values [D]):
+
+| Slot | Format | Default size | Limit |
+|---|---|---|---|
+| Car livery (per team) | PNG or WebP | 2048 by 2048 | 4096 by 4096, 8 MB |
+| Helmet, overalls, pit crew (per team or driver) | PNG or WebP | 1024 by 1024 | 2048 by 2048, 4 MB |
+| Team logo, sponsor logo, flag | PNG or WebP | 512 by 512 | 1024 by 1024, 1 MB |
+| Driver and staff portrait | PNG, WebP or JPEG | 512 by 512 | 1024 by 1024, 1 MB |
+| UI icon set | PNG or WebP | 64 and 128 | 256, 4 MB per set |
+| Background | PNG, WebP or JPEG | 1920 by 1080 | 2560 by 1440, 4 MB |
+| Sound effect | Ogg, WAV | | 10 seconds, 2 MB |
+| Music track | Ogg | | 10 MB |
+| Font | WOFF2 | | 2 MB, with a licence field |
+
+- **No SVG and no embedded scripts or active content.** Images are decoded in a worker; a file that does not decode, or has the wrong dimensions, is rejected with the reason.
+- **Texture budget.** Twenty livery textures at 2048 by 2048 are large in GPU memory. The renderer shrinks car textures by the quality setting and the camera distance: the player's cars at full size, the rest smaller; the budget is a placeholder to measure in the slice 2 benchmark (section 9.2).
+
+### 8.7 UI packs: screens as data
+- **Engineering rule from slice 5 [D]:** every management screen is a **layout in data** that places registered **cards** (a card has a stable id, its inputs and its sizes). The shipped layout is itself the first pack, the **base pack**. The same mechanism gives us the compact and comfortable densities and the 200% text scale.
+- A UI pack can reorder, hide, resize and regroup cards; build new screens from existing cards (a "race director's dashboard" with the cards the player likes); change navigation order, labels and icons; change theme tokens; add backgrounds; and supply an **optional style sheet** that may use only the documented hooks (the theme variables and `data-ui` attributes). It cannot change what a card calculates (that is tier 4).
+- **The core keeps a list of required surfaces**: decision cards with deadlines, the board's warnings, contract expiry notices and save and quit. A layout cannot hide them; it can move them.
+- **A stable interface number, `uiApi`.** Card ids and the theme variables are versioned. A pack that supports another `uiApi` is refused with a plain message, or runs in a compatibility mapping when we provide one. This is the lesson of the Football Manager engine change (section 2.6).
+- **Security.** The pages run under a strict Content Security Policy: scripts only from the game, images and fonts only from the game and the pack's own blobs, no connections to anywhere else [S, K; a test proves it]. A style sheet with `@import` or an outside `url()` is rejected by the validator and would be blocked by the policy anyway. Tauri sets the same policy for the desktop app [K, to verify].
+
+### 8.8 The Customise screen: no files needed
+For most players the file route is too much. A **Customise** screen, at the start of a career and in settings, lets a player: rename any team, driver or staff member; set team colours; **import a livery image** against the template with a live preview on the car; pick helmets; choose a theme and a layout preset; and **export the result as a pack** to share. It writes a local pack called "My changes", which the mod manager shows like any other and which can be reset. Motorsport Manager sold the team-name, colour and livery customisation as a paid add-on (section 2.6); here it is part of the game.
+
+### 8.9 Mod manager and safe mode
+A **mod manager** screen: installed packs with their tier, enabled state, load order, conflicts, validation errors, a before and after preview for UI packs, and the real-names flag. **Safe mode** is a button on the title screen that starts with no packs, so a broken UI pack cannot lock a player out of the game. A pack that fails to load three times is disabled automatically.
+
+### 8.10 The mod kit
+We publish a **mod kit**: JSON schemas for every data file, the car and helmet templates, an example pack for each tier, the validator as a command-line tool, a packer for `.tppack` files, and a written guide. It is the same validator and schema files the game uses. The kit's schemas, templates and validator are released under a permissive licence so modders can build on them; the game itself stays all rights reserved [D; batch 12, item 4; the lawyer checks it]. Modders need a text editor and an image editor, not an engine.
+
+### 8.11 Steam Workshop
+Workshop needs the `ISteamUGC` interface in the game, a Steamworks setting, and an upload tool for authors, and Valve staff approve some content [S]. The Rust Steamworks binding is untested inside Tauri (section 2.5). Plan: **file-based packs and the mod manager at launch; Workshop at launch if the slice 9 spike passes and the lawyer's read clears the moderation and takedown terms, otherwise in the first update** (batch 12, item 3). It is not counted in the plan table below (about +1.0 session if added).
+
+### 8.12 What stays out
+- **A live-save editor.** Editing a running career would undo the information model and the "AI never cheats" promise. The Customise screen changes names, colours and art, never numbers.
+- **Code in packs** in version 1 (tier 4).
+- **Rule edits in a running career.** Rule packs are bound at the start and label the save **Modified rules**; nothing else about that save is treated differently.
+
+### 8.13 Market note
+Motorsport Manager 2 promises full mod support from day one (doc 08). With tiers 1 to 3, a free Customise screen and a kit that needs no engine, we match that on data, art and UI and leave scripts for after launch.
 
 ## 9. Platforms and performance [D]
 
@@ -260,6 +322,7 @@ Motorsport Manager 2 promises full mod support from day one (doc 08). We will no
 - Strategy Monte Carlo (P10, P50, P90, doc 17 section 12) returns in under two seconds.
 - A weekly world step finishes in under 200 ms; an autosave in under one second without a dropped frame.
 - Memory under 1 GB for the tab.
+- Livery and other pack textures: at most about 256 MB of GPU memory with 20 cars and the player's cars at full size [D, to measure]; a pack's images load lazily and shrink by the quality setting.
 
 ### 9.3 Three engines
 The sim code is the same everywhere. Rendering, WebGL and timing differ by webview (section 2.5). Risks and what we do:
@@ -278,7 +341,7 @@ Browser: a new build loads on the next visit and the save migrations run. Steam:
 ### 10.1 Price and monetisation
 - **One premium price, one time.** No microtransactions, no ads, no loot, no season pass (owner, batch 1 item 15).
 - **No paid add-on at launch.** If the game sells, the natural first expansion is **era 3** (the 2026-style formula, in the parking lot): a real new rule set, a new data bundle and new content, not a skin.
-- **Price band:** about $20 to $30 USD with regional pricing, to be fixed at the store-page stage after reading the comparables again. The only comparable price found is F1 Manager 2024 at $34.99 with deep sales (section 2.4); the new Motorsport Manager's price was not found. A solo project with no licence and a smaller scope sits below the licensed game [D, a judgement, not a fact].
+- **Price: $20 USD base price, with regional pricing** [owner, 5 Dec 17:11, replacing the $20 to $30 band proposed in v1]. For comparison, F1 Manager 2024 was listed at $34.99 in the pages read, with deep sales (section 2.4); a solo project without a licence and with a smaller scope sits below it. Revisit only if the scope grows a lot.
 - Stores discount; plan for a launch discount and 50 to 70% sales later.
 
 ### 10.2 Distribution [D]
@@ -333,16 +396,21 @@ One lawyer's read before any public release, covering: the name, the end-user li
 | Information components: band bars, confidence words, three-level cards, units, "as of" stamps | 4, 5 | 1.0 to 1.5 |
 | Accessibility pass: text scale, themes, reduced motion, keyboard traversal, remapping, colour-blind palette and its test, labels for DOM screens | 8 | 1.0 to 1.5 |
 | Save system: IndexedDB, versions and migrations, export and import, persistent storage, quota, suspend, keyed draws | 2b, 3, 9 | 1.5 to 2.0 |
-| Data packs: loader, validation reuse, pack manager | 8, 9 | 0.5 to 1.0 |
+| **Mod core:** pack loader, manifest, layering by id, load order and conflicts, safe mode, hashes in saves, the mod manager screen, stored text as tokens | 5, 9 | 1.0 to 1.3 |
+| **Asset packs:** image and sound slots with validation, the livery skin path into the livery texture build and the decal board, templates | 8 | 0.7 to 1.0 |
+| **UI as data:** the card registry, layout schema, theme tokens, style-sheet hooks, the strict policy, `uiApi` versioning, the base pack (the extra over building the UI directly) | 5 | 1.0 to 1.5 |
+| **Customise screen:** rename, colours, livery import with preview, helmets, export as a pack, reset | 8 | 0.5 to 0.8 |
+| **Mod kit:** schemas, templates, example packs per tier, the guide, the validator command and the packer | 9 | 0.7 to 1.0 |
+| Track packs: import through the track validator | 9 | 0.2 to 0.3 |
 | Determinism tests: cast golden hash, serialise and resume mid-race, reload and keyed draws | 2, 3 | 0.5 |
 | Desktop extras: WebKit test matrix, Steam Cloud and Steamworks spike, signing and notarization, updater decision | 9 | 1.0 |
 | Demo build (first season) and its itch.io embed test | 9 | 0.5 |
 | Store pages, IARC, name clearance, third-party licence list, lawyer's read (mostly the owner's time and money) | 8, 9 | 0.5 |
-| **Total** | | about 8.0 to 10.5, of which about 3 was already in the plan (slice 8's onboarding and accessibility, slice 9's saves on disk and release prep) |
+| **Total** | | about 11.6 to 15.4, of which about 3 was already in the plan (slice 8's onboarding and accessibility, slice 9's saves on disk and release prep) |
 
-Net new work is about **+5 to +7.5 sessions** (midpoint about +6). The release candidate estimate becomes about **68 to 86.5 sessions** (was 63 to 79), or about 11.3 to 14.4 weeks at six sessions a week. These sizes stay placeholders until the freeze.
+Net new work is about **+8.5 to +12.5 sessions** (v1 said +5 to +7.5; the extensive-modding answer adds about +3.6 to +4.9, mostly UI as data, the asset path, the Customise screen and the kit). The release candidate estimate becomes about **71.5 to 91.5 sessions** (was 63 to 79 before round 6), or about 12 to 15 weeks at six sessions a week. These sizes stay placeholders until the freeze. Steam Workshop at launch would add about 1.0 more.
 
-If the plan has to shrink, **the first cuts are**, in order: the demo build (use a link to the full browser build under a playtest banner), data packs beyond names and colours, the briefing library screen, the season-start archive autosaves, the race replay file, the colour-blind script (test by eye), the compact layout, and the "modified rules" label.
+If the plan has to shrink, **the first cuts are**, in order: Steam Workshop (file packs only), the optional style sheet (keep theme tokens and layouts), music and font slots, track packs, the demo build (use a link to the full browser build under a playtest banner), the briefing library screen, the season-start archive autosaves, the race replay file, the colour-blind script (test by eye), the compact layout, and the "modified rules" label. **Not on the cut list:** stored text as tokens and the card registry, because both are far dearer to add after slice 5 than before.
 
 ## 12. Tests (design) [D]
 1. **Save round trip:** save, load, compare the full state for equality, in the browser store and the file store.
@@ -360,22 +428,43 @@ If the plan has to shrink, **the first cuts are**, in order: the demo build (use
 13. **Keyboard traversal:** every screen is reachable and operable with the keyboard, with a visible focus.
 14. **Briefings:** each briefing fires once, can be dismissed, appears in the library, and is off when the player chose "I know this genre" or "Skip everything".
 15. **Glossary coverage:** every glossary key used in the strings has an entry and every entry is used.
+16. **Layering:** two packs touching different ids both apply; two touching one id apply by load order and the manager reports the conflict.
+17. **Safe mode and auto-disable:** safe mode starts with no packs; a pack that fails three loads is disabled.
+18. **Rename mid-career:** after renaming a team, a driver and a sponsor, every screen, the news history and the radio log show the new names.
+19. **Cosmetic versus rule packs:** toggling a cosmetic pack changes no simulation hash; a rule pack is recorded in the save and refuses a mismatched load with a clear message.
+20. **Pack security:** a pack with an outside `url()`, an `@import`, an SVG, a script string or a huge image produces no network request and no script run, and is rejected or escaped with a plain-language error.
+21. **Skins:** a livery skin renders on all car views; `sponsorMode: game` shows decals in the 23 spots and `baked` does not; sponsor payments are identical in both.
+22. **`uiApi`:** a pack for another interface number is refused with a message; the base pack passes every test in this section.
+23. **Required surfaces:** a layout that tries to hide a decision card, a board warning or a contract notice still shows it.
 
-## 13. Decisions (batch 11, open)
+## 13. Decisions
 
-1. **Onboarding.** A first-run choice of Learn as you go (recommended), I know this genre, or Skip everything. In the guided path every hat except race day starts at Delegate and the chief of staff offers the hats one by one; briefings of at most about 40 words with a library; "Explain this" on every number; a glossary; no forced tutorial level; the prologue is a normal first weekend. **Recommended: yes.**
-2. **Challenge and assists.** Keep no difficulty selector. The challenge label (Contender, Midfield, Underdog, Backmarker, Founder), board patience, delegation, and **assists that change timing only** (auto-pause on cards, race speed, card deadline length, reminders). Nothing about outcomes changes and careers are not marked. **Recommended: yes.**
-3. **Information and language.** The eleven rules of section 5.1: estimates with bands and confidence words, three levels of detail, "as of" stamps, no false precision, one glossary; English with British spelling; keyed strings from the first screen so localisation stays possible. **Recommended: yes.**
-4. **Accessibility.** Meet the Basic tier as mapped in section 6 (text scale 80 to 200%, high-contrast theme, reduced motion, colour never alone, a tested colour-blind-safe palette, remappable keys, volume sliders, keyboard-only play); screen-reader support for the management screens and the timing tower and radio log, and an honest note that the 3D race view is not accessible in version 1. **Recommended: yes.**
-5. **Saves and cloud saves.** Full-state saves; three rolling autosaves plus a kept archive at each season start plus unlimited manual saves; suspend mid-session; export and import of a save file with a persistent-storage request at the first manual save; reload does not re-roll luck (keyed draws); exact on the same build and engine, cross-engine replays not promised, the cast generator exact everywhere; Steam Auto-Cloud for Steam, and no server of our own. **Recommended: yes.**
-6. **Modding.** Readable data files and **data packs** (names, colours, liveries, calendar, tracks, sponsors, strings) validated on load; constants editable but the save is labelled Modified rules; no code mods; no in-game editor; no Workshop at launch. **Recommended: yes.**
-7. **Platforms.** Desktop browsers with mouse and keyboard; Tauri on Windows first, macOS and Linux when a WebKit test pass exists; no phones, tablets or controllers in version 1; Steam Deck aimed at Playable; no backend, no accounts, no telemetry, offline after the first load; a local playtest log the player can export. **Recommended: yes.**
-8. **Distribution.** A free browser demo of the first season (with demo saves importing into the full game); the full game as desktop builds on Steam and itch.io; no DRM beyond the stores'. **Recommended: yes.**
-9. **Price and monetisation.** One premium price in a band of about $20 to $30 with regional pricing, fixed at the store-page stage; no microtransactions, ads or loot; no paid add-on at launch, with era 3 as the first paid expansion if the game sells. **Recommended: yes.**
-10. **Name and licence.** Keep "Team Principal" as the working title and run the clearance process of section 10.5 at the end of slice 8, avoiding F1, Formula 1, Formula One and other games' names; all rights reserved until the first public release; the repository stays private until a release candidate; a third-party licence list with a check; a data provenance table; a credits and sources screen; one lawyer's read in slice 9. **Recommended: yes.**
-11. **Age rating and content.** Use the IARC questionnaire through Steam; injuries as text only and no deaths modelled in version 1; no gambling, tobacco or alcohol sponsors (already doc 15). **Recommended: yes.**
+### Batch 11 (answered 5 Dec 2026, 17:11)
 
-**Owner-side items, not design decisions:** who sells the game and from which country (section 10.4); a copy of `three.module.min.js` or allowing package installs before slice 2; the slice 0 frame-rate reading from your device; whether era 1 keeps the default of one mandatory rookie FP1 per car.
+| # | Decision | Answer |
+|---|---|---|
+| 1 | Onboarding: Learn as you go, hats handed over by delegation, briefings, "Explain this", a glossary, the prologue is a normal first weekend | Yes |
+| 2 | Challenge: no selector, the challenge label, board patience, delegation, and timing-only assists | Yes |
+| 3 | Information and language: bands and confidence words, three levels of detail, "as of" stamps, British English, keyed strings | Yes |
+| 4 | Accessibility against the Basic tier, a tested colour-blind-safe palette, an honest note on the 3D race view | Yes |
+| 5 | Saves: full-state, rolling autosaves plus a season archive, suspend, export and import, keyed draws, Steam Auto-Cloud, no server | Yes |
+| 6 | Modding: readable data files and data packs, no code mods, no in-game editor, no Workshop at launch | Yes, **and widened by item 12** |
+| 7 | Platforms: desktop browsers with mouse and keyboard, Tauri on Windows first, no backend or telemetry, Steam Deck aimed at Playable | Yes |
+| 8 | Distribution: a free first-season browser demo, the full game on Steam and itch.io | Yes |
+| 9 | Price: one premium price in a $20 to $30 band | **"$20"**: recorded as a $20 USD base price with regional pricing |
+| 10 | Name and licence: working title with a clearance at the end of slice 8, all rights reserved, private repository, provenance table, one lawyer's read | Yes |
+| 11 | Age rating through IARC, injuries as text only | Yes |
+| 12 | (Owner's addition) "The modding aspect should be extensive: players should be able to rename teams, import livery skins, change UI screens and etc" | **New: section 8 redesigned** |
+
+### Batch 12 (open): questions raised by the batch 11 answers
+
+1. **Modding tiers.** Tiers 1 to 3 at launch (data packs, asset packs with livery skins, and UI packs with themes, screen layouts and extra screens built from existing cards), and **scripts (tier 4) after launch** in a sandbox with a restricted interface, as the first modding step once the game has shipped. Scripts are left out of version 1 because a script from a stranger can read saves, call the network and break determinism, and a sandbox is a project of its own. **Recommended: yes.** If you want scripts at launch, say so and I will size the sandbox (about +2 to +3 sessions) before the freeze.
+2. **The Customise screen.** A free in-game screen where a player renames teams, drivers and staff, sets colours, imports a livery image with a live preview, picks helmets and a layout preset, and exports the result as a pack, with no files to edit (section 8.8). **Recommended: yes.**
+3. **Steam Workshop.** At launch if the slice 9 spike passes and the lawyer's read clears moderation and takedown terms; otherwise in the first update. File-based packs and the mod manager ship either way (section 8.11). **Recommended: yes.**
+4. **Mod kit and real names.** We publish the kit (schemas, templates, validator, example packs, guide) under a permissive licence while the game stays all rights reserved; we neither ship, host nor promote real-name packs, and the terms put responsibility on pack authors, with a takedown route if Workshop is used. **Recommended: yes.**
+5. **UI as data from slice 5.** Every management screen is built from a card registry and a layout file, the shipped layout is the base pack, stored text holds tokens not names, and a short list of required surfaces (decision cards, board warnings, contract notices) can be moved but not hidden. This is an engineering rule that costs about 1.0 to 1.5 sessions in slice 5 and is far dearer to add later. **Recommended: yes.**
+
+**Owner-side items, not design decisions:** who sells the game and from which country (section 10.4); `three.module.min.js` or package installs before slice 2; the slice 0 frame-rate reading from your device; whether era 1 keeps the default of one mandatory rookie FP1 per car.
 
 ## 14. Risks
 
@@ -390,6 +479,11 @@ If the plan has to shrink, **the first cuts are**, in order: the demo build (use
 | The data licence for constants is unverified | Could block a commercial release | Provenance table, ship constants not data, replace doubtful ones, a lawyer's read |
 | Motorsport Manager 2 arrives in 2027 with mod support | Same audience, bigger mod promise | Our difference is the physics link and the attention model (doc 08); readable data and packs cover the basics |
 | No telemetry means thin playtest signal | We cannot see how strangers play | A local log players can export; watch testers in person; small, structured playtests |
+| Modding scope grows without limit ("and etc") | Extensive modding is the dearest item in this doc and a trap for the plan | Tiers 1 to 3 only, scripts after launch, the cut list in section 11, the kit instead of engine integration |
+| UI mods break after patches, or hide what the player must see | Players lose trust in updates; accessibility and safety fail | `uiApi` versioning, layered overrides, required surfaces, Reset UI and safe mode |
+| Imported images and fonts are a security and memory risk | A bad file could crash the game or exhaust GPU memory | Decode in a worker, size and format limits, no SVG, a strict policy, a texture budget by quality |
+| Real-name packs and Workshop takedowns | A pack with real names may attract a claim against us or a platform complaint | We ship, host and promote none; terms put responsibility on authors; a takedown route; a lawyer's read |
+| Stored text with literal names would break renaming | Renaming would leave the old names in news and history | Tokens for entities in all stored text, with a test |
 | Steam's and the stores' rules change | Fees, rating rules and verification criteria move | Re-read the Steamworks pages at the start of slice 9 |
 
 ## 15. Sources
@@ -405,4 +499,8 @@ If the plan has to shrink, **the first cuts are**, in order: the demo build (use
 - Comparables: SteamDB and Steambase pages for F1 Manager 2024 (price history, features, Steam Deck status); the Steam store pages for the Football Manager In-Game Editor; a Steam Workshop article for Football Manager 27 (allthings.how). Prices change; see the date above.
 - Docs 01, 02, 03, 05, 06, 07, 08, 12, 13, 14, 15 and 17 for the decisions this doc builds on.
 
-**Second-read list before release:** Steamworks release checklist and review timing; Steam Deck Verified with Steam Input mouse emulation; the PEGI criteria expansion in full; WCAG contrast, target-size and flash thresholds; ECMAScript maths-function wording and the real cross-engine behaviour (a WebKit test); the CompressionStream and file-picker support tables; the itch.io iframe storage behaviour; the full Crusader Kings III tutorial article; trademark databases for the name shortlist.
+- Modding in comparable games: ModDB's report on Motorsport Manager's Steam Workshop support (https://www.moddb.com/games/motorsport-manager/news/mod-support-comes-to-motorspot-manager), a Steam discussion and Workshop comment threads for the Motorsport Manager mods, and the Steam page of its "Create Your Own Team" add-on; Football Manager skinning guides and base-skin pages (fmscout.com and community guides), the FM Skin Builder documentation (https://docs-fm-skin-builder.pages.dev/) and Operation Sports on the FM26 engine change. Read as excerpts.
+- Content Security Policy: MDN (https://developer.mozilla.org/docs/Web/Security/CSP) and Chrome's CSP guide (https://developer.chrome.com/docs/privacy-security/csp).
+- Steam Workshop: the Steamworks Workshop overview and implementation guide (https://partner.steamgames.com/doc/features/workshop and https://partner.steamgames.com/doc/features/workshop/implementation) and Steam Support's note on moderation of user content (https://help.steampowered.com/en/wizard/HelpWithUGCSubmission).
+
+**Second-read list before release:** Steamworks release checklist and review timing; Steam Deck Verified with Steam Input mouse emulation; the PEGI criteria expansion in full; WCAG contrast, target-size and flash thresholds; ECMAScript maths-function wording and the real cross-engine behaviour (a WebKit test); the CompressionStream and file-picker support tables; the itch.io iframe storage behaviour; the full Crusader Kings III tutorial article; whether Tauri's configuration can apply the same strict policy to the desktop app; the Steamworks UGC terms on moderation and takedowns; trademark databases for the name shortlist.

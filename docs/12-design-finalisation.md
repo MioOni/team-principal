@@ -57,7 +57,7 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
 | Car development and power units (round 4, 5 Dec) | Twelve areas with spec levels, projects with true and predicted gains, aero testing allowance (flat in era 1, sliding scale in era 2), correlation breaks and verdicts, five facilities of one to five stars, four makers (a fifth possible in era 2, and your own power-unit programme) with contracts and an integration level, element mileage, allocations and grid penalties (`16`) | About +6 net, counted in the estimate below |
 
-The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1: onboarding, information components, accessibility, the save system, data packs, determinism tests, desktop extras, the demo build and store preparation) adds about **+6 net** (range +5 to +7.5), which makes it about **68 to 86.5 sessions**. At 6 sessions a week that is about 11.3-14.4 weeks. These are placeholders until the freeze.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1.1: onboarding, information components, accessibility, the save system, extensive modding with UI as data, asset packs, the Customise screen and the mod kit, determinism tests, desktop extras, the demo build and store preparation) adds about **+10.5 net** (range +8.5 to +12.5), which makes it about **71.5 to 91.5 sessions**. At 6 sessions a week that is about 12-15 weeks. These are placeholders until the freeze.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -197,25 +197,34 @@ Round 5 (doc 17) now has no open questions.
 | 1 | Steward panel: 16 named stewards (5 chairs, 7 members, 4 driver stewards) in the fixed cast, four per race chosen by a seeded rotation, hidden strictness, harshness, consistency, speed and openness, a vote decides, clear cases are the same under every panel, no bias towards any team or driver, the player sees names, record and reputation in words | Yes |
 | 2 | Radio voices: version 1 has text with radio sound effects and an optional read-aloud with the system voice (off by default); a bundled neural voice pack is a post-launch candidate after a listening test and a licence check; recorded actors not planned; real team radio never used | Yes |
 
-## 6i. Batch 11: round 6 decisions (open)
+## 6i. Batch 11: round 6 decisions (answered 5 Dec 2026, 17:11)
 
-Doc 18 v1 is written. Each item has a recommended answer; "yes" takes it. Full text is in `18-experience-and-business-design.md` section 13.
+Items 1 to 8, 10 and 11 were answered "yes". Item 9 came back as "$20". The owner added item 12. Full text is in `18-experience-and-business-design.md` section 13.
+
+| # | Decision | Answer |
+|---|---|---|
+| 1 | Onboarding: Learn as you go, I know this genre, or Skip everything; every hat except race day starts at Delegate and the chief of staff offers them one by one; briefings with a library; "Explain this"; a glossary; the prologue is a normal first weekend | Yes |
+| 2 | Challenge: no selector; the challenge label, board patience, delegation; **assists that change timing only** | Yes |
+| 3 | Information and language: bands and confidence words, three levels of detail, "as of" stamps, one glossary; British English; keyed strings | Yes |
+| 4 | Accessibility against the Basic tier, a tested colour-blind-safe palette; the 3D race view is not accessible in version 1 and we say so | Yes |
+| 5 | Saves: full-state; three rolling autosaves, a season archive, manual; suspend; export and import; reload does not re-roll luck; Steam Auto-Cloud; no server | Yes |
+| 6 | Modding: data packs, no code mods, no in-game editor, no Workshop at launch | Yes, widened by item 12 |
+| 7 | Platforms: desktop browsers with mouse and keyboard; Tauri on Windows first; no backend, accounts or telemetry; Steam Deck aimed at Playable | Yes |
+| 8 | A free browser demo of the first season; the full game on Steam and itch.io | Yes |
+| 9 | Price: one premium price, about $20 to $30 | **"$20"**: a $20 USD base price with regional pricing |
+| 10 | Name and licence: working title with a clearance at the end of slice 8; all rights reserved; private repository; provenance table; one lawyer's read | Yes |
+| 11 | Age rating through IARC; injuries as text only, no deaths | Yes |
+| 12 | Owner's addition: "the modding aspect should be extensive: players should be able to rename teams, import livery skins, change UI screens and etc" | Section 8 of doc 18 redesigned in v1.1 |
+
+## 6j. Batch 12: questions raised by the batch 11 answers (open)
 
 | # | Decision | Recommended |
 |---|---|---|
-| 1 | Onboarding: Learn as you go, I know this genre, or Skip everything; in the guided path every hat except race day starts at Delegate and the chief of staff offers the hats one by one; briefings of about 40 words with a library; "Explain this" on every number; a glossary; the prologue is a normal first weekend | Yes |
-| 2 | Challenge: no selector; the challenge label, board patience and delegation; **assists that change timing only** (auto-pause on cards, race speed, deadline length, reminders) | Yes |
-| 3 | Information and language: estimates with bands and confidence words, three levels of detail, "as of" stamps, one glossary; English with British spelling; keyed strings from the first screen | Yes |
-| 4 | Accessibility: meet the Basic tier (text scale, high contrast, reduced motion, colour never alone with a tested colour-blind-safe palette, remappable keys, volume sliders, keyboard-only play); screen-reader support for management screens; the 3D race view is not accessible in version 1 and we say so | Yes |
-| 5 | Saves: full-state saves; three rolling autosaves plus a kept archive each season plus manual; suspend mid-session; export and import of a save file; reload does not re-roll luck; exact on the same build and engine, not promised across engines; Steam Auto-Cloud and no server of our own | Yes |
-| 6 | Modding: readable data files and data packs; edited constants label the save Modified rules; no code mods, no in-game editor, no Workshop at launch | Yes |
-| 7 | Platforms: desktop browsers with mouse and keyboard; Tauri on Windows first; no phones, tablets or controllers in version 1; Steam Deck aimed at Playable; no backend, accounts or telemetry; offline after the first load | Yes |
-| 8 | Distribution: a free browser demo of the first season (demo saves import into the full game); the full game as desktop builds on Steam and itch.io; no DRM beyond the stores' | Yes |
-| 9 | Price: one premium price, about $20 to $30 with regional pricing, fixed at the store-page stage; no microtransactions, ads or loot; no add-on at launch, era 3 as the first paid expansion | Yes |
-| 10 | Name and licence: keep the working title and run a clearance shortlist at the end of slice 8; all rights reserved; repository private until a release candidate; a third-party licence list; a data provenance table; a credits screen; one lawyer's read in slice 9 | Yes |
-| 11 | Age rating and content: IARC through Steam; injuries as text only, no deaths modelled in version 1 | Yes |
-
-Owner-side items that are not design decisions: who sells the game and from which country (doc 18 section 10.4); `three.module.min.js` or package installs before slice 2; the slice 0 frame-rate reading.
+| 1 | Modding tiers: data, assets (with livery skins) and UI packs at launch; **scripts after launch** in a sandbox (if you want scripts at launch, about +2 to +3 sessions for the sandbox) | Yes |
+| 2 | A free Customise screen: rename teams, drivers and staff, set colours, import a livery with a live preview, pick helmets and a layout preset, export as a pack | Yes |
+| 3 | Steam Workshop at launch if the slice 9 spike passes and the lawyer's read clears moderation and takedown terms; otherwise the first update | Yes |
+| 4 | A mod kit (schemas, templates, validator, example packs, guide) under a permissive licence while the game stays all rights reserved; we neither ship, host nor promote real-name packs and the terms put responsibility on authors | Yes |
+| 5 | UI as data from slice 5: a card registry and layout files, the shipped layout is the base pack, stored text holds tokens not names, and a short list of required surfaces can be moved but not hidden (about 1.0 to 1.5 sessions in slice 5) | Yes |
 
 ## 7. Design rounds, then the freeze
 
@@ -226,7 +235,7 @@ Owner-side items that are not design decisions: who sells the game and from whic
 | 3 | 15 Money and sponsors (**draft v2, 5 Dec**: `15-money-and-sponsors-design.md`) | Revenue, prize money, sponsors and car decals, costs, buy-outs, the era 2 cost cap |
 | 4 | 16 Car development and power units (**draft v3, 5 Dec**: `16-car-development-power-units-design.md`) | Twelve development areas, project pipeline, tunnel and CFD allowance in both eras, correlation and verdicts, star facilities, four makers and a possible fifth, your own power unit, supply contracts, elements, mileage and penalties |
 | 5 | 17 Race weekend (**draft v1.2, 5 Dec; no open questions**: `17-race-weekend-design.md`) | Qualifying run plans, the start, safety car, VSC and red flag, stewards and penalties, the layered rain model, team orders, radio, "why am I slow?", race-day decision cards |
-| 6 | 18 Experience and business (**draft v1, 5 Dec; batch 11 open**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, data packs, platforms and performance budget, price, distribution and demo, name, licence, data licence, age rating |
+| 6 | 18 Experience and business (**draft v1.1, 5 Dec; batch 11 answered, batch 12 open**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, extensive modding (data, assets, UI as data), platforms and performance budget, a $20 price, distribution and demo, name, licence, data licence, age rating |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 
