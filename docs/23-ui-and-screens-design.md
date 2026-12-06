@@ -247,7 +247,7 @@ A **layout file** places cards on the grid by id, size and group; a **token file
 
 ## 13. Scope, and batch 18
 
-**Cost.** The wireframes cost no build. The shell, the evidence drawer, the command palette and the calendar screen are in slice 5 and the prototype's P7 (0.7 to 0.9 session); what the review changes is a drawer and a palette that were not specified before, and a calendar screen of its own. I put that at about **+0.3 to +0.5 net** [D], not added to the total in doc 12 until batch 18 is answered. The 3D car screen adds about **+0.4 to +0.7** [D] (a Three.js viewer with a hand-written orbit camera, the parts-kit car at close-up detail, spot picking and the clean-livery switch), and the track marks in doc 20 section 4.5 add about **+0.2 to +0.3** [D], and the code-built car body (item 12) adds about **+0.7 to +1.2** [D], so batch 18 comes to about **+1.6 to +2.7**.
+**Cost.** The wireframes cost no build. The shell, the evidence drawer, the command palette and the calendar screen are in slice 5 and the prototype's P7 (0.7 to 0.9 session); what the review changes is a drawer and a palette that were not specified before, and a calendar screen of its own. I put that at about **+0.3 to +0.5 net** [D], not added to the total in doc 12 until batch 18 is answered. The 3D car screen adds about **+0.4 to +0.7** [D] (a Three.js viewer with a hand-written orbit camera, the parts-kit car at close-up detail, spot picking and the clean-livery switch), and the track marks in doc 20 section 4.5 add about **+0.2 to +0.3** [D], and the code-built car body (item 12) adds about **+0.7 to +1.2** [D]. So batch 18 comes to about **+1.6 to +2.7**.
 
 | # | Decision (batch 18, open) | Recommended | Answer |
 |---|---|---|---|
