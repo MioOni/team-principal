@@ -1,6 +1,6 @@
 # 23 UI and screens: the shell, the cards, the wireframes
 
-Status: draft v1, 6 Dec 2026, design round 11. **Batch 17 was answered at 03:14 ("yes to all four", section 1). Batch 18 (section 13) is open.** Written after the owner said "we haven't figured out the UI" in reply to my question about starting the prototype, and asked me to look at F1 Manager's UI for inspiration. **Nothing here is built.** The wireframes are in a Design canvas called "Team Principal: UI wireframes" (https://claude.ai/artifact/7iWXMM1ULbKieh8VrRPdBW, private to the owner; section 8.2 lists the 16 screens); they are grey boxes with real labels and real numbers from our sim, made to be reacted to. Style comes after them (section 10).
+Status: draft v1, 6 Dec 2026, design round 11. **Batch 17 was answered at 03:14 ("yes to all four", section 1). Batch 18 (section 13) is open.** Written after the owner said "we haven't figured out the UI" in reply to my question about starting the prototype, and asked me to look at F1 Manager's UI for inspiration. **Nothing here is built.** The wireframes are in a Design canvas called "Team Principal: UI wireframes" (https://claude.ai/artifact/7iWXMM1ULbKieh8VrRPdBW, private to the owner; section 8.2 lists the 17 screens); they are grey boxes with real labels and real numbers from our sim, made to be reacted to. Style comes after them (section 10).
 
 | Tag | Meaning |
 |---|---|
@@ -147,7 +147,7 @@ The **race weekend desk** (wireframe W4) is the model: its levers include the pr
 | People | Organisation chart; person profile; driver profile and contract; **meeting** W6; negotiation; talent list; junior pathway | Slices 5a to 5f | P: meeting, a short person card |
 | Race weekend | **Practice knowledge board** W7; **qualifying** W8; **race** W9; **results** W10; **debrief** W11; stewards card; radio log; pit-wall voices | Slices 2 to 3, 2b | P: abstract versions of W7 to W11 |
 | Technical | Car overview (twelve areas); a development project; aero testing allowance; power unit and supplier; facilities | Slice 4 | P: one project card |
-| Commercial and finance | Sponsors (three primary, up to twenty small); finances and budget; prize money; cost cap (era 2) | Slice 5, 8 | P: money in miniature |
+| Commercial and finance | Sponsors (three primary, up to twenty small) with a **car and decals** screen W13, where the car is shown in 3D and turned with the mouse (the decal board of doc 15); finances and budget; prize money; cost cap (era 2) | Slice 5, 8 | P: money in miniature |
 | Public image | News digest and sentiment; a press moment | Slice 5c | Out |
 | World | Standings; calendar of rounds; circuits; grid and rivals; juniors | Slices 2, 6 | P: standings |
 | Board | **Board and confidence** W12; objectives; the escalation ladder; the sacking letter, offers and the way back | Slice 1b, 6 | P |
@@ -175,9 +175,9 @@ Each wireframe is grey boxes and real labels at 1920×1080, with a 1280×800 fra
 ### 8.1 Real numbers in the wireframes
 From `src/sim` and `src/world`, computed 6 Dec: **Monteluce Technical Park**, 4,120 m, a base lap of **80.59 s**, top speed 308.5 km/h; **Silverpine Grand Circuit**, 5,600 m, a base lap of **94.01 s**. The pit crew example (Speed 61, Consistency 54, Fitness 58, Sync 63, the chief at skill 62, a two-star rig): after a Heavy session on Monday the crew is at Fatigue **47** (Working), mean stop **2.53 s**, error chance **2.4 percent**. If Tuesday is Heavy too, the crew reaches race day at **62** (Tired) with a mean of 2.50 s and a **3.0 percent** error chance; with a recovery day on Tuesday it reaches race day at **44** (Working) with 2.51 s and **2.2 percent**. That is the warning on the crew card, and its button opens Tuesday on the calendar. Wednesday is travel and Thursday to Saturday are the three practice days, each a Standard session (doc 22 section 3.2). The race week template is doc 22's: Monday morning to Tuesday morning free, Tuesday afternoon to Wednesday travel, Thursday to Sunday at the track. The date is a placeholder (the start year defaults to 2017, doc 21).
 
-### 8.2 The canvas: 16 screens, and the choices they made [D]
+### 8.2 The canvas: 17 screens, and the choices they made [D]
 
-The canvas has five rows. Each screen is one page at 1920×1080, except the three at 1280×800.
+The canvas has six rows. Each screen is one page at 1920×1080, except the three at 1280×800.
 
 | Row | Screens (file name on the canvas) |
 |---|---|
@@ -186,8 +186,9 @@ The canvas has five rows. Each screen is one page at 1920×1080, except the thre
 | Race weekend | W7 Practice (`Practice`), W8 Qualifying (`Qualifying`), W9 Race (`Race`) |
 | After the race | W10 Results (`Results`), W11 Debrief (`Debrief`), W12 Board and the sacking (`Board`) |
 | 1280×800 and the palette | W1 Home, W2 Calendar and W9 Race at 1280×800 (`HomeCompact`, `CalendarCompact`, `RaceCompact`), and the Ctrl+K palette over Home (`Palette`) |
+| Added after review (6 Dec, 03:36) | W13 Sponsors, car and decals (`Sponsors`): the one board with working controls, at 1920×1080 only |
 
-The rail links the screens that exist (Home, Inbox, Calendar, Race weekend, Organisation for the delegation matrix, and Board); the other items are dead links on purpose. **One example week runs through all of them:** the Tuesday crew decision (W1, W2, W3, W4), practice (W7), qualifying with a rain call (W8), the race (W9), the results (W10) and the debrief (W11), with the rest-day path taken, so the crew is Working on race day and the slow stop in the debrief is bad luck (a 2.2 percent chance), not fatigue. The names are role titles, the codes are the ten set teams of doc 21 (Wren is us), and every number that is not marked as real in section 8.1 is a placeholder.
+The rail links the screens that exist (Home, Inbox, Calendar, Race weekend, Organisation for the delegation matrix, Board, and Commercial and finance, which opens W13); the other items are dead links on purpose. **One example week runs through all of them:** the Tuesday crew decision (W1, W2, W3, W4), practice (W7), qualifying with a rain call (W8), the race (W9), the results (W10) and the debrief (W11), with the rest-day path taken, so the crew is Working on race day and the slow stop in the debrief is bad luck (a 2.2 percent chance), not fatigue. The names are role titles, the codes are the ten set teams of doc 21 (Wren is us), and every number that is not marked as real in section 8.1 is a placeholder.
 
 Choices the wireframes made that nobody asked for (all open to change):
 
@@ -198,6 +199,7 @@ Choices the wireframes made that nobody asked for (all open to change):
 5. **The crew card** shows the fatigue band with three markers (now 47, race day 62 if Tuesday is Heavy, race day 44 with a rest day), and its first button opens Tuesday on the calendar.
 6. **The Board screen** shows the normal state and the sacked state side by side, so the way back is in view before it is needed.
 7. **A real outline** of Monteluce, drawn from the track file, is on the race minimap.
+8. **The car and decals screen (W13) turns the top-down decal board of doc 15 into a 3D car** (the owner's request, 6 Dec, 03:36). It is the one working prototype on the canvas. A grey-box car made of CSS 3D boxes in Wren's colours turns when you drag it (left and right turn it, up and down tilt it), and has buttons for Front, Right, Rear, Left, Top and Three-quarter, Turn left and right, Zoom, Turn slowly and Reset view. A **Decals / Clean livery** switch hides every decal. The right-hand list holds the 23 spots by size (3 large, weight 6; 7 medium, 2.5; 13 small, 1), with the real sponsors of Wren's 17 draft deals and the six open spots drawn as dashed plates. Clicking a row turns the car to that spot and rings its decal in amber. In the game this is the Three.js scene with the parts-kit car (doc 21) and the livery texture; the orbit camera is about 40 lines written by hand, so no Three.js add-ons are needed. It exists at 1920×1080 only; there is no 1280×800 version yet.
 
 ## 9. The race screen [D]
 
@@ -245,7 +247,7 @@ A **layout file** places cards on the grid by id, size and group; a **token file
 
 ## 13. Scope, and batch 18
 
-**Cost.** The wireframes cost no build. The shell, the evidence drawer, the command palette and the calendar screen are in slice 5 and the prototype's P7 (0.7 to 0.9 session); what the review changes is a drawer and a palette that were not specified before, and a calendar screen of its own. I put that at about **+0.3 to +0.5 net** [D], not added to the total in doc 12 until batch 18 is answered.
+**Cost.** The wireframes cost no build. The shell, the evidence drawer, the command palette and the calendar screen are in slice 5 and the prototype's P7 (0.7 to 0.9 session); what the review changes is a drawer and a palette that were not specified before, and a calendar screen of its own. I put that at about **+0.3 to +0.5 net** [D], not added to the total in doc 12 until batch 18 is answered. The 3D car screen adds about **+0.4 to +0.7** [D] (a Three.js viewer with a hand-written orbit camera, the parts-kit car at close-up detail, spot picking and the clean-livery switch), and the track marks in doc 20 section 4.5 add about **+0.2 to +0.3** [D], so batch 18 comes to about **+0.9 to +1.5**.
 
 | # | Decision (batch 18, open) | Recommended | Answer |
 |---|---|---|---|
@@ -257,7 +259,9 @@ A **layout file** places cards on the grid by id, size and group; a **token file
 | 6 | The race screen has non-locking quick panels (forecast, tyres, radio, data) and the pit button is always on each driver panel | Yes | Open |
 | 7 | The rail has twelve items in three groups (places, six hats, world), and the hat desk has one shape for all six hats | Yes | Open |
 | 8 | The prototype uses the wireframes marked P (section 7) and the race weekend, technical and people desks only; the other three desks come with slice 5 | Yes | Open |
-| 9 | Scope: about +0.3 to +0.5 session | Yes | Open |
+| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 and 11 below | Yes | Open |
+| 10 | **The car and decals screen:** the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | Open |
+| 11 | **Track marks and markers** added to the circuit asset list: a racing line that darkens with running, tyre marks, painted braking zones, pit-lane and grid markings, sector and start and finish boards (about +0.2 to +0.3 session, doc 20 section 4.5) | Yes | Open |
 
 ## 14. Sources
 

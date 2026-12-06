@@ -65,6 +65,26 @@ Trackside billboards show the generated sponsor logos (doc 15). That is flavour 
 ### 4.4 Version 1 target [D]
 All ten biome sets, three landmarks per circuit, the life layer at medium density. More landmarks are post-launch free updates, which is how a living circuit list can keep growing.
 
+### 4.5 What is left to bring the circuits to life (status, 6 Dec 2026) [D]
+
+The owner asked at 03:36 on 6 Dec what track assets are left. This is the state of each layer today and where the work is counted. Sessions are from section 7.
+
+| Layer | What exists today | What is left | Counted in |
+|---|---|---|---|
+| **Circuit data** | 2 of 22 circuits are converted to track files (Monteluce, 4,120 m; Silverpine, 5,600 m). The other 20 are drafts in `data/tracks/drafts/`, reference only | Convert 20 circuits (layout, pit, apex speeds, scenery zones, character) before slice 5 | Slice 6, as each circuit joins the calendar |
+| **Scenery zones** | Each converted file has 7 zones (a start metre, a length, a side, a kind and a note), for example a large grandstand on the start straight or a pine forest | 20 more zone lists, and new zone kinds for the biome and signature layers (a water edge, a harbour, a bridge) [D] | With the conversion |
+| **1. Base kit** | A spike in `src/render3d/spike/main.ts` draws crude boxes, cones and an instanced crowd, with one warm sun and soft shadows | The 17 pieces of slice 2.5c (two grandstand sizes, pit building, start gantry, helipad with windsock, office blocks, control tower, fences, kerbs, tyre stacks, flags, billboards, floodlights, camera pole, trees and palms) as small generators, and the first look pass (soft shadows, tilt-shift, colour grade) | Slice 2.5c |
+| **2. Biome sets** | None of the 10 | Ten sets of 6 to 10 pieces: colour ramp, vegetation, rocks, horizon silhouette, water | Slice 8, 0.8 to 1.0 session with the light looks |
+| **3. Signature sets** | None of the 22. No generator and no recipe is written | About 25 generators and about 110 recipes; version 1 needs about 66 (three landmarks for each of 22 circuits) | Slices 6 and 8, 1.5 to 2.0 sessions |
+| **4. Life** | Only the instanced crowd in the spike | Crowd density and colours by round, helicopters, boats, flags in the wind, steam, floodlight glow, a pit lane that fills and empties | Slice 8, 0.6 to 0.8 session |
+| **5. Light and weather** | One fixed sun | Three time-of-day presets (day, late afternoon, night with floodlights) and the doc 17 weather looks (overcast, rain with spray and shine) | Slice 8, with the biome sets |
+| **Sponsor billboards** | Every one of the 227 sponsors has a logo recipe (layout, emblem, font, case) in `data/world/drafts/sponsors.json` | The code that draws a logo recipe onto a billboard texture | Doc 15 logo and decal work |
+| **Surface marks and markers** [D, new] | Asphalt, kerbs, run-off, barriers, pit lane and the start line are in slice 2.5b | A racing line that darkens with running, tyre marks at corner exits, painted braking zones, pit-lane and grid markings, sector and start and finish boards | New: about 0.2 to 0.3 session (batch 18 item 11) |
+
+**What a circuit looks like at each step:** after the base kit it is a plain miniature (grandstands, pit buildings, trees); after the biome sets it sits in the right landscape (desert, forest, coast, city); after the signature sets you can tell which circuit it is from the aerial camera; after the life layer it moves.
+
+**Owner-side items:** concept art for circuits (reference only, any time), and a choice between hand-written generators and CC0 packs or an artist for selected pieces, which needs the Three.js add-ons or a glTF loader on disk (the same attach-or-install item as `three.module.min.js`). Nothing else blocks the work.
+
 ## 5. Team campuses [D]
 
 ### 5.1 What a campus is
@@ -135,6 +155,7 @@ The look of a code-drawn face is hard to judge on paper. So I propose a **throwa
 | Biome sets (10), the three light presets and the weather looks | 8 | 0.8 to 1.0 |
 | Signature sets: about 25 generators and 110 recipes, done as each circuit is converted | 6, 8 | 1.5 to 2.0 |
 | Life layer: crowd, moving props, floodlights, sponsor boards | 8 | 0.6 to 0.8 |
+| Surface marks and markers (section 4.5) [D, batch 18 item 11, not in the total until answered] | 8 | 0.2 to 0.3 |
 | Campus: 12 module generators, tiers, two styles, construction state, click-through | 5, 8 | 1.5 to 2.0 |
 | Eight room backdrops | 8 | 0.3 |
 | Face generator and renderer (style B): 40 parameters, ageing, five expressions, hair and facial-hair libraries | 5a, 8 | 2.0 to 3.0 |

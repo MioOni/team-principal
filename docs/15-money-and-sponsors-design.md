@@ -185,7 +185,7 @@ Each sponsor has a mood in words (**Delighted, Pleased, Content, Uneasy, Unhappy
 ### 5.6 What the player does
 - **Primary sponsors need you when something is at stake** [owner]: a renewal, a clause in danger, a crisis, an unusual request (change a colour, race a home driver, add an appearance). Each is a **meeting card** that uses one attention slot (doc 08). Left alone, it goes to the commercial director at the cost of a worse outcome.
 - **Smaller sponsors are delegated by default.** You set a policy (maximise value, protect stability, protect the brand image, prefer a country) and a price floor; the commercial director sells and renews inside it. You can look at any of them.
-- **The decal board** shows the car from above with the 23 spots and their deals; drag a sponsor to a spot where the rules allow it, see its value. It is also the livery preview.
+- **The decal board** is the car in 3D, on its own screen under Sponsors (doc 23, W13): drag with the mouse to turn it, use the wheel or buttons to zoom, and use buttons for front, side, rear and top. The 23 spots and their deals are drawn on the car. Click a spot to see its deal (or that it is open), and drag a sponsor to a spot where the rules allow it to see its value. A **Clean livery** switch hides every decal, so it is also the livery preview. The same screen shows the three livery colours and the finish. Added 6 Dec, 03:36, at the owner's request.
 - **Title partner in the broadcast name:** the team's long name can include the title partner's name, as in real team names (decision 3).
 
 ### 5.7 Churn [D]

@@ -304,7 +304,7 @@ Proposed from the owner's 02:52 message: pit crews train to be faster and make f
 
 ## 6o. Batch 17 (answered) and batch 18: round 11 decisions (UI and screens, 6 Dec 2026)
 
-The owner replied to "can we start coding now?" with "wait we haven't figured out the UI" and then, at 03:14, "yes to all four. take a look at f1 manager ui for inspiration". Detail in doc 23.
+The owner replied to "can we start coding now?" with "wait we haven't figured out the UI" and then, at 03:14, "yes to all four. take a look at f1 manager ui for inspiration". Detail in doc 23. At 03:36 the owner added a screen under Sponsors where the car is shown in 3D and turned with the mouse, and asked what track assets are left; the screen is W13 on the canvas and the asset status is doc 20 section 4.5.
 
 **Batch 17, answered 03:14 ("yes to all four").**
 
@@ -315,7 +315,7 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 | 3 | Desktop browser first, designed for 1920×1080 and checked at 1280×800 | Accepted |
 | 4 | Visual style decided after the wireframes, from a throwaway sheet of three directions; dark by default with light and high-contrast themes | Accepted |
 
-**Batch 18, open.** Proposed from the wireframes (doc 23 section 13). A plain "yes" takes every recommendation. Net cost about +0.3 to +0.5 session, not yet added to the total.
+**Batch 18, open.** Proposed from the wireframes (doc 23 section 13). A plain "yes" takes every recommendation. Net cost about +0.9 to +1.5 sessions (+0.3 to +0.5 for the shell and screens, +0.4 to +0.7 for the 3D car, +0.2 to +0.3 for the track marks), not yet added to the total.
 
 | # | Decision (doc 23 section 13) | Recommended | Answer |
 |---|---|---|---|
@@ -327,7 +327,9 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 | 6 | The race screen has non-locking quick panels and the pit button is always on each driver panel | Yes | Open |
 | 7 | The rail has twelve items in three groups, and the hat desk has one shape for all six hats | Yes | Open |
 | 8 | The prototype uses the wireframes marked P and the race weekend, technical and people desks only | Yes | Open |
-| 9 | Scope: about +0.3 to +0.5 session | Yes | Open |
+| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 and 11 | Yes | Open |
+| 10 | The car and decals screen: the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | Open |
+| 11 | Track marks and markers added to the circuit asset list (racing line, tyre marks, braking-zone paint, pit-lane and grid markings, sector and start and finish boards; about +0.2 to +0.3 session) | Yes | Open |
 
 ## 7. Design rounds, then the freeze
 
@@ -343,7 +345,7 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 | 8 | 20 Visual world (**draft v1.1, 5 Dec; no open questions**: `20-visual-world-design.md`) | Living circuits (biome and signature sets, a life layer, light and weather), team campuses with facility tiers and construction, room backdrops, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people |
 | 9 | 21 Team identities (**draft v1, 6 Dec; batch 15 open**: `21-team-identities-design.md`) | Names, codes, three colours, histories and car-shape signatures for the ten set teams and four bench identities; colour checks under colour-vision simulation; the livery prompts for the concept car sheet; team logos and 227 sponsors folded into one prompt per team, with files to attach |
 | 10 | 22 Pit-crew training and the calendar (**draft v1, 6 Dec; batch 16 open**: `22-pit-crew-and-calendar-design.md`) | The crew model (speed, consistency, fitness, sync, fatigue, rotation), training sessions and their trade-off, the player's two-layer calendar with agendas, requests, availability and location, and which parts become code first |
-| 11 | 23 UI and screens (**draft v1, 6 Dec; batch 18 open**: `23-ui-and-screens-design.md`) | What F1 Manager and Motorsport Manager do (from text reviews, no screenshots), ten principles, the shell (top bar, twelve-item rail, card grid, evidence drawer, Ctrl+K palette), the card anatomy, the hat desk template, the screen inventory, 16 wireframe screens in a Design canvas with real sim numbers, the race screen, three visual directions to judge after the wireframes, accessibility hooks and UI as data |
+| 11 | 23 UI and screens (**draft v1, 6 Dec; batch 18 open**: `23-ui-and-screens-design.md`) | What F1 Manager and Motorsport Manager do (from text reviews, no screenshots), ten principles, the shell (top bar, twelve-item rail, card grid, evidence drawer, Ctrl+K palette), the card anatomy, the hat desk template, the screen inventory, 17 wireframe screens in a Design canvas with real sim numbers, the race screen, three visual directions to judge after the wireframes, accessibility hooks and UI as data |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 
