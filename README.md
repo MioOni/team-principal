@@ -83,10 +83,10 @@ data/tracks/    fictional circuits as built files (track-v1); design/ holds the 
 assets/mockups/ concept art and UI mockups (reference only, see its README); livery-prompts.md holds one prompt per team (livery, logo and sponsors together)
 assets/livery-kits/ one folder per team: logo, emblem, sponsor sheet (23 spots) and the prompt (draft kit, doc 21 section 7a; its README lists every sponsor)
 data/world/      world constants (tag D) for the pit crew and the calendar: pit-crew-and-calendar.json (checked by validate-data)
-data/world/drafts/ draft world data: team-identities.json, sponsors.json (227 invented sponsors and the deals), real-brand-blocklist.json
+data/world/drafts/ draft world data: team-identities.json, sponsors.json (227 invented sponsors and the deals), cast-names.json (481 invented people: names, nationality, sex), real-brand-blocklist.json, real-person-blocklist.json
 scripts/brand-kit/ draws the team logos and sponsor logos in code (Python, open-licence fonts outlined) and writes the kits
-scripts/design-gen/ regenerates doc 21 and the livery prompts from the data (python3 scripts/design-gen/gen21.py [--zip file.zip])
-scripts/check-*.ts checks for the draft data (team identities, sponsors); part of scripts/check.sh
+scripts/design-gen/ regenerates doc 21 and the livery prompts from the data (python3 scripts/design-gen/gen21.py [--zip file.zip]); cast_names.py regenerates cast-names.json (python3 scripts/design-gen/cast_names.py)
+scripts/check-*.ts checks for the draft data (team identities, sponsors, cast names); part of scripts/check.sh
 docs/           design, research, architecture, roadmap
 ```
 

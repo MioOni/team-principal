@@ -19,6 +19,8 @@ echo "== team identities (draft data)"
 node scripts/check-team-identities.ts | tail -4
 echo "== sponsors and logo kits (draft data)"
 node scripts/check-sponsors.ts | tail -3
+echo "== cast names (draft data)"
+node scripts/check-cast.ts | tail -6
 echo "== tests"
 node --test --test-reporter=spec "src/**/*.test.ts"
 echo "== cross-check (Python reference vs TypeScript solver)"

@@ -100,6 +100,21 @@ Owner, 5 Dec 12:05: each seed "needs to generate all the named characters where 
 4. **Review:** a cast viewer (a static page in the repo) lists every team, person and series for you to read. Fixes go into an **overrides file** applied after generation, so a name or a pairing can be changed without regenerating everyone. Changing the canonical seed itself needs a change note, because it reshuffles every person.
 5. The result is **frozen data** in `data/world/`, with a content hash the tests check. **Proposed 5 Dec 20:55 (doc 20 section 6.4):** each person's heritage vector and face numbers are part of the frozen cast, so the starting faces are the same in every save; new people get faces from the save seed when they spawn. The same generator also makes new prospects and staff replacements during play, from the save seed and on its own random stream.
 
+**Names draft, 6 Dec 2026 (owner, 03:50: "generate all of the staff and drivers name").** Step 2 above is done as a draft: `data/world/drafts/cast-names.json`, made by `scripts/design-gen/cast_names.py` and checked by `scripts/check-cast.ts` (in `scripts/check.sh`). It holds **481 people** and only their name, nationality and sex; ages, skills, faces, contracts and junior team names come later.
+
+| Group | People | How the nationalities are set |
+|---|---|---|
+| Formula One drivers | 22: two seats for each of the ten set teams, plus two reserves | By hand, one driver of the team's home country in most teams, 22 different countries in all; Vessanti Corse (the national team) has a Bellarion driver |
+| Ladder drivers | 126: entry 30, regional 24, Formula Three 30, Formula Two 22, super series 20 | Seeded draw over the 22 countries; the super series leans to Lysara and Ilyon |
+| Team staff | 300: the 30 roles of doc 14 section 3.2 for each set team | 55% from the team's home country, the rest weighted to the big motorsport countries; a press officer shares the driver's country 60% of the time |
+| Federation stewards | 16: 5 chairs, 7 members, 4 driver stewards (doc 17 section 7.5) | 16 different countries |
+| Owners and team principals | 9 owners (Pallas shares Halvane's owner) and 8 AI principals (the owner-managers at Wren and Brightwater hold both jobs) | Mostly the home country |
+
+- **Naming patterns.** Each of the 22 countries has its own pattern: a list of given names and a surname table of stems and endings (for example Bellarion leans on Italian endings, Norvale on Nordic ones). The patterns are a sound family and nothing more; the doc does not say any country is a real one. Surnames and given names are plain ASCII; accents can go in the overrides file.
+- **What is rejected.** A family name is dropped when it equals, or differs by one letter from, one of **724 real motorsport and public-figure surnames** (`data/world/drafts/real-person-blocklist.json`, written from general knowledge), a real brand word, a fictional team, sponsor or circuit name, or a surname already used. **Every family name in the world is unique**, so no two people share a surname, which also keeps the three-letter driver codes unique. Driver codes are not any of 136 real timing codes.
+- **Honest limit.** There was no web check, so this lowers the risk without clearing it. The surnames in the plain lists are real, common surnames in some cases, and a few invented ones will match some real person who is not in a motorsport list. The manual pass before release (the risk below) still decides.
+- **Choices I made that you may want to change** (all are data, one line each in the generator or the overrides file): no women among the 22 Formula One drivers, some in the ladder (entry 20%, regional 12%, Formula Three 8%, Formula Two and super series 5%), a quarter of the staff, two of the 16 stewards, one owner and one principal; the AI principals and the owners are in the cast although the doc 13 table counted only drivers, staff and stewards; the four bench identities have no people yet, because they enter during play.
+
 **Risks.** Name clearance: invented names can still collide with a real person; the blocklist lowers it and a manual pass before release closes it. A fixed world gets learned: that is accepted, and it is what other manager games do. Making and reviewing about 450 people is real content work: it is the +1.0 session in section 8 plus your reading time.
 
 ## 4. The season
@@ -203,7 +218,7 @@ Real F1 had long dynasties and we accept that. The levers that reshuffle the ord
 | Era-change notice, next-era research split | Slice 6 | +0.5 |
 | AI economics and buy-outs with the bench | Slice 6 (already in) | +0.3 |
 | Driver market and junior ladder (`13a`) | Slices 5a and 6 | +2.0 |
-| World generator, canonical seed, naming, burn-in, cast viewer, overrides, frozen world data (section 3.5) | Slice 5a | +1.0 |
+| World generator, canonical seed, naming, burn-in, cast viewer, overrides, frozen world data (section 3.5); the names draft is done (6 Dec 2026), about 0.1 of this line | Slice 5a | +1.0 |
 
 About **+5 sessions** in this round; roughly half a session of it is already inside existing slice 5 and 6 lines, so the net new is about +4.5 on top of the +5 to +6 in doc 12. That moves the release candidate estimate to about **51 to 64 sessions** (it was 41 to 54 before the finalisation round). At 6 sessions a week that is about 9 to 11 weeks. These sizes are placeholders until the freeze.
 

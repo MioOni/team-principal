@@ -315,6 +315,8 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 | 3 | Desktop browser first, designed for 1920×1080 and checked at 1280×800 | Accepted |
 | 4 | Visual style decided after the wireframes, from a throwaway sheet of three directions; dark by default with light and high-contrast themes | Accepted |
 
+**Cast names, 6 Dec 03:50.** The owner asked for every staff and driver name. A draft of 481 invented people is in `data/world/drafts/cast-names.json` (doc 13 section 3.5, "Names draft"). Nothing in batch 18 depends on it. Its one open point is the owner's reading of the names and the choices listed there (women in the cast, owners and principals included).
+
 **Batch 18, open.** Proposed from the wireframes (doc 23 section 13). A plain "yes" takes every recommendation. Net cost about +0.9 to +1.5 sessions (+0.3 to +0.5 for the shell and screens, +0.4 to +0.7 for the 3D car, +0.2 to +0.3 for the track marks), not yet added to the total.
 
 | # | Decision (doc 23 section 13) | Recommended | Answer |
