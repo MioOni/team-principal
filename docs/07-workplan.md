@@ -145,6 +145,15 @@ The owner allowed the foundations to be coded once the pit-crew and calendar des
 - [ ] Slice 2 calibration of every [D] number, and the costs that make heavy-then-taper stop being nearly dominant (doc 22 section 7)
 - [ ] Hook the calendar to the inbox, people records and meetings (slices 1b and 5)
 
+### UI design (round 11, 6 Dec 2026; before slice 1b)
+
+The owner stopped the move to the prototype with "wait we haven't figured out the UI" (03:12) and answered batch 17 at 03:14. Doc 23 holds the principles, the shell, the cards and 16 wireframe screens (in a Design canvas). No game code is written in this step.
+
+- [x] Doc 23 written; the wireframes built with real numbers (Monteluce lap and outline, the crew example)
+- [ ] The owner reacts to the wireframes and sends any reference screenshots; batch 18 answered
+- [ ] A throwaway style sheet of three directions on the Home screen (not game code); the owner picks one
+- [ ] Fold the answers into doc 19 section 3.3 (cards, layout) and the slice 1b.7 task; add the drawer, the palette and the calendar screen (about +0.3 to +0.5 session)
+
 ### Slice 1b: Management prototype (accepted 5 Dec 2026 19:48, 4.1 to 5.7 sessions; net +1.0 to +1.8)
 
 **Designed in `19-management-prototype-design.md` and accepted by the owner at 19:48 (batch 13, yes to all five); built only on a separate "go prototype".** A thin, playable test of the between-race loop, placed before slice 2 so the answer can still change the design. It folds in slice 2b. The code is reused by slices 2, 2b, 5 and the doc 18 UI-as-data item (about 70 percent); the abstract race and placeholder screens are thrown away.

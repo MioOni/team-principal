@@ -68,6 +68,7 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/20-visual-world-design.md` | Visual world: living circuits (biome and signature scenery, a life layer), team campuses that show facility stars and construction, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people (draft v1.1; accepted 23:58, no open questions) |
 | `docs/21-team-identities-design.md` | Team identities: names, codes, three colours each (checked under colour-blindness simulation), histories and car-shape signatures for the ten set teams and four bench identities, the livery prompts, and (section 7a) the team logos, 227 invented sponsors and one combined prompt per team with files to attach (draft v1, 6 Dec; batch 15 open) |
 | `docs/22-pit-crew-and-calendar-design.md` | Pit-crew training and fatigue (a crew of six numbers, training sessions, the trade-off between speed and error chance, rotation) and the player's calendar (two layers, agendas, requests, availability, location), plus which parts are coded first (round 10, batch 16 open) |
+| `docs/23-ui-and-screens-design.md` | UI and screens: what F1 Manager and Motorsport Manager do (from text reviews), ten principles, the shell, cards and the hat desk, the screen inventory, 16 wireframe screens (in a Design canvas) with real numbers from the sim, the race screen, three visual directions for later, accessibility and UI as data (round 11, batch 18 open) |
 
 ## Layout
 
