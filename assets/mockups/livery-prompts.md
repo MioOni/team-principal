@@ -56,7 +56,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a round sand-coloured badge holding a charcoal lyre (a U-shaped harp with three thin vertical blue strings) and a small blue four-point star above it, with the word LYRA in wide-spaced geometric capitals, charcoal, with MOTORSPORT beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#C9BFA9). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -92,7 +92,7 @@ Small spots:
 22. floor edge left: the word "Yarlen" in a wide heavy sans-serif, with a house shape to its left
 23. floor edge right: a ring with a dot above the word "PRESTWICK" in a wide heavy sans-serif
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -153,7 +153,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a heater-shaped claret shield with a gold band across the top (three small claret dots on it) and a large cream letter V, with the word VESSANTI in classical serif capitals, claret, with CORSE beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#7C1A33). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -189,7 +189,7 @@ Small spots:
 22. floor edge left: the word "INGLEMERE" in a classical serif with a thick underline with "TRUST" in small spaced capitals beneath
 23. floor edge right: the word "Upton" in a clean geometric sans-serif, with a small sun with rays to its left
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -250,7 +250,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a deep-violet hexagon (point up) holding a pink letter H made of two vertical bars joined by a turquoise diagonal bar, with the word HALVANE in heavy wide sans-serif capitals, deep violet, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#3B1E8C). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 22 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -287,7 +287,7 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -347,7 +347,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a teal arch-shaped badge holding a cream perched wren (round body, cocked tail, short beak) with a coral wing line, coral legs and a coral perch, with the word wren in heavy rounded lowercase letters, teal, with racing beneath it in light spaced lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#0B7C79). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 17 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -379,7 +379,7 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -434,7 +434,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is an azure round badge with a white ring, a white lighthouse with navy bands and two pale light beams, and navy waves along the bottom, with the word PENHALLOW in navy slab-serif capitals, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#2F8FE5). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 22 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -471,7 +471,7 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -531,7 +531,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a rounded yellow square holding a slanted navy letter T with a thin silver bar under its top bar, with the word TESSARO in heavy italic capitals, navy, with WORKS beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#FFC800). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -562,7 +562,7 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -616,7 +616,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is an orange pointed shield holding a petrol-blue raven head in profile, made of flat angular facets, with a hooked beak and a small cream eye, with the word RAVENSCAR in tall condensed bold capitals, petrol blue, with RACING beneath it in small spaced condensed capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#FF5F1F). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -652,7 +652,7 @@ Small spots:
 22. floor edge left: the word "Ismere" in a clean geometric sans-serif, with a ring with an orbiting dot to its left
 23. floor edge right: a mountain peak above the word "Corvane" in a clean geometric sans-serif
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -713,7 +713,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a white round badge with a deep-violet outline, holding a violet owl face: two big lilac eyes with violet rings, an angled brow bar, two ear tufts, a small beak and two chevrons on the chest, with the word PALLAS in light, wide-spaced capitals, deep violet, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#F3F5F8). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 13 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -741,7 +741,7 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -792,7 +792,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a cyan round badge with an amber sun and rays rising over two midnight-blue waves, with the word brightwater in medium-weight lowercase letters, midnight blue, with racing beneath it in light spaced lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#43C6F0). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 12 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -819,7 +819,7 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -869,7 +869,7 @@ In the top view the nose shape, the front-wing endplates, the sidepod waist, the
 
 TEAM LOGO. The logo is a bronze egg-shaped oval holding three bone-coloured hills above an azure lake with two reflection lines, with the word DUNMERE in bold serif capitals, bronze, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#8A5A2B). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -900,7 +900,7 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -949,7 +949,7 @@ SHAPE. Do not change the car's shape. Only the paint changes.
 
 TEAM LOGO. The logo is a purple octagon holding a pale-lilac alder leaf with an apricot midrib and apricot veins, with the word ALDERMOOR in bold serif capitals, purple, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#7A3DB8). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -972,7 +972,7 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -1011,7 +1011,7 @@ SHAPE. Do not change the car's shape. Only the paint changes.
 
 TEAM LOGO. The logo is a pale-green round badge with a bottle-green ring, a bottle-green letter A and a blue crossbar, with the word AUVEL in semi-bold wide-spaced capitals, bottle green, with AUTOMOTIVE beneath it in small light spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#BEF5A3). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -1034,7 +1034,7 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -1073,7 +1073,7 @@ SHAPE. Do not change the car's shape. Only the paint changes.
 
 TEAM LOGO. The logo is a magenta round badge with a blush half-sun and rays over cobalt-blue waves, with the word marisol in bold lowercase letters, cobalt blue, with racing beneath it in bold lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#C20061). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -1096,7 +1096,7 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
@@ -1135,7 +1135,7 @@ SHAPE. Do not change the car's shape. Only the paint changes.
 
 TEAM LOGO. The logo is a plum-coloured shield with a gold laurel wreath around an off-white serif letter T, with the word TOLLAND in serif capitals, plum, with GRAND PRIX beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
 - The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal. Do not put the full team logo on the sidepods or the engine cover: those spots belong to sponsors.
 - The badge is filled with the car's main colour (#451736). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
 SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
@@ -1158,7 +1158,7 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme. SPELLING: every word must be spelt exactly as on the sheets, letter for letter; a misspelt or doubled word is a failure, so leave a logo out rather than draw it wrong. Draw each logo once, with its own two lines at most: no extra sub-line, no repeated word and no mirrored text. On the top view, text on the rear-wing endplates is turned to run along the endplate, never mirrored.
 
 OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
