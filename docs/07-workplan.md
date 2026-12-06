@@ -134,6 +134,17 @@ explains it.
 Risks: tuning rabbit hole. Timebox it and aim for believable shapes, not decimals. Optional: a private validation run on a real circuit
 centreline to reproduce the dissertation's 91.5 s Shanghai lap, if we can get the data legally for private tests only.
 
+### Foundations (allowed by the owner 6 Dec 2026 02:52; built the same night)
+
+The owner allowed the foundations to be coded once the pit-crew and calendar design (doc 22) was written. These are pure modules under `src/world/` that slices 1b, 2 and 5 reuse; nothing here draws anything.
+
+- [x] `data/world/pit-crew-and-calendar.json` (63 constants, tag D) and the data validator now covers `data/world/*.json`
+- [x] `src/world/pitcrew.ts`: crew state, training sessions, fatigue, rotation, the stop draw with the error mix (13 tests, including the doc 22 worked example and a dominant-plan test)
+- [x] `src/world/calendar.ts`: slots, templates, bookings, availability by location, calls, requests, recurring items, work blocks, alerts, fast-forward stops (11 tests)
+- [x] `src/world/crewplan.ts` and `src/world/eventlog.ts` (7 tests); `src/world/purity.test.ts` (6)
+- [ ] Slice 2 calibration of every [D] number, and the costs that make heavy-then-taper stop being nearly dominant (doc 22 section 7)
+- [ ] Hook the calendar to the inbox, people records and meetings (slices 1b and 5)
+
 ### Slice 1b: Management prototype (accepted 5 Dec 2026 19:48, 4.1 to 5.7 sessions; net +1.0 to +1.8)
 
 **Designed in `19-management-prototype-design.md` and accepted by the owner at 19:48 (batch 13, yes to all five); built only on a separate "go prototype".** A thin, playable test of the between-race loop, placed before slice 2 so the answer can still change the design. It folds in slice 2b. The code is reused by slices 2, 2b, 5 and the doc 18 UI-as-data item (about 70 percent); the abstract race and placeholder screens are thrown away.

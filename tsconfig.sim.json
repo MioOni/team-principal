@@ -4,6 +4,6 @@
     "lib": ["ES2022"],
     "types": []
   },
-  "include": ["src/sim/**/*.ts"],
-  "exclude": ["src/sim/**/*.test.ts"]
+  "include": ["src/sim/**/*.ts", "src/world/**/*.ts"],
+  "exclude": ["src/sim/**/*.test.ts", "src/world/**/*.test.ts"]
 }

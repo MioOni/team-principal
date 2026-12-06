@@ -15,6 +15,7 @@ Status: working register, started 5 Dec 2026 04:04 after the owner asked to **fi
 | Practice programme and knowledge board | `11` | Accepted 5 Dec 2026 |
 | Circuits | `data/tracks/` | Conversion plan accepted; 2 of 22 built |
 | Art | `assets/mockups/` | Reference only; 20-livery sheet saved |
+| Coding of the foundations | `22`, `src/world` | **Allowed by the owner at 02:52 on 6 Dec 2026** ("after all this you can start coding the foundations of the game"). Built: pit-crew, calendar, crew plan, event log (doc 22 section 8). The thin prototype (slice 1b) and everything else still wait for the freeze and "go" |
 
 ## 2. Batch 1: the owner's answers (5 Dec 2026, 04:25)
 
@@ -282,6 +283,25 @@ Proposed from the owner's 23:58 request, with items 9 and 10 added after the 01:
 | 9 | Team logos drawn in code (badge, emblem, wordmark in the team's three colours); your redesign replaces them later as a skin (added 6 Dec 01:24 from your request for logos) | Yes | Open |
 | 10 | Sponsor draft and kit: 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (added 6 Dec 01:24 from your request for sponsors; combined into one prompt at 02:22) | Yes | Open |
 
+## 6n. Batch 16: round 10 decisions (pit-crew training, fatigue and the meeting calendar, proposed 6 Dec 2026; open)
+
+Proposed from the owner's 02:52 message: pit crews train to be faster and make fewer errors, but training builds fatigue and fatigue raises the error chance; and a calendar where the player schedules meetings with staff, drivers and departments. The same message allows coding of the foundations after the design. Detail in doc 22 (section 9 has the table). A plain "yes" takes every recommendation.
+
+| # | Decision (doc 22 section 9) | Recommended | Answer |
+|---|---|---|---|
+| 1 | The crew is a department with six numbers and one named chief, not 20 records | Yes | Open |
+| 2 | Training sessions (rig, fitness, video, cross-training, recovery) at Light, Standard or Heavy | Yes | Open |
+| 3 | Fatigue shown as a band and a number; speed and consistency stay estimates | Yes | Open |
+| 4 | Fatigue raises error chance and spread, and slows the mean only when Exhausted | Yes | Open |
+| 5 | Rotation depth 1 to 3 trades fatigue for a lower sync ceiling and a cross-training project | Yes | Open |
+| 6 | Race-weekend practice stops are calendar items that train, tire and feed the `pit` item | Yes | Open |
+| 7 | The pit crew chief can run the plan, default Supervise, with a trait-driven bias | Yes | Open |
+| 8 | The calendar has two layers: your slots and a department layer | Yes | Open |
+| 9 | Location rule: factory in factory weeks, circuit in race weeks, a call costs a slot at half effect | Yes | Open |
+| 10 | People request meetings through the inbox; ignoring escalates | Yes | Open |
+| 11 | The calendar is yours (team principal); the technical director has a smaller one | Yes | Open |
+| 12 | Foundations first in code: calendar module, pit crew module, data definitions, seeded random and event log, with tests | Yes | Open |
+
 ## 7. Design rounds, then the freeze
 
 | Round | Doc | Covers |
@@ -295,6 +315,7 @@ Proposed from the owner's 23:58 request, with items 9 and 10 added after the 01:
 | 7 | 19 Management prototype (**draft v1.1, 5 Dec; no open questions**: `19-management-prototype-design.md`) | A thin playable test of the between-race loop before slice 2: slots, inbox with bands, delegation, four meetings, the debrief, the board; the weekend time budget; a sacking with a way back |
 | 8 | 20 Visual world (**draft v1.1, 5 Dec; no open questions**: `20-visual-world-design.md`) | Living circuits (biome and signature sets, a life layer, light and weather), team campuses with facility tiers and construction, room backdrops, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people |
 | 9 | 21 Team identities (**draft v1, 6 Dec; batch 15 open**: `21-team-identities-design.md`) | Names, codes, three colours, histories and car-shape signatures for the ten set teams and four bench identities; colour checks under colour-vision simulation; the livery prompts for the concept car sheet; team logos and 227 sponsors folded into one prompt per team, with files to attach |
+| 10 | 22 Pit-crew training and the calendar (**draft v1, 6 Dec; batch 16 open**: `22-pit-crew-and-calendar-design.md`) | The crew model (speed, consistency, fitness, sync, fatigue, rotation), training sessions and their trade-off, the player's two-layer calendar with agendas, requests, availability and location, and which parts become code first |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 

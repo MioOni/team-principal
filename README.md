@@ -67,19 +67,21 @@ See [`docs/01-vision-and-decisions.md`](docs/01-vision-and-decisions.md).
 | `docs/19-management-prototype-design.md` | Management prototype: a thin playable test of the between-race loop (the owner's "small moments") before slice 2, the weekend time budget (about 90 minutes), and a sacking with a way back (draft v1.1; no open questions) |
 | `docs/20-visual-world-design.md` | Visual world: living circuits (biome and signature scenery, a life layer), team campuses that show facility stars and construction, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people (draft v1.1; accepted 23:58, no open questions) |
 | `docs/21-team-identities-design.md` | Team identities: names, codes, three colours each (checked under colour-blindness simulation), histories and car-shape signatures for the ten set teams and four bench identities, the livery prompts, and (section 7a) the team logos, 227 invented sponsors and one combined prompt per team with files to attach (draft v1, 6 Dec; batch 15 open) |
+| `docs/22-pit-crew-and-calendar-design.md` | Pit-crew training and fatigue (a crew of six numbers, training sessions, the trade-off between speed and error chance, rotation) and the player's calendar (two layers, agendas, requests, availability, location), plus which parts are coded first (round 10, batch 16 open) |
 
 ## Layout
 
 ```
 src/sim/        pure-TypeScript physics + race simulation (no DOM, no Three.js): car, track, lap solver
 python/         independent Python reference of the lap solver and the cross-check (python3 python/cross_check.py)
-src/world/      team, staff, R&D, finance, calendar, AI teams (runs in a worker)
+src/world/      team, staff, R&D, finance, calendar, AI teams (runs in a worker). Built so far (6 Dec): pit crew, calendar, crew plan, event log (doc 22)
 src/render3d/   3D aerial race view (default) and later the driver cameras (Three.js)
 src/render2d/   flat map fallback, only if the benchmark shows we need it
 src/ui/         management screens, pit wall, menus
 data/tracks/    fictional circuits as built files (track-v1); design/ holds the design sheets they are built from; drafts/ holds the 22 raw ChatGPT circuits, reference only
 assets/mockups/ concept art and UI mockups (reference only, see its README); livery-prompts.md holds one prompt per team (livery, logo and sponsors together)
 assets/livery-kits/ one folder per team: logo, emblem, sponsor sheet (23 spots) and the prompt (draft kit, doc 21 section 7a; its README lists every sponsor)
+data/world/      world constants (tag D) for the pit crew and the calendar: pit-crew-and-calendar.json (checked by validate-data)
 data/world/drafts/ draft world data: team-identities.json, sponsors.json (227 invented sponsors and the deals), real-brand-blocklist.json
 scripts/brand-kit/ draws the team logos and sponsor logos in code (Python, open-licence fonts outlined) and writes the kits
 scripts/design-gen/ regenerates doc 21 and the livery prompts from the data (python3 scripts/design-gen/gen21.py [--zip file.zip])

@@ -1,0 +1,634 @@
+{
+ "meta": {
+  "id": "world-pit-crew-and-calendar-v1",
+  "name": "World management constants: pit crew and calendar (draft)",
+  "schemaVersion": 1,
+  "inspiredBy": "Real pit-crew practice (doc 22 section 2) and the weekly rhythm of doc 08. All values are our design starting points to calibrate, not facts.",
+  "description": "Design constants for the pit-crew training and fatigue model and for the calendar (week templates, meeting types, request and trust rules). Proposed 6 Dec 2026 (doc 22, batch 16 open). Every value is tag D."
+ },
+ "pitCrew": {
+  "stop": {
+   "meanBase": {
+    "value": 3.4,
+    "unit": "s",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Mean stationary time at Speed 0."
+   },
+   "meanSpeedSlope": {
+    "value": 1.4,
+    "unit": "s",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Speed 100 takes this much off: 2.0 s."
+   },
+   "exhaustedFrom": {
+    "value": 80,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Fatigue above this slows the mean."
+   },
+   "exhaustedSlope": {
+    "value": 0.15,
+    "unit": "s",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Added at Fatigue 100 (per 20 points above exhaustedFrom)."
+   },
+   "spreadBase": {
+    "value": 0.6,
+    "unit": "s",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Log-logistic scale at Consistency 0."
+   },
+   "spreadConsistencySlope": {
+    "value": 0.45,
+    "unit": "s",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D"
+   },
+   "spreadFatigueFrom": {
+    "value": 50,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D"
+   },
+   "spreadFatigueGain": {
+    "value": 0.6,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Spread grows by this fraction at Fatigue 100."
+   },
+   "shape": {
+    "value": 2.4,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Log-logistic shape (doc 06 section 7 fits run from 1.6 to 5.8)."
+   },
+   "floor": {
+    "value": 1.6,
+    "unit": "s",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "No stop is faster than this."
+   }
+  },
+  "error": {
+   "base": {
+    "value": 0.03,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Error chance per stop before the crew's skill and fatigue."
+   },
+   "consistencyWeight": {
+    "value": 0.5,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D"
+   },
+   "syncWeight": {
+    "value": 0.2,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D"
+   },
+   "fatigueFrom": {
+    "value": 25,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D"
+   },
+   "fatigueGain": {
+    "value": 2.0,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D"
+   },
+   "fatigueExponent": {
+    "value": 1.5,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D"
+   },
+   "mix": {
+    "value": [
+     {
+      "kind": "slow",
+      "weight": 0.7,
+      "extraMin": 2,
+      "extraMax": 6
+     },
+     {
+      "kind": "unsafe-release",
+      "weight": 0.2,
+      "penalty": 5
+     },
+     {
+      "kind": "wrong-wheel",
+      "weight": 0.07,
+      "secondStop": true
+     },
+     {
+      "kind": "loose-wheel",
+      "weight": 0.03,
+      "retires": true
+     }
+    ],
+    "unit": "table",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.1",
+    "confidence": "D",
+    "note": "Mix of what an error is. Tuned in slice 2."
+   }
+  },
+  "training": {
+   "intensity": {
+    "light": {
+     "value": 0.5,
+     "unit": "1",
+     "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+     "confidence": "D"
+    },
+    "standard": {
+     "value": 1.0,
+     "unit": "1",
+     "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+     "confidence": "D"
+    },
+    "heavy": {
+     "value": 1.6,
+     "unit": "1",
+     "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+     "confidence": "D"
+    }
+   },
+   "gainExponent": {
+    "value": 0.8,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "Gain scales by intensity to this power."
+   },
+   "fatigueExponent": {
+    "value": 1.4,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "Fatigue scales by intensity to this power."
+   },
+   "rigSpeedGain": {
+    "value": 1.2,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "rigConsistencyGain": {
+    "value": 1.0,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "rigFatigue": {
+    "value": 7,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "fitnessGain": {
+    "value": 0.8,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "fitnessFatigue": {
+    "value": 4,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "fitnessFatigueExponent": {
+    "value": 1.2,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "videoSyncGain": {
+    "value": 2.0,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "crossTrainingFatigue": {
+    "value": 2,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "crossTrainingSessionsPerSquad": {
+    "value": 8,
+    "unit": "sessions",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "About four weeks at two a week."
+   },
+   "recoveryExtraBase": {
+    "value": 8,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "recoveryExtraFitness": {
+    "value": 0.1,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "fitnessFatigueReduction": {
+    "value": 0.4,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "Fatigue per session is multiplied by 1 - this x Fitness/100."
+   },
+   "rigStarBonus": {
+    "value": 0.1,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "Per facility star, on rig gains only."
+   },
+   "chiefGainBase": {
+    "value": 0.8,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.3",
+    "confidence": "D",
+    "note": "Chief skill 0 gives 0.8, skill 100 gives 1.2."
+   },
+   "chiefGainRange": {
+    "value": 0.4,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.3",
+    "confidence": "D"
+   },
+   "campFitnessGain": {
+    "value": 8,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   }
+  },
+  "recovery": {
+   "dailyBase": {
+    "value": 0.5,
+    "unit": "points/day",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "dailyFitness": {
+    "value": 0.005,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "dailyFatigue": {
+    "value": 0.05,
+    "unit": "1/day",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "Proportional: a more tired crew recovers faster."
+   },
+   "decayPerWeek": {
+    "value": 0.3,
+    "unit": "points/week",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "Speed and consistency each fall this much in a week with no rig session."
+   }
+  },
+  "load": {
+   "raceDayFatigue": {
+    "value": 5,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D"
+   },
+   "travelFatigueRange": {
+    "value": [
+     3,
+     6
+    ],
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "Fly-away rounds and back-to-back races."
+   }
+  },
+  "rotation": {
+   "fatigueFactor": {
+    "value": [
+     1.0,
+     0.62,
+     0.47
+    ],
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.3",
+    "confidence": "D",
+    "note": "Per extra squad, indexed by depth 1 to 3."
+   },
+   "syncCeiling": {
+    "value": [
+     100,
+     92,
+     85
+    ],
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.3",
+    "confidence": "D"
+   },
+   "freshSquadSyncPenalty": {
+    "value": 15,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.3",
+    "confidence": "D"
+   },
+   "freshSquadStops": {
+    "value": 10,
+    "unit": "stops",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.3",
+    "confidence": "D"
+   }
+  },
+  "bands": {
+   "upperBounds": {
+    "value": [
+     25,
+     50,
+     75
+    ],
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3",
+    "confidence": "D",
+    "note": "Fresh up to 25, Working to 50, Tired to 75, Exhausted above."
+   }
+  },
+  "raceWeekend": {
+   "practiceStops": {
+    "value": [
+     {
+      "day": "Thu",
+      "stops": 20
+     },
+     {
+      "day": "Fri",
+      "stops": 15
+     },
+     {
+      "day": "Sat",
+      "stops": 20
+     }
+    ],
+    "unit": "table",
+    "source": "docs/22-pit-crew-and-calendar-design.md 3.2",
+    "confidence": "D",
+    "note": "From Mercedes F1: about 20, 15 and 20 stops. Each slot is one Standard rig session."
+   }
+  }
+ },
+ "calendar": {
+  "weekTemplates": {
+   "factory": {
+    "value": [
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "off",
+     "off",
+     "off",
+     "off"
+    ],
+    "unit": "table",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.1",
+    "confidence": "D",
+    "note": "14 half-day cells, Monday morning first. 10 slots."
+   },
+   "race": {
+    "value": [
+     "free",
+     "free",
+     "free",
+     "travel",
+     "travel",
+     "travel",
+     "track",
+     "track",
+     "track",
+     "track",
+     "track",
+     "track",
+     "track",
+     "track"
+    ],
+    "unit": "table",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.1",
+    "confidence": "D",
+    "note": "3 factory slots, 2 travel days, then 8 track cells. Wednesday is also travel."
+   },
+   "offseason": {
+    "value": [
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "free",
+     "off",
+     "off"
+    ],
+    "unit": "table",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.1",
+    "confidence": "D",
+    "note": "12 slots, Monday to Saturday."
+   }
+  },
+  "call": {
+   "effect": {
+    "value": 0.5,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.5",
+    "confidence": "D",
+    "note": "A call has this share of the effect of a meeting in person."
+   },
+   "slots": {
+    "value": 1,
+    "unit": "slots",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.5",
+    "confidence": "D"
+   }
+  },
+  "meetingTypes": {
+   "value": [
+    {
+     "id": "weekly-review",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "factory"
+    },
+    {
+     "id": "technical-review",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "factory"
+    },
+    {
+     "id": "session-debrief",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "track"
+    },
+    {
+     "id": "pre-race-briefing",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "track"
+    },
+    {
+     "id": "driver-one-to-one",
+     "slots": 1,
+     "delegable": "no",
+     "where": "any"
+    },
+    {
+     "id": "staff-one-to-one",
+     "slots": 1,
+     "delegable": "partly",
+     "where": "any"
+    },
+    {
+     "id": "post-mortem",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "any"
+    },
+    {
+     "id": "contract-negotiation",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "any"
+    },
+    {
+     "id": "board-review",
+     "slots": 1,
+     "delegable": "no",
+     "where": "factory"
+    },
+    {
+     "id": "media-moment",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "any"
+    },
+    {
+     "id": "department-visit",
+     "slots": 1,
+     "delegable": "no",
+     "where": "factory"
+    },
+    {
+     "id": "check-in",
+     "slots": 1,
+     "delegable": "partly",
+     "where": "any"
+    },
+    {
+     "id": "training-review",
+     "slots": 1,
+     "delegable": "yes",
+     "where": "factory"
+    },
+    {
+     "id": "prep",
+     "slots": 1,
+     "delegable": "no",
+     "where": "any"
+    }
+   ],
+   "unit": "table",
+   "source": "docs/22-pit-crew-and-calendar-design.md 4.2",
+   "confidence": "D",
+   "note": "Meeting catalogue of doc 08 section 6 plus the three new items. 'deep' adds a second slot at booking time."
+  },
+  "topicsPerMeeting": {
+   "value": {
+    "min": 1,
+    "max": 3
+   },
+   "unit": "1",
+   "source": "docs/22-pit-crew-and-calendar-design.md 4.3",
+   "confidence": "D"
+  },
+  "requests": {
+   "escalateAfterDays": {
+    "value": {
+     "low": 7,
+     "normal": 4,
+     "high": 2
+    },
+    "unit": "days",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.4",
+    "confidence": "D",
+    "note": "Days until an unanswered request escalates, by urgency."
+   }
+  },
+  "trust": {
+   "reschedule": {
+    "value": 1,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.4",
+    "confidence": "D",
+    "note": "Small. Drivers count double."
+   },
+   "driverFactor": {
+    "value": 2,
+    "unit": "1",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.4",
+    "confidence": "D"
+   },
+   "noticeDays": {
+    "value": 2,
+    "unit": "days",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.4",
+    "confidence": "D",
+    "note": "Cancelling with at least this notice halves the cost."
+   },
+   "decline": {
+    "value": 1,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.4",
+    "confidence": "D"
+   },
+   "declineWithReason": {
+    "value": 0.5,
+    "unit": "points",
+    "source": "docs/22-pit-crew-and-calendar-design.md 4.4",
+    "confidence": "D"
+   }
+  }
+ }
+}
