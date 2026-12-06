@@ -1,0 +1,372 @@
+{
+  "id": "granitebay",
+  "name": "Granite Bay Raceway",
+  "draftId": "T17",
+  "direction": "clockwise",
+  "lapLengthM": 5500,
+  "altitudeM": 65,
+  "airTempC": 26,
+  "widthM": 14,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 579.6,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Gale Bend",
+      "turn": "right",
+      "angleDeg": 54.2,
+      "apexKmh": 160
+    },
+    {
+      "kind": "straight",
+      "name": "Gale Link",
+      "lengthM": 214.1
+    },
+    {
+      "kind": "corner",
+      "name": "Cape Curve",
+      "turn": "right",
+      "angleDeg": 37,
+      "apexKmh": 200
+    },
+    {
+      "kind": "straight",
+      "name": "Cape Link",
+      "lengthM": 247.2
+    },
+    {
+      "kind": "corner",
+      "name": "Keel Turn",
+      "turn": "left",
+      "angleDeg": 49.6,
+      "apexKmh": 180
+    },
+    {
+      "kind": "straight",
+      "name": "Keel Run",
+      "lengthM": 368.5
+    },
+    {
+      "kind": "corner",
+      "name": "Harbour Wall Turn",
+      "turn": "right",
+      "angleDeg": 61.1,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "Harbour Wall Link",
+      "lengthM": 130.2
+    },
+    {
+      "kind": "corner",
+      "name": "Anvil Bend",
+      "turn": "right",
+      "angleDeg": 49.2,
+      "apexKmh": 195
+    },
+    {
+      "kind": "straight",
+      "name": "Anvil Run",
+      "lengthM": 349.9
+    },
+    {
+      "kind": "corner",
+      "name": "Breaker Kink",
+      "turn": "left",
+      "angleDeg": 15.4,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Breaker Run",
+      "lengthM": 475.1
+    },
+    {
+      "kind": "corner",
+      "name": "Boulder Sweep",
+      "turn": "right",
+      "angleDeg": 53.2,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Boulder Link",
+      "lengthM": 60.5
+    },
+    {
+      "kind": "corner",
+      "name": "Bay Turn",
+      "turn": "right",
+      "angleDeg": 49.7,
+      "apexKmh": 180
+    },
+    {
+      "kind": "straight",
+      "name": "Bay Run",
+      "lengthM": 454
+    },
+    {
+      "kind": "corner",
+      "name": "Cairn Bend",
+      "turn": "left",
+      "angleDeg": 43.2,
+      "apexKmh": 200
+    },
+    {
+      "kind": "straight",
+      "name": "Cairn Straight",
+      "lengthM": 673.7,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Reef Turn",
+      "turn": "right",
+      "angleDeg": 64.1,
+      "apexKmh": 155
+    },
+    {
+      "kind": "straight",
+      "name": "Reef Link",
+      "lengthM": 51.7
+    },
+    {
+      "kind": "corner",
+      "name": "Skerry Bend",
+      "turn": "right",
+      "angleDeg": 49.3,
+      "apexKmh": 185
+    },
+    {
+      "kind": "straight",
+      "name": "Skerry Link",
+      "lengthM": 213.9
+    },
+    {
+      "kind": "corner",
+      "name": "Basalt Kink",
+      "turn": "left",
+      "angleDeg": 15.8,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Basalt Run",
+      "lengthM": 565.3
+    },
+    {
+      "kind": "corner",
+      "name": "Pebble Sweep",
+      "turn": "right",
+      "angleDeg": 66.3,
+      "apexKmh": 145
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 360
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0278,
+      "heightM": 0.8
+    },
+    {
+      "atFraction": 0.0556,
+      "heightM": 1.9
+    },
+    {
+      "atFraction": 0.0833,
+      "heightM": 3.3
+    },
+    {
+      "atFraction": 0.1111,
+      "heightM": 4.7
+    },
+    {
+      "atFraction": 0.1389,
+      "heightM": 5.4
+    },
+    {
+      "atFraction": 0.1667,
+      "heightM": 4.9
+    },
+    {
+      "atFraction": 0.1944,
+      "heightM": 2.7
+    },
+    {
+      "atFraction": 0.2222,
+      "heightM": -1.4
+    },
+    {
+      "atFraction": 0.25,
+      "heightM": -7.1
+    },
+    {
+      "atFraction": 0.2778,
+      "heightM": -13.6
+    },
+    {
+      "atFraction": 0.3056,
+      "heightM": -19.8
+    },
+    {
+      "atFraction": 0.3333,
+      "heightM": -24.7
+    },
+    {
+      "atFraction": 0.3611,
+      "heightM": -27.7
+    },
+    {
+      "atFraction": 0.3889,
+      "heightM": -28.6
+    },
+    {
+      "atFraction": 0.4167,
+      "heightM": -27.6
+    },
+    {
+      "atFraction": 0.4444,
+      "heightM": -25.4
+    },
+    {
+      "atFraction": 0.4722,
+      "heightM": -22.8
+    },
+    {
+      "atFraction": 0.5,
+      "heightM": -20.4
+    },
+    {
+      "atFraction": 0.5278,
+      "heightM": -18.3
+    },
+    {
+      "atFraction": 0.5556,
+      "heightM": -16.6
+    },
+    {
+      "atFraction": 0.5833,
+      "heightM": -14.8
+    },
+    {
+      "atFraction": 0.6111,
+      "heightM": -12.7
+    },
+    {
+      "atFraction": 0.6389,
+      "heightM": -10.1
+    },
+    {
+      "atFraction": 0.6667,
+      "heightM": -7.2
+    },
+    {
+      "atFraction": 0.6944,
+      "heightM": -4.4
+    },
+    {
+      "atFraction": 0.7222,
+      "heightM": -2
+    },
+    {
+      "atFraction": 0.75,
+      "heightM": -0.3
+    },
+    {
+      "atFraction": 0.7778,
+      "heightM": 0.5
+    },
+    {
+      "atFraction": 0.8056,
+      "heightM": 0.6
+    },
+    {
+      "atFraction": 0.8333,
+      "heightM": 0.3
+    },
+    {
+      "atFraction": 0.8611,
+      "heightM": -0.2
+    },
+    {
+      "atFraction": 0.8889,
+      "heightM": -0.6
+    },
+    {
+      "atFraction": 0.9167,
+      "heightM": -0.8
+    },
+    {
+      "atFraction": 0.9444,
+      "heightM": -0.7
+    },
+    {
+      "atFraction": 0.9722,
+      "heightM": -0.5
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Gale Link",
+      "side": "left",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Granite headland"
+    },
+    {
+      "atElement": "Harbour Wall Link",
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Open bay"
+    },
+    {
+      "atElement": "Boulder Sweep",
+      "side": "both",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand above the loaded corner"
+    },
+    {
+      "atElement": "Cairn Straight",
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Heather moor"
+    },
+    {
+      "atElement": "Basalt Kink",
+      "side": "left",
+      "kind": "buildings",
+      "size": "small",
+      "note": "Quarry buildings"
+    }
+  ]
+}

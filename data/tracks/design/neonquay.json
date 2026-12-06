@@ -1,0 +1,355 @@
+{
+  "id": "neonquay",
+  "name": "Neon Quay Street Circuit",
+  "draftId": "T07",
+  "direction": "clockwise",
+  "lapLengthM": 4100,
+  "altitudeM": 18,
+  "airTempC": 26,
+  "widthM": 12,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 292.4,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Dock Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 78
+    },
+    {
+      "kind": "straight",
+      "name": "Dock Link",
+      "lengthM": 194.3
+    },
+    {
+      "kind": "corner",
+      "name": "Terminal Elbow",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 82
+    },
+    {
+      "kind": "straight",
+      "name": "Terminal Link",
+      "lengthM": 190.4
+    },
+    {
+      "kind": "corner",
+      "name": "Ferry Elbow",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 86
+    },
+    {
+      "kind": "straight",
+      "name": "Ferry Link",
+      "lengthM": 188.9
+    },
+    {
+      "kind": "corner",
+      "name": "Anchor Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Anchor Link",
+      "lengthM": 185.3
+    },
+    {
+      "kind": "corner",
+      "name": "Customs Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 93
+    },
+    {
+      "kind": "straight",
+      "name": "Customs Link",
+      "lengthM": 182.2
+    },
+    {
+      "kind": "corner",
+      "name": "Basin Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 91
+    },
+    {
+      "kind": "straight",
+      "name": "Basin Run",
+      "lengthM": 430.5,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Lantern Elbow",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 79
+    },
+    {
+      "kind": "straight",
+      "name": "Lantern Link",
+      "lengthM": 187.8
+    },
+    {
+      "kind": "corner",
+      "name": "Seawall Elbow",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 94
+    },
+    {
+      "kind": "straight",
+      "name": "Seawall Link",
+      "lengthM": 179.7
+    },
+    {
+      "kind": "corner",
+      "name": "Crane Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 95
+    },
+    {
+      "kind": "straight",
+      "name": "Crane Run",
+      "lengthM": 421
+    },
+    {
+      "kind": "corner",
+      "name": "Quay Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 94
+    },
+    {
+      "kind": "straight",
+      "name": "Quay Run",
+      "lengthM": 327
+    },
+    {
+      "kind": "corner",
+      "name": "Pier Bend",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 146
+    },
+    {
+      "kind": "straight",
+      "name": "Pier Link",
+      "lengthM": 95.8
+    },
+    {
+      "kind": "corner",
+      "name": "Gantry Turn",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 146
+    },
+    {
+      "kind": "straight",
+      "name": "Gantry Link",
+      "lengthM": 238.3
+    },
+    {
+      "kind": "corner",
+      "name": "Beacon Bend",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 118
+    },
+    {
+      "kind": "straight",
+      "name": "Beacon Link",
+      "lengthM": 107.6
+    },
+    {
+      "kind": "corner",
+      "name": "Jetty Bend",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 118
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 290
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.037,
+      "heightM": 2.8
+    },
+    {
+      "atFraction": 0.0741,
+      "heightM": 6.3
+    },
+    {
+      "atFraction": 0.1111,
+      "heightM": 10.4
+    },
+    {
+      "atFraction": 0.1481,
+      "heightM": 15
+    },
+    {
+      "atFraction": 0.1852,
+      "heightM": 19.2
+    },
+    {
+      "atFraction": 0.2222,
+      "heightM": 21.9
+    },
+    {
+      "atFraction": 0.2593,
+      "heightM": 22.7
+    },
+    {
+      "atFraction": 0.2963,
+      "heightM": 21.9
+    },
+    {
+      "atFraction": 0.3333,
+      "heightM": 20.4
+    },
+    {
+      "atFraction": 0.3704,
+      "heightM": 18.9
+    },
+    {
+      "atFraction": 0.4074,
+      "heightM": 17.3
+    },
+    {
+      "atFraction": 0.4444,
+      "heightM": 14.9
+    },
+    {
+      "atFraction": 0.4815,
+      "heightM": 11.1
+    },
+    {
+      "atFraction": 0.5185,
+      "heightM": 6.4
+    },
+    {
+      "atFraction": 0.5556,
+      "heightM": 2.3
+    },
+    {
+      "atFraction": 0.5926,
+      "heightM": 0.5
+    },
+    {
+      "atFraction": 0.6296,
+      "heightM": 1.7
+    },
+    {
+      "atFraction": 0.6667,
+      "heightM": 5.2
+    },
+    {
+      "atFraction": 0.7037,
+      "heightM": 8.7
+    },
+    {
+      "atFraction": 0.7407,
+      "heightM": 10.2
+    },
+    {
+      "atFraction": 0.7778,
+      "heightM": 8.6
+    },
+    {
+      "atFraction": 0.8148,
+      "heightM": 4.8
+    },
+    {
+      "atFraction": 0.8519,
+      "heightM": 0.4
+    },
+    {
+      "atFraction": 0.8889,
+      "heightM": -2.5
+    },
+    {
+      "atFraction": 0.9259,
+      "heightM": -3.3
+    },
+    {
+      "atFraction": 0.963,
+      "heightM": -2.2
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Terminal Elbow",
+      "side": "right",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Harbour towers and illuminated office blocks"
+    },
+    {
+      "atElement": "Ferry Link",
+      "side": "left",
+      "kind": "harbour",
+      "size": "large",
+      "note": "Working quay with cranes and moored ferries"
+    },
+    {
+      "atElement": "Basin Turn",
+      "side": "both",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Waterfront spectator stand"
+    },
+    {
+      "atElement": "Seawall Link",
+      "side": "right",
+      "kind": "water",
+      "size": "large",
+      "note": "Open harbour water"
+    },
+    {
+      "atElement": "Quay Run",
+      "side": "right",
+      "kind": "bridge",
+      "size": "medium",
+      "note": "Footbridge over the dock road"
+    },
+    {
+      "atElement": "Beacon Bend",
+      "side": "both",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Terminal building and promenade"
+    }
+  ]
+}

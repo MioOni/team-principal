@@ -247,7 +247,7 @@ A **layout file** places cards on the grid by id, size and group; a **token file
 
 ## 13. Scope, and batch 18
 
-**Cost.** The wireframes cost no build. The shell, the evidence drawer, the command palette and the calendar screen are in slice 5 and the prototype's P7 (0.7 to 0.9 session); what the review changes is a drawer and a palette that were not specified before, and a calendar screen of its own. I put that at about **+0.3 to +0.5 net** [D], not added to the total in doc 12 until batch 18 is answered. The 3D car screen adds about **+0.4 to +0.7** [D] (a Three.js viewer with a hand-written orbit camera, the parts-kit car at close-up detail, spot picking and the clean-livery switch), and the track marks in doc 20 section 4.5 add about **+0.2 to +0.3** [D], so batch 18 comes to about **+0.9 to +1.5**.
+**Cost.** The wireframes cost no build. The shell, the evidence drawer, the command palette and the calendar screen are in slice 5 and the prototype's P7 (0.7 to 0.9 session); what the review changes is a drawer and a palette that were not specified before, and a calendar screen of its own. I put that at about **+0.3 to +0.5 net** [D], not added to the total in doc 12 until batch 18 is answered. The 3D car screen adds about **+0.4 to +0.7** [D] (a Three.js viewer with a hand-written orbit camera, the parts-kit car at close-up detail, spot picking and the clean-livery switch), and the track marks in doc 20 section 4.5 add about **+0.2 to +0.3** [D], and the code-built car body (item 12) adds about **+0.7 to +1.2** [D], so batch 18 comes to about **+1.6 to +2.7**.
 
 | # | Decision (batch 18, open) | Recommended | Answer |
 |---|---|---|---|
@@ -259,9 +259,10 @@ A **layout file** places cards on the grid by id, size and group; a **token file
 | 6 | The race screen has non-locking quick panels (forecast, tyres, radio, data) and the pit button is always on each driver panel | Yes | Open |
 | 7 | The rail has twelve items in three groups (places, six hats, world), and the hat desk has one shape for all six hats | Yes | Open |
 | 8 | The prototype uses the wireframes marked P (section 7) and the race weekend, technical and people desks only; the other three desks come with slice 5 | Yes | Open |
-| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 and 11 below | Yes | Open |
+| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 to 12 below | Yes | Open |
 | 10 | **The car and decals screen:** the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | Open |
 | 11 | **Track marks and markers** added to the circuit asset list: a racing line that darkens with running, tyre marks, painted braking zones, pit-lane and grid markings, sector and start and finish boards (about +0.2 to +0.3 session, doc 20 section 4.5) | Yes | Open |
+| 12 | **A better car than the block:** build the car body in code from the views on the car sheet (nose, front and rear wing, sidepods, engine cover, halo, wheels and wheel guards), as shaped surfaces in the parts kit of doc 21, instead of grey boxes. It will match the sheet in shape and proportion, not copy the picture exactly (an exact picture-to-3D conversion is not possible), and it carries the livery texture and decal spots. Alternatives: an artist model or a CC0 car (doc 21 section 7). About +0.7 to +1.2 session, on top of item 10's viewer; timing: after the style sheet is chosen, or sooner if you say so | Yes | Open |
 
 ## 14. Sources
 

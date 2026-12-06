@@ -1,0 +1,489 @@
+{
+  "format": "track-v1",
+  "id": "redstone",
+  "name": "Redstone International Raceway",
+  "provenance": {
+    "draft": "T08",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/redstone.json",
+    "eraBundle": "era1-hybrid-drs",
+    "directionChangedFrom": "anticlockwise"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 1442.088,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Harrow Bend",
+        "turn": "right",
+        "radiusM": 41.619,
+        "angleDeg": 44.9998,
+        "apexKmh": 115
+      },
+      {
+        "kind": "straight",
+        "name": "Harrow Run",
+        "lengthM": 300.4
+      },
+      {
+        "kind": "corner",
+        "name": "Granary Turn",
+        "turn": "right",
+        "radiusM": 64.18,
+        "angleDeg": 44.9998,
+        "apexKmh": 160
+      },
+      {
+        "kind": "straight",
+        "name": "Granary Straight",
+        "lengthM": 663.499,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Hollow Corner",
+        "turn": "right",
+        "radiusM": 18.703,
+        "angleDeg": 91.6999,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Hollow Mile",
+        "lengthM": 1260.372,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Ochre Kink",
+        "turn": "left",
+        "radiusM": 94.467,
+        "angleDeg": 12.3,
+        "apexKmh": 235
+      },
+      {
+        "kind": "straight",
+        "name": "Ochre Link",
+        "lengthM": 188.799
+      },
+      {
+        "kind": "corner",
+        "name": "Redstone Kink",
+        "turn": "right",
+        "radiusM": 108.601,
+        "angleDeg": 10.6,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Redstone Run",
+        "lengthM": 489.996
+      },
+      {
+        "kind": "corner",
+        "name": "Cairn Turn",
+        "turn": "right",
+        "radiusM": 26.021,
+        "angleDeg": 90.0001,
+        "apexKmh": 85
+      },
+      {
+        "kind": "straight",
+        "name": "Cairn Run",
+        "lengthM": 283.698
+      },
+      {
+        "kind": "corner",
+        "name": "Mesa Elbow",
+        "turn": "right",
+        "radiusM": 26.021,
+        "angleDeg": 90.0001,
+        "apexKmh": 85
+      },
+      {
+        "kind": "straight",
+        "name": "Mesa Link",
+        "lengthM": 180.5
+      },
+      {
+        "kind": "corner",
+        "name": "Windmill Corner",
+        "turn": "left",
+        "radiusM": 26.021,
+        "angleDeg": 89.9999,
+        "apexKmh": 85
+      },
+      {
+        "kind": "straight",
+        "name": "Windmill Run",
+        "lengthM": 281.298
+      },
+      {
+        "kind": "corner",
+        "name": "Rampart Corner",
+        "turn": "left",
+        "radiusM": 18.703,
+        "angleDeg": 90,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Rampart Link",
+        "lengthM": 190.299
+      },
+      {
+        "kind": "corner",
+        "name": "Tumbler Corner",
+        "turn": "right",
+        "radiusM": 23.52,
+        "angleDeg": 90.0001,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Tumbler Link",
+        "lengthM": 246.599
+      },
+      {
+        "kind": "corner",
+        "name": "Cinder Turn",
+        "turn": "right",
+        "radiusM": 21.077,
+        "angleDeg": 90,
+        "apexKmh": 75
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 297
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 151.28,
+        "heightM": 1.2
+      },
+      {
+        "atM": 302.56,
+        "heightM": 3.4
+      },
+      {
+        "atM": 453.84,
+        "heightM": 6.1
+      },
+      {
+        "atM": 605.12,
+        "heightM": 8.9
+      },
+      {
+        "atM": 756.4,
+        "heightM": 11.4
+      },
+      {
+        "atM": 907.06,
+        "heightM": 13.3
+      },
+      {
+        "atM": 1058.34,
+        "heightM": 14.6
+      },
+      {
+        "atM": 1209.62,
+        "heightM": 15.4
+      },
+      {
+        "atM": 1360.9,
+        "heightM": 15.9
+      },
+      {
+        "atM": 1512.18,
+        "heightM": 16.5
+      },
+      {
+        "atM": 1663.46,
+        "heightM": 17.2
+      },
+      {
+        "atM": 1814.74,
+        "heightM": 18.2
+      },
+      {
+        "atM": 1966.02,
+        "heightM": 19.3
+      },
+      {
+        "atM": 2117.3,
+        "heightM": 20.4
+      },
+      {
+        "atM": 2268.58,
+        "heightM": 21.3
+      },
+      {
+        "atM": 2419.24,
+        "heightM": 21.8
+      },
+      {
+        "atM": 2570.52,
+        "heightM": 21.8
+      },
+      {
+        "atM": 2721.8,
+        "heightM": 21.5
+      },
+      {
+        "atM": 2873.08,
+        "heightM": 20.9
+      },
+      {
+        "atM": 3024.36,
+        "heightM": 20.2
+      },
+      {
+        "atM": 3175.64,
+        "heightM": 19.6
+      },
+      {
+        "atM": 3326.92,
+        "heightM": 19.1
+      },
+      {
+        "atM": 3478.2,
+        "heightM": 18.8
+      },
+      {
+        "atM": 3629.48,
+        "heightM": 18.6
+      },
+      {
+        "atM": 3780.76,
+        "heightM": 18.6
+      },
+      {
+        "atM": 3931.42,
+        "heightM": 18.7
+      },
+      {
+        "atM": 4082.7,
+        "heightM": 18.9
+      },
+      {
+        "atM": 4233.98,
+        "heightM": 19.1
+      },
+      {
+        "atM": 4385.26,
+        "heightM": 19.4
+      },
+      {
+        "atM": 4536.54,
+        "heightM": 19.7
+      },
+      {
+        "atM": 4687.82,
+        "heightM": 19.7
+      },
+      {
+        "atM": 4839.1,
+        "heightM": 19.3
+      },
+      {
+        "atM": 4990.38,
+        "heightM": 18.3
+      },
+      {
+        "atM": 5141.66,
+        "heightM": 16.4
+      },
+      {
+        "atM": 5292.94,
+        "heightM": 13.8
+      },
+      {
+        "atM": 5443.6,
+        "heightM": 10.6
+      },
+      {
+        "atM": 5594.88,
+        "heightM": 7.2
+      },
+      {
+        "atM": 5746.16,
+        "heightM": 3.9
+      },
+      {
+        "atM": 5897.44,
+        "heightM": 1.4
+      },
+      {
+        "atM": 6048.72,
+        "heightM": 0.1
+      }
+    ],
+    "widthM": 15,
+    "altitudeM": 420,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 6200,
+    "corners": 11,
+    "longestStraightM": 1739.1,
+    "elevationRangeM": 22,
+    "drsZones": 3,
+    "raceLaps": 50,
+    "raceDistanceKm": 310
+  },
+  "pit": {
+    "entryAtM": 5963,
+    "exitAtM": 160,
+    "lengthM": 397,
+    "speedLimitKmh": 80,
+    "timeLossS": 22.2
+  },
+  "apexKmh": [
+    0,
+    115,
+    0,
+    160,
+    0,
+    70,
+    0,
+    235,
+    0,
+    280,
+    0,
+    85,
+    0,
+    85,
+    0,
+    85,
+    0,
+    70,
+    0,
+    80,
+    0,
+    75,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 1442.088,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 5903,
+      "lengthM": 297,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 1775.176,
+      "lengthM": 50.407,
+      "side": "both",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Race control and hospitality"
+    },
+    {
+      "atM": 2519.016,
+      "lengthM": 1260.372,
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Red sandstone bluffs"
+    },
+    {
+      "atM": 4498.555,
+      "lengthM": 40.873,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand at the heavy braking zone"
+    },
+    {
+      "atM": 4864,
+      "lengthM": 180.5,
+      "side": "both",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Windbreak poplars"
+    },
+    {
+      "atM": 5586.349,
+      "lengthM": 36.945,
+      "side": "both",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Silos and farm buildings"
+    }
+  ],
+  "character": {
+    "archetype": "power",
+    "design_intent": "A power-focused venue that rewards deliberate setup choices and consistent execution across a 6.2 km lap.",
+    "location_fictional": {
+      "country": "Ardenne",
+      "city": "Redstone City"
+    },
+    "setting": {
+      "type": "plains",
+      "time_of_race": "day",
+      "visual_theme": "Open red-rock plain with long acceleration zones"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 3,
+      "wind_exposure_0_to_10": 3
+    },
+    "demands_0_to_10": {
+      "power": 7,
+      "downforce": 5,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 6
+    },
+    "surface": {
+      "primary": "new_asphalt",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 3
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 350,
+      "slowest_corner_speed_kmh": 62,
+      "fastest_corner_speed_kmh": 295,
+      "estimated_qualifying_lap_time_s": 96,
+      "average_lap_speed_kmh": 232.5
+    }
+  }
+}

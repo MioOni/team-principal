@@ -1,0 +1,363 @@
+{
+  "id": "bluewater",
+  "name": "Bluewater Peninsula Circuit",
+  "draftId": "T21",
+  "direction": "clockwise",
+  "lapLengthM": 5800,
+  "altitudeM": 18,
+  "airTempC": 26,
+  "widthM": 14,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 675.7,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Lagoon Kink",
+      "turn": "left",
+      "angleDeg": 17.6,
+      "apexKmh": 260
+    },
+    {
+      "kind": "straight",
+      "name": "Lagoon Run",
+      "lengthM": 592.7
+    },
+    {
+      "kind": "corner",
+      "name": "Isthmus Bend",
+      "turn": "right",
+      "angleDeg": 54.8,
+      "apexKmh": 180
+    },
+    {
+      "kind": "straight",
+      "name": "Isthmus Run",
+      "lengthM": 488.3
+    },
+    {
+      "kind": "corner",
+      "name": "Salt Turn",
+      "turn": "right",
+      "angleDeg": 57.4,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "Salt Link",
+      "lengthM": 115.7
+    },
+    {
+      "kind": "corner",
+      "name": "Breeze Bend",
+      "turn": "right",
+      "angleDeg": 39.2,
+      "apexKmh": 215
+    },
+    {
+      "kind": "straight",
+      "name": "Breeze Run",
+      "lengthM": 314.2
+    },
+    {
+      "kind": "corner",
+      "name": "Reef Bend",
+      "turn": "right",
+      "angleDeg": 28.4,
+      "apexKmh": 240
+    },
+    {
+      "kind": "straight",
+      "name": "Reef Straight",
+      "lengthM": 917,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Surf Kink",
+      "turn": "right",
+      "angleDeg": 13.8,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Surf Run",
+      "lengthM": 525.3
+    },
+    {
+      "kind": "corner",
+      "name": "Cay Sweep",
+      "turn": "right",
+      "angleDeg": 46.9,
+      "apexKmh": 165
+    },
+    {
+      "kind": "straight",
+      "name": "Cay Link",
+      "lengthM": 50.4
+    },
+    {
+      "kind": "corner",
+      "name": "Coral Curve",
+      "turn": "right",
+      "angleDeg": 37.9,
+      "apexKmh": 205
+    },
+    {
+      "kind": "straight",
+      "name": "Coral Run",
+      "lengthM": 265.6
+    },
+    {
+      "kind": "corner",
+      "name": "Wharf Bend",
+      "turn": "left",
+      "angleDeg": 56.5,
+      "apexKmh": 180
+    },
+    {
+      "kind": "straight",
+      "name": "Wharf Run",
+      "lengthM": 538.2
+    },
+    {
+      "kind": "corner",
+      "name": "Cove Turn",
+      "turn": "right",
+      "angleDeg": 64.1,
+      "apexKmh": 145
+    },
+    {
+      "kind": "corner",
+      "name": "Peninsula Bend",
+      "turn": "right",
+      "angleDeg": 57.1,
+      "apexKmh": 185
+    },
+    {
+      "kind": "straight",
+      "name": "Peninsula Run",
+      "lengthM": 260.8
+    },
+    {
+      "kind": "corner",
+      "name": "Mangrove Curve",
+      "turn": "right",
+      "angleDeg": 34.6,
+      "apexKmh": 215
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 388
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0263,
+      "heightM": 1
+    },
+    {
+      "atFraction": 0.0526,
+      "heightM": 2.4
+    },
+    {
+      "atFraction": 0.0789,
+      "heightM": 4
+    },
+    {
+      "atFraction": 0.1053,
+      "heightM": 5.5
+    },
+    {
+      "atFraction": 0.1316,
+      "heightM": 6.7
+    },
+    {
+      "atFraction": 0.1579,
+      "heightM": 7.3
+    },
+    {
+      "atFraction": 0.1842,
+      "heightM": 7.3
+    },
+    {
+      "atFraction": 0.2105,
+      "heightM": 6.7
+    },
+    {
+      "atFraction": 0.2368,
+      "heightM": 6
+    },
+    {
+      "atFraction": 0.2632,
+      "heightM": 5.5
+    },
+    {
+      "atFraction": 0.2895,
+      "heightM": 5.5
+    },
+    {
+      "atFraction": 0.3158,
+      "heightM": 6.4
+    },
+    {
+      "atFraction": 0.3421,
+      "heightM": 7.8
+    },
+    {
+      "atFraction": 0.3684,
+      "heightM": 9.6
+    },
+    {
+      "atFraction": 0.3947,
+      "heightM": 11.3
+    },
+    {
+      "atFraction": 0.4211,
+      "heightM": 12.4
+    },
+    {
+      "atFraction": 0.4474,
+      "heightM": 12.8
+    },
+    {
+      "atFraction": 0.4737,
+      "heightM": 12.6
+    },
+    {
+      "atFraction": 0.5,
+      "heightM": 12.2
+    },
+    {
+      "atFraction": 0.5263,
+      "heightM": 12.2
+    },
+    {
+      "atFraction": 0.5526,
+      "heightM": 12.9
+    },
+    {
+      "atFraction": 0.5789,
+      "heightM": 14.4
+    },
+    {
+      "atFraction": 0.6053,
+      "heightM": 16.5
+    },
+    {
+      "atFraction": 0.6316,
+      "heightM": 18.8
+    },
+    {
+      "atFraction": 0.6579,
+      "heightM": 20.4
+    },
+    {
+      "atFraction": 0.6842,
+      "heightM": 20.9
+    },
+    {
+      "atFraction": 0.7105,
+      "heightM": 19.9
+    },
+    {
+      "atFraction": 0.7368,
+      "heightM": 17.5
+    },
+    {
+      "atFraction": 0.7632,
+      "heightM": 14
+    },
+    {
+      "atFraction": 0.7895,
+      "heightM": 10.1
+    },
+    {
+      "atFraction": 0.8158,
+      "heightM": 6.3
+    },
+    {
+      "atFraction": 0.8421,
+      "heightM": 3.2
+    },
+    {
+      "atFraction": 0.8684,
+      "heightM": 1
+    },
+    {
+      "atFraction": 0.8947,
+      "heightM": -0.4
+    },
+    {
+      "atFraction": 0.9211,
+      "heightM": -1
+    },
+    {
+      "atFraction": 0.9474,
+      "heightM": -1
+    },
+    {
+      "atFraction": 0.9737,
+      "heightM": -0.7
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Lagoon Run",
+      "side": "both",
+      "kind": "water",
+      "size": "large",
+      "note": "Turquoise lagoon beside the circuit"
+    },
+    {
+      "atElement": "Breeze Bend",
+      "side": "right",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Palm groves"
+    },
+    {
+      "atElement": "Surf Kink",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand at the tip of the peninsula"
+    },
+    {
+      "atElement": "Coral Run",
+      "side": "both",
+      "kind": "hills",
+      "size": "small",
+      "note": "Low volcanic ridge"
+    },
+    {
+      "atElement": "Peninsula Bend",
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Resort buildings"
+    }
+  ]
+}

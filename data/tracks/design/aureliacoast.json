@@ -1,0 +1,408 @@
+{
+  "id": "aureliacoast",
+  "name": "Aurelia Coast Raceway",
+  "draftId": "T13",
+  "direction": "clockwise",
+  "lapLengthM": 5900,
+  "altitudeM": 35,
+  "airTempC": 26,
+  "widthM": 14,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 493.8,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Dune Kink",
+      "turn": "right",
+      "angleDeg": 16.8,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Dune Run",
+      "lengthM": 304
+    },
+    {
+      "kind": "corner",
+      "name": "Tide Kink",
+      "turn": "right",
+      "angleDeg": 12.6,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Tide Link",
+      "lengthM": 184.3
+    },
+    {
+      "kind": "corner",
+      "name": "Skerry Bend",
+      "turn": "right",
+      "angleDeg": 39.2,
+      "apexKmh": 255
+    },
+    {
+      "kind": "straight",
+      "name": "Skerry Link",
+      "lengthM": 188.3
+    },
+    {
+      "kind": "corner",
+      "name": "Headland Kink",
+      "turn": "left",
+      "angleDeg": 16,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Headland Run",
+      "lengthM": 354.8
+    },
+    {
+      "kind": "corner",
+      "name": "Bluff Corner",
+      "turn": "right",
+      "angleDeg": 105.9,
+      "apexKmh": 110
+    },
+    {
+      "kind": "straight",
+      "name": "Bluff Run",
+      "lengthM": 308.8
+    },
+    {
+      "kind": "corner",
+      "name": "Spindrift Kink",
+      "turn": "left",
+      "angleDeg": 16.7,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Spindrift Run",
+      "lengthM": 506.4,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Driftwood Sweep",
+      "turn": "right",
+      "angleDeg": 63.7,
+      "apexKmh": 175
+    },
+    {
+      "kind": "straight",
+      "name": "Driftwood Run",
+      "lengthM": 359.4
+    },
+    {
+      "kind": "corner",
+      "name": "Gull Turn",
+      "turn": "left",
+      "angleDeg": 46.3,
+      "apexKmh": 240
+    },
+    {
+      "kind": "straight",
+      "name": "Gull Run",
+      "lengthM": 357.9
+    },
+    {
+      "kind": "corner",
+      "name": "Kelp Curve",
+      "turn": "right",
+      "angleDeg": 30.6,
+      "apexKmh": 265
+    },
+    {
+      "kind": "straight",
+      "name": "Kelp Run",
+      "lengthM": 387.9
+    },
+    {
+      "kind": "corner",
+      "name": "Cliff Turn",
+      "turn": "right",
+      "angleDeg": 65.3,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Cliff Link",
+      "lengthM": 170
+    },
+    {
+      "kind": "corner",
+      "name": "Salt Kink",
+      "turn": "left",
+      "angleDeg": 14.4,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Salt Link",
+      "lengthM": 222.9
+    },
+    {
+      "kind": "corner",
+      "name": "Windward Kink",
+      "turn": "left",
+      "angleDeg": 18.5,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Windward Link",
+      "lengthM": 131.6
+    },
+    {
+      "kind": "corner",
+      "name": "Lighthouse Hairpin",
+      "turn": "right",
+      "angleDeg": 117.4,
+      "apexKmh": 105
+    },
+    {
+      "kind": "straight",
+      "name": "Lighthouse Run",
+      "lengthM": 477.5
+    },
+    {
+      "kind": "corner",
+      "name": "Marram Turn",
+      "turn": "left",
+      "angleDeg": 54.8,
+      "apexKmh": 185
+    },
+    {
+      "kind": "straight",
+      "name": "Marram Run",
+      "lengthM": 282.7
+    },
+    {
+      "kind": "corner",
+      "name": "Estuary Elbow",
+      "turn": "right",
+      "angleDeg": 75.1,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 333.3
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0256,
+      "heightM": -1.5
+    },
+    {
+      "atFraction": 0.0513,
+      "heightM": -2.8
+    },
+    {
+      "atFraction": 0.0769,
+      "heightM": -3.4
+    },
+    {
+      "atFraction": 0.1026,
+      "heightM": -3
+    },
+    {
+      "atFraction": 0.1282,
+      "heightM": -1.6
+    },
+    {
+      "atFraction": 0.1538,
+      "heightM": 0.4
+    },
+    {
+      "atFraction": 0.1795,
+      "heightM": 2.4
+    },
+    {
+      "atFraction": 0.2051,
+      "heightM": 3.9
+    },
+    {
+      "atFraction": 0.2308,
+      "heightM": 4.7
+    },
+    {
+      "atFraction": 0.2564,
+      "heightM": 4.8
+    },
+    {
+      "atFraction": 0.2821,
+      "heightM": 4.5
+    },
+    {
+      "atFraction": 0.3077,
+      "heightM": 4.2
+    },
+    {
+      "atFraction": 0.3333,
+      "heightM": 4.5
+    },
+    {
+      "atFraction": 0.359,
+      "heightM": 5.7
+    },
+    {
+      "atFraction": 0.3846,
+      "heightM": 7.8
+    },
+    {
+      "atFraction": 0.4103,
+      "heightM": 10.6
+    },
+    {
+      "atFraction": 0.4359,
+      "heightM": 13.7
+    },
+    {
+      "atFraction": 0.4615,
+      "heightM": 16.7
+    },
+    {
+      "atFraction": 0.4872,
+      "heightM": 19.1
+    },
+    {
+      "atFraction": 0.5128,
+      "heightM": 20.8
+    },
+    {
+      "atFraction": 0.5385,
+      "heightM": 21.5
+    },
+    {
+      "atFraction": 0.5641,
+      "heightM": 21.3
+    },
+    {
+      "atFraction": 0.5897,
+      "heightM": 20.1
+    },
+    {
+      "atFraction": 0.6154,
+      "heightM": 18
+    },
+    {
+      "atFraction": 0.641,
+      "heightM": 14.9
+    },
+    {
+      "atFraction": 0.6667,
+      "heightM": 11
+    },
+    {
+      "atFraction": 0.6923,
+      "heightM": 6.5
+    },
+    {
+      "atFraction": 0.7179,
+      "heightM": 1.7
+    },
+    {
+      "atFraction": 0.7436,
+      "heightM": -2.7
+    },
+    {
+      "atFraction": 0.7692,
+      "heightM": -6.1
+    },
+    {
+      "atFraction": 0.7949,
+      "heightM": -8.1
+    },
+    {
+      "atFraction": 0.8205,
+      "heightM": -8.4
+    },
+    {
+      "atFraction": 0.8462,
+      "heightM": -7.2
+    },
+    {
+      "atFraction": 0.8718,
+      "heightM": -4.9
+    },
+    {
+      "atFraction": 0.8974,
+      "heightM": -2.3
+    },
+    {
+      "atFraction": 0.9231,
+      "heightM": -0.1
+    },
+    {
+      "atFraction": 0.9487,
+      "heightM": 1
+    },
+    {
+      "atFraction": 0.9744,
+      "heightM": 1
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Dune Run",
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Open sea along the coast"
+    },
+    {
+      "atElement": "Headland Run",
+      "side": "left",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "White sea cliffs"
+    },
+    {
+      "atElement": "Gull Turn",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Clifftop stand"
+    },
+    {
+      "atElement": "Salt Kink",
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Coastal downs"
+    },
+    {
+      "atElement": "Marram Turn",
+      "side": "right",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Fishing village"
+    }
+  ]
+}

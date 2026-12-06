@@ -1,0 +1,231 @@
+{
+  "id": "switchback",
+  "name": "Switchback Valley Raceway",
+  "draftId": "T20",
+  "direction": "anticlockwise",
+  "lapLengthM": 4600,
+  "altitudeM": 720,
+  "airTempC": 26,
+  "widthM": 11,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 734.3,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Switchback One Low",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 62
+    },
+    {
+      "kind": "straight",
+      "name": "Terrace One Rise",
+      "lengthM": 156.2
+    },
+    {
+      "kind": "corner",
+      "name": "Switchback One High",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 62
+    },
+    {
+      "kind": "straight",
+      "name": "Terrace One Run",
+      "lengthM": 615
+    },
+    {
+      "kind": "corner",
+      "name": "Switchback Two Low",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 62
+    },
+    {
+      "kind": "straight",
+      "name": "Terrace Two Rise",
+      "lengthM": 156.2
+    },
+    {
+      "kind": "corner",
+      "name": "Switchback Two High",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 62
+    },
+    {
+      "kind": "straight",
+      "name": "Terrace Two Run",
+      "lengthM": 615
+    },
+    {
+      "kind": "corner",
+      "name": "Switchback Three Low",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 62
+    },
+    {
+      "kind": "straight",
+      "name": "Terrace Three Rise",
+      "lengthM": 156.2
+    },
+    {
+      "kind": "corner",
+      "name": "Switchback Three High",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 62
+    },
+    {
+      "kind": "straight",
+      "name": "Terrace Three Run",
+      "lengthM": 1048.5,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Millstream Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Millstream Descent",
+      "lengthM": 256.9
+    },
+    {
+      "kind": "corner",
+      "name": "Chapel Kink Right",
+      "turn": "right",
+      "angleDeg": 30,
+      "apexKmh": 115
+    },
+    {
+      "kind": "straight",
+      "name": "Chapel Link",
+      "lengthM": 106.7
+    },
+    {
+      "kind": "corner",
+      "name": "Chapel Kink Left",
+      "turn": "left",
+      "angleDeg": 30,
+      "apexKmh": 115
+    },
+    {
+      "kind": "straight",
+      "name": "Valley Road",
+      "lengthM": 133.1
+    },
+    {
+      "kind": "corner",
+      "name": "Valley Final",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 65
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 381
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.1596,
+      "heightM": 3
+    },
+    {
+      "atFraction": 0.2707,
+      "heightM": 14
+    },
+    {
+      "atFraction": 0.4487,
+      "heightM": 28
+    },
+    {
+      "atFraction": 0.6738,
+      "heightM": 42
+    },
+    {
+      "atFraction": 0.8221,
+      "heightM": 36
+    },
+    {
+      "atFraction": 0.8971,
+      "heightM": 20
+    },
+    {
+      "atFraction": 0.9586,
+      "heightM": 6
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand at the valley mouth"
+    },
+    {
+      "atElement": "Terrace One Run",
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Orchard terraces"
+    },
+    {
+      "atElement": "Terrace Two Run",
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "Vineyard slopes"
+    },
+    {
+      "atElement": "Terrace Three Run",
+      "side": "left",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Rock face above the top terrace"
+    },
+    {
+      "atElement": "Millstream Corner",
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand beside the old mill"
+    },
+    {
+      "atElement": "Chapel Link",
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Village chapel and houses"
+    },
+    {
+      "atElement": "Valley Road",
+      "side": "right",
+      "kind": "water",
+      "size": "medium",
+      "note": "Millstream beside the valley road"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Valley-floor pit and paddock buildings"
+    }
+  ]
+}

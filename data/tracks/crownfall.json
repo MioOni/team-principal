@@ -1,0 +1,588 @@
+{
+  "format": "track-v1",
+  "id": "crownfall",
+  "name": "Crownfall Park Circuit",
+  "provenance": {
+    "draft": "T09",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/crownfall.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 200.588,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Canopy Turn",
+        "turn": "right",
+        "radiusM": 71.021,
+        "angleDeg": 59.3909,
+        "apexKmh": 175
+      },
+      {
+        "kind": "straight",
+        "name": "Canopy Link",
+        "lengthM": 168.795
+      },
+      {
+        "kind": "corner",
+        "name": "Alder Bend",
+        "turn": "left",
+        "radiusM": 73.213,
+        "angleDeg": 58.3093,
+        "apexKmh": 180
+      },
+      {
+        "kind": "straight",
+        "name": "Alder Link",
+        "lengthM": 232.583
+      },
+      {
+        "kind": "corner",
+        "name": "Glade Bend",
+        "turn": "right",
+        "radiusM": 64.18,
+        "angleDeg": 57.0903,
+        "apexKmh": 160
+      },
+      {
+        "kind": "straight",
+        "name": "Glade Link",
+        "lengthM": 161.395
+      },
+      {
+        "kind": "corner",
+        "name": "Brook Turn",
+        "turn": "right",
+        "radiusM": 46.829,
+        "angleDeg": 78.5899,
+        "apexKmh": 125
+      },
+      {
+        "kind": "straight",
+        "name": "Brook Link",
+        "lengthM": 194.908
+      },
+      {
+        "kind": "corner",
+        "name": "Bramble Turn",
+        "turn": "left",
+        "radiusM": 41.619,
+        "angleDeg": 91.0109,
+        "apexKmh": 115
+      },
+      {
+        "kind": "straight",
+        "name": "Bramble Link",
+        "lengthM": 246.786
+      },
+      {
+        "kind": "corner",
+        "name": "Heron Hairpin",
+        "turn": "right",
+        "radiusM": 18.703,
+        "angleDeg": 125.8884,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Heron Link",
+        "lengthM": 211.314
+      },
+      {
+        "kind": "corner",
+        "name": "Crown Turn",
+        "turn": "left",
+        "radiusM": 81.531,
+        "angleDeg": 45.9121,
+        "apexKmh": 200
+      },
+      {
+        "kind": "straight",
+        "name": "Crown Link",
+        "lengthM": 136.003
+      },
+      {
+        "kind": "corner",
+        "name": "Oakwood Bend",
+        "turn": "right",
+        "radiusM": 101.05,
+        "angleDeg": 27.5878,
+        "apexKmh": 255
+      },
+      {
+        "kind": "straight",
+        "name": "Oakwood Run",
+        "lengthM": 262.819
+      },
+      {
+        "kind": "corner",
+        "name": "Hollow Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 10.1133,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Hollow Run",
+        "lengthM": 262.617
+      },
+      {
+        "kind": "corner",
+        "name": "Mossy Turn",
+        "turn": "right",
+        "radiusM": 44.232,
+        "angleDeg": 84.4865,
+        "apexKmh": 120
+      },
+      {
+        "kind": "straight",
+        "name": "Mossy Run",
+        "lengthM": 271.018
+      },
+      {
+        "kind": "corner",
+        "name": "Bracken Kink",
+        "turn": "left",
+        "radiusM": 102.617,
+        "angleDeg": 22.9132,
+        "apexKmh": 260
+      },
+      {
+        "kind": "straight",
+        "name": "Bracken Run",
+        "lengthM": 335.235
+      },
+      {
+        "kind": "corner",
+        "name": "Stag Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 17.6129,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Stag Run",
+        "lengthM": 333.937
+      },
+      {
+        "kind": "corner",
+        "name": "Elm Turn",
+        "turn": "right",
+        "radiusM": 31.148,
+        "angleDeg": 109.4877,
+        "apexKmh": 95
+      },
+      {
+        "kind": "straight",
+        "name": "Elm Run",
+        "lengthM": 271.192
+      },
+      {
+        "kind": "corner",
+        "name": "Hawthorn Sweep",
+        "turn": "left",
+        "radiusM": 66.505,
+        "angleDeg": 63.7113,
+        "apexKmh": 165
+      },
+      {
+        "kind": "straight",
+        "name": "Hawthorn Run",
+        "lengthM": 351.428,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Larch Elbow",
+        "turn": "right",
+        "radiusM": 36.372,
+        "angleDeg": 95.7898,
+        "apexKmh": 105
+      },
+      {
+        "kind": "straight",
+        "name": "Larch Run",
+        "lengthM": 260.483
+      },
+      {
+        "kind": "corner",
+        "name": "Fern Bend",
+        "turn": "right",
+        "radiusM": 85.428,
+        "angleDeg": 41.4902,
+        "apexKmh": 210
+      },
+      {
+        "kind": "straight",
+        "name": "Fern Run",
+        "lengthM": 338.065
+      },
+      {
+        "kind": "corner",
+        "name": "Fall Chicane Left",
+        "turn": "left",
+        "radiusM": 56.957,
+        "angleDeg": 62.8094,
+        "apexKmh": 145
+      },
+      {
+        "kind": "straight",
+        "name": "Fall Link",
+        "lengthM": 112.598
+      },
+      {
+        "kind": "corner",
+        "name": "Fall Chicane Right",
+        "turn": "right",
+        "radiusM": 75.359,
+        "angleDeg": 52.5907,
+        "apexKmh": 185
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 304.172
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 149.91,
+        "heightM": 0.8
+      },
+      {
+        "atM": 299.82,
+        "heightM": 2.6
+      },
+      {
+        "atM": 449.73,
+        "heightM": 4.6
+      },
+      {
+        "atM": 600.21,
+        "heightM": 6.3
+      },
+      {
+        "atM": 750.12,
+        "heightM": 7.1
+      },
+      {
+        "atM": 900.03,
+        "heightM": 7.1
+      },
+      {
+        "atM": 1049.94,
+        "heightM": 6.6
+      },
+      {
+        "atM": 1199.85,
+        "heightM": 5.8
+      },
+      {
+        "atM": 1349.76,
+        "heightM": 5.1
+      },
+      {
+        "atM": 1500.24,
+        "heightM": 4.5
+      },
+      {
+        "atM": 1650.15,
+        "heightM": 3.9
+      },
+      {
+        "atM": 1800.06,
+        "heightM": 2.9
+      },
+      {
+        "atM": 1949.97,
+        "heightM": 1.1
+      },
+      {
+        "atM": 2099.88,
+        "heightM": -1.5
+      },
+      {
+        "atM": 2249.79,
+        "heightM": -4.9
+      },
+      {
+        "atM": 2400.27,
+        "heightM": -8.7
+      },
+      {
+        "atM": 2550.18,
+        "heightM": -12.5
+      },
+      {
+        "atM": 2700.09,
+        "heightM": -15.7
+      },
+      {
+        "atM": 2850,
+        "heightM": -17.9
+      },
+      {
+        "atM": 2999.91,
+        "heightM": -19.2
+      },
+      {
+        "atM": 3149.82,
+        "heightM": -19.5
+      },
+      {
+        "atM": 3299.73,
+        "heightM": -19.2
+      },
+      {
+        "atM": 3450.21,
+        "heightM": -18.1
+      },
+      {
+        "atM": 3600.12,
+        "heightM": -16.4
+      },
+      {
+        "atM": 3750.03,
+        "heightM": -13.9
+      },
+      {
+        "atM": 3899.94,
+        "heightM": -10.5
+      },
+      {
+        "atM": 4049.85,
+        "heightM": -6.1
+      },
+      {
+        "atM": 4199.76,
+        "heightM": -1
+      },
+      {
+        "atM": 4350.24,
+        "heightM": 4.1
+      },
+      {
+        "atM": 4500.15,
+        "heightM": 8.5
+      },
+      {
+        "atM": 4650.06,
+        "heightM": 11.4
+      },
+      {
+        "atM": 4799.97,
+        "heightM": 12.5
+      },
+      {
+        "atM": 4949.88,
+        "heightM": 11.5
+      },
+      {
+        "atM": 5099.79,
+        "heightM": 8.9
+      },
+      {
+        "atM": 5250.27,
+        "heightM": 5.6
+      },
+      {
+        "atM": 5400.18,
+        "heightM": 2.6
+      },
+      {
+        "atM": 5550.09,
+        "heightM": 0.6
+      }
+    ],
+    "widthM": 13,
+    "altitudeM": 160,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 5700,
+    "corners": 18,
+    "longestStraightM": 504.8,
+    "elevationRangeM": 32,
+    "drsZones": 2,
+    "raceLaps": 54,
+    "raceDistanceKm": 307.8
+  },
+  "pit": {
+    "entryAtM": 5455.8,
+    "exitAtM": 160,
+    "lengthM": 404,
+    "speedLimitKmh": 80,
+    "timeLossS": 22.9
+  },
+  "apexKmh": [
+    0,
+    175,
+    0,
+    180,
+    0,
+    160,
+    0,
+    125,
+    0,
+    115,
+    0,
+    70,
+    0,
+    200,
+    0,
+    255,
+    0,
+    280,
+    0,
+    120,
+    0,
+    260,
+    0,
+    280,
+    0,
+    95,
+    0,
+    165,
+    0,
+    105,
+    0,
+    210,
+    0,
+    145,
+    0,
+    185,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 200.588,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 5395.828,
+      "lengthM": 304.172,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 443.001,
+      "lengthM": 74.508,
+      "side": "right",
+      "kind": "trees",
+      "size": "large",
+      "note": "Mature oak woodland"
+    },
+    {
+      "atM": 1234.578,
+      "lengthM": 66.109,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand overlooking the esses"
+    },
+    {
+      "atM": 1865.214,
+      "lengthM": 136.003,
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Wooded hillside"
+    },
+    {
+      "atM": 2659.701,
+      "lengthM": 271.018,
+      "side": "both",
+      "kind": "water",
+      "size": "medium",
+      "note": "Park lake"
+    },
+    {
+      "atM": 4005.025,
+      "lengthM": 73.951,
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense beech forest"
+    },
+    {
+      "atM": 5151.622,
+      "lengthM": 62.438,
+      "side": "left",
+      "kind": "buildings",
+      "size": "small",
+      "note": "Park pavilion"
+    }
+  ],
+  "character": {
+    "archetype": "downforce",
+    "design_intent": "A downforce-focused venue that rewards deliberate setup choices and consistent execution across a 5.7 km lap.",
+    "location_fictional": {
+      "country": "Veloria",
+      "city": "Crownfall City"
+    },
+    "setting": {
+      "type": "forest",
+      "time_of_race": "late_afternoon",
+      "visual_theme": "Fast forest parkland with linked high-speed direction changes"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 4,
+      "wind_exposure_0_to_10": 4
+    },
+    "demands_0_to_10": {
+      "power": 5,
+      "downforce": 7,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "new_asphalt",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 4
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 315,
+      "slowest_corner_speed_kmh": 55,
+      "fastest_corner_speed_kmh": 305,
+      "estimated_qualifying_lap_time_s": 91,
+      "average_lap_speed_kmh": 225.5
+    }
+  }
+}

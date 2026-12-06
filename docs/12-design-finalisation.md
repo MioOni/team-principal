@@ -13,7 +13,7 @@ Status: working register, started 5 Dec 2026 04:04 after the owner asked to **fi
 | Car setup by driver and garage side | `09` | Accepted 5 Dec 2026 |
 | Ride platform, kerbs, plank wear, mechanical grip | `10` | Accepted 5 Dec 2026 |
 | Practice programme and knowledge board | `11` | Accepted 5 Dec 2026 |
-| Circuits | `data/tracks/` | Conversion plan accepted; 2 of 22 built |
+| Circuits | `data/tracks/` | Conversion plan accepted; all 22 built (6 Dec 2026) |
 | Art | `assets/mockups/` | Reference only; 20-livery sheet saved |
 | Coding of the foundations | `22`, `src/world` | **Allowed by the owner at 02:52 on 6 Dec 2026** ("after all this you can start coding the foundations of the game"). Built: pit-crew, calendar, crew plan, event log (doc 22 section 8). The thin prototype (slice 1b) and everything else still wait for the freeze and "go" |
 
@@ -317,7 +317,7 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 
 **Cast names, 6 Dec 03:50.** The owner asked for every staff and driver name. A draft of 481 invented people is in `data/world/drafts/cast-names.json` (doc 13 section 3.5, "Names draft"). Nothing in batch 18 depends on it. Its one open point is the owner's reading of the names and the choices listed there (women in the cast, owners and principals included).
 
-**Batch 18, open.** Proposed from the wireframes (doc 23 section 13). A plain "yes" takes every recommendation. Net cost about +0.9 to +1.5 sessions (+0.3 to +0.5 for the shell and screens, +0.4 to +0.7 for the 3D car, +0.2 to +0.3 for the track marks), not yet added to the total.
+**Batch 18, open.** Proposed from the wireframes (doc 23 section 13). A plain "yes" takes every recommendation. Net cost about +1.6 to +2.7 sessions (+0.3 to +0.5 for the shell and screens, +0.4 to +0.7 for the 3D car viewer, +0.2 to +0.3 for the track marks, +0.7 to +1.2 for the code-built car body), not yet added to the total.
 
 | # | Decision (doc 23 section 13) | Recommended | Answer |
 |---|---|---|---|
@@ -329,9 +329,10 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 | 6 | The race screen has non-locking quick panels and the pit button is always on each driver panel | Yes | Open |
 | 7 | The rail has twelve items in three groups, and the hat desk has one shape for all six hats | Yes | Open |
 | 8 | The prototype uses the wireframes marked P and the race weekend, technical and people desks only | Yes | Open |
-| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 and 11 | Yes | Open |
+| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 to 12 | Yes | Open |
 | 10 | The car and decals screen: the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | Open |
 | 11 | Track marks and markers added to the circuit asset list (racing line, tyre marks, braking-zone paint, pit-lane and grid markings, sector and start and finish boards; about +0.2 to +0.3 session) | Yes | Open |
+| 12 | A better car than the block: the car body built in code from the views on the car sheet (shaped surfaces in the parts kit, with the livery texture and decal spots); matches the sheet in shape, not an exact copy of the picture; about +0.7 to +1.2 session on top of item 10, timing after the style sheet unless you say sooner | Yes | Open |
 
 ## 7. Design rounds, then the freeze
 

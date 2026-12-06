@@ -1,0 +1,377 @@
+{
+  "id": "miragedunes",
+  "name": "Mirage Dunes Grand Prix Circuit",
+  "draftId": "T10",
+  "direction": "anticlockwise",
+  "lapLengthM": 6500,
+  "altitudeM": 90,
+  "airTempC": 26,
+  "widthM": 16,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 1770.4,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Caravan Turn",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 120
+    },
+    {
+      "kind": "straight",
+      "name": "Caravan Run",
+      "lengthM": 262.7
+    },
+    {
+      "kind": "corner",
+      "name": "Wadi Bend",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 145
+    },
+    {
+      "kind": "straight",
+      "name": "Wadi Run",
+      "lengthM": 302.9
+    },
+    {
+      "kind": "corner",
+      "name": "Palm Bend",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 165
+    },
+    {
+      "kind": "straight",
+      "name": "Palm Run",
+      "lengthM": 355.1
+    },
+    {
+      "kind": "corner",
+      "name": "Minaret Turn",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 160
+    },
+    {
+      "kind": "straight",
+      "name": "Minaret Straight",
+      "lengthM": 1026,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Scorpion Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 60
+    },
+    {
+      "kind": "straight",
+      "name": "Scorpion Run",
+      "lengthM": 260.2
+    },
+    {
+      "kind": "corner",
+      "name": "Dune Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Dune Link",
+      "lengthM": 179.6
+    },
+    {
+      "kind": "corner",
+      "name": "Oasis Elbow",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Oasis Link",
+      "lengthM": 250.9
+    },
+    {
+      "kind": "corner",
+      "name": "Tamarisk Elbow",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Tamarisk Run",
+      "lengthM": 492.1
+    },
+    {
+      "kind": "corner",
+      "name": "Horizon Bend",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Horizon Run",
+      "lengthM": 260.6
+    },
+    {
+      "kind": "corner",
+      "name": "Bedouin Bend",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 165
+    },
+    {
+      "kind": "straight",
+      "name": "Bedouin Run",
+      "lengthM": 581.3,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Salt Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 311
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0233,
+      "heightM": 0.4
+    },
+    {
+      "atFraction": 0.0465,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0698,
+      "heightM": -0.9
+    },
+    {
+      "atFraction": 0.093,
+      "heightM": -2.3
+    },
+    {
+      "atFraction": 0.1163,
+      "heightM": -4
+    },
+    {
+      "atFraction": 0.1395,
+      "heightM": -5.6
+    },
+    {
+      "atFraction": 0.1628,
+      "heightM": -7.2
+    },
+    {
+      "atFraction": 0.186,
+      "heightM": -8.6
+    },
+    {
+      "atFraction": 0.2093,
+      "heightM": -9.9
+    },
+    {
+      "atFraction": 0.2326,
+      "heightM": -11.2
+    },
+    {
+      "atFraction": 0.2558,
+      "heightM": -12.4
+    },
+    {
+      "atFraction": 0.2791,
+      "heightM": -13.5
+    },
+    {
+      "atFraction": 0.3023,
+      "heightM": -14.4
+    },
+    {
+      "atFraction": 0.3256,
+      "heightM": -14.8
+    },
+    {
+      "atFraction": 0.3488,
+      "heightM": -14.6
+    },
+    {
+      "atFraction": 0.3721,
+      "heightM": -13.7
+    },
+    {
+      "atFraction": 0.3953,
+      "heightM": -12.1
+    },
+    {
+      "atFraction": 0.4186,
+      "heightM": -9.9
+    },
+    {
+      "atFraction": 0.4419,
+      "heightM": -7.5
+    },
+    {
+      "atFraction": 0.4651,
+      "heightM": -5
+    },
+    {
+      "atFraction": 0.4884,
+      "heightM": -2.9
+    },
+    {
+      "atFraction": 0.5116,
+      "heightM": -1.3
+    },
+    {
+      "atFraction": 0.5349,
+      "heightM": -0.1
+    },
+    {
+      "atFraction": 0.5581,
+      "heightM": 0.6
+    },
+    {
+      "atFraction": 0.5814,
+      "heightM": 1.1
+    },
+    {
+      "atFraction": 0.6047,
+      "heightM": 1.7
+    },
+    {
+      "atFraction": 0.6279,
+      "heightM": 2.4
+    },
+    {
+      "atFraction": 0.6512,
+      "heightM": 3.3
+    },
+    {
+      "atFraction": 0.6744,
+      "heightM": 4.2
+    },
+    {
+      "atFraction": 0.6977,
+      "heightM": 4.9
+    },
+    {
+      "atFraction": 0.7209,
+      "heightM": 5.2
+    },
+    {
+      "atFraction": 0.7442,
+      "heightM": 4.7
+    },
+    {
+      "atFraction": 0.7674,
+      "heightM": 3.6
+    },
+    {
+      "atFraction": 0.7907,
+      "heightM": 1.9
+    },
+    {
+      "atFraction": 0.814,
+      "heightM": -0.1
+    },
+    {
+      "atFraction": 0.8372,
+      "heightM": -2.1
+    },
+    {
+      "atFraction": 0.8605,
+      "heightM": -3.5
+    },
+    {
+      "atFraction": 0.8837,
+      "heightM": -4.2
+    },
+    {
+      "atFraction": 0.907,
+      "heightM": -4.2
+    },
+    {
+      "atFraction": 0.9302,
+      "heightM": -3.4
+    },
+    {
+      "atFraction": 0.9535,
+      "heightM": -2.2
+    },
+    {
+      "atFraction": 0.9767,
+      "heightM": -0.9
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Caravan Run",
+      "side": "left",
+      "kind": "desert_dunes",
+      "size": "large",
+      "note": "Rolling amber dunes"
+    },
+    {
+      "atElement": "Minaret Turn",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand at the main braking zone"
+    },
+    {
+      "atElement": "Dune Turn",
+      "side": "both",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Hospitality pavilions"
+    },
+    {
+      "atElement": "Oasis Link",
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "Distant rock plateau"
+    },
+    {
+      "atElement": "Bedouin Bend",
+      "side": "left",
+      "kind": "desert_dunes",
+      "size": "large",
+      "note": "Open desert"
+    }
+  ]
+}

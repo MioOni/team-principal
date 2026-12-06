@@ -1,0 +1,368 @@
+{
+  "format": "track-v1",
+  "id": "altavento",
+  "name": "Altavento Mountain Circuit",
+  "provenance": {
+    "draft": "T05",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/altavento.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 590.704,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Eagle Turn",
+        "turn": "left",
+        "radiusM": 21.077,
+        "angleDeg": 70.0002,
+        "apexKmh": 75
+      },
+      {
+        "kind": "straight",
+        "name": "Ridge Climb",
+        "lengthM": 343.596
+      },
+      {
+        "kind": "corner",
+        "name": "Ridge Sweep",
+        "turn": "left",
+        "radiusM": 77.46,
+        "angleDeg": 40.0002,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Pine Link",
+        "lengthM": 242.798
+      },
+      {
+        "kind": "corner",
+        "name": "Forest Compression",
+        "turn": "right",
+        "radiusM": 16.413,
+        "angleDeg": 34.9997,
+        "apexKmh": 65
+      },
+      {
+        "kind": "straight",
+        "name": "Forest Straight",
+        "lengthM": 283.097
+      },
+      {
+        "kind": "corner",
+        "name": "Valley Corner",
+        "turn": "left",
+        "radiusM": 44.232,
+        "angleDeg": 75.0003,
+        "apexKmh": 120
+      },
+      {
+        "kind": "straight",
+        "name": "Valley Straight",
+        "lengthM": 1155.375
+      },
+      {
+        "kind": "corner",
+        "name": "Summit Hairpin",
+        "turn": "left",
+        "radiusM": 10.174,
+        "angleDeg": 139.9998,
+        "apexKmh": 50
+      },
+      {
+        "kind": "straight",
+        "name": "Summit Descent",
+        "lengthM": 327.906
+      },
+      {
+        "kind": "corner",
+        "name": "Pine Valley Bend",
+        "turn": "right",
+        "radiusM": 33.753,
+        "angleDeg": 40.0002,
+        "apexKmh": 100
+      },
+      {
+        "kind": "straight",
+        "name": "Cliff Straight",
+        "lengthM": 979.649
+      },
+      {
+        "kind": "corner",
+        "name": "Forest Crest",
+        "turn": "left",
+        "radiusM": 87.315,
+        "angleDeg": 69.9997,
+        "apexKmh": 215
+      },
+      {
+        "kind": "straight",
+        "name": "Return Straight",
+        "lengthM": 236.002
+      },
+      {
+        "kind": "corner",
+        "name": "Plateau Final",
+        "turn": "left",
+        "radiusM": 68.785,
+        "angleDeg": 39.9998,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 290.001
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 590.88,
+        "heightM": -4
+      },
+      {
+        "atM": 788.16,
+        "heightM": -10
+      },
+      {
+        "atM": 1135.68,
+        "heightM": -16
+      },
+      {
+        "atM": 1408.32,
+        "heightM": -8
+      },
+      {
+        "atM": 2185.44,
+        "heightM": 12
+      },
+      {
+        "atM": 2763.36,
+        "heightM": 30
+      },
+      {
+        "atM": 2952,
+        "heightM": 40
+      },
+      {
+        "atM": 3116.16,
+        "heightM": 34
+      },
+      {
+        "atM": 3629.76,
+        "heightM": 20
+      },
+      {
+        "atM": 4344,
+        "heightM": 8
+      },
+      {
+        "atM": 4655.04,
+        "heightM": 1
+      }
+    ],
+    "widthM": 15,
+    "altitudeM": 1850,
+    "airTempC": 17
+  },
+  "summary": {
+    "lapLengthM": 4800,
+    "corners": 8,
+    "longestStraightM": 1155.4,
+    "elevationRangeM": 56.1,
+    "drsZones": 1,
+    "raceLaps": 64,
+    "raceDistanceKm": 307.2
+  },
+  "pit": {
+    "entryAtM": 4570,
+    "exitAtM": 160,
+    "lengthM": 390,
+    "speedLimitKmh": 80,
+    "timeLossS": 21.5
+  },
+  "apexKmh": [
+    0,
+    75,
+    0,
+    190,
+    0,
+    65,
+    0,
+    120,
+    0,
+    50,
+    0,
+    100,
+    0,
+    215,
+    0,
+    170,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 590.704,
+      "side": "both",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main plateau grandstand overlooking the start straight"
+    },
+    {
+      "atM": 616.454,
+      "lengthM": 343.596,
+      "side": "right",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Exposed mountain ridge"
+    },
+    {
+      "atM": 1014.128,
+      "lengthM": 242.798,
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense pine forest"
+    },
+    {
+      "atM": 2763.323,
+      "lengthM": 24.86,
+      "side": "left",
+      "kind": "hills",
+      "size": "large",
+      "note": "Summit viewing area"
+    },
+    {
+      "atM": 2788.183,
+      "lengthM": 327.906,
+      "side": "right",
+      "kind": "snow",
+      "size": "medium",
+      "note": "Distant snowy peaks"
+    },
+    {
+      "atM": 4225.976,
+      "lengthM": 236.002,
+      "side": "both",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Alpine forest surrounding the crest"
+    },
+    {
+      "atM": 4509.999,
+      "lengthM": 290.001,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Plateau pit and paddock buildings"
+    }
+  ],
+  "character": {
+    "archetype": "altitude",
+    "design_intent": "A high-altitude circuit situated on a broad mountain plateau, with thin air reducing aerodynamic downforce and engine cooling capacity. Its combination of fast direction changes and slow technical corners rewards cars with excellent mechanical grip and efficient aerodynamic efficiency.",
+    "location_fictional": "Altavento, Veyra",
+    "setting": {
+      "type": "mountain",
+      "time_of_race": "day",
+      "visual_theme": "Pale mountain rock, dark green alpine forests, grey asphalt, white grandstands and distant snow-covered peaks."
+    },
+    "climate": {
+      "typical_race_month": "May",
+      "air_temp_c_range": [
+        12,
+        22
+      ],
+      "track_temp_c_range": [
+        20,
+        34
+      ],
+      "humidity_pct_range": [
+        25,
+        50
+      ],
+      "rain_probability_race_pct": 18,
+      "wind_speed_ms_typical": 5,
+      "wind_gustiness_0_10": 7
+    },
+    "demands_0_to_10": {
+      "downforce_needed": 7,
+      "top_speed_importance": 8,
+      "traction_importance": 7,
+      "braking_severity": 8,
+      "mechanical_grip_importance": 8,
+      "tyre_wear_front": 6,
+      "tyre_wear_rear": 6,
+      "tyre_overheating_risk": 4,
+      "fuel_consumption": 7,
+      "engine_cooling_demand": 10,
+      "brake_cooling_demand": 7,
+      "energy_recovery_opportunity": 8,
+      "kerb_riding_importance": 5,
+      "ride_height_sensitivity": 8
+    },
+    "surface": {
+      "abrasiveness_0_to_10": 5,
+      "base_grip_0_to_10": 7,
+      "grip_evolution_0_to_10": 6,
+      "bumpiness_0_to_10": 4,
+      "wet_grip_loss_0_to_10": 8
+    },
+    "strengths_and_weaknesses": {
+      "rewards": [
+        "Efficient aerodynamics",
+        "Mechanical grip",
+        "Engine reliability",
+        "Stable high-speed balance",
+        "Cooling efficiency"
+      ],
+      "punishes": [
+        "Weak cooling",
+        "Excessive drag",
+        "Poor low-speed traction",
+        "Unstable suspension"
+      ],
+      "best_car_traits": [
+        "Efficient underfloor",
+        "Low drag",
+        "Strong mechanical grip",
+        "Effective cooling"
+      ],
+      "worst_car_traits": [
+        "Poor cooling architecture",
+        "High aerodynamic drag",
+        "Unstable rear platform"
+      ],
+      "driver_traits_that_help": [
+        "Elevation awareness",
+        "Braking precision",
+        "Consistency",
+        "Confidence through blind corners"
+      ],
+      "strategy_notes": "Tyre degradation is moderate, making a one-stop strategy attractive. The biggest uncertainty is mechanical reliability because the thin air reduces cooling effectiveness. Teams should consider opening cooling settings before the race rather than risking excessive component temperatures. Crosswinds can also affect cars approaching the summit."
+    },
+    "incidents": {
+      "safety_car_likelihood_pct": 15,
+      "track_limits_problem_0_to_10": 5,
+      "run_off_summary": "A mixture of paved run-off, grass and gravel protects the main braking zones. Forest sections have limited recovery space, while the exposed summit has strong crosswinds."
+    },
+    "overtakingDifficulty0to10": 5,
+    "draftEstimates": {
+      "est_lap_time_s": 88,
+      "avg_speed_kmh": 196.36,
+      "top_speed_kmh": 340,
+      "min_speed_kmh": 58,
+      "full_throttle_pct": 65
+    }
+  }
+}

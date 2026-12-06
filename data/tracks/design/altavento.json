@@ -1,0 +1,215 @@
+{
+  "id": "altavento",
+  "name": "Altavento Mountain Circuit",
+  "draftId": "T05",
+  "direction": "anticlockwise",
+  "lapLengthM": 4800,
+  "altitudeM": 1850,
+  "airTempC": 17,
+  "widthM": 15,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 590.7,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Eagle Turn",
+      "turn": "left",
+      "angleDeg": 70,
+      "apexKmh": 75
+    },
+    {
+      "kind": "straight",
+      "name": "Ridge Climb",
+      "lengthM": 343.6
+    },
+    {
+      "kind": "corner",
+      "name": "Ridge Sweep",
+      "turn": "left",
+      "angleDeg": 40,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Pine Link",
+      "lengthM": 242.8
+    },
+    {
+      "kind": "corner",
+      "name": "Forest Compression",
+      "turn": "right",
+      "angleDeg": 35,
+      "apexKmh": 65
+    },
+    {
+      "kind": "straight",
+      "name": "Forest Straight",
+      "lengthM": 283.1
+    },
+    {
+      "kind": "corner",
+      "name": "Valley Corner",
+      "turn": "left",
+      "angleDeg": 75,
+      "apexKmh": 120
+    },
+    {
+      "kind": "straight",
+      "name": "Valley Straight",
+      "lengthM": 1155.4
+    },
+    {
+      "kind": "corner",
+      "name": "Summit Hairpin",
+      "turn": "left",
+      "angleDeg": 140,
+      "apexKmh": 50
+    },
+    {
+      "kind": "straight",
+      "name": "Summit Descent",
+      "lengthM": 327.9
+    },
+    {
+      "kind": "corner",
+      "name": "Pine Valley Bend",
+      "turn": "right",
+      "angleDeg": 40,
+      "apexKmh": 100
+    },
+    {
+      "kind": "straight",
+      "name": "Cliff Straight",
+      "lengthM": 979.6
+    },
+    {
+      "kind": "corner",
+      "name": "Forest Crest",
+      "turn": "left",
+      "angleDeg": 70,
+      "apexKmh": 215
+    },
+    {
+      "kind": "straight",
+      "name": "Return Straight",
+      "lengthM": 236
+    },
+    {
+      "kind": "corner",
+      "name": "Plateau Final",
+      "turn": "left",
+      "angleDeg": 40,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 290
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.1231,
+      "heightM": -4
+    },
+    {
+      "atFraction": 0.1642,
+      "heightM": -10
+    },
+    {
+      "atFraction": 0.2366,
+      "heightM": -16
+    },
+    {
+      "atFraction": 0.2934,
+      "heightM": -8
+    },
+    {
+      "atFraction": 0.4553,
+      "heightM": 12
+    },
+    {
+      "atFraction": 0.5757,
+      "heightM": 30
+    },
+    {
+      "atFraction": 0.615,
+      "heightM": 40
+    },
+    {
+      "atFraction": 0.6492,
+      "heightM": 34
+    },
+    {
+      "atFraction": 0.7562,
+      "heightM": 20
+    },
+    {
+      "atFraction": 0.905,
+      "heightM": 8
+    },
+    {
+      "atFraction": 0.9698,
+      "heightM": 1
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "both",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main plateau grandstand overlooking the start straight"
+    },
+    {
+      "atElement": "Ridge Climb",
+      "side": "right",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Exposed mountain ridge"
+    },
+    {
+      "atElement": "Pine Link",
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense pine forest"
+    },
+    {
+      "atElement": "Summit Hairpin",
+      "side": "left",
+      "kind": "hills",
+      "size": "large",
+      "note": "Summit viewing area"
+    },
+    {
+      "atElement": "Summit Descent",
+      "side": "right",
+      "kind": "snow",
+      "size": "medium",
+      "note": "Distant snowy peaks"
+    },
+    {
+      "atElement": "Return Straight",
+      "side": "both",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Alpine forest surrounding the crest"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Plateau pit and paddock buildings"
+    }
+  ]
+}

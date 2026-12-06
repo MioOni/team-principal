@@ -1,0 +1,211 @@
+{
+  "id": "kharif",
+  "name": "Kharif Desert Raceway",
+  "draftId": "T04",
+  "direction": "anticlockwise",
+  "lapLengthM": 5310,
+  "altitudeM": 240,
+  "airTempC": 36,
+  "widthM": 15,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 1138,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Dune Entry",
+      "turn": "left",
+      "angleDeg": 70,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Dune Link",
+      "lengthM": 105.6
+    },
+    {
+      "kind": "corner",
+      "name": "Dune Sweep",
+      "turn": "left",
+      "angleDeg": 50,
+      "apexKmh": 180
+    },
+    {
+      "kind": "straight",
+      "name": "Dune Run",
+      "lengthM": 510.1
+    },
+    {
+      "kind": "corner",
+      "name": "Dune Kink Right",
+      "turn": "right",
+      "angleDeg": 14,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Dune Kink Link",
+      "lengthM": 103.4
+    },
+    {
+      "kind": "corner",
+      "name": "Dune Kink Left",
+      "turn": "left",
+      "angleDeg": 14,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Eastern Desert Straight",
+      "lengthM": 912.8
+    },
+    {
+      "kind": "corner",
+      "name": "Sandstone Turn",
+      "turn": "left",
+      "angleDeg": 55,
+      "apexKmh": 65
+    },
+    {
+      "kind": "straight",
+      "name": "Sandstone Link",
+      "lengthM": 126.7
+    },
+    {
+      "kind": "corner",
+      "name": "Sandstone Exit",
+      "turn": "left",
+      "angleDeg": 65,
+      "apexKmh": 195
+    },
+    {
+      "kind": "straight",
+      "name": "Central Acceleration",
+      "lengthM": 1464.8
+    },
+    {
+      "kind": "corner",
+      "name": "Western Technical Bend",
+      "turn": "left",
+      "angleDeg": 50,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Western Link",
+      "lengthM": 206.4
+    },
+    {
+      "kind": "corner",
+      "name": "Western Long Corner",
+      "turn": "left",
+      "angleDeg": 70,
+      "apexKmh": 225
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 360
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.2143,
+      "heightM": -3
+    },
+    {
+      "atFraction": 0.2302,
+      "heightM": -2
+    },
+    {
+      "atFraction": 0.3002,
+      "heightM": 2
+    },
+    {
+      "atFraction": 0.4465,
+      "heightM": 9
+    },
+    {
+      "atFraction": 0.5496,
+      "heightM": 15
+    },
+    {
+      "atFraction": 0.5645,
+      "heightM": 19
+    },
+    {
+      "atFraction": 0.6762,
+      "heightM": 23
+    },
+    {
+      "atFraction": 0.8693,
+      "heightM": 13
+    },
+    {
+      "atFraction": 0.8918,
+      "heightM": 6
+    },
+    {
+      "atFraction": 0.9661,
+      "heightM": 1
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "both",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main desert grandstand overlooking the start straight"
+    },
+    {
+      "atElement": "Dune Link",
+      "side": "right",
+      "kind": "desert_dunes",
+      "size": "large",
+      "note": "Large orange dunes beside the first loaded corners"
+    },
+    {
+      "atElement": "Eastern Desert Straight",
+      "side": "left",
+      "kind": "hills",
+      "size": "large",
+      "note": "Distant sandstone ridges beyond the long straight"
+    },
+    {
+      "atElement": "Sandstone Turn",
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Compact stand overlooking the major braking zone"
+    },
+    {
+      "atElement": "Central Acceleration",
+      "side": "both",
+      "kind": "desert_dunes",
+      "size": "large",
+      "note": "Open desert around the central acceleration section"
+    },
+    {
+      "atElement": "Western Link",
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Sandstone hospitality and race-control facilities"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Modern garage complex and team operations"
+    }
+  ]
+}

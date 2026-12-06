@@ -1,0 +1,404 @@
+{
+  "format": "track-v1",
+  "id": "portazure",
+  "name": "Port Azure Street Circuit",
+  "provenance": {
+    "draft": "T03",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/portazure.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 545.075,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Customs Corner",
+        "turn": "right",
+        "radiusM": 12.135,
+        "angleDeg": 90.0001,
+        "apexKmh": 55
+      },
+      {
+        "kind": "straight",
+        "name": "Old Port Approach",
+        "lengthM": 208.686
+      },
+      {
+        "kind": "corner",
+        "name": "Old Port Left",
+        "turn": "left",
+        "radiusM": 23.52,
+        "angleDeg": 40.9996,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Old Port Link",
+        "lengthM": 100.898
+      },
+      {
+        "kind": "corner",
+        "name": "Old Port Right",
+        "turn": "right",
+        "radiusM": 26.021,
+        "angleDeg": 41.0005,
+        "apexKmh": 85
+      },
+      {
+        "kind": "straight",
+        "name": "Dockside Link",
+        "lengthM": 303.171
+      },
+      {
+        "kind": "corner",
+        "name": "Warehouse Turn",
+        "turn": "right",
+        "radiusM": 10.174,
+        "angleDeg": 90.0009,
+        "apexKmh": 50
+      },
+      {
+        "kind": "straight",
+        "name": "Dockside Straight",
+        "lengthM": 316.871
+      },
+      {
+        "kind": "corner",
+        "name": "Foundry Entry",
+        "turn": "right",
+        "radiusM": 31.148,
+        "angleDeg": 90.0003,
+        "apexKmh": 95
+      },
+      {
+        "kind": "straight",
+        "name": "Foundry Rise",
+        "lengthM": 179.798
+      },
+      {
+        "kind": "corner",
+        "name": "Foundry Corner",
+        "turn": "left",
+        "radiusM": 18.703,
+        "angleDeg": 89.9998,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Central Boulevard",
+        "lengthM": 332.169
+      },
+      {
+        "kind": "corner",
+        "name": "Museum Corner",
+        "turn": "left",
+        "radiusM": 16.413,
+        "angleDeg": 90.0003,
+        "apexKmh": 65
+      },
+      {
+        "kind": "straight",
+        "name": "Museum Descent",
+        "lengthM": 198.987
+      },
+      {
+        "kind": "corner",
+        "name": "Gallery Bend",
+        "turn": "right",
+        "radiusM": 14.219,
+        "angleDeg": 89.9998,
+        "apexKmh": 60
+      },
+      {
+        "kind": "straight",
+        "name": "Gallery Straight",
+        "lengthM": 233.485
+      },
+      {
+        "kind": "corner",
+        "name": "Lighthouse Corner",
+        "turn": "right",
+        "radiusM": 23.52,
+        "angleDeg": 89.9994,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Lighthouse Run",
+        "lengthM": 588.083
+      },
+      {
+        "kind": "corner",
+        "name": "Final Harbour Bend",
+        "turn": "right",
+        "radiusM": 31.148,
+        "angleDeg": 89.9988,
+        "apexKmh": 95
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 329.991
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 668.61,
+        "heightM": 2
+      },
+      {
+        "atM": 1060.66,
+        "heightM": 4
+      },
+      {
+        "atM": 1386.82,
+        "heightM": 10
+      },
+      {
+        "atM": 1684.02,
+        "heightM": 20
+      },
+      {
+        "atM": 1969.28,
+        "heightM": 22
+      },
+      {
+        "atM": 2260.69,
+        "heightM": 19
+      },
+      {
+        "atM": 2499.25,
+        "heightM": 13
+      },
+      {
+        "atM": 2829.39,
+        "heightM": 8
+      },
+      {
+        "atM": 3123.34,
+        "heightM": 3
+      },
+      {
+        "atM": 3454.93,
+        "heightM": 1
+      }
+    ],
+    "widthM": 12,
+    "altitudeM": 12,
+    "airTempC": 20
+  },
+  "summary": {
+    "lapLengthM": 3620,
+    "corners": 10,
+    "longestStraightM": 875.1,
+    "elevationRangeM": 22,
+    "drsZones": 1,
+    "raceLaps": 85,
+    "raceDistanceKm": 307.7
+  },
+  "pit": {
+    "entryAtM": 3350,
+    "exitAtM": 160,
+    "lengthM": 430,
+    "speedLimitKmh": 80,
+    "timeLossS": 23.5
+  },
+  "apexKmh": [
+    0,
+    55,
+    0,
+    80,
+    0,
+    85,
+    0,
+    50,
+    0,
+    95,
+    0,
+    70,
+    0,
+    65,
+    0,
+    60,
+    0,
+    80,
+    0,
+    95,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 545.075,
+      "side": "both",
+      "kind": "harbour",
+      "size": "large",
+      "note": "Waterfront marina and illuminated spectator promenade"
+    },
+    {
+      "atM": 545.075,
+      "lengthM": 19.061,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the first braking zone"
+    },
+    {
+      "atM": 1228.322,
+      "lengthM": 316.871,
+      "side": "right",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Old customs warehouses converted into hospitality"
+    },
+    {
+      "atM": 1594.121,
+      "lengthM": 179.798,
+      "side": "left",
+      "kind": "bridge",
+      "size": "medium",
+      "note": "Pedestrian bridge across the dockside road"
+    },
+    {
+      "atM": 1803.298,
+      "lengthM": 332.169,
+      "side": "both",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Dense central commercial district"
+    },
+    {
+      "atM": 2135.467,
+      "lengthM": 25.781,
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Compact stand overlooking the central corner"
+    },
+    {
+      "atM": 2382.571,
+      "lengthM": 233.485,
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Open harbour water and illuminated marina"
+    },
+    {
+      "atM": 3290.009,
+      "lengthM": 329.991,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Temporary garage and race operations complex"
+    }
+  ],
+  "character": {
+    "archetype": "street",
+    "design_intent": "A narrow coastal street circuit built through a dense waterfront district, combining tight corners, short acceleration zones and several rapid changes of direction. Its defining feature is the absence of generous recovery space, making driver confidence, qualifying performance and safety-car timing especially important.",
+    "location_fictional": "Azure Bay, Caldris",
+    "setting": {
+      "type": "street",
+      "time_of_race": "night",
+      "visual_theme": "Turquoise harbour water, illuminated white buildings, deep navy barriers, orange track lighting and crowded waterfront grandstands."
+    },
+    "climate": {
+      "typical_race_month": "April",
+      "air_temp_c_range": [
+        17,
+        24
+      ],
+      "track_temp_c_range": [
+        23,
+        32
+      ],
+      "humidity_pct_range": [
+        60,
+        80
+      ],
+      "rain_probability_race_pct": 12,
+      "wind_speed_ms_typical": 5,
+      "wind_gustiness_0_10": 6
+    },
+    "demands_0_to_10": {
+      "downforce_needed": 8,
+      "top_speed_importance": 5,
+      "traction_importance": 9,
+      "braking_severity": 9,
+      "mechanical_grip_importance": 9,
+      "tyre_wear_front": 6,
+      "tyre_wear_rear": 8,
+      "tyre_overheating_risk": 6,
+      "fuel_consumption": 5,
+      "engine_cooling_demand": 5,
+      "brake_cooling_demand": 9,
+      "energy_recovery_opportunity": 9,
+      "kerb_riding_importance": 7,
+      "ride_height_sensitivity": 8
+    },
+    "surface": {
+      "abrasiveness_0_to_10": 3,
+      "base_grip_0_to_10": 5,
+      "grip_evolution_0_to_10": 8,
+      "bumpiness_0_to_10": 8,
+      "wet_grip_loss_0_to_10": 9
+    },
+    "strengths_and_weaknesses": {
+      "rewards": [
+        "Mechanical grip",
+        "Low-speed traction",
+        "Precise braking",
+        "Driver confidence",
+        "Strong suspension compliance"
+      ],
+      "punishes": [
+        "Poor rear stability",
+        "Unpredictable steering",
+        "Weak traction",
+        "Excessive ride height",
+        "Inconsistent braking"
+      ],
+      "best_car_traits": [
+        "Responsive front suspension",
+        "High mechanical grip",
+        "Stable rear axle",
+        "Strong low-speed aerodynamic balance"
+      ],
+      "worst_car_traits": [
+        "Nervous rear end",
+        "Poor kerb compliance",
+        "Unstable braking platform"
+      ],
+      "driver_traits_that_help": [
+        "Qualifying speed",
+        "Precision",
+        "Wall proximity confidence",
+        "Low-speed consistency",
+        "Incident avoidance"
+      ],
+      "strategy_notes": "Track position is extremely valuable. A one-stop strategy is possible because the surface is relatively non-abrasive, but repeated safety-car periods can create opportunities for inexpensive stops. Avoid pitting both cars simultaneously unless the safety-car window is exceptionally favourable. Preserve a tyre compound capable of delivering immediate pace after a restart."
+    },
+    "incidents": {
+      "safety_car_likelihood_pct": 68,
+      "track_limits_problem_0_to_10": 2,
+      "run_off_summary": "Concrete barriers dominate almost the entire circuit. There is virtually no conventional run-off, and contact with walls can produce safety-car periods. The narrowest sections make recovery operations difficult."
+    },
+    "overtakingDifficulty0to10": 9,
+    "draftEstimates": {
+      "est_lap_time_s": 88,
+      "avg_speed_kmh": 148.09,
+      "top_speed_kmh": 305,
+      "min_speed_kmh": 48,
+      "full_throttle_pct": 49
+    }
+  }
+}

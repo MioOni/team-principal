@@ -1,0 +1,402 @@
+{
+  "format": "track-v1",
+  "id": "veyronis",
+  "name": "Veyronis International",
+  "provenance": {
+    "draft": "T01",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/veyronis.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 1050.585,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Veyron Brake",
+        "turn": "right",
+        "radiusM": 26.021,
+        "angleDeg": 40.6001,
+        "apexKmh": 85
+      },
+      {
+        "kind": "straight",
+        "name": "Eastern Approach",
+        "lengthM": 439.103
+      },
+      {
+        "kind": "corner",
+        "name": "Eastern Sweep",
+        "turn": "right",
+        "radiusM": 77.46,
+        "angleDeg": 49.3999,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Eastern Power Straight",
+        "lengthM": 689.028
+      },
+      {
+        "kind": "corner",
+        "name": "Summit Brake",
+        "turn": "right",
+        "radiusM": 18.703,
+        "angleDeg": 60.2995,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Summit Run",
+        "lengthM": 398.213
+      },
+      {
+        "kind": "corner",
+        "name": "South Entry",
+        "turn": "right",
+        "radiusM": 54.472,
+        "angleDeg": 29.6996,
+        "apexKmh": 140
+      },
+      {
+        "kind": "straight",
+        "name": "South Long Straight",
+        "lengthM": 708.836
+      },
+      {
+        "kind": "corner",
+        "name": "Technical Left",
+        "turn": "left",
+        "radiusM": 38.996,
+        "angleDeg": 35.0003,
+        "apexKmh": 110
+      },
+      {
+        "kind": "straight",
+        "name": "Technical Link",
+        "lengthM": 288.607
+      },
+      {
+        "kind": "corner",
+        "name": "Technical Right",
+        "turn": "right",
+        "radiusM": 31.148,
+        "angleDeg": 64.6998,
+        "apexKmh": 95
+      },
+      {
+        "kind": "straight",
+        "name": "Technical Exit",
+        "lengthM": 377.607
+      },
+      {
+        "kind": "corner",
+        "name": "West Bowl",
+        "turn": "right",
+        "radiusM": 81.531,
+        "angleDeg": 35.7,
+        "apexKmh": 200
+      },
+      {
+        "kind": "straight",
+        "name": "West Link",
+        "lengthM": 424.404
+      },
+      {
+        "kind": "corner",
+        "name": "West Climb",
+        "turn": "right",
+        "radiusM": 94.467,
+        "angleDeg": 34.1002,
+        "apexKmh": 235
+      },
+      {
+        "kind": "straight",
+        "name": "West Run",
+        "lengthM": 219.2
+      },
+      {
+        "kind": "corner",
+        "name": "North Chicane Right",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 14.5003,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "North Link",
+        "lengthM": 283.299
+      },
+      {
+        "kind": "corner",
+        "name": "North Chicane Left",
+        "turn": "left",
+        "radiusM": 54.472,
+        "angleDeg": 39.5996,
+        "apexKmh": 140
+      },
+      {
+        "kind": "straight",
+        "name": "North Kink Straight",
+        "lengthM": 162.5
+      },
+      {
+        "kind": "corner",
+        "name": "Veyron Final",
+        "turn": "right",
+        "radiusM": 68.785,
+        "angleDeg": 105.6005,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 319.999
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 1050.62,
+        "heightM": -3
+      },
+      {
+        "atM": 1288.89,
+        "heightM": 0
+      },
+      {
+        "atM": 1575.05,
+        "heightM": 2
+      },
+      {
+        "atM": 2264.17,
+        "heightM": 38
+      },
+      {
+        "atM": 2482.58,
+        "heightM": 36
+      },
+      {
+        "atM": 3064.83,
+        "heightM": 28
+      },
+      {
+        "atM": 3586.93,
+        "heightM": 19
+      },
+      {
+        "atM": 4406.86,
+        "heightM": 12
+      },
+      {
+        "atM": 4785.3,
+        "heightM": 8
+      },
+      {
+        "atM": 5051.6,
+        "heightM": 3
+      },
+      {
+        "atM": 5679.98,
+        "heightM": 1
+      }
+    ],
+    "widthM": 18,
+    "altitudeM": 85,
+    "airTempC": 22
+  },
+  "summary": {
+    "lapLengthM": 5840,
+    "corners": 11,
+    "longestStraightM": 1370.6,
+    "elevationRangeM": 42,
+    "drsZones": 1,
+    "raceLaps": 53,
+    "raceDistanceKm": 309.5
+  },
+  "pit": {
+    "entryAtM": 5580,
+    "exitAtM": 160,
+    "lengthM": 420,
+    "speedLimitKmh": 80,
+    "timeLossS": 21.5
+  },
+  "apexKmh": [
+    0,
+    85,
+    0,
+    190,
+    0,
+    70,
+    0,
+    140,
+    0,
+    110,
+    0,
+    95,
+    0,
+    200,
+    0,
+    235,
+    0,
+    150,
+    0,
+    140,
+    0,
+    170,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 1050.585,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 5230.725,
+      "lengthM": 162.5,
+      "side": "right",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Race control and hospitality buildings"
+    },
+    {
+      "atM": 1574.912,
+      "lengthM": 689.028,
+      "side": "both",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Low golden hills around the elevated straight"
+    },
+    {
+      "atM": 2710.072,
+      "lengthM": 708.836,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Compact stand near the second DRS zone"
+    },
+    {
+      "atM": 4675.544,
+      "lengthM": 219.2,
+      "side": "left",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Rows of wind-shaped trees beside the final sector"
+    },
+    {
+      "atM": 5520.001,
+      "lengthM": 319.999,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    }
+  ],
+  "character": {
+    "archetype": "power",
+    "design_intent": "A high-speed circuit built around two exceptionally long straights, linked by medium-speed corners and several fast direction changes. Its defining challenge is finding the lowest-drag configuration that still provides enough stability to survive the faster corners.",
+    "location_fictional": "Veyronis, Asterra",
+    "setting": {
+      "type": "plains",
+      "time_of_race": "late_afternoon",
+      "visual_theme": "Open golden plains, pale concrete grandstands, dark asphalt, blue engineering structures and orange sunset lighting."
+    },
+    "climate": {
+      "typical_race_month": "March",
+      "air_temp_c_range": [
+        19,
+        25
+      ],
+      "track_temp_c_range": [
+        25,
+        34
+      ],
+      "humidity_pct_range": [
+        35,
+        55
+      ],
+      "rain_probability_race_pct": 8,
+      "wind_speed_ms_typical": 4,
+      "wind_gustiness_0_10": 3
+    },
+    "demands_0_to_10": {
+      "downforce_needed": 4,
+      "top_speed_importance": 10,
+      "traction_importance": 5,
+      "braking_severity": 8,
+      "mechanical_grip_importance": 4,
+      "tyre_wear_front": 5,
+      "tyre_wear_rear": 6,
+      "tyre_overheating_risk": 5,
+      "fuel_consumption": 9,
+      "engine_cooling_demand": 8,
+      "brake_cooling_demand": 8,
+      "energy_recovery_opportunity": 8,
+      "kerb_riding_importance": 3,
+      "ride_height_sensitivity": 5
+    },
+    "surface": {
+      "abrasiveness_0_to_10": 4,
+      "base_grip_0_to_10": 8,
+      "grip_evolution_0_to_10": 5,
+      "bumpiness_0_to_10": 2,
+      "wet_grip_loss_0_to_10": 6
+    },
+    "strengths_and_weaknesses": {
+      "rewards": [
+        "Low aerodynamic drag",
+        "Strong engine deployment",
+        "High-speed stability",
+        "Efficient energy recovery"
+      ],
+      "punishes": [
+        "Excessive downforce",
+        "Poor engine cooling",
+        "High fuel consumption",
+        "Weak straight-line acceleration"
+      ],
+      "best_car_traits": [
+        "Efficient rear wing",
+        "Powerful hybrid deployment",
+        "Stable high-speed platform"
+      ],
+      "worst_car_traits": [
+        "High-drag aero package",
+        "Poor cooling layout",
+        "Weak braking stability"
+      ],
+      "driver_traits_that_help": [
+        "Braking precision",
+        "Energy management",
+        "Confidence at high speed"
+      ],
+      "strategy_notes": "A one-stop strategy is the baseline if tyre degradation remains controlled. Undercuts can be effective because the long straights reward clean air and fresh tyres, while a safety-car stop is less valuable than at slower circuits. Teams should monitor engine temperatures and fuel usage closely."
+    },
+    "incidents": {
+      "safety_car_likelihood_pct": 8,
+      "track_limits_problem_0_to_10": 3,
+      "run_off_summary": "Wide tarmac run-off dominates the major braking zones, with grass beyond selected fast corners. The circuit has generous recovery space and relatively low incident severity."
+    },
+    "overtakingDifficulty0to10": 3,
+    "draftEstimates": {
+      "est_lap_time_s": 94,
+      "avg_speed_kmh": 223.66,
+      "top_speed_kmh": 352,
+      "min_speed_kmh": 58,
+      "full_throttle_pct": 68
+    }
+  }
+}

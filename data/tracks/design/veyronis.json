@@ -1,0 +1,244 @@
+{
+  "id": "veyronis",
+  "name": "Veyronis International",
+  "draftId": "T01",
+  "direction": "clockwise",
+  "lapLengthM": 5840,
+  "altitudeM": 85,
+  "airTempC": 22,
+  "widthM": 18,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 1050.6,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Veyron Brake",
+      "turn": "right",
+      "angleDeg": 40.6,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Eastern Approach",
+      "lengthM": 439.1
+    },
+    {
+      "kind": "corner",
+      "name": "Eastern Sweep",
+      "turn": "right",
+      "angleDeg": 49.4,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Eastern Power Straight",
+      "lengthM": 689
+    },
+    {
+      "kind": "corner",
+      "name": "Summit Brake",
+      "turn": "right",
+      "angleDeg": 60.3,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Summit Run",
+      "lengthM": 398.2
+    },
+    {
+      "kind": "corner",
+      "name": "South Entry",
+      "turn": "right",
+      "angleDeg": 29.7,
+      "apexKmh": 140
+    },
+    {
+      "kind": "straight",
+      "name": "South Long Straight",
+      "lengthM": 708.8
+    },
+    {
+      "kind": "corner",
+      "name": "Technical Left",
+      "turn": "left",
+      "angleDeg": 35,
+      "apexKmh": 110
+    },
+    {
+      "kind": "straight",
+      "name": "Technical Link",
+      "lengthM": 288.6
+    },
+    {
+      "kind": "corner",
+      "name": "Technical Right",
+      "turn": "right",
+      "angleDeg": 64.7,
+      "apexKmh": 95
+    },
+    {
+      "kind": "straight",
+      "name": "Technical Exit",
+      "lengthM": 377.6
+    },
+    {
+      "kind": "corner",
+      "name": "West Bowl",
+      "turn": "right",
+      "angleDeg": 35.7,
+      "apexKmh": 200
+    },
+    {
+      "kind": "straight",
+      "name": "West Link",
+      "lengthM": 424.4
+    },
+    {
+      "kind": "corner",
+      "name": "West Climb",
+      "turn": "right",
+      "angleDeg": 34.1,
+      "apexKmh": 235
+    },
+    {
+      "kind": "straight",
+      "name": "West Run",
+      "lengthM": 219.2
+    },
+    {
+      "kind": "corner",
+      "name": "North Chicane Right",
+      "turn": "right",
+      "angleDeg": 14.5,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "North Link",
+      "lengthM": 283.3
+    },
+    {
+      "kind": "corner",
+      "name": "North Chicane Left",
+      "turn": "left",
+      "angleDeg": 39.6,
+      "apexKmh": 140
+    },
+    {
+      "kind": "straight",
+      "name": "North Kink Straight",
+      "lengthM": 162.5
+    },
+    {
+      "kind": "corner",
+      "name": "Veyron Final",
+      "turn": "right",
+      "angleDeg": 105.6,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 320
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.1799,
+      "heightM": -3
+    },
+    {
+      "atFraction": 0.2207,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.2697,
+      "heightM": 2
+    },
+    {
+      "atFraction": 0.3877,
+      "heightM": 38
+    },
+    {
+      "atFraction": 0.4251,
+      "heightM": 36
+    },
+    {
+      "atFraction": 0.5248,
+      "heightM": 28
+    },
+    {
+      "atFraction": 0.6142,
+      "heightM": 19
+    },
+    {
+      "atFraction": 0.7546,
+      "heightM": 12
+    },
+    {
+      "atFraction": 0.8194,
+      "heightM": 8
+    },
+    {
+      "atFraction": 0.865,
+      "heightM": 3
+    },
+    {
+      "atFraction": 0.9726,
+      "heightM": 1
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "North Kink Straight",
+      "side": "right",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Race control and hospitality buildings"
+    },
+    {
+      "atElement": "Eastern Power Straight",
+      "side": "both",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Low golden hills around the elevated straight"
+    },
+    {
+      "atElement": "South Long Straight",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Compact stand near the second DRS zone"
+    },
+    {
+      "atElement": "West Run",
+      "side": "left",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Rows of wind-shaped trees beside the final sector"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    }
+  ]
+}

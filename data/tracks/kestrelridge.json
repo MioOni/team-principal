@@ -1,0 +1,467 @@
+{
+  "format": "track-v1",
+  "id": "kestrelridge",
+  "name": "Kestrel Ridge Circuit",
+  "provenance": {
+    "draft": "T14",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/kestrelridge.json",
+    "eraBundle": "era1-hybrid-drs",
+    "directionChangedFrom": "anticlockwise"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 546.408,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Thermal Elbow",
+        "turn": "right",
+        "radiusM": 18.703,
+        "angleDeg": 86.6152,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Thermal Run",
+        "lengthM": 490.169
+      },
+      {
+        "kind": "corner",
+        "name": "Spur Turn",
+        "turn": "right",
+        "radiusM": 18.703,
+        "angleDeg": 86.7152,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Spur Run",
+        "lengthM": 637.212
+      },
+      {
+        "kind": "corner",
+        "name": "Scree Chicane Right",
+        "turn": "right",
+        "radiusM": 99.454,
+        "angleDeg": 18.111,
+        "apexKmh": 250
+      },
+      {
+        "kind": "straight",
+        "name": "Scree Link",
+        "lengthM": 119.103
+      },
+      {
+        "kind": "corner",
+        "name": "Scree Chicane Left",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 14.7902,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Scree Straight",
+        "lengthM": 781.84,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Cairn Turn",
+        "turn": "right",
+        "radiusM": 14.219,
+        "angleDeg": 90.0047,
+        "apexKmh": 60
+      },
+      {
+        "kind": "straight",
+        "name": "Cairn Link",
+        "lengthM": 135.612
+      },
+      {
+        "kind": "corner",
+        "name": "Larch Elbow",
+        "turn": "right",
+        "radiusM": 23.52,
+        "angleDeg": 90.0047,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Larch Link",
+        "lengthM": 229.803
+      },
+      {
+        "kind": "corner",
+        "name": "Tarn Elbow",
+        "turn": "left",
+        "radiusM": 23.52,
+        "angleDeg": 89.9938,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Tarn Link",
+        "lengthM": 107.708
+      },
+      {
+        "kind": "corner",
+        "name": "Gully Turn",
+        "turn": "left",
+        "radiusM": 21.077,
+        "angleDeg": 89.9938,
+        "apexKmh": 75
+      },
+      {
+        "kind": "straight",
+        "name": "Gully Link",
+        "lengthM": 232.404
+      },
+      {
+        "kind": "corner",
+        "name": "Pinnacle Turn",
+        "turn": "right",
+        "radiusM": 23.52,
+        "angleDeg": 90.0047,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Pinnacle Link",
+        "lengthM": 155.616
+      },
+      {
+        "kind": "corner",
+        "name": "Moraine Corner",
+        "turn": "right",
+        "radiusM": 21.077,
+        "angleDeg": 90.0047,
+        "apexKmh": 75
+      },
+      {
+        "kind": "straight",
+        "name": "Moraine Run",
+        "lengthM": 514.416
+      },
+      {
+        "kind": "corner",
+        "name": "Ridge Chicane Left",
+        "turn": "left",
+        "radiusM": 92.736,
+        "angleDeg": 19.8919,
+        "apexKmh": 230
+      },
+      {
+        "kind": "straight",
+        "name": "Ridge Link",
+        "lengthM": 124.804
+      },
+      {
+        "kind": "corner",
+        "name": "Ridge Chicane Right",
+        "turn": "right",
+        "radiusM": 94.467,
+        "angleDeg": 23.2094,
+        "apexKmh": 235
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 339.003
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 149.76,
+        "heightM": -7.1
+      },
+      {
+        "atM": 300,
+        "heightM": -13
+      },
+      {
+        "atM": 450.24,
+        "heightM": -16.1
+      },
+      {
+        "atM": 600,
+        "heightM": -15.6
+      },
+      {
+        "atM": 749.76,
+        "heightM": -11.9
+      },
+      {
+        "atM": 900,
+        "heightM": -6.6
+      },
+      {
+        "atM": 1050.24,
+        "heightM": -2.1
+      },
+      {
+        "atM": 1200,
+        "heightM": -0.8
+      },
+      {
+        "atM": 1349.76,
+        "heightM": -3.6
+      },
+      {
+        "atM": 1500,
+        "heightM": -9.7
+      },
+      {
+        "atM": 1650.24,
+        "heightM": -17.1
+      },
+      {
+        "atM": 1800,
+        "heightM": -23.3
+      },
+      {
+        "atM": 1949.76,
+        "heightM": -26.3
+      },
+      {
+        "atM": 2100,
+        "heightM": -25.6
+      },
+      {
+        "atM": 2250.24,
+        "heightM": -21.9
+      },
+      {
+        "atM": 2400,
+        "heightM": -16.6
+      },
+      {
+        "atM": 2549.76,
+        "heightM": -11.3
+      },
+      {
+        "atM": 2700,
+        "heightM": -6.2
+      },
+      {
+        "atM": 2850.24,
+        "heightM": -1.3
+      },
+      {
+        "atM": 3000,
+        "heightM": 4.2
+      },
+      {
+        "atM": 3149.76,
+        "heightM": 10.7
+      },
+      {
+        "atM": 3300,
+        "heightM": 17.7
+      },
+      {
+        "atM": 3450.24,
+        "heightM": 24.3
+      },
+      {
+        "atM": 3600,
+        "heightM": 29.2
+      },
+      {
+        "atM": 3749.76,
+        "heightM": 31.4
+      },
+      {
+        "atM": 3900,
+        "heightM": 30.9
+      },
+      {
+        "atM": 4050.24,
+        "heightM": 28.2
+      },
+      {
+        "atM": 4200,
+        "heightM": 24.1
+      },
+      {
+        "atM": 4349.76,
+        "heightM": 19.1
+      },
+      {
+        "atM": 4500,
+        "heightM": 13.5
+      },
+      {
+        "atM": 4650.24,
+        "heightM": 7.1
+      }
+    ],
+    "widthM": 12,
+    "altitudeM": 1950,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 4800,
+    "corners": 12,
+    "longestStraightM": 885.4,
+    "elevationRangeM": 58,
+    "drsZones": 2,
+    "raceLaps": 64,
+    "raceDistanceKm": 307.2
+  },
+  "pit": {
+    "entryAtM": 4521,
+    "exitAtM": 160,
+    "lengthM": 439,
+    "speedLimitKmh": 80,
+    "timeLossS": 22.9
+  },
+  "apexKmh": [
+    0,
+    70,
+    0,
+    70,
+    0,
+    250,
+    0,
+    280,
+    0,
+    60,
+    0,
+    80,
+    0,
+    80,
+    0,
+    75,
+    0,
+    80,
+    0,
+    75,
+    0,
+    230,
+    0,
+    235,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 546.408,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 4460.997,
+      "lengthM": 339.003,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 574.682,
+      "lengthM": 490.169,
+      "side": "right",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Exposed scree slopes below the crest"
+    },
+    {
+      "atM": 1880.91,
+      "lengthM": 28.034,
+      "side": "left",
+      "kind": "trees",
+      "size": "large",
+      "note": "Larch forest in the col"
+    },
+    {
+      "atM": 2885.679,
+      "lengthM": 229.803,
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "High alpine pasture"
+    },
+    {
+      "atM": 3525.641,
+      "lengthM": 36.947,
+      "side": "left",
+      "kind": "snow",
+      "size": "medium",
+      "note": "Snowfields on the far ridge"
+    },
+    {
+      "atM": 4265.73,
+      "lengthM": 32.196,
+      "side": "both",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand overlooking the hairpin"
+    }
+  ],
+  "character": {
+    "archetype": "altitude",
+    "design_intent": "A altitude-focused venue that rewards deliberate setup choices and consistent execution across a 4.8 km lap.",
+    "location_fictional": {
+      "country": "Ordan",
+      "city": "Kestrel City"
+    },
+    "setting": {
+      "type": "mountain",
+      "time_of_race": "late_afternoon",
+      "visual_theme": "High plateau, thin air and a steep valley descent"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 5,
+      "wind_exposure_0_to_10": 3
+    },
+    "demands_0_to_10": {
+      "power": 4,
+      "downforce": 5,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "worn_asphalt",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 5
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 340,
+      "slowest_corner_speed_kmh": 50,
+      "fastest_corner_speed_kmh": 275,
+      "estimated_qualifying_lap_time_s": 88,
+      "average_lap_speed_kmh": 196.4
+    }
+  }
+}

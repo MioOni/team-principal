@@ -1,0 +1,508 @@
+{
+  "format": "track-v1",
+  "id": "frostmere",
+  "name": "Frostmere International Circuit",
+  "provenance": {
+    "draft": "T12",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/frostmere.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 314.091,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Reed Sweep",
+        "turn": "right",
+        "radiusM": 41.619,
+        "angleDeg": 71.6927,
+        "apexKmh": 115
+      },
+      {
+        "kind": "straight",
+        "name": "Reed Run",
+        "lengthM": 327.623
+      },
+      {
+        "kind": "corner",
+        "name": "Heron Turn",
+        "turn": "left",
+        "radiusM": 31.148,
+        "angleDeg": 97.9081,
+        "apexKmh": 95
+      },
+      {
+        "kind": "straight",
+        "name": "Heron Run",
+        "lengthM": 474.758
+      },
+      {
+        "kind": "corner",
+        "name": "Willow Bend",
+        "turn": "left",
+        "radiusM": 61.813,
+        "angleDeg": 49.409,
+        "apexKmh": 155
+      },
+      {
+        "kind": "straight",
+        "name": "Willow Link",
+        "lengthM": 196.29
+      },
+      {
+        "kind": "corner",
+        "name": "Shingle Kink",
+        "turn": "right",
+        "radiusM": 97.825,
+        "angleDeg": 18.3906,
+        "apexKmh": 245
+      },
+      {
+        "kind": "straight",
+        "name": "Shingle Link",
+        "lengthM": 147.294
+      },
+      {
+        "kind": "corner",
+        "name": "Stoat Kink",
+        "turn": "left",
+        "radiusM": 102.617,
+        "angleDeg": 21.4089,
+        "apexKmh": 260
+      },
+      {
+        "kind": "straight",
+        "name": "Stoat Link",
+        "lengthM": 137.395
+      },
+      {
+        "kind": "corner",
+        "name": "Fen Bend",
+        "turn": "left",
+        "radiusM": 90.967,
+        "angleDeg": 33.2089,
+        "apexKmh": 225
+      },
+      {
+        "kind": "straight",
+        "name": "Fen Run",
+        "lengthM": 286.184
+      },
+      {
+        "kind": "corner",
+        "name": "Boathouse Curve",
+        "turn": "left",
+        "radiusM": 68.785,
+        "angleDeg": 44.9084,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Boathouse Run",
+        "lengthM": 286.399
+      },
+      {
+        "kind": "corner",
+        "name": "Lakeshore Bend",
+        "turn": "right",
+        "radiusM": 75.359,
+        "angleDeg": 47.1925,
+        "apexKmh": 185
+      },
+      {
+        "kind": "straight",
+        "name": "Lakeshore Run",
+        "lengthM": 338.977
+      },
+      {
+        "kind": "corner",
+        "name": "Jetty Turn",
+        "turn": "left",
+        "radiusM": 26.021,
+        "angleDeg": 105.0067,
+        "apexKmh": 85
+      },
+      {
+        "kind": "straight",
+        "name": "Jetty Run",
+        "lengthM": 310.821
+      },
+      {
+        "kind": "corner",
+        "name": "Skerry Curve",
+        "turn": "right",
+        "radiusM": 92.736,
+        "angleDeg": 31.3941,
+        "apexKmh": 230
+      },
+      {
+        "kind": "straight",
+        "name": "Skerry Run",
+        "lengthM": 511.629,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Frost Elbow",
+        "turn": "left",
+        "radiusM": 36.372,
+        "angleDeg": 91.1047,
+        "apexKmh": 105
+      },
+      {
+        "kind": "straight",
+        "name": "Frost Run",
+        "lengthM": 372.934
+      },
+      {
+        "kind": "corner",
+        "name": "Mere Curve",
+        "turn": "right",
+        "radiusM": 75.359,
+        "angleDeg": 40.5952,
+        "apexKmh": 185
+      },
+      {
+        "kind": "straight",
+        "name": "Mere Run",
+        "lengthM": 263.618
+      },
+      {
+        "kind": "corner",
+        "name": "Alder Bend",
+        "turn": "left",
+        "radiusM": 56.957,
+        "angleDeg": 55.205,
+        "apexKmh": 145
+      },
+      {
+        "kind": "straight",
+        "name": "Alder Run",
+        "lengthM": 284.017
+      },
+      {
+        "kind": "corner",
+        "name": "Causeway Sweep",
+        "turn": "left",
+        "radiusM": 49.404,
+        "angleDeg": 71.1055,
+        "apexKmh": 130
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 324.991
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 151.58,
+        "heightM": 0.3
+      },
+      {
+        "atM": 302.63,
+        "heightM": 0.7
+      },
+      {
+        "atM": 454.21,
+        "heightM": 1.6
+      },
+      {
+        "atM": 605.79,
+        "heightM": 2.9
+      },
+      {
+        "atM": 757.37,
+        "heightM": 4.4
+      },
+      {
+        "atM": 908.42,
+        "heightM": 5.8
+      },
+      {
+        "atM": 1060,
+        "heightM": 6.7
+      },
+      {
+        "atM": 1211.58,
+        "heightM": 7.2
+      },
+      {
+        "atM": 1362.63,
+        "heightM": 7.1
+      },
+      {
+        "atM": 1514.21,
+        "heightM": 6.9
+      },
+      {
+        "atM": 1665.79,
+        "heightM": 7
+      },
+      {
+        "atM": 1817.37,
+        "heightM": 7.4
+      },
+      {
+        "atM": 1968.42,
+        "heightM": 8.3
+      },
+      {
+        "atM": 2120,
+        "heightM": 9.4
+      },
+      {
+        "atM": 2271.58,
+        "heightM": 10.3
+      },
+      {
+        "atM": 2422.63,
+        "heightM": 11.1
+      },
+      {
+        "atM": 2574.21,
+        "heightM": 11.7
+      },
+      {
+        "atM": 2725.79,
+        "heightM": 12.5
+      },
+      {
+        "atM": 2877.37,
+        "heightM": 13.7
+      },
+      {
+        "atM": 3028.42,
+        "heightM": 15.8
+      },
+      {
+        "atM": 3180,
+        "heightM": 18.3
+      },
+      {
+        "atM": 3331.58,
+        "heightM": 20.9
+      },
+      {
+        "atM": 3482.63,
+        "heightM": 22.7
+      },
+      {
+        "atM": 3634.21,
+        "heightM": 23
+      },
+      {
+        "atM": 3785.79,
+        "heightM": 21.3
+      },
+      {
+        "atM": 3937.37,
+        "heightM": 17.8
+      },
+      {
+        "atM": 4088.42,
+        "heightM": 13.1
+      },
+      {
+        "atM": 4240,
+        "heightM": 8.2
+      },
+      {
+        "atM": 4391.58,
+        "heightM": 4
+      },
+      {
+        "atM": 4542.63,
+        "heightM": 1
+      },
+      {
+        "atM": 4694.21,
+        "heightM": -0.5
+      },
+      {
+        "atM": 4845.79,
+        "heightM": -0.9
+      },
+      {
+        "atM": 4997.37,
+        "heightM": -0.7
+      },
+      {
+        "atM": 5148.42,
+        "heightM": -0.3
+      }
+    ],
+    "widthM": 14,
+    "altitudeM": 260,
+    "airTempC": 20
+  },
+  "summary": {
+    "lapLengthM": 5300,
+    "corners": 14,
+    "longestStraightM": 639.1,
+    "elevationRangeM": 24,
+    "drsZones": 2,
+    "raceLaps": 58,
+    "raceDistanceKm": 307.4
+  },
+  "pit": {
+    "entryAtM": 5035,
+    "exitAtM": 160,
+    "lengthM": 425,
+    "speedLimitKmh": 80,
+    "timeLossS": 21.5
+  },
+  "apexKmh": [
+    0,
+    115,
+    0,
+    95,
+    0,
+    155,
+    0,
+    245,
+    0,
+    260,
+    0,
+    225,
+    0,
+    170,
+    0,
+    185,
+    0,
+    85,
+    0,
+    230,
+    0,
+    105,
+    0,
+    185,
+    0,
+    145,
+    0,
+    130,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 314.091,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 4975.009,
+      "lengthM": 324.991,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 366.168,
+      "lengthM": 327.623,
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Cold grey lake beside the circuit"
+    },
+    {
+      "atM": 1650.063,
+      "lengthM": 38.343,
+      "side": "right",
+      "kind": "trees",
+      "size": "large",
+      "note": "Birch and pine woods"
+    },
+    {
+      "atM": 2164.71,
+      "lengthM": 53.914,
+      "side": "both",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Lakeside stand"
+    },
+    {
+      "atM": 2953.759,
+      "lengthM": 310.821,
+      "side": "right",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Misty hills beyond the lake"
+    },
+    {
+      "atM": 4574.802,
+      "lengthM": 54.879,
+      "side": "right",
+      "kind": "buildings",
+      "size": "small",
+      "note": "Boathouses and jetty"
+    }
+  ],
+  "character": {
+    "archetype": "cold_wet",
+    "design_intent": "A cold wet-focused venue that rewards deliberate setup choices and consistent execution across a 5.3 km lap.",
+    "location_fictional": {
+      "country": "Nivara",
+      "city": "Frostmere City"
+    },
+    "setting": {
+      "type": "lakeside",
+      "time_of_race": "late_afternoon",
+      "visual_theme": "Cold lakeside air, dark conifers and frequent showers"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        12,
+        27
+      ],
+      "rain_probability_0_to_10": 8,
+      "wind_exposure_0_to_10": 7
+    },
+    "demands_0_to_10": {
+      "power": 5,
+      "downforce": 5,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "worn_asphalt",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 8
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 325,
+      "slowest_corner_speed_kmh": 50,
+      "fastest_corner_speed_kmh": 285,
+      "estimated_qualifying_lap_time_s": 94,
+      "average_lap_speed_kmh": 203
+    }
+  }
+}

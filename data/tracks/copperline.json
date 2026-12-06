@@ -1,0 +1,469 @@
+{
+  "format": "track-v1",
+  "id": "copperline",
+  "name": "Copperline Street Circuit",
+  "provenance": {
+    "draft": "T18",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/copperline.json",
+    "eraBundle": "era1-hybrid-drs",
+    "directionChangedFrom": "anticlockwise"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 162.2,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Tinsmith Bend",
+        "turn": "left",
+        "radiusM": 55.967,
+        "angleDeg": 45.0001,
+        "apexKmh": 143
+      },
+      {
+        "kind": "straight",
+        "name": "Tinsmith Link",
+        "lengthM": 86.501
+      },
+      {
+        "kind": "corner",
+        "name": "Verdigris Sweep",
+        "turn": "left",
+        "radiusM": 55.967,
+        "angleDeg": 45.0001,
+        "apexKmh": 143
+      },
+      {
+        "kind": "straight",
+        "name": "Verdigris Run",
+        "lengthM": 303.307
+      },
+      {
+        "kind": "corner",
+        "name": "Gantry Corner",
+        "turn": "right",
+        "radiusM": 27.034,
+        "angleDeg": 89.9999,
+        "apexKmh": 87
+      },
+      {
+        "kind": "straight",
+        "name": "Gantry Run",
+        "lengthM": 307.1
+      },
+      {
+        "kind": "corner",
+        "name": "Ingot Bend",
+        "turn": "right",
+        "radiusM": 46.829,
+        "angleDeg": 45.0003,
+        "apexKmh": 125
+      },
+      {
+        "kind": "straight",
+        "name": "Ingot Link",
+        "lengthM": 94.099
+      },
+      {
+        "kind": "corner",
+        "name": "Coil Turn",
+        "turn": "right",
+        "radiusM": 46.829,
+        "angleDeg": 45.0004,
+        "apexKmh": 125
+      },
+      {
+        "kind": "straight",
+        "name": "Coil Run",
+        "lengthM": 303.588
+      },
+      {
+        "kind": "corner",
+        "name": "Pipe Turn",
+        "turn": "right",
+        "radiusM": 30.629,
+        "angleDeg": 90.0005,
+        "apexKmh": 94
+      },
+      {
+        "kind": "straight",
+        "name": "Pipe Link",
+        "lengthM": 169.198
+      },
+      {
+        "kind": "corner",
+        "name": "Forge Corner",
+        "turn": "left",
+        "radiusM": 24.016,
+        "angleDeg": 89.9997,
+        "apexKmh": 81
+      },
+      {
+        "kind": "straight",
+        "name": "Forge Link",
+        "lengthM": 176.296
+      },
+      {
+        "kind": "corner",
+        "name": "Rivet Elbow",
+        "turn": "right",
+        "radiusM": 23.52,
+        "angleDeg": 90.0003,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Rivet Link",
+        "lengthM": 172.198
+      },
+      {
+        "kind": "corner",
+        "name": "Mill Turn",
+        "turn": "left",
+        "radiusM": 28.055,
+        "angleDeg": 89.9999,
+        "apexKmh": 89
+      },
+      {
+        "kind": "straight",
+        "name": "Mill Link",
+        "lengthM": 175.096
+      },
+      {
+        "kind": "corner",
+        "name": "Lathe Corner",
+        "turn": "right",
+        "radiusM": 20.596,
+        "angleDeg": 90.0001,
+        "apexKmh": 74
+      },
+      {
+        "kind": "straight",
+        "name": "Lathe Link",
+        "lengthM": 179.198
+      },
+      {
+        "kind": "corner",
+        "name": "Copper Elbow",
+        "turn": "right",
+        "radiusM": 24.016,
+        "angleDeg": 89.9999,
+        "apexKmh": 81
+      },
+      {
+        "kind": "straight",
+        "name": "Copper Link",
+        "lengthM": 169.202
+      },
+      {
+        "kind": "corner",
+        "name": "Smelter Elbow",
+        "turn": "left",
+        "radiusM": 30.629,
+        "angleDeg": 90.0002,
+        "apexKmh": 94
+      },
+      {
+        "kind": "straight",
+        "name": "Smelter Run",
+        "lengthM": 396.191,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Crucible Corner",
+        "turn": "right",
+        "radiusM": 20.596,
+        "angleDeg": 89.9993,
+        "apexKmh": 74
+      },
+      {
+        "kind": "straight",
+        "name": "Crucible Link",
+        "lengthM": 178.203
+      },
+      {
+        "kind": "corner",
+        "name": "Alloy Corner",
+        "turn": "right",
+        "radiusM": 25.014,
+        "angleDeg": 89.9993,
+        "apexKmh": 83
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 367
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 152,
+        "heightM": -4.3
+      },
+      {
+        "atM": 304,
+        "heightM": -8.3
+      },
+      {
+        "atM": 456,
+        "heightM": -10.4
+      },
+      {
+        "atM": 608,
+        "heightM": -10.2
+      },
+      {
+        "atM": 760,
+        "heightM": -8.6
+      },
+      {
+        "atM": 912,
+        "heightM": -6.8
+      },
+      {
+        "atM": 1064,
+        "heightM": -5.1
+      },
+      {
+        "atM": 1216,
+        "heightM": -3.3
+      },
+      {
+        "atM": 1368,
+        "heightM": -0.9
+      },
+      {
+        "atM": 1520,
+        "heightM": 2
+      },
+      {
+        "atM": 1672,
+        "heightM": 5
+      },
+      {
+        "atM": 1824,
+        "heightM": 7.2
+      },
+      {
+        "atM": 1976,
+        "heightM": 8.5
+      },
+      {
+        "atM": 2128,
+        "heightM": 9.2
+      },
+      {
+        "atM": 2280,
+        "heightM": 9.4
+      },
+      {
+        "atM": 2432,
+        "heightM": 8.8
+      },
+      {
+        "atM": 2584,
+        "heightM": 7.1
+      },
+      {
+        "atM": 2736,
+        "heightM": 4.1
+      },
+      {
+        "atM": 2888,
+        "heightM": 0.8
+      },
+      {
+        "atM": 3040,
+        "heightM": -1.4
+      },
+      {
+        "atM": 3192,
+        "heightM": -1.3
+      },
+      {
+        "atM": 3344,
+        "heightM": 0.6
+      },
+      {
+        "atM": 3496,
+        "heightM": 2.5
+      },
+      {
+        "atM": 3648,
+        "heightM": 2.6
+      }
+    ],
+    "widthM": 11,
+    "altitudeM": 115,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 3800,
+    "corners": 14,
+    "longestStraightM": 529.2,
+    "elevationRangeM": 20,
+    "drsZones": 2,
+    "raceLaps": 81,
+    "raceDistanceKm": 307.8
+  },
+  "pit": {
+    "entryAtM": 3493,
+    "exitAtM": 160,
+    "lengthM": 467,
+    "speedLimitKmh": 80,
+    "timeLossS": 22.2
+  },
+  "apexKmh": [
+    0,
+    143,
+    0,
+    143,
+    0,
+    87,
+    0,
+    125,
+    0,
+    125,
+    0,
+    94,
+    0,
+    81,
+    0,
+    80,
+    0,
+    89,
+    0,
+    74,
+    0,
+    81,
+    0,
+    94,
+    0,
+    74,
+    0,
+    83,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 162.2,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 3433,
+      "lengthM": 367,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 292.657,
+      "lengthM": 43.957,
+      "side": "right",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Rolling mill and green-roofed warehouses"
+    },
+    {
+      "atM": 1120.366,
+      "lengthM": 36.779,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Spectator stand beside the press hall"
+    },
+    {
+      "atM": 1715.769,
+      "lengthM": 176.296,
+      "side": "both",
+      "kind": "bridge",
+      "size": "medium",
+      "note": "Conveyor bridge over the circuit"
+    },
+    {
+      "atM": 2320.372,
+      "lengthM": 32.352,
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Smelter chimneys"
+    },
+    {
+      "atM": 2786.962,
+      "lengthM": 396.191,
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Slag heaps beyond the works"
+    }
+  ],
+  "character": {
+    "archetype": "street",
+    "design_intent": "A street-focused venue that rewards deliberate setup choices and consistent execution across a 3.8 km lap.",
+    "location_fictional": {
+      "country": "Meridia",
+      "city": "Copperline City"
+    },
+    "setting": {
+      "type": "industrial",
+      "time_of_race": "night",
+      "visual_theme": "Compact downtown course around a converted rail district"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 4,
+      "wind_exposure_0_to_10": 7
+    },
+    "demands_0_to_10": {
+      "power": 5,
+      "downforce": 5,
+      "braking": 7,
+      "traction": 7,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "street_asphalt",
+      "abrasiveness_0_to_10": 3,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 4
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 300,
+      "slowest_corner_speed_kmh": 50,
+      "fastest_corner_speed_kmh": 265,
+      "estimated_qualifying_lap_time_s": 82,
+      "average_lap_speed_kmh": 166.8
+    }
+  }
+}

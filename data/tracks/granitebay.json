@@ -1,0 +1,497 @@
+{
+  "format": "track-v1",
+  "id": "granitebay",
+  "name": "Granite Bay Raceway",
+  "provenance": {
+    "draft": "T17",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/granitebay.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 579.571,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Gale Bend",
+        "turn": "right",
+        "radiusM": 64.18,
+        "angleDeg": 54.1933,
+        "apexKmh": 160
+      },
+      {
+        "kind": "straight",
+        "name": "Gale Link",
+        "lengthM": 214.098
+      },
+      {
+        "kind": "corner",
+        "name": "Cape Curve",
+        "turn": "right",
+        "radiusM": 81.531,
+        "angleDeg": 36.9931,
+        "apexKmh": 200
+      },
+      {
+        "kind": "straight",
+        "name": "Cape Link",
+        "lengthM": 247.201
+      },
+      {
+        "kind": "corner",
+        "name": "Keel Turn",
+        "turn": "left",
+        "radiusM": 73.213,
+        "angleDeg": 49.6072,
+        "apexKmh": 180
+      },
+      {
+        "kind": "straight",
+        "name": "Keel Run",
+        "lengthM": 368.491
+      },
+      {
+        "kind": "corner",
+        "name": "Harbour Wall Turn",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 61.0924,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "Harbour Wall Link",
+        "lengthM": 130.201
+      },
+      {
+        "kind": "corner",
+        "name": "Anvil Bend",
+        "turn": "right",
+        "radiusM": 79.517,
+        "angleDeg": 49.1923,
+        "apexKmh": 195
+      },
+      {
+        "kind": "straight",
+        "name": "Anvil Run",
+        "lengthM": 349.915
+      },
+      {
+        "kind": "corner",
+        "name": "Breaker Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 15.4082,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Breaker Run",
+        "lengthM": 475.122
+      },
+      {
+        "kind": "corner",
+        "name": "Boulder Sweep",
+        "turn": "right",
+        "radiusM": 68.785,
+        "angleDeg": 53.1915,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Boulder Link",
+        "lengthM": 60.501
+      },
+      {
+        "kind": "corner",
+        "name": "Bay Turn",
+        "turn": "right",
+        "radiusM": 73.213,
+        "angleDeg": 49.6915,
+        "apexKmh": 180
+      },
+      {
+        "kind": "straight",
+        "name": "Bay Run",
+        "lengthM": 454.021
+      },
+      {
+        "kind": "corner",
+        "name": "Cairn Bend",
+        "turn": "left",
+        "radiusM": 81.531,
+        "angleDeg": 43.2083,
+        "apexKmh": 200
+      },
+      {
+        "kind": "straight",
+        "name": "Cairn Straight",
+        "lengthM": 673.764,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Reef Turn",
+        "turn": "right",
+        "radiusM": 61.813,
+        "angleDeg": 64.0921,
+        "apexKmh": 155
+      },
+      {
+        "kind": "straight",
+        "name": "Reef Link",
+        "lengthM": 51.7
+      },
+      {
+        "kind": "corner",
+        "name": "Skerry Bend",
+        "turn": "right",
+        "radiusM": 75.359,
+        "angleDeg": 49.2921,
+        "apexKmh": 185
+      },
+      {
+        "kind": "straight",
+        "name": "Skerry Link",
+        "lengthM": 213.899
+      },
+      {
+        "kind": "corner",
+        "name": "Basalt Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 15.8076,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Basalt Run",
+        "lengthM": 565.299
+      },
+      {
+        "kind": "corner",
+        "name": "Pebble Sweep",
+        "turn": "right",
+        "radiusM": 56.957,
+        "angleDeg": 66.2931,
+        "apexKmh": 145
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 359.989
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 152.9,
+        "heightM": 0.8
+      },
+      {
+        "atM": 305.8,
+        "heightM": 1.9
+      },
+      {
+        "atM": 458.15,
+        "heightM": 3.3
+      },
+      {
+        "atM": 611.05,
+        "heightM": 4.7
+      },
+      {
+        "atM": 763.95,
+        "heightM": 5.4
+      },
+      {
+        "atM": 916.85,
+        "heightM": 4.9
+      },
+      {
+        "atM": 1069.2,
+        "heightM": 2.7
+      },
+      {
+        "atM": 1222.1,
+        "heightM": -1.4
+      },
+      {
+        "atM": 1375,
+        "heightM": -7.1
+      },
+      {
+        "atM": 1527.9,
+        "heightM": -13.6
+      },
+      {
+        "atM": 1680.8,
+        "heightM": -19.8
+      },
+      {
+        "atM": 1833.15,
+        "heightM": -24.7
+      },
+      {
+        "atM": 1986.05,
+        "heightM": -27.7
+      },
+      {
+        "atM": 2138.95,
+        "heightM": -28.6
+      },
+      {
+        "atM": 2291.85,
+        "heightM": -27.6
+      },
+      {
+        "atM": 2444.2,
+        "heightM": -25.4
+      },
+      {
+        "atM": 2597.1,
+        "heightM": -22.8
+      },
+      {
+        "atM": 2750,
+        "heightM": -20.4
+      },
+      {
+        "atM": 2902.9,
+        "heightM": -18.3
+      },
+      {
+        "atM": 3055.8,
+        "heightM": -16.6
+      },
+      {
+        "atM": 3208.15,
+        "heightM": -14.8
+      },
+      {
+        "atM": 3361.05,
+        "heightM": -12.7
+      },
+      {
+        "atM": 3513.95,
+        "heightM": -10.1
+      },
+      {
+        "atM": 3666.85,
+        "heightM": -7.2
+      },
+      {
+        "atM": 3819.2,
+        "heightM": -4.4
+      },
+      {
+        "atM": 3972.1,
+        "heightM": -2
+      },
+      {
+        "atM": 4125,
+        "heightM": -0.3
+      },
+      {
+        "atM": 4277.9,
+        "heightM": 0.5
+      },
+      {
+        "atM": 4430.8,
+        "heightM": 0.6
+      },
+      {
+        "atM": 4583.15,
+        "heightM": 0.3
+      },
+      {
+        "atM": 4736.05,
+        "heightM": -0.2
+      },
+      {
+        "atM": 4888.95,
+        "heightM": -0.6
+      },
+      {
+        "atM": 5041.85,
+        "heightM": -0.8
+      },
+      {
+        "atM": 5194.2,
+        "heightM": -0.7
+      },
+      {
+        "atM": 5347.1,
+        "heightM": -0.5
+      }
+    ],
+    "widthM": 14,
+    "altitudeM": 65,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 5500,
+    "corners": 13,
+    "longestStraightM": 939.6,
+    "elevationRangeM": 34,
+    "drsZones": 2,
+    "raceLaps": 56,
+    "raceDistanceKm": 308
+  },
+  "pit": {
+    "entryAtM": 5200,
+    "exitAtM": 160,
+    "lengthM": 460,
+    "speedLimitKmh": 80,
+    "timeLossS": 21.5
+  },
+  "apexKmh": [
+    0,
+    160,
+    0,
+    200,
+    0,
+    180,
+    0,
+    150,
+    0,
+    195,
+    0,
+    280,
+    0,
+    170,
+    0,
+    180,
+    0,
+    200,
+    0,
+    155,
+    0,
+    185,
+    0,
+    280,
+    0,
+    145,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 579.571,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 5140.011,
+      "lengthM": 359.989,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 640.276,
+      "lengthM": 214.098,
+      "side": "left",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Granite headland"
+    },
+    {
+      "atM": 1649.435,
+      "lengthM": 130.201,
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Open bay"
+    },
+    {
+      "atM": 2702.149,
+      "lengthM": 63.858,
+      "side": "both",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand above the loaded corner"
+    },
+    {
+      "atM": 3405.508,
+      "lengthM": 673.764,
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Heather moor"
+    },
+    {
+      "atM": 4478.848,
+      "lengthM": 29.962,
+      "side": "left",
+      "kind": "buildings",
+      "size": "small",
+      "note": "Quarry buildings"
+    }
+  ],
+  "character": {
+    "archetype": "tyre_killer",
+    "design_intent": "A tyre killer-focused venue that rewards deliberate setup choices and consistent execution across a 5.5 km lap.",
+    "location_fictional": {
+      "country": "Tavora",
+      "city": "Granite City"
+    },
+    "setting": {
+      "type": "coastal",
+      "time_of_race": "day",
+      "visual_theme": "Rough coastal asphalt, long loaded corners and abrasive surface"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 6,
+      "wind_exposure_0_to_10": 6
+    },
+    "demands_0_to_10": {
+      "power": 4,
+      "downforce": 4,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 8,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "worn_asphalt",
+      "abrasiveness_0_to_10": 8,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 6
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 335,
+      "slowest_corner_speed_kmh": 54,
+      "fastest_corner_speed_kmh": 290,
+      "estimated_qualifying_lap_time_s": 95,
+      "average_lap_speed_kmh": 208.4
+    }
+  }
+}

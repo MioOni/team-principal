@@ -1,0 +1,447 @@
+{
+  "id": "crownfall",
+  "name": "Crownfall Park Circuit",
+  "draftId": "T09",
+  "direction": "clockwise",
+  "lapLengthM": 5700,
+  "altitudeM": 160,
+  "airTempC": 26,
+  "widthM": 13,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 200.6,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Canopy Turn",
+      "turn": "right",
+      "angleDeg": 59.4,
+      "apexKmh": 175
+    },
+    {
+      "kind": "straight",
+      "name": "Canopy Link",
+      "lengthM": 168.8
+    },
+    {
+      "kind": "corner",
+      "name": "Alder Bend",
+      "turn": "left",
+      "angleDeg": 58.3,
+      "apexKmh": 180
+    },
+    {
+      "kind": "straight",
+      "name": "Alder Link",
+      "lengthM": 232.6
+    },
+    {
+      "kind": "corner",
+      "name": "Glade Bend",
+      "turn": "right",
+      "angleDeg": 57.1,
+      "apexKmh": 160
+    },
+    {
+      "kind": "straight",
+      "name": "Glade Link",
+      "lengthM": 161.4
+    },
+    {
+      "kind": "corner",
+      "name": "Brook Turn",
+      "turn": "right",
+      "angleDeg": 78.6,
+      "apexKmh": 125
+    },
+    {
+      "kind": "straight",
+      "name": "Brook Link",
+      "lengthM": 194.9
+    },
+    {
+      "kind": "corner",
+      "name": "Bramble Turn",
+      "turn": "left",
+      "angleDeg": 91,
+      "apexKmh": 115
+    },
+    {
+      "kind": "straight",
+      "name": "Bramble Link",
+      "lengthM": 246.8
+    },
+    {
+      "kind": "corner",
+      "name": "Heron Hairpin",
+      "turn": "right",
+      "angleDeg": 125.9,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Heron Link",
+      "lengthM": 211.3
+    },
+    {
+      "kind": "corner",
+      "name": "Crown Turn",
+      "turn": "left",
+      "angleDeg": 45.9,
+      "apexKmh": 200
+    },
+    {
+      "kind": "straight",
+      "name": "Crown Link",
+      "lengthM": 136
+    },
+    {
+      "kind": "corner",
+      "name": "Oakwood Bend",
+      "turn": "right",
+      "angleDeg": 27.6,
+      "apexKmh": 255
+    },
+    {
+      "kind": "straight",
+      "name": "Oakwood Run",
+      "lengthM": 262.8
+    },
+    {
+      "kind": "corner",
+      "name": "Hollow Kink",
+      "turn": "left",
+      "angleDeg": 10.1,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Hollow Run",
+      "lengthM": 262.6
+    },
+    {
+      "kind": "corner",
+      "name": "Mossy Turn",
+      "turn": "right",
+      "angleDeg": 84.5,
+      "apexKmh": 120
+    },
+    {
+      "kind": "straight",
+      "name": "Mossy Run",
+      "lengthM": 271
+    },
+    {
+      "kind": "corner",
+      "name": "Bracken Kink",
+      "turn": "left",
+      "angleDeg": 22.9,
+      "apexKmh": 260
+    },
+    {
+      "kind": "straight",
+      "name": "Bracken Run",
+      "lengthM": 335.2
+    },
+    {
+      "kind": "corner",
+      "name": "Stag Kink",
+      "turn": "left",
+      "angleDeg": 17.6,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Stag Run",
+      "lengthM": 333.9
+    },
+    {
+      "kind": "corner",
+      "name": "Elm Turn",
+      "turn": "right",
+      "angleDeg": 109.5,
+      "apexKmh": 95
+    },
+    {
+      "kind": "straight",
+      "name": "Elm Run",
+      "lengthM": 271.2
+    },
+    {
+      "kind": "corner",
+      "name": "Hawthorn Sweep",
+      "turn": "left",
+      "angleDeg": 63.7,
+      "apexKmh": 165
+    },
+    {
+      "kind": "straight",
+      "name": "Hawthorn Run",
+      "lengthM": 351.4,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Larch Elbow",
+      "turn": "right",
+      "angleDeg": 95.8,
+      "apexKmh": 105
+    },
+    {
+      "kind": "straight",
+      "name": "Larch Run",
+      "lengthM": 260.5
+    },
+    {
+      "kind": "corner",
+      "name": "Fern Bend",
+      "turn": "right",
+      "angleDeg": 41.5,
+      "apexKmh": 210
+    },
+    {
+      "kind": "straight",
+      "name": "Fern Run",
+      "lengthM": 338.1
+    },
+    {
+      "kind": "corner",
+      "name": "Fall Chicane Left",
+      "turn": "left",
+      "angleDeg": 62.8,
+      "apexKmh": 145
+    },
+    {
+      "kind": "straight",
+      "name": "Fall Link",
+      "lengthM": 112.6
+    },
+    {
+      "kind": "corner",
+      "name": "Fall Chicane Right",
+      "turn": "right",
+      "angleDeg": 52.6,
+      "apexKmh": 185
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 304.2
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0263,
+      "heightM": 0.8
+    },
+    {
+      "atFraction": 0.0526,
+      "heightM": 2.6
+    },
+    {
+      "atFraction": 0.0789,
+      "heightM": 4.6
+    },
+    {
+      "atFraction": 0.1053,
+      "heightM": 6.3
+    },
+    {
+      "atFraction": 0.1316,
+      "heightM": 7.1
+    },
+    {
+      "atFraction": 0.1579,
+      "heightM": 7.1
+    },
+    {
+      "atFraction": 0.1842,
+      "heightM": 6.6
+    },
+    {
+      "atFraction": 0.2105,
+      "heightM": 5.8
+    },
+    {
+      "atFraction": 0.2368,
+      "heightM": 5.1
+    },
+    {
+      "atFraction": 0.2632,
+      "heightM": 4.5
+    },
+    {
+      "atFraction": 0.2895,
+      "heightM": 3.9
+    },
+    {
+      "atFraction": 0.3158,
+      "heightM": 2.9
+    },
+    {
+      "atFraction": 0.3421,
+      "heightM": 1.1
+    },
+    {
+      "atFraction": 0.3684,
+      "heightM": -1.5
+    },
+    {
+      "atFraction": 0.3947,
+      "heightM": -4.9
+    },
+    {
+      "atFraction": 0.4211,
+      "heightM": -8.7
+    },
+    {
+      "atFraction": 0.4474,
+      "heightM": -12.5
+    },
+    {
+      "atFraction": 0.4737,
+      "heightM": -15.7
+    },
+    {
+      "atFraction": 0.5,
+      "heightM": -17.9
+    },
+    {
+      "atFraction": 0.5263,
+      "heightM": -19.2
+    },
+    {
+      "atFraction": 0.5526,
+      "heightM": -19.5
+    },
+    {
+      "atFraction": 0.5789,
+      "heightM": -19.2
+    },
+    {
+      "atFraction": 0.6053,
+      "heightM": -18.1
+    },
+    {
+      "atFraction": 0.6316,
+      "heightM": -16.4
+    },
+    {
+      "atFraction": 0.6579,
+      "heightM": -13.9
+    },
+    {
+      "atFraction": 0.6842,
+      "heightM": -10.5
+    },
+    {
+      "atFraction": 0.7105,
+      "heightM": -6.1
+    },
+    {
+      "atFraction": 0.7368,
+      "heightM": -1
+    },
+    {
+      "atFraction": 0.7632,
+      "heightM": 4.1
+    },
+    {
+      "atFraction": 0.7895,
+      "heightM": 8.5
+    },
+    {
+      "atFraction": 0.8158,
+      "heightM": 11.4
+    },
+    {
+      "atFraction": 0.8421,
+      "heightM": 12.5
+    },
+    {
+      "atFraction": 0.8684,
+      "heightM": 11.5
+    },
+    {
+      "atFraction": 0.8947,
+      "heightM": 8.9
+    },
+    {
+      "atFraction": 0.9211,
+      "heightM": 5.6
+    },
+    {
+      "atFraction": 0.9474,
+      "heightM": 2.6
+    },
+    {
+      "atFraction": 0.9737,
+      "heightM": 0.6
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Alder Bend",
+      "side": "right",
+      "kind": "trees",
+      "size": "large",
+      "note": "Mature oak woodland"
+    },
+    {
+      "atElement": "Bramble Turn",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand overlooking the esses"
+    },
+    {
+      "atElement": "Crown Link",
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Wooded hillside"
+    },
+    {
+      "atElement": "Mossy Run",
+      "side": "both",
+      "kind": "water",
+      "size": "medium",
+      "note": "Park lake"
+    },
+    {
+      "atElement": "Hawthorn Sweep",
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Dense beech forest"
+    },
+    {
+      "atElement": "Fall Chicane Left",
+      "side": "left",
+      "kind": "buildings",
+      "size": "small",
+      "note": "Park pavilion"
+    }
+  ]
+}

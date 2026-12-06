@@ -34,6 +34,8 @@ export interface DesignSheet {
   readonly name: string;
   readonly draftId: string;
   readonly direction: "clockwise" | "anticlockwise";
+  /** Set only when the design changes the draft's archetype (Old Port Marina: street became stop_start). */
+  readonly archetype?: string;
   /** Target lap length in metres. */
   readonly lapLengthM: number;
   readonly altitudeM: number;

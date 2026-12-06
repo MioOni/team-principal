@@ -1,0 +1,496 @@
+{
+  "format": "track-v1",
+  "id": "miragedunes",
+  "name": "Mirage Dunes Grand Prix Circuit",
+  "provenance": {
+    "draft": "T10",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/miragedunes.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 1770.392,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Caravan Turn",
+        "turn": "left",
+        "radiusM": 44.232,
+        "angleDeg": 45.0001,
+        "apexKmh": 120
+      },
+      {
+        "kind": "straight",
+        "name": "Caravan Run",
+        "lengthM": 262.698
+      },
+      {
+        "kind": "corner",
+        "name": "Wadi Bend",
+        "turn": "left",
+        "radiusM": 56.957,
+        "angleDeg": 45.0002,
+        "apexKmh": 145
+      },
+      {
+        "kind": "straight",
+        "name": "Wadi Run",
+        "lengthM": 302.896
+      },
+      {
+        "kind": "corner",
+        "name": "Palm Bend",
+        "turn": "left",
+        "radiusM": 66.505,
+        "angleDeg": 45.0003,
+        "apexKmh": 165
+      },
+      {
+        "kind": "straight",
+        "name": "Palm Run",
+        "lengthM": 355.094
+      },
+      {
+        "kind": "corner",
+        "name": "Minaret Turn",
+        "turn": "left",
+        "radiusM": 64.18,
+        "angleDeg": 45.0003,
+        "apexKmh": 160
+      },
+      {
+        "kind": "straight",
+        "name": "Minaret Straight",
+        "lengthM": 1025.956,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Scorpion Corner",
+        "turn": "left",
+        "radiusM": 14.219,
+        "angleDeg": 90,
+        "apexKmh": 60
+      },
+      {
+        "kind": "straight",
+        "name": "Scorpion Run",
+        "lengthM": 260.2
+      },
+      {
+        "kind": "corner",
+        "name": "Dune Turn",
+        "turn": "right",
+        "radiusM": 18.703,
+        "angleDeg": 90,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Dune Link",
+        "lengthM": 179.599
+      },
+      {
+        "kind": "corner",
+        "name": "Oasis Elbow",
+        "turn": "right",
+        "radiusM": 23.52,
+        "angleDeg": 90.0001,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Oasis Link",
+        "lengthM": 250.897
+      },
+      {
+        "kind": "corner",
+        "name": "Tamarisk Elbow",
+        "turn": "left",
+        "radiusM": 18.703,
+        "angleDeg": 90,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Tamarisk Run",
+        "lengthM": 492.09
+      },
+      {
+        "kind": "corner",
+        "name": "Horizon Bend",
+        "turn": "left",
+        "radiusM": 68.785,
+        "angleDeg": 44.9998,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Horizon Run",
+        "lengthM": 260.599
+      },
+      {
+        "kind": "corner",
+        "name": "Bedouin Bend",
+        "turn": "left",
+        "radiusM": 66.505,
+        "angleDeg": 44.9998,
+        "apexKmh": 165
+      },
+      {
+        "kind": "straight",
+        "name": "Bedouin Run",
+        "lengthM": 581.3,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Salt Turn",
+        "turn": "left",
+        "radiusM": 26.021,
+        "angleDeg": 89.9996,
+        "apexKmh": 85
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 311
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 151.45,
+        "heightM": 0.4
+      },
+      {
+        "atM": 302.25,
+        "heightM": 0
+      },
+      {
+        "atM": 453.7,
+        "heightM": -0.9
+      },
+      {
+        "atM": 604.5,
+        "heightM": -2.3
+      },
+      {
+        "atM": 755.95,
+        "heightM": -4
+      },
+      {
+        "atM": 906.75,
+        "heightM": -5.6
+      },
+      {
+        "atM": 1058.2,
+        "heightM": -7.2
+      },
+      {
+        "atM": 1209,
+        "heightM": -8.6
+      },
+      {
+        "atM": 1360.45,
+        "heightM": -9.9
+      },
+      {
+        "atM": 1511.9,
+        "heightM": -11.2
+      },
+      {
+        "atM": 1662.7,
+        "heightM": -12.4
+      },
+      {
+        "atM": 1814.15,
+        "heightM": -13.5
+      },
+      {
+        "atM": 1964.95,
+        "heightM": -14.4
+      },
+      {
+        "atM": 2116.4,
+        "heightM": -14.8
+      },
+      {
+        "atM": 2267.2,
+        "heightM": -14.6
+      },
+      {
+        "atM": 2418.65,
+        "heightM": -13.7
+      },
+      {
+        "atM": 2569.45,
+        "heightM": -12.1
+      },
+      {
+        "atM": 2720.9,
+        "heightM": -9.9
+      },
+      {
+        "atM": 2872.35,
+        "heightM": -7.5
+      },
+      {
+        "atM": 3023.15,
+        "heightM": -5
+      },
+      {
+        "atM": 3174.6,
+        "heightM": -2.9
+      },
+      {
+        "atM": 3325.4,
+        "heightM": -1.3
+      },
+      {
+        "atM": 3476.85,
+        "heightM": -0.1
+      },
+      {
+        "atM": 3627.65,
+        "heightM": 0.6
+      },
+      {
+        "atM": 3779.1,
+        "heightM": 1.1
+      },
+      {
+        "atM": 3930.55,
+        "heightM": 1.7
+      },
+      {
+        "atM": 4081.35,
+        "heightM": 2.4
+      },
+      {
+        "atM": 4232.8,
+        "heightM": 3.3
+      },
+      {
+        "atM": 4383.6,
+        "heightM": 4.2
+      },
+      {
+        "atM": 4535.05,
+        "heightM": 4.9
+      },
+      {
+        "atM": 4685.85,
+        "heightM": 5.2
+      },
+      {
+        "atM": 4837.3,
+        "heightM": 4.7
+      },
+      {
+        "atM": 4988.1,
+        "heightM": 3.6
+      },
+      {
+        "atM": 5139.55,
+        "heightM": 1.9
+      },
+      {
+        "atM": 5291,
+        "heightM": -0.1
+      },
+      {
+        "atM": 5441.8,
+        "heightM": -2.1
+      },
+      {
+        "atM": 5593.25,
+        "heightM": -3.5
+      },
+      {
+        "atM": 5744.05,
+        "heightM": -4.2
+      },
+      {
+        "atM": 5895.5,
+        "heightM": -4.2
+      },
+      {
+        "atM": 6046.3,
+        "heightM": -3.4
+      },
+      {
+        "atM": 6197.75,
+        "heightM": -2.2
+      },
+      {
+        "atM": 6348.55,
+        "heightM": -0.9
+      }
+    ],
+    "widthM": 16,
+    "altitudeM": 90,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 6500,
+    "corners": 11,
+    "longestStraightM": 2081.4,
+    "elevationRangeM": 20,
+    "drsZones": 3,
+    "raceLaps": 47,
+    "raceDistanceKm": 305.5
+  },
+  "pit": {
+    "entryAtM": 6249,
+    "exitAtM": 160,
+    "lengthM": 411,
+    "speedLimitKmh": 80,
+    "timeLossS": 23.6
+  },
+  "apexKmh": [
+    0,
+    120,
+    0,
+    145,
+    0,
+    165,
+    0,
+    160,
+    0,
+    60,
+    0,
+    70,
+    0,
+    80,
+    0,
+    70,
+    0,
+    170,
+    0,
+    165,
+    0,
+    85,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 1770.392,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 6189,
+      "lengthM": 311,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 1805.131,
+      "lengthM": 262.698,
+      "side": "left",
+      "kind": "desert_dunes",
+      "size": "large",
+      "note": "Rolling amber dunes"
+    },
+    {
+      "atM": 2822.786,
+      "lengthM": 50.407,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand at the main braking zone"
+    },
+    {
+      "atM": 4181.684,
+      "lengthM": 29.379,
+      "side": "both",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Hospitality pavilions"
+    },
+    {
+      "atM": 4427.607,
+      "lengthM": 250.897,
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "Distant rock plateau"
+    },
+    {
+      "atM": 5514.595,
+      "lengthM": 52.232,
+      "side": "left",
+      "kind": "desert_dunes",
+      "size": "large",
+      "note": "Open desert"
+    }
+  ],
+  "character": {
+    "archetype": "power",
+    "design_intent": "A power-focused venue that rewards deliberate setup choices and consistent execution across a 6.5 km lap.",
+    "location_fictional": {
+      "country": "Sahari",
+      "city": "Mirage City"
+    },
+    "setting": {
+      "type": "desert",
+      "time_of_race": "day",
+      "visual_theme": "Pale dunes, distant mesas and exposed braking zones"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 2,
+      "wind_exposure_0_to_10": 5
+    },
+    "demands_0_to_10": {
+      "power": 6,
+      "downforce": 5,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 6
+    },
+    "surface": {
+      "primary": "new_asphalt",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 2
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 345,
+      "slowest_corner_speed_kmh": 60,
+      "fastest_corner_speed_kmh": 288,
+      "estimated_qualifying_lap_time_s": 101,
+      "average_lap_speed_kmh": 231.7
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "id": "glassfield",
+  "name": "Glassfield Test Circuit",
+  "draftId": "T22",
+  "direction": "clockwise",
+  "lapLengthM": 4400,
+  "altitudeM": 230,
+  "airTempC": 26,
+  "widthM": 14,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 232.6,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Left One",
+      "turn": "left",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Datum Link One",
+      "lengthM": 44.4
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Right One",
+      "turn": "right",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Quartz Run",
+      "lengthM": 253.5
+    },
+    {
+      "kind": "corner",
+      "name": "Glass Corner One",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "Prism Run",
+      "lengthM": 374.9
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Left Two",
+      "turn": "left",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Datum Link Two",
+      "lengthM": 44.4
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Right Two",
+      "turn": "right",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Lens Run",
+      "lengthM": 506.3,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Glass Corner Two",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "Mirror Run",
+      "lengthM": 374.9
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Left Three",
+      "turn": "left",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Datum Link Three",
+      "lengthM": 44.4
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Right Three",
+      "turn": "right",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Gauge Run",
+      "lengthM": 506.3
+    },
+    {
+      "kind": "corner",
+      "name": "Glass Corner Three",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "Orbit Run",
+      "lengthM": 374.9
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Left Four",
+      "turn": "left",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Datum Link Four",
+      "lengthM": 44.4
+    },
+    {
+      "kind": "corner",
+      "name": "Datum Right Four",
+      "turn": "right",
+      "angleDeg": 30,
+      "apexKmh": 190
+    },
+    {
+      "kind": "straight",
+      "name": "Axis Run",
+      "lengthM": 506.3
+    },
+    {
+      "kind": "corner",
+      "name": "Glass Corner Four",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 150
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 395
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0345,
+      "heightM": 1
+    },
+    {
+      "atFraction": 0.069,
+      "heightM": 1.9
+    },
+    {
+      "atFraction": 0.1034,
+      "heightM": 2.2
+    },
+    {
+      "atFraction": 0.1379,
+      "heightM": 1.9
+    },
+    {
+      "atFraction": 0.1724,
+      "heightM": 1.5
+    },
+    {
+      "atFraction": 0.2069,
+      "heightM": 1.4
+    },
+    {
+      "atFraction": 0.2414,
+      "heightM": 2.1
+    },
+    {
+      "atFraction": 0.2759,
+      "heightM": 3.3
+    },
+    {
+      "atFraction": 0.3103,
+      "heightM": 4.3
+    },
+    {
+      "atFraction": 0.3448,
+      "heightM": 4.1
+    },
+    {
+      "atFraction": 0.3793,
+      "heightM": 1.8
+    },
+    {
+      "atFraction": 0.4138,
+      "heightM": -2.3
+    },
+    {
+      "atFraction": 0.4483,
+      "heightM": -7.3
+    },
+    {
+      "atFraction": 0.4828,
+      "heightM": -11.8
+    },
+    {
+      "atFraction": 0.5172,
+      "heightM": -14.7
+    },
+    {
+      "atFraction": 0.5517,
+      "heightM": -15.6
+    },
+    {
+      "atFraction": 0.5862,
+      "heightM": -14.7
+    },
+    {
+      "atFraction": 0.6207,
+      "heightM": -12.9
+    },
+    {
+      "atFraction": 0.6552,
+      "heightM": -10.9
+    },
+    {
+      "atFraction": 0.6897,
+      "heightM": -9.2
+    },
+    {
+      "atFraction": 0.7241,
+      "heightM": -7.6
+    },
+    {
+      "atFraction": 0.7586,
+      "heightM": -6
+    },
+    {
+      "atFraction": 0.7931,
+      "heightM": -4.5
+    },
+    {
+      "atFraction": 0.8276,
+      "heightM": -3.1
+    },
+    {
+      "atFraction": 0.8621,
+      "heightM": -2.1
+    },
+    {
+      "atFraction": 0.8966,
+      "heightM": -1.5
+    },
+    {
+      "atFraction": 0.931,
+      "heightM": -1.2
+    },
+    {
+      "atFraction": 0.9655,
+      "heightM": -0.8
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand at the test centre"
+    },
+    {
+      "atElement": "Prism Run",
+      "side": "both",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Windbreak planting"
+    },
+    {
+      "atElement": "Glass Corner One",
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Observation stand at the first corner"
+    },
+    {
+      "atElement": "Mirror Run",
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Instrumentation and laboratory buildings"
+    },
+    {
+      "atElement": "Orbit Run",
+      "side": "both",
+      "kind": "hills",
+      "size": "small",
+      "note": "Low spoil banks"
+    },
+    {
+      "atElement": "Axis Run",
+      "side": "left",
+      "kind": "water",
+      "size": "medium",
+      "note": "Test pond"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Test-centre garages and control building"
+    }
+  ]
+}

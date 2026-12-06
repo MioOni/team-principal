@@ -1,0 +1,484 @@
+{
+  "format": "track-v1",
+  "id": "bluewater",
+  "name": "Bluewater Peninsula Circuit",
+  "provenance": {
+    "draft": "T21",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/bluewater.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 675.68,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Lagoon Kink",
+        "turn": "left",
+        "radiusM": 102.617,
+        "angleDeg": 17.6046,
+        "apexKmh": 260
+      },
+      {
+        "kind": "straight",
+        "name": "Lagoon Run",
+        "lengthM": 592.827
+      },
+      {
+        "kind": "corner",
+        "name": "Isthmus Bend",
+        "turn": "right",
+        "radiusM": 73.213,
+        "angleDeg": 54.8045,
+        "apexKmh": 180
+      },
+      {
+        "kind": "straight",
+        "name": "Isthmus Run",
+        "lengthM": 488.107
+      },
+      {
+        "kind": "corner",
+        "name": "Salt Turn",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 57.4097,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "Salt Link",
+        "lengthM": 115.684
+      },
+      {
+        "kind": "corner",
+        "name": "Breeze Bend",
+        "turn": "right",
+        "radiusM": 87.315,
+        "angleDeg": 39.209,
+        "apexKmh": 215
+      },
+      {
+        "kind": "straight",
+        "name": "Breeze Run",
+        "lengthM": 314.128
+      },
+      {
+        "kind": "corner",
+        "name": "Reef Bend",
+        "turn": "right",
+        "radiusM": 96.163,
+        "angleDeg": 28.4054,
+        "apexKmh": 240
+      },
+      {
+        "kind": "straight",
+        "name": "Reef Straight",
+        "lengthM": 916.881,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Surf Kink",
+        "turn": "right",
+        "radiusM": 108.601,
+        "angleDeg": 13.7924,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Surf Run",
+        "lengthM": 525.349
+      },
+      {
+        "kind": "corner",
+        "name": "Cay Sweep",
+        "turn": "right",
+        "radiusM": 66.505,
+        "angleDeg": 46.8847,
+        "apexKmh": 165
+      },
+      {
+        "kind": "straight",
+        "name": "Cay Link",
+        "lengthM": 50.403
+      },
+      {
+        "kind": "corner",
+        "name": "Coral Curve",
+        "turn": "right",
+        "radiusM": 83.501,
+        "angleDeg": 37.8844,
+        "apexKmh": 205
+      },
+      {
+        "kind": "straight",
+        "name": "Coral Run",
+        "lengthM": 265.702
+      },
+      {
+        "kind": "corner",
+        "name": "Wharf Bend",
+        "turn": "left",
+        "radiusM": 73.213,
+        "angleDeg": 56.5182,
+        "apexKmh": 180
+      },
+      {
+        "kind": "straight",
+        "name": "Wharf Run",
+        "lengthM": 538.431
+      },
+      {
+        "kind": "corner",
+        "name": "Cove Turn",
+        "turn": "right",
+        "radiusM": 56.957,
+        "angleDeg": 64.0762,
+        "apexKmh": 145
+      },
+      {
+        "kind": "corner",
+        "name": "Peninsula Bend",
+        "turn": "right",
+        "radiusM": 75.359,
+        "angleDeg": 57.0765,
+        "apexKmh": 185
+      },
+      {
+        "kind": "straight",
+        "name": "Peninsula Run",
+        "lengthM": 260.85
+      },
+      {
+        "kind": "corner",
+        "name": "Mangrove Curve",
+        "turn": "right",
+        "radiusM": 87.315,
+        "angleDeg": 34.58,
+        "apexKmh": 215
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 387.993
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 152.54,
+        "heightM": 1
+      },
+      {
+        "atM": 305.08,
+        "heightM": 2.4
+      },
+      {
+        "atM": 457.62,
+        "heightM": 4
+      },
+      {
+        "atM": 610.74,
+        "heightM": 5.5
+      },
+      {
+        "atM": 763.28,
+        "heightM": 6.7
+      },
+      {
+        "atM": 915.82,
+        "heightM": 7.3
+      },
+      {
+        "atM": 1068.36,
+        "heightM": 7.3
+      },
+      {
+        "atM": 1220.9,
+        "heightM": 6.7
+      },
+      {
+        "atM": 1373.44,
+        "heightM": 6
+      },
+      {
+        "atM": 1526.56,
+        "heightM": 5.5
+      },
+      {
+        "atM": 1679.1,
+        "heightM": 5.5
+      },
+      {
+        "atM": 1831.64,
+        "heightM": 6.4
+      },
+      {
+        "atM": 1984.18,
+        "heightM": 7.8
+      },
+      {
+        "atM": 2136.72,
+        "heightM": 9.6
+      },
+      {
+        "atM": 2289.26,
+        "heightM": 11.3
+      },
+      {
+        "atM": 2442.38,
+        "heightM": 12.4
+      },
+      {
+        "atM": 2594.92,
+        "heightM": 12.8
+      },
+      {
+        "atM": 2747.46,
+        "heightM": 12.6
+      },
+      {
+        "atM": 2900,
+        "heightM": 12.2
+      },
+      {
+        "atM": 3052.54,
+        "heightM": 12.2
+      },
+      {
+        "atM": 3205.08,
+        "heightM": 12.9
+      },
+      {
+        "atM": 3357.62,
+        "heightM": 14.4
+      },
+      {
+        "atM": 3510.74,
+        "heightM": 16.5
+      },
+      {
+        "atM": 3663.28,
+        "heightM": 18.8
+      },
+      {
+        "atM": 3815.82,
+        "heightM": 20.4
+      },
+      {
+        "atM": 3968.36,
+        "heightM": 20.9
+      },
+      {
+        "atM": 4120.9,
+        "heightM": 19.9
+      },
+      {
+        "atM": 4273.44,
+        "heightM": 17.5
+      },
+      {
+        "atM": 4426.56,
+        "heightM": 14
+      },
+      {
+        "atM": 4579.1,
+        "heightM": 10.1
+      },
+      {
+        "atM": 4731.64,
+        "heightM": 6.3
+      },
+      {
+        "atM": 4884.18,
+        "heightM": 3.2
+      },
+      {
+        "atM": 5036.72,
+        "heightM": 1
+      },
+      {
+        "atM": 5189.26,
+        "heightM": -0.4
+      },
+      {
+        "atM": 5342.38,
+        "heightM": -1
+      },
+      {
+        "atM": 5494.92,
+        "heightM": -1
+      },
+      {
+        "atM": 5647.46,
+        "heightM": -0.7
+      }
+    ],
+    "widthM": 14,
+    "altitudeM": 18,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 5800,
+    "corners": 12,
+    "longestStraightM": 1063.7,
+    "elevationRangeM": 22,
+    "drsZones": 2,
+    "raceLaps": 53,
+    "raceDistanceKm": 307.4
+  },
+  "pit": {
+    "entryAtM": 5472,
+    "exitAtM": 160,
+    "lengthM": 488,
+    "speedLimitKmh": 80,
+    "timeLossS": 24.3
+  },
+  "apexKmh": [
+    0,
+    260,
+    0,
+    180,
+    0,
+    150,
+    0,
+    215,
+    0,
+    240,
+    0,
+    280,
+    0,
+    165,
+    0,
+    205,
+    0,
+    180,
+    0,
+    145,
+    185,
+    0,
+    215,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 675.68,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 5412.007,
+      "lengthM": 387.993,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 707.209,
+      "lengthM": 592.827,
+      "side": "both",
+      "kind": "water",
+      "size": "large",
+      "note": "Turquoise lagoon beside the circuit"
+    },
+    {
+      "atM": 2033.379,
+      "lengthM": 59.752,
+      "side": "right",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Palm groves"
+    },
+    {
+      "atM": 3371.814,
+      "lengthM": 26.143,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand at the tip of the peninsula"
+    },
+    {
+      "atM": 4083.34,
+      "lengthM": 265.702,
+      "side": "both",
+      "kind": "hills",
+      "size": "small",
+      "note": "Low volcanic ridge"
+    },
+    {
+      "atM": 5023.39,
+      "lengthM": 75.071,
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Resort buildings"
+    }
+  ],
+  "character": {
+    "archetype": "tyre_killer",
+    "design_intent": "A tyre killer-focused venue that rewards deliberate setup choices and consistent execution across a 5.8 km lap.",
+    "location_fictional": {
+      "country": "Pelagos",
+      "city": "Bluewater City"
+    },
+    "setting": {
+      "type": "island",
+      "time_of_race": "day",
+      "visual_theme": "Salt air, abrasive surface and long-radius loaded turns"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 5,
+      "wind_exposure_0_to_10": 4
+    },
+    "demands_0_to_10": {
+      "power": 5,
+      "downforce": 4,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 8,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "worn_asphalt",
+      "abrasiveness_0_to_10": 8,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 5
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 330,
+      "slowest_corner_speed_kmh": 55,
+      "fastest_corner_speed_kmh": 292,
+      "estimated_qualifying_lap_time_s": 94,
+      "average_lap_speed_kmh": 222.1
+    }
+  }
+}

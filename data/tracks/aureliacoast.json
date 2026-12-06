@@ -1,0 +1,539 @@
+{
+  "format": "track-v1",
+  "id": "aureliacoast",
+  "name": "Aurelia Coast Raceway",
+  "provenance": {
+    "draft": "T13",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/aureliacoast.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 493.813,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Dune Kink",
+        "turn": "right",
+        "radiusM": 108.601,
+        "angleDeg": 16.8041,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Dune Run",
+        "lengthM": 304.018
+      },
+      {
+        "kind": "corner",
+        "name": "Tide Kink",
+        "turn": "right",
+        "radiusM": 108.601,
+        "angleDeg": 12.6026,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Tide Link",
+        "lengthM": 184.31
+      },
+      {
+        "kind": "corner",
+        "name": "Skerry Bend",
+        "turn": "right",
+        "radiusM": 101.05,
+        "angleDeg": 39.2019,
+        "apexKmh": 255
+      },
+      {
+        "kind": "straight",
+        "name": "Skerry Link",
+        "lengthM": 188.316
+      },
+      {
+        "kind": "corner",
+        "name": "Headland Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 15.9993,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Headland Run",
+        "lengthM": 354.851
+      },
+      {
+        "kind": "corner",
+        "name": "Bluff Corner",
+        "turn": "right",
+        "radiusM": 38.996,
+        "angleDeg": 105.9005,
+        "apexKmh": 110
+      },
+      {
+        "kind": "straight",
+        "name": "Bluff Run",
+        "lengthM": 308.804
+      },
+      {
+        "kind": "corner",
+        "name": "Spindrift Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 16.6979,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Spindrift Run",
+        "lengthM": 506.446,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Driftwood Sweep",
+        "turn": "right",
+        "radiusM": 71.021,
+        "angleDeg": 63.7049,
+        "apexKmh": 175
+      },
+      {
+        "kind": "straight",
+        "name": "Driftwood Run",
+        "lengthM": 359.355
+      },
+      {
+        "kind": "corner",
+        "name": "Gull Turn",
+        "turn": "left",
+        "radiusM": 96.163,
+        "angleDeg": 46.2929,
+        "apexKmh": 240
+      },
+      {
+        "kind": "straight",
+        "name": "Gull Run",
+        "lengthM": 357.905
+      },
+      {
+        "kind": "corner",
+        "name": "Kelp Curve",
+        "turn": "right",
+        "radiusM": 104.154,
+        "angleDeg": 30.6091,
+        "apexKmh": 265
+      },
+      {
+        "kind": "straight",
+        "name": "Kelp Run",
+        "lengthM": 387.866
+      },
+      {
+        "kind": "corner",
+        "name": "Cliff Turn",
+        "turn": "right",
+        "radiusM": 68.785,
+        "angleDeg": 65.3112,
+        "apexKmh": 170
+      },
+      {
+        "kind": "straight",
+        "name": "Cliff Link",
+        "lengthM": 169.984
+      },
+      {
+        "kind": "corner",
+        "name": "Salt Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 14.3877,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Salt Link",
+        "lengthM": 222.874
+      },
+      {
+        "kind": "corner",
+        "name": "Windward Kink",
+        "turn": "left",
+        "radiusM": 108.601,
+        "angleDeg": 18.4873,
+        "apexKmh": 280
+      },
+      {
+        "kind": "straight",
+        "name": "Windward Link",
+        "lengthM": 131.592
+      },
+      {
+        "kind": "corner",
+        "name": "Lighthouse Hairpin",
+        "turn": "right",
+        "radiusM": 36.372,
+        "angleDeg": 117.4124,
+        "apexKmh": 105
+      },
+      {
+        "kind": "straight",
+        "name": "Lighthouse Run",
+        "lengthM": 477.472
+      },
+      {
+        "kind": "corner",
+        "name": "Marram Turn",
+        "turn": "left",
+        "radiusM": 75.359,
+        "angleDeg": 54.79,
+        "apexKmh": 185
+      },
+      {
+        "kind": "straight",
+        "name": "Marram Run",
+        "lengthM": 282.66
+      },
+      {
+        "kind": "corner",
+        "name": "Estuary Elbow",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 75.1085,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 333.306
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 151.04,
+        "heightM": -1.5
+      },
+      {
+        "atM": 302.67,
+        "heightM": -2.8
+      },
+      {
+        "atM": 453.71,
+        "heightM": -3.4
+      },
+      {
+        "atM": 605.34,
+        "heightM": -3
+      },
+      {
+        "atM": 756.38,
+        "heightM": -1.6
+      },
+      {
+        "atM": 907.42,
+        "heightM": 0.4
+      },
+      {
+        "atM": 1059.05,
+        "heightM": 2.4
+      },
+      {
+        "atM": 1210.09,
+        "heightM": 3.9
+      },
+      {
+        "atM": 1361.72,
+        "heightM": 4.7
+      },
+      {
+        "atM": 1512.76,
+        "heightM": 4.8
+      },
+      {
+        "atM": 1664.39,
+        "heightM": 4.5
+      },
+      {
+        "atM": 1815.43,
+        "heightM": 4.2
+      },
+      {
+        "atM": 1966.47,
+        "heightM": 4.5
+      },
+      {
+        "atM": 2118.1,
+        "heightM": 5.7
+      },
+      {
+        "atM": 2269.14,
+        "heightM": 7.8
+      },
+      {
+        "atM": 2420.77,
+        "heightM": 10.6
+      },
+      {
+        "atM": 2571.81,
+        "heightM": 13.7
+      },
+      {
+        "atM": 2722.85,
+        "heightM": 16.7
+      },
+      {
+        "atM": 2874.48,
+        "heightM": 19.1
+      },
+      {
+        "atM": 3025.52,
+        "heightM": 20.8
+      },
+      {
+        "atM": 3177.15,
+        "heightM": 21.5
+      },
+      {
+        "atM": 3328.19,
+        "heightM": 21.3
+      },
+      {
+        "atM": 3479.23,
+        "heightM": 20.1
+      },
+      {
+        "atM": 3630.86,
+        "heightM": 18
+      },
+      {
+        "atM": 3781.9,
+        "heightM": 14.9
+      },
+      {
+        "atM": 3933.53,
+        "heightM": 11
+      },
+      {
+        "atM": 4084.57,
+        "heightM": 6.5
+      },
+      {
+        "atM": 4235.61,
+        "heightM": 1.7
+      },
+      {
+        "atM": 4387.24,
+        "heightM": -2.7
+      },
+      {
+        "atM": 4538.28,
+        "heightM": -6.1
+      },
+      {
+        "atM": 4689.91,
+        "heightM": -8.1
+      },
+      {
+        "atM": 4840.95,
+        "heightM": -8.4
+      },
+      {
+        "atM": 4992.58,
+        "heightM": -7.2
+      },
+      {
+        "atM": 5143.62,
+        "heightM": -4.9
+      },
+      {
+        "atM": 5294.66,
+        "heightM": -2.3
+      },
+      {
+        "atM": 5446.29,
+        "heightM": -0.1
+      },
+      {
+        "atM": 5597.33,
+        "heightM": 1
+      },
+      {
+        "atM": 5748.96,
+        "heightM": 1
+      }
+    ],
+    "widthM": 14,
+    "altitudeM": 35,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 5900,
+    "corners": 15,
+    "longestStraightM": 827.1,
+    "elevationRangeM": 30,
+    "drsZones": 2,
+    "raceLaps": 52,
+    "raceDistanceKm": 306.8
+  },
+  "pit": {
+    "entryAtM": 5626.7,
+    "exitAtM": 160,
+    "lengthM": 432,
+    "speedLimitKmh": 80,
+    "timeLossS": 22.2
+  },
+  "apexKmh": [
+    0,
+    280,
+    0,
+    280,
+    0,
+    255,
+    0,
+    280,
+    0,
+    110,
+    0,
+    280,
+    0,
+    175,
+    0,
+    240,
+    0,
+    265,
+    0,
+    170,
+    0,
+    280,
+    0,
+    280,
+    0,
+    105,
+    0,
+    185,
+    0,
+    150,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 493.813,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 5566.694,
+      "lengthM": 333.306,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 525.665,
+      "lengthM": 304.018,
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Open sea along the coast"
+    },
+    {
+      "atM": 1325.661,
+      "lengthM": 354.851,
+      "side": "left",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "White sea cliffs"
+    },
+    {
+      "atM": 3037.811,
+      "lengthM": 77.696,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Clifftop stand"
+    },
+    {
+      "atM": 4165.312,
+      "lengthM": 27.271,
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Coastal downs"
+    },
+    {
+      "atM": 5134.097,
+      "lengthM": 72.063,
+      "side": "right",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Fishing village"
+    }
+  ],
+  "character": {
+    "archetype": "flowing",
+    "design_intent": "A flowing-focused venue that rewards deliberate setup choices and consistent execution across a 5.9 km lap.",
+    "location_fictional": {
+      "country": "Aurelia",
+      "city": "Aurelia City"
+    },
+    "setting": {
+      "type": "coastal",
+      "time_of_race": "day",
+      "visual_theme": "Cliffside sweepers above a bright, exposed coastline"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 5,
+      "wind_exposure_0_to_10": 2
+    },
+    "demands_0_to_10": {
+      "power": 3,
+      "downforce": 4,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "new_asphalt",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 5
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 330,
+      "slowest_corner_speed_kmh": 57,
+      "fastest_corner_speed_kmh": 300,
+      "estimated_qualifying_lap_time_s": 92,
+      "average_lap_speed_kmh": 230.9
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "id": "kestrelridge",
+  "name": "Kestrel Ridge Circuit",
+  "draftId": "T14",
+  "direction": "clockwise",
+  "lapLengthM": 4800,
+  "altitudeM": 1950,
+  "airTempC": 26,
+  "widthM": 12,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 546.4,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Thermal Elbow",
+      "turn": "right",
+      "angleDeg": 86.6,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Thermal Run",
+      "lengthM": 490.3
+    },
+    {
+      "kind": "corner",
+      "name": "Spur Turn",
+      "turn": "right",
+      "angleDeg": 86.7,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Spur Run",
+      "lengthM": 637.2
+    },
+    {
+      "kind": "corner",
+      "name": "Scree Chicane Right",
+      "turn": "right",
+      "angleDeg": 18.1,
+      "apexKmh": 250
+    },
+    {
+      "kind": "straight",
+      "name": "Scree Link",
+      "lengthM": 119.1
+    },
+    {
+      "kind": "corner",
+      "name": "Scree Chicane Left",
+      "turn": "left",
+      "angleDeg": 14.8,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Scree Straight",
+      "lengthM": 781.8,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Cairn Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 60
+    },
+    {
+      "kind": "straight",
+      "name": "Cairn Link",
+      "lengthM": 135.6
+    },
+    {
+      "kind": "corner",
+      "name": "Larch Elbow",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Larch Link",
+      "lengthM": 229.8
+    },
+    {
+      "kind": "corner",
+      "name": "Tarn Elbow",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Tarn Link",
+      "lengthM": 107.7
+    },
+    {
+      "kind": "corner",
+      "name": "Gully Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 75
+    },
+    {
+      "kind": "straight",
+      "name": "Gully Link",
+      "lengthM": 232.4
+    },
+    {
+      "kind": "corner",
+      "name": "Pinnacle Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Pinnacle Link",
+      "lengthM": 155.6
+    },
+    {
+      "kind": "corner",
+      "name": "Moraine Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 75
+    },
+    {
+      "kind": "straight",
+      "name": "Moraine Run",
+      "lengthM": 514.4
+    },
+    {
+      "kind": "corner",
+      "name": "Ridge Chicane Left",
+      "turn": "left",
+      "angleDeg": 19.9,
+      "apexKmh": 230
+    },
+    {
+      "kind": "straight",
+      "name": "Ridge Link",
+      "lengthM": 124.8
+    },
+    {
+      "kind": "corner",
+      "name": "Ridge Chicane Right",
+      "turn": "right",
+      "angleDeg": 23.2,
+      "apexKmh": 235
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 339
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0312,
+      "heightM": -7.1
+    },
+    {
+      "atFraction": 0.0625,
+      "heightM": -13
+    },
+    {
+      "atFraction": 0.0938,
+      "heightM": -16.1
+    },
+    {
+      "atFraction": 0.125,
+      "heightM": -15.6
+    },
+    {
+      "atFraction": 0.1562,
+      "heightM": -11.9
+    },
+    {
+      "atFraction": 0.1875,
+      "heightM": -6.6
+    },
+    {
+      "atFraction": 0.2188,
+      "heightM": -2.1
+    },
+    {
+      "atFraction": 0.25,
+      "heightM": -0.8
+    },
+    {
+      "atFraction": 0.2812,
+      "heightM": -3.6
+    },
+    {
+      "atFraction": 0.3125,
+      "heightM": -9.7
+    },
+    {
+      "atFraction": 0.3438,
+      "heightM": -17.1
+    },
+    {
+      "atFraction": 0.375,
+      "heightM": -23.3
+    },
+    {
+      "atFraction": 0.4062,
+      "heightM": -26.3
+    },
+    {
+      "atFraction": 0.4375,
+      "heightM": -25.6
+    },
+    {
+      "atFraction": 0.4688,
+      "heightM": -21.9
+    },
+    {
+      "atFraction": 0.5,
+      "heightM": -16.6
+    },
+    {
+      "atFraction": 0.5312,
+      "heightM": -11.3
+    },
+    {
+      "atFraction": 0.5625,
+      "heightM": -6.2
+    },
+    {
+      "atFraction": 0.5938,
+      "heightM": -1.3
+    },
+    {
+      "atFraction": 0.625,
+      "heightM": 4.2
+    },
+    {
+      "atFraction": 0.6562,
+      "heightM": 10.7
+    },
+    {
+      "atFraction": 0.6875,
+      "heightM": 17.7
+    },
+    {
+      "atFraction": 0.7188,
+      "heightM": 24.3
+    },
+    {
+      "atFraction": 0.75,
+      "heightM": 29.2
+    },
+    {
+      "atFraction": 0.7812,
+      "heightM": 31.4
+    },
+    {
+      "atFraction": 0.8125,
+      "heightM": 30.9
+    },
+    {
+      "atFraction": 0.8438,
+      "heightM": 28.2
+    },
+    {
+      "atFraction": 0.875,
+      "heightM": 24.1
+    },
+    {
+      "atFraction": 0.9062,
+      "heightM": 19.1
+    },
+    {
+      "atFraction": 0.9375,
+      "heightM": 13.5
+    },
+    {
+      "atFraction": 0.9688,
+      "heightM": 7.1
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Thermal Run",
+      "side": "right",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Exposed scree slopes below the crest"
+    },
+    {
+      "atElement": "Scree Chicane Left",
+      "side": "left",
+      "kind": "trees",
+      "size": "large",
+      "note": "Larch forest in the col"
+    },
+    {
+      "atElement": "Larch Link",
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "High alpine pasture"
+    },
+    {
+      "atElement": "Pinnacle Turn",
+      "side": "left",
+      "kind": "snow",
+      "size": "medium",
+      "note": "Snowfields on the far ridge"
+    },
+    {
+      "atElement": "Ridge Chicane Left",
+      "side": "both",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand overlooking the hairpin"
+    }
+  ]
+}

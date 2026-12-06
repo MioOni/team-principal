@@ -1,0 +1,485 @@
+{
+  "format": "track-v1",
+  "id": "northwind",
+  "name": "Northwind Park Circuit",
+  "provenance": {
+    "draft": "T19",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/northwind.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 398.685,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Thatch Bend",
+        "turn": "right",
+        "radiusM": 51.954,
+        "angleDeg": 63.0031,
+        "apexKmh": 135
+      },
+      {
+        "kind": "straight",
+        "name": "Thatch Link",
+        "lengthM": 206.59
+      },
+      {
+        "kind": "corner",
+        "name": "Gorse Curve",
+        "turn": "right",
+        "radiusM": 79.517,
+        "angleDeg": 37.803,
+        "apexKmh": 195
+      },
+      {
+        "kind": "straight",
+        "name": "Gorse Run",
+        "lengthM": 295.788
+      },
+      {
+        "kind": "corner",
+        "name": "Furrow Bend",
+        "turn": "left",
+        "radiusM": 94.467,
+        "angleDeg": 28.1976,
+        "apexKmh": 235
+      },
+      {
+        "kind": "straight",
+        "name": "Furrow Run",
+        "lengthM": 383.066,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Barn Hairpin",
+        "turn": "right",
+        "radiusM": 21.077,
+        "angleDeg": 117.9017,
+        "apexKmh": 75
+      },
+      {
+        "kind": "straight",
+        "name": "Barn Run",
+        "lengthM": 297.031
+      },
+      {
+        "kind": "corner",
+        "name": "Moor Turn",
+        "turn": "left",
+        "radiusM": 41.619,
+        "angleDeg": 72.7993,
+        "apexKmh": 115
+      },
+      {
+        "kind": "straight",
+        "name": "Moor Run",
+        "lengthM": 346.293
+      },
+      {
+        "kind": "corner",
+        "name": "Willow Turn",
+        "turn": "right",
+        "radiusM": 36.372,
+        "angleDeg": 82.5994,
+        "apexKmh": 105
+      },
+      {
+        "kind": "straight",
+        "name": "Willow Link",
+        "lengthM": 252.825
+      },
+      {
+        "kind": "corner",
+        "name": "Northwind Bend",
+        "turn": "left",
+        "radiusM": 79.517,
+        "angleDeg": 41.5016,
+        "apexKmh": 195
+      },
+      {
+        "kind": "straight",
+        "name": "Northwind Run",
+        "lengthM": 327.22
+      },
+      {
+        "kind": "corner",
+        "name": "Stile Turn",
+        "turn": "right",
+        "radiusM": 36.372,
+        "angleDeg": 92.3974,
+        "apexKmh": 105
+      },
+      {
+        "kind": "straight",
+        "name": "Stile Run",
+        "lengthM": 309.942
+      },
+      {
+        "kind": "corner",
+        "name": "Park Kink",
+        "turn": "left",
+        "radiusM": 99.454,
+        "angleDeg": 14.1029,
+        "apexKmh": 250
+      },
+      {
+        "kind": "straight",
+        "name": "Park Run",
+        "lengthM": 285.337
+      },
+      {
+        "kind": "corner",
+        "name": "Lea Elbow",
+        "turn": "right",
+        "radiusM": 36.372,
+        "angleDeg": 90.0978,
+        "apexKmh": 105
+      },
+      {
+        "kind": "straight",
+        "name": "Lea Run",
+        "lengthM": 304.409
+      },
+      {
+        "kind": "corner",
+        "name": "Pasture Elbow",
+        "turn": "left",
+        "radiusM": 44.232,
+        "angleDeg": 80.8011,
+        "apexKmh": 120
+      },
+      {
+        "kind": "straight",
+        "name": "Pasture Link",
+        "lengthM": 236.525
+      },
+      {
+        "kind": "corner",
+        "name": "Copse Elbow",
+        "turn": "right",
+        "radiusM": 46.829,
+        "angleDeg": 77.3995,
+        "apexKmh": 125
+      },
+      {
+        "kind": "straight",
+        "name": "Copse Run",
+        "lengthM": 301.31
+      },
+      {
+        "kind": "corner",
+        "name": "Scarecrow Bend",
+        "turn": "right",
+        "radiusM": 83.501,
+        "angleDeg": 36.2007,
+        "apexKmh": 205
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 373.887
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 151.5,
+        "heightM": -0.1
+      },
+      {
+        "atM": 303,
+        "heightM": 0.2
+      },
+      {
+        "atM": 454.5,
+        "heightM": 0.6
+      },
+      {
+        "atM": 606,
+        "heightM": 0.8
+      },
+      {
+        "atM": 757.5,
+        "heightM": 0.7
+      },
+      {
+        "atM": 909,
+        "heightM": 0.3
+      },
+      {
+        "atM": 1060.5,
+        "heightM": -0.2
+      },
+      {
+        "atM": 1212,
+        "heightM": -0.4
+      },
+      {
+        "atM": 1363.5,
+        "heightM": -0.1
+      },
+      {
+        "atM": 1515,
+        "heightM": 0.9
+      },
+      {
+        "atM": 1666.5,
+        "heightM": 2.2
+      },
+      {
+        "atM": 1818,
+        "heightM": 3.9
+      },
+      {
+        "atM": 1969.5,
+        "heightM": 5.8
+      },
+      {
+        "atM": 2121,
+        "heightM": 7.8
+      },
+      {
+        "atM": 2272.5,
+        "heightM": 10
+      },
+      {
+        "atM": 2424,
+        "heightM": 12.4
+      },
+      {
+        "atM": 2576,
+        "heightM": 14.8
+      },
+      {
+        "atM": 2727.5,
+        "heightM": 16.7
+      },
+      {
+        "atM": 2879,
+        "heightM": 17.6
+      },
+      {
+        "atM": 3030.5,
+        "heightM": 16.9
+      },
+      {
+        "atM": 3182,
+        "heightM": 14.7
+      },
+      {
+        "atM": 3333.5,
+        "heightM": 11.1
+      },
+      {
+        "atM": 3485,
+        "heightM": 7.2
+      },
+      {
+        "atM": 3636.5,
+        "heightM": 3.6
+      },
+      {
+        "atM": 3788,
+        "heightM": 1.1
+      },
+      {
+        "atM": 3939.5,
+        "heightM": 0.1
+      },
+      {
+        "atM": 4091,
+        "heightM": 0.2
+      },
+      {
+        "atM": 4242.5,
+        "heightM": 0.8
+      },
+      {
+        "atM": 4394,
+        "heightM": 1.4
+      },
+      {
+        "atM": 4545.5,
+        "heightM": 1.5
+      },
+      {
+        "atM": 4697,
+        "heightM": 1.1
+      },
+      {
+        "atM": 4848.5,
+        "heightM": 0.5
+      }
+    ],
+    "widthM": 13,
+    "altitudeM": 540,
+    "airTempC": 20
+  },
+  "summary": {
+    "lapLengthM": 5000,
+    "corners": 13,
+    "longestStraightM": 772.6,
+    "elevationRangeM": 18,
+    "drsZones": 2,
+    "raceLaps": 62,
+    "raceDistanceKm": 310
+  },
+  "pit": {
+    "entryAtM": 4686.1,
+    "exitAtM": 160,
+    "lengthM": 474,
+    "speedLimitKmh": 80,
+    "timeLossS": 22.9
+  },
+  "apexKmh": [
+    0,
+    135,
+    0,
+    195,
+    0,
+    235,
+    0,
+    75,
+    0,
+    115,
+    0,
+    105,
+    0,
+    195,
+    0,
+    105,
+    0,
+    250,
+    0,
+    105,
+    0,
+    120,
+    0,
+    125,
+    0,
+    205,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 398.685,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 4626.113,
+      "lengthM": 373.887,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 662.403,
+      "lengthM": 52.465,
+      "side": "right",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Hedgerows and windbreak trees"
+    },
+    {
+      "atM": 1483.584,
+      "lengthM": 297.031,
+      "side": "both",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Gentle farmland"
+    },
+    {
+      "atM": 2485.049,
+      "lengthM": 57.598,
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand beside the barn corner"
+    },
+    {
+      "atM": 3262.943,
+      "lengthM": 285.337,
+      "side": "right",
+      "kind": "buildings",
+      "size": "small",
+      "note": "Farm buildings"
+    },
+    {
+      "atM": 3972.261,
+      "lengthM": 236.525,
+      "side": "left",
+      "kind": "water",
+      "size": "small",
+      "note": "Drainage ponds"
+    }
+  ],
+  "character": {
+    "archetype": "cold_wet",
+    "design_intent": "A cold wet-focused venue that rewards deliberate setup choices and consistent execution across a 5.0 km lap.",
+    "location_fictional": {
+      "country": "Skeld",
+      "city": "Northwind City"
+    },
+    "setting": {
+      "type": "plains",
+      "time_of_race": "day",
+      "visual_theme": "Wind-exposed northern plain with cool track temperatures"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        12,
+        27
+      ],
+      "rain_probability_0_to_10": 8,
+      "wind_exposure_0_to_10": 2
+    },
+    "demands_0_to_10": {
+      "power": 3,
+      "downforce": 4,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "worn_asphalt",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 8
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 320,
+      "slowest_corner_speed_kmh": 49,
+      "fastest_corner_speed_kmh": 280,
+      "estimated_qualifying_lap_time_s": 93,
+      "average_lap_speed_kmh": 193.5
+    }
+  }
+}

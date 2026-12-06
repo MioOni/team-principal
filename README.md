@@ -7,7 +7,7 @@ outlast rivals who hire, develop, make good decisions, make bad decisions, and s
 Think *F1 Manager* / *Motorsport Manager*, but with a physics-driven car model underneath, so every
 upgrade, setup choice and strategy call has a real, explainable cause and effect.
 
-**Status:** pre-production. Slice 0 (setup) and slice 1 (lap-time sim) are done: scaffold, seeded RNG, fixed-timestep loop, era 1 data bundle with a validator, worker protocol types, a 3D render spike, the lap solver with an independent Python cross-check, two fictional circuits and the Lap Lab page. The race sim starts in slice 2. See `docs/07-workplan.md`.
+**Status:** pre-production. Slice 0 (setup) and slice 1 (lap-time sim) are done: scaffold, seeded RNG, fixed-timestep loop, era 1 data bundle with a validator, worker protocol types, a 3D render spike, the lap solver with an independent Python cross-check, 22 fictional circuits (all converted from the drafts) and the Lap Lab page. The race sim starts in slice 2. See `docs/07-workplan.md`.
 
 ## Run the checks and the build
 
@@ -79,7 +79,7 @@ src/world/      team, staff, R&D, finance, calendar, AI teams (runs in a worker)
 src/render3d/   3D aerial race view (default) and later the driver cameras (Three.js)
 src/render2d/   flat map fallback, only if the benchmark shows we need it
 src/ui/         management screens, pit wall, menus
-data/tracks/    fictional circuits as built files (track-v1); design/ holds the design sheets they are built from; drafts/ holds the 22 raw ChatGPT circuits, reference only
+data/tracks/    the 22 fictional circuits as built files (track-v1); design/ holds the design sheets they are built from (`node scripts/build-tracks.ts` rebuilds, `node scripts/bake-track-design.ts <id>` tidies a sheet); drafts/ holds the 22 raw ChatGPT circuits, reference only
 assets/mockups/ concept art and UI mockups (reference only, see its README); livery-prompts.md holds one prompt per team (livery, logo and sponsors together)
 assets/livery-kits/ one folder per team: logo, emblem, sponsor sheet (23 spots) and the prompt (draft kit, doc 21 section 7a; its README lists every sponsor)
 data/world/      world constants (tag D) for the pit crew and the calendar: pit-crew-and-calendar.json (checked by validate-data)

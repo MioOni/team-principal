@@ -1,0 +1,369 @@
+{
+  "id": "redstone",
+  "name": "Redstone International Raceway",
+  "draftId": "T08",
+  "direction": "clockwise",
+  "lapLengthM": 6200,
+  "altitudeM": 420,
+  "airTempC": 26,
+  "widthM": 15,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 1442.1,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Harrow Bend",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 115
+    },
+    {
+      "kind": "straight",
+      "name": "Harrow Run",
+      "lengthM": 300.4
+    },
+    {
+      "kind": "corner",
+      "name": "Granary Turn",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 160
+    },
+    {
+      "kind": "straight",
+      "name": "Granary Straight",
+      "lengthM": 663.5,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Hollow Corner",
+      "turn": "right",
+      "angleDeg": 91.7,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Hollow Mile",
+      "lengthM": 1260.4,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Ochre Kink",
+      "turn": "left",
+      "angleDeg": 12.3,
+      "apexKmh": 235
+    },
+    {
+      "kind": "straight",
+      "name": "Ochre Link",
+      "lengthM": 188.8
+    },
+    {
+      "kind": "corner",
+      "name": "Redstone Kink",
+      "turn": "right",
+      "angleDeg": 10.6,
+      "apexKmh": 280
+    },
+    {
+      "kind": "straight",
+      "name": "Redstone Run",
+      "lengthM": 490
+    },
+    {
+      "kind": "corner",
+      "name": "Cairn Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Cairn Run",
+      "lengthM": 283.7
+    },
+    {
+      "kind": "corner",
+      "name": "Mesa Elbow",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Mesa Link",
+      "lengthM": 180.5
+    },
+    {
+      "kind": "corner",
+      "name": "Windmill Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Windmill Run",
+      "lengthM": 281.3
+    },
+    {
+      "kind": "corner",
+      "name": "Rampart Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Rampart Link",
+      "lengthM": 190.3
+    },
+    {
+      "kind": "corner",
+      "name": "Tumbler Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Tumbler Link",
+      "lengthM": 246.6
+    },
+    {
+      "kind": "corner",
+      "name": "Cinder Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 75
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 297
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0244,
+      "heightM": 1.2
+    },
+    {
+      "atFraction": 0.0488,
+      "heightM": 3.4
+    },
+    {
+      "atFraction": 0.0732,
+      "heightM": 6.1
+    },
+    {
+      "atFraction": 0.0976,
+      "heightM": 8.9
+    },
+    {
+      "atFraction": 0.122,
+      "heightM": 11.4
+    },
+    {
+      "atFraction": 0.1463,
+      "heightM": 13.3
+    },
+    {
+      "atFraction": 0.1707,
+      "heightM": 14.6
+    },
+    {
+      "atFraction": 0.1951,
+      "heightM": 15.4
+    },
+    {
+      "atFraction": 0.2195,
+      "heightM": 15.9
+    },
+    {
+      "atFraction": 0.2439,
+      "heightM": 16.5
+    },
+    {
+      "atFraction": 0.2683,
+      "heightM": 17.2
+    },
+    {
+      "atFraction": 0.2927,
+      "heightM": 18.2
+    },
+    {
+      "atFraction": 0.3171,
+      "heightM": 19.3
+    },
+    {
+      "atFraction": 0.3415,
+      "heightM": 20.4
+    },
+    {
+      "atFraction": 0.3659,
+      "heightM": 21.3
+    },
+    {
+      "atFraction": 0.3902,
+      "heightM": 21.8
+    },
+    {
+      "atFraction": 0.4146,
+      "heightM": 21.8
+    },
+    {
+      "atFraction": 0.439,
+      "heightM": 21.5
+    },
+    {
+      "atFraction": 0.4634,
+      "heightM": 20.9
+    },
+    {
+      "atFraction": 0.4878,
+      "heightM": 20.2
+    },
+    {
+      "atFraction": 0.5122,
+      "heightM": 19.6
+    },
+    {
+      "atFraction": 0.5366,
+      "heightM": 19.1
+    },
+    {
+      "atFraction": 0.561,
+      "heightM": 18.8
+    },
+    {
+      "atFraction": 0.5854,
+      "heightM": 18.6
+    },
+    {
+      "atFraction": 0.6098,
+      "heightM": 18.6
+    },
+    {
+      "atFraction": 0.6341,
+      "heightM": 18.7
+    },
+    {
+      "atFraction": 0.6585,
+      "heightM": 18.9
+    },
+    {
+      "atFraction": 0.6829,
+      "heightM": 19.1
+    },
+    {
+      "atFraction": 0.7073,
+      "heightM": 19.4
+    },
+    {
+      "atFraction": 0.7317,
+      "heightM": 19.7
+    },
+    {
+      "atFraction": 0.7561,
+      "heightM": 19.7
+    },
+    {
+      "atFraction": 0.7805,
+      "heightM": 19.3
+    },
+    {
+      "atFraction": 0.8049,
+      "heightM": 18.3
+    },
+    {
+      "atFraction": 0.8293,
+      "heightM": 16.4
+    },
+    {
+      "atFraction": 0.8537,
+      "heightM": 13.8
+    },
+    {
+      "atFraction": 0.878,
+      "heightM": 10.6
+    },
+    {
+      "atFraction": 0.9024,
+      "heightM": 7.2
+    },
+    {
+      "atFraction": 0.9268,
+      "heightM": 3.9
+    },
+    {
+      "atFraction": 0.9512,
+      "heightM": 1.4
+    },
+    {
+      "atFraction": 0.9756,
+      "heightM": 0.1
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Granary Turn",
+      "side": "both",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Race control and hospitality"
+    },
+    {
+      "atElement": "Hollow Mile",
+      "side": "left",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Red sandstone bluffs"
+    },
+    {
+      "atElement": "Cairn Turn",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand at the heavy braking zone"
+    },
+    {
+      "atElement": "Mesa Link",
+      "side": "both",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Windbreak poplars"
+    },
+    {
+      "atElement": "Tumbler Corner",
+      "side": "both",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Silos and farm buildings"
+    }
+  ]
+}

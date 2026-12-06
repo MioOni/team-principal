@@ -59,7 +59,22 @@ for (const file of readdirSync(designDir).filter((f) => f.endsWith(".json")).sor
   const lastStraight = layout.segments.length - 1;
   const lap = conv.report.lapLengthM;
   const raceLaps = Math.ceil(305000 / lap);
-  const longest = Math.max(...layout.segments.map((s) => (s.kind === "straight" ? s.lengthM : 0)));
+  // The pit straight and the start straight are one straight either side of the line, so runs of straights are added up round the lap.
+  let longest = 0;
+  {
+    const segs = layout.segments;
+    const first = segs.findIndex((s) => s.kind === "corner");
+    let run = 0;
+    for (let k = 1; k <= segs.length; k++) {
+      const s = segs[(first + k) % segs.length]!;
+      if (s.kind === "straight") run += s.lengthM;
+      else {
+        longest = Math.max(longest, run);
+        run = 0;
+      }
+    }
+    longest = Math.max(longest, run);
+  }
   let drsZones = 0;
   layout.segments.forEach((s, i) => {
     const prev = layout.segments[(i + layout.segments.length - 1) % layout.segments.length]!;
@@ -74,6 +89,8 @@ for (const file of readdirSync(designDir).filter((f) => f.endsWith(".json")).sor
       note: "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
       designSheet: `data/tracks/design/${file}`,
       eraBundle: "era1-hybrid-drs",
+      ...(sheet.direction !== (((draft["layout"] ?? {}) as Record<string, unknown>)["direction"] as string) ? { directionChangedFrom: ((draft["layout"] ?? {}) as Record<string, unknown>)["direction"] } : {}),
+      ...(sheet.archetype && sheet.archetype !== draft["archetype"] ? { archetypeChangedFrom: draft["archetype"] } : {}),
     },
     layout: {
       segments: layout.segments.map((s, i) =>
@@ -105,7 +122,8 @@ for (const file of readdirSync(designDir).filter((f) => f.endsWith(".json")).sor
     apexKmh: conv.apexKmh,
     scenery,
     character: {
-      ...pick(draft, ["archetype", "design_intent", "location_fictional", "setting", "climate", "demands_0_to_10", "surface", "strengths_and_weaknesses"]),
+      archetype: sheet.archetype ?? draft["archetype"],
+      ...pick(draft, ["design_intent", "location_fictional", "setting", "climate", "demands_0_to_10", "surface", "strengths_and_weaknesses"]),
       incidents: pick((draft["incidents"] ?? {}) as Record<string, unknown>, ["safety_car_likelihood_pct", "track_limits_problem_0_to_10", "run_off_summary"]),
       overtakingDifficulty0to10: ((draft["overtaking"] ?? {}) as Record<string, unknown>)["overall_difficulty_0_to_10"],
       draftEstimates: draft["performance_estimates"],

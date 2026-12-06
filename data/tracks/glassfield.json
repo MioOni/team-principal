@@ -1,0 +1,455 @@
+{
+  "format": "track-v1",
+  "id": "glassfield",
+  "name": "Glassfield Test Circuit",
+  "provenance": {
+    "draft": "T22",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/glassfield.json",
+    "eraBundle": "era1-hybrid-drs",
+    "directionChangedFrom": "anticlockwise"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 232.605,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Left One",
+        "turn": "left",
+        "radiusM": 77.46,
+        "angleDeg": 30.0006,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Datum Link One",
+        "lengthM": 44.4
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Right One",
+        "turn": "right",
+        "radiusM": 77.46,
+        "angleDeg": 29.9995,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Quartz Run",
+        "lengthM": 253.506
+      },
+      {
+        "kind": "corner",
+        "name": "Glass Corner One",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 89.9995,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "Prism Run",
+        "lengthM": 374.899
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Left Two",
+        "turn": "left",
+        "radiusM": 77.46,
+        "angleDeg": 30.0001,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Datum Link Two",
+        "lengthM": 44.4
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Right Two",
+        "turn": "right",
+        "radiusM": 77.46,
+        "angleDeg": 30,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Lens Run",
+        "lengthM": 506.298,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Glass Corner Two",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 90.0005,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "Mirror Run",
+        "lengthM": 374.887
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Left Three",
+        "turn": "left",
+        "radiusM": 77.46,
+        "angleDeg": 29.9994,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Datum Link Three",
+        "lengthM": 44.4
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Right Three",
+        "turn": "right",
+        "radiusM": 77.46,
+        "angleDeg": 30.0005,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Gauge Run",
+        "lengthM": 506.276
+      },
+      {
+        "kind": "corner",
+        "name": "Glass Corner Three",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 90.0005,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "Orbit Run",
+        "lengthM": 374.9
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Left Four",
+        "turn": "left",
+        "radiusM": 77.46,
+        "angleDeg": 29.9999,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Datum Link Four",
+        "lengthM": 44.4
+      },
+      {
+        "kind": "corner",
+        "name": "Datum Right Four",
+        "turn": "right",
+        "radiusM": 77.46,
+        "angleDeg": 30,
+        "apexKmh": 190
+      },
+      {
+        "kind": "straight",
+        "name": "Axis Run",
+        "lengthM": 506.3
+      },
+      {
+        "kind": "corner",
+        "name": "Glass Corner Four",
+        "turn": "right",
+        "radiusM": 59.405,
+        "angleDeg": 89.9995,
+        "apexKmh": 150
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 395.013
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 151.8,
+        "heightM": 1
+      },
+      {
+        "atM": 303.6,
+        "heightM": 1.9
+      },
+      {
+        "atM": 454.96,
+        "heightM": 2.2
+      },
+      {
+        "atM": 606.76,
+        "heightM": 1.9
+      },
+      {
+        "atM": 758.56,
+        "heightM": 1.5
+      },
+      {
+        "atM": 910.36,
+        "heightM": 1.4
+      },
+      {
+        "atM": 1062.16,
+        "heightM": 2.1
+      },
+      {
+        "atM": 1213.96,
+        "heightM": 3.3
+      },
+      {
+        "atM": 1365.32,
+        "heightM": 4.3
+      },
+      {
+        "atM": 1517.12,
+        "heightM": 4.1
+      },
+      {
+        "atM": 1668.92,
+        "heightM": 1.8
+      },
+      {
+        "atM": 1820.72,
+        "heightM": -2.3
+      },
+      {
+        "atM": 1972.52,
+        "heightM": -7.3
+      },
+      {
+        "atM": 2124.32,
+        "heightM": -11.8
+      },
+      {
+        "atM": 2275.68,
+        "heightM": -14.7
+      },
+      {
+        "atM": 2427.48,
+        "heightM": -15.6
+      },
+      {
+        "atM": 2579.28,
+        "heightM": -14.7
+      },
+      {
+        "atM": 2731.08,
+        "heightM": -12.9
+      },
+      {
+        "atM": 2882.88,
+        "heightM": -10.9
+      },
+      {
+        "atM": 3034.68,
+        "heightM": -9.2
+      },
+      {
+        "atM": 3186.04,
+        "heightM": -7.6
+      },
+      {
+        "atM": 3337.84,
+        "heightM": -6
+      },
+      {
+        "atM": 3489.64,
+        "heightM": -4.5
+      },
+      {
+        "atM": 3641.44,
+        "heightM": -3.1
+      },
+      {
+        "atM": 3793.24,
+        "heightM": -2.1
+      },
+      {
+        "atM": 3945.04,
+        "heightM": -1.5
+      },
+      {
+        "atM": 4096.4,
+        "heightM": -1.2
+      },
+      {
+        "atM": 4248.2,
+        "heightM": -0.8
+      }
+    ],
+    "widthM": 14,
+    "altitudeM": 230,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 4400,
+    "corners": 12,
+    "longestStraightM": 627.6,
+    "elevationRangeM": 20,
+    "drsZones": 2,
+    "raceLaps": 70,
+    "raceDistanceKm": 308
+  },
+  "pit": {
+    "entryAtM": 4065,
+    "exitAtM": 160,
+    "lengthM": 495,
+    "speedLimitKmh": 80,
+    "timeLossS": 21.5
+  },
+  "apexKmh": [
+    0,
+    190,
+    0,
+    190,
+    0,
+    150,
+    0,
+    190,
+    0,
+    190,
+    0,
+    150,
+    0,
+    190,
+    0,
+    190,
+    0,
+    150,
+    0,
+    190,
+    0,
+    190,
+    0,
+    150,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 232.605,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand at the test centre"
+    },
+    {
+      "atM": 704.939,
+      "lengthM": 374.899,
+      "side": "both",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Windbreak planting"
+    },
+    {
+      "atM": 611.627,
+      "lengthM": 93.312,
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Observation stand at the first corner"
+    },
+    {
+      "atM": 1804.966,
+      "lengthM": 374.887,
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Instrumentation and laboratory buildings"
+    },
+    {
+      "atM": 2904.958,
+      "lengthM": 374.9,
+      "side": "both",
+      "kind": "hills",
+      "size": "small",
+      "note": "Low spoil banks"
+    },
+    {
+      "atM": 3405.374,
+      "lengthM": 506.3,
+      "side": "left",
+      "kind": "water",
+      "size": "medium",
+      "note": "Test pond"
+    },
+    {
+      "atM": 4004.987,
+      "lengthM": 395.013,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Test-centre garages and control building"
+    }
+  ],
+  "character": {
+    "archetype": "unusual",
+    "design_intent": "A unusual-focused venue that rewards deliberate setup choices and consistent execution across a 4.4 km lap.",
+    "location_fictional": {
+      "country": "Ilyon",
+      "city": "Glassfield City"
+    },
+    "setting": {
+      "type": "plains",
+      "time_of_race": "day",
+      "visual_theme": "Asymmetric loop with a banked bowl and a technical infield"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 3,
+      "wind_exposure_0_to_10": 5
+    },
+    "demands_0_to_10": {
+      "power": 3,
+      "downforce": 5,
+      "braking": 5,
+      "traction": 5,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "mixed",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 3
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 310,
+      "slowest_corner_speed_kmh": 51,
+      "fastest_corner_speed_kmh": 285,
+      "estimated_qualifying_lap_time_s": 87,
+      "average_lap_speed_kmh": 182.1
+    }
+  }
+}

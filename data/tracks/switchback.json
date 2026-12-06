@@ -1,0 +1,348 @@
+{
+  "format": "track-v1",
+  "id": "switchback",
+  "name": "Switchback Valley Raceway",
+  "provenance": {
+    "draft": "T20",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/switchback.json",
+    "eraBundle": "era1-hybrid-drs"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 734.297,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Switchback One Low",
+        "turn": "left",
+        "radiusM": 15.084,
+        "angleDeg": 89.9997,
+        "apexKmh": 62
+      },
+      {
+        "kind": "straight",
+        "name": "Terrace One Rise",
+        "lengthM": 156.201
+      },
+      {
+        "kind": "corner",
+        "name": "Switchback One High",
+        "turn": "left",
+        "radiusM": 15.084,
+        "angleDeg": 89.9997,
+        "apexKmh": 62
+      },
+      {
+        "kind": "straight",
+        "name": "Terrace One Run",
+        "lengthM": 615
+      },
+      {
+        "kind": "corner",
+        "name": "Switchback Two Low",
+        "turn": "right",
+        "radiusM": 15.084,
+        "angleDeg": 90,
+        "apexKmh": 62
+      },
+      {
+        "kind": "straight",
+        "name": "Terrace Two Rise",
+        "lengthM": 156.201
+      },
+      {
+        "kind": "corner",
+        "name": "Switchback Two High",
+        "turn": "right",
+        "radiusM": 15.084,
+        "angleDeg": 90,
+        "apexKmh": 62
+      },
+      {
+        "kind": "straight",
+        "name": "Terrace Two Run",
+        "lengthM": 614.998
+      },
+      {
+        "kind": "corner",
+        "name": "Switchback Three Low",
+        "turn": "left",
+        "radiusM": 15.084,
+        "angleDeg": 89.9996,
+        "apexKmh": 62
+      },
+      {
+        "kind": "straight",
+        "name": "Terrace Three Rise",
+        "lengthM": 156.201
+      },
+      {
+        "kind": "corner",
+        "name": "Switchback Three High",
+        "turn": "left",
+        "radiusM": 15.084,
+        "angleDeg": 89.9996,
+        "apexKmh": 62
+      },
+      {
+        "kind": "straight",
+        "name": "Terrace Three Run",
+        "lengthM": 1048.501,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Millstream Corner",
+        "turn": "left",
+        "radiusM": 18.703,
+        "angleDeg": 90.0003,
+        "apexKmh": 70
+      },
+      {
+        "kind": "straight",
+        "name": "Millstream Descent",
+        "lengthM": 256.896
+      },
+      {
+        "kind": "corner",
+        "name": "Chapel Kink Right",
+        "turn": "right",
+        "radiusM": 41.619,
+        "angleDeg": 29.9997,
+        "apexKmh": 115
+      },
+      {
+        "kind": "straight",
+        "name": "Chapel Link",
+        "lengthM": 106.699
+      },
+      {
+        "kind": "corner",
+        "name": "Chapel Kink Left",
+        "turn": "left",
+        "radiusM": 41.619,
+        "angleDeg": 30.0003,
+        "apexKmh": 115
+      },
+      {
+        "kind": "straight",
+        "name": "Valley Road",
+        "lengthM": 133.099
+      },
+      {
+        "kind": "corner",
+        "name": "Valley Final",
+        "turn": "left",
+        "radiusM": 16.413,
+        "angleDeg": 90.0004,
+        "apexKmh": 65
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 380.999
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 734.16,
+        "heightM": 3
+      },
+      {
+        "atM": 1245.22,
+        "heightM": 14
+      },
+      {
+        "atM": 2064.02,
+        "heightM": 28
+      },
+      {
+        "atM": 3099.48,
+        "heightM": 42
+      },
+      {
+        "atM": 3781.66,
+        "heightM": 36
+      },
+      {
+        "atM": 4126.66,
+        "heightM": 20
+      },
+      {
+        "atM": 4409.56,
+        "heightM": 6
+      }
+    ],
+    "widthM": 11,
+    "altitudeM": 720,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 4600,
+    "corners": 10,
+    "longestStraightM": 1115.3,
+    "elevationRangeM": 42.5,
+    "drsZones": 2,
+    "raceLaps": 67,
+    "raceDistanceKm": 308.2
+  },
+  "pit": {
+    "entryAtM": 4279,
+    "exitAtM": 160,
+    "lengthM": 481,
+    "speedLimitKmh": 80,
+    "timeLossS": 23.6
+  },
+  "apexKmh": [
+    0,
+    62,
+    0,
+    62,
+    0,
+    62,
+    0,
+    62,
+    0,
+    62,
+    0,
+    62,
+    0,
+    70,
+    0,
+    115,
+    0,
+    115,
+    0,
+    65,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 734.297,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand at the valley mouth"
+    },
+    {
+      "atM": 937.886,
+      "lengthM": 615,
+      "side": "both",
+      "kind": "trees",
+      "size": "large",
+      "note": "Orchard terraces"
+    },
+    {
+      "atM": 1756.475,
+      "lengthM": 614.998,
+      "side": "right",
+      "kind": "hills",
+      "size": "large",
+      "note": "Vineyard slopes"
+    },
+    {
+      "atM": 2575.062,
+      "lengthM": 1048.501,
+      "side": "left",
+      "kind": "cliffs",
+      "size": "large",
+      "note": "Rock face above the top terrace"
+    },
+    {
+      "atM": 3623.563,
+      "lengthM": 29.379,
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand beside the old mill"
+    },
+    {
+      "atM": 3931.629,
+      "lengthM": 106.699,
+      "side": "left",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Village chapel and houses"
+    },
+    {
+      "atM": 4060.12,
+      "lengthM": 133.099,
+      "side": "right",
+      "kind": "water",
+      "size": "medium",
+      "note": "Millstream beside the valley road"
+    },
+    {
+      "atM": 4219.001,
+      "lengthM": 380.999,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Valley-floor pit and paddock buildings"
+    }
+  ],
+  "character": {
+    "archetype": "stop_start",
+    "design_intent": "A stop start-focused venue that rewards deliberate setup choices and consistent execution across a 4.6 km lap.",
+    "location_fictional": {
+      "country": "Rovinia",
+      "city": "Switchback City"
+    },
+    "setting": {
+      "type": "mountain",
+      "time_of_race": "late_afternoon",
+      "visual_theme": "Short straights, repeated heavy braking and valley elevation changes"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 6,
+      "wind_exposure_0_to_10": 3
+    },
+    "demands_0_to_10": {
+      "power": 4,
+      "downforce": 5,
+      "braking": 7,
+      "traction": 7,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "mixed",
+      "abrasiveness_0_to_10": 5,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 6
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 315,
+      "slowest_corner_speed_kmh": 47,
+      "fastest_corner_speed_kmh": 272,
+      "estimated_qualifying_lap_time_s": 90,
+      "average_lap_speed_kmh": 184
+    }
+  }
+}

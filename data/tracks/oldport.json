@@ -1,0 +1,465 @@
+{
+  "format": "track-v1",
+  "id": "oldport",
+  "name": "Old Port Marina Circuit",
+  "provenance": {
+    "draft": "T11",
+    "note": "Character sheet copied from the ChatGPT draft (reference, AI-generated). Geometry, elevation and scenery placement are designed here; radii come from apex speeds through the era 1 car model, and the loop is closed exactly by build-tracks. Names to be checked against real circuits before release.",
+    "designSheet": "data/tracks/design/oldport.json",
+    "eraBundle": "era1-hybrid-drs",
+    "archetypeChangedFrom": "street"
+  },
+  "layout": {
+    "segments": [
+      {
+        "kind": "straight",
+        "name": "Start straight",
+        "lengthM": 211.387,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Chandler Elbow",
+        "turn": "right",
+        "radiusM": 23.52,
+        "angleDeg": 90.0018,
+        "apexKmh": 80
+      },
+      {
+        "kind": "straight",
+        "name": "Chandler Link",
+        "lengthM": 148.389
+      },
+      {
+        "kind": "corner",
+        "name": "Clock Tower Corner",
+        "turn": "right",
+        "radiusM": 17.318,
+        "angleDeg": 90.0017,
+        "apexKmh": 67
+      },
+      {
+        "kind": "straight",
+        "name": "Clock Tower Run",
+        "lengthM": 453.757,
+        "drs": true
+      },
+      {
+        "kind": "corner",
+        "name": "Old Port Turn",
+        "turn": "left",
+        "radiusM": 41.095,
+        "angleDeg": 44.9995,
+        "apexKmh": 114
+      },
+      {
+        "kind": "straight",
+        "name": "Old Port Link",
+        "lengthM": 78.297
+      },
+      {
+        "kind": "corner",
+        "name": "Rope Walk Turn",
+        "turn": "left",
+        "radiusM": 41.095,
+        "angleDeg": 44.9996,
+        "apexKmh": 114
+      },
+      {
+        "kind": "straight",
+        "name": "Rope Walk Link",
+        "lengthM": 189.082
+      },
+      {
+        "kind": "corner",
+        "name": "Plane Tree Turn",
+        "turn": "right",
+        "radiusM": 32.187,
+        "angleDeg": 44.9999,
+        "apexKmh": 97
+      },
+      {
+        "kind": "straight",
+        "name": "Plane Tree Link",
+        "lengthM": 85.697
+      },
+      {
+        "kind": "corner",
+        "name": "Sail Loft Turn",
+        "turn": "right",
+        "radiusM": 32.187,
+        "angleDeg": 44.9997,
+        "apexKmh": 97
+      },
+      {
+        "kind": "straight",
+        "name": "Sail Loft Run",
+        "lengthM": 265.485
+      },
+      {
+        "kind": "corner",
+        "name": "Arcade Turn",
+        "turn": "right",
+        "radiusM": 20.118,
+        "angleDeg": 89.9989,
+        "apexKmh": 73
+      },
+      {
+        "kind": "straight",
+        "name": "Arcade Link",
+        "lengthM": 143.5
+      },
+      {
+        "kind": "corner",
+        "name": "Promenade Elbow",
+        "turn": "right",
+        "radiusM": 25.517,
+        "angleDeg": 89.999,
+        "apexKmh": 84
+      },
+      {
+        "kind": "straight",
+        "name": "Promenade Link",
+        "lengthM": 141.094
+      },
+      {
+        "kind": "corner",
+        "name": "Bandstand Turn",
+        "turn": "left",
+        "radiusM": 22.535,
+        "angleDeg": 90.0005,
+        "apexKmh": 78
+      },
+      {
+        "kind": "straight",
+        "name": "Bandstand Run",
+        "lengthM": 338.502
+      },
+      {
+        "kind": "corner",
+        "name": "Boathouse Corner",
+        "turn": "left",
+        "radiusM": 17.318,
+        "angleDeg": 90.0003,
+        "apexKmh": 67
+      },
+      {
+        "kind": "straight",
+        "name": "Boathouse Link",
+        "lengthM": 148.795
+      },
+      {
+        "kind": "corner",
+        "name": "Lido Corner",
+        "turn": "right",
+        "radiusM": 23.026,
+        "angleDeg": 89.9992,
+        "apexKmh": 79
+      },
+      {
+        "kind": "straight",
+        "name": "Lido Link",
+        "lengthM": 150.6
+      },
+      {
+        "kind": "corner",
+        "name": "Bollard Corner",
+        "turn": "right",
+        "radiusM": 15.523,
+        "angleDeg": 89.9992,
+        "apexKmh": 63
+      },
+      {
+        "kind": "straight",
+        "name": "Bollard Run",
+        "lengthM": 346.466
+      },
+      {
+        "kind": "corner",
+        "name": "Lantern Corner",
+        "turn": "right",
+        "radiusM": 16.413,
+        "angleDeg": 90.0002,
+        "apexKmh": 65
+      },
+      {
+        "kind": "straight",
+        "name": "Lantern Link",
+        "lengthM": 158.087
+      },
+      {
+        "kind": "corner",
+        "name": "Pavilion Turn",
+        "turn": "left",
+        "radiusM": 14.649,
+        "angleDeg": 89.9997,
+        "apexKmh": 61
+      },
+      {
+        "kind": "straight",
+        "name": "Pit straight",
+        "lengthM": 317.971
+      }
+    ],
+    "elevation": [
+      {
+        "atM": 0,
+        "heightM": 0
+      },
+      {
+        "atM": 150.12,
+        "heightM": -1.2
+      },
+      {
+        "atM": 299.88,
+        "heightM": -0.9
+      },
+      {
+        "atM": 450,
+        "heightM": 0.6
+      },
+      {
+        "atM": 600.12,
+        "heightM": 2.8
+      },
+      {
+        "atM": 749.88,
+        "heightM": 5.3
+      },
+      {
+        "atM": 900,
+        "heightM": 7.7
+      },
+      {
+        "atM": 1050.12,
+        "heightM": 10
+      },
+      {
+        "atM": 1199.88,
+        "heightM": 12.1
+      },
+      {
+        "atM": 1350,
+        "heightM": 14.1
+      },
+      {
+        "atM": 1500.12,
+        "heightM": 15.9
+      },
+      {
+        "atM": 1649.88,
+        "heightM": 16.7
+      },
+      {
+        "atM": 1800,
+        "heightM": 16
+      },
+      {
+        "atM": 1950.12,
+        "heightM": 13.7
+      },
+      {
+        "atM": 2099.88,
+        "heightM": 10.5
+      },
+      {
+        "atM": 2250,
+        "heightM": 7.9
+      },
+      {
+        "atM": 2400.12,
+        "heightM": 7.3
+      },
+      {
+        "atM": 2549.88,
+        "heightM": 8.8
+      },
+      {
+        "atM": 2700,
+        "heightM": 11.5
+      },
+      {
+        "atM": 2850.12,
+        "heightM": 13.4
+      },
+      {
+        "atM": 2999.88,
+        "heightM": 13.2
+      },
+      {
+        "atM": 3150,
+        "heightM": 10.7
+      },
+      {
+        "atM": 3300.12,
+        "heightM": 6.8
+      },
+      {
+        "atM": 3449.88,
+        "heightM": 2.8
+      }
+    ],
+    "widthM": 10,
+    "altitudeM": 8,
+    "airTempC": 26
+  },
+  "summary": {
+    "lapLengthM": 3600,
+    "corners": 14,
+    "longestStraightM": 529.4,
+    "elevationRangeM": 18,
+    "drsZones": 2,
+    "raceLaps": 85,
+    "raceDistanceKm": 306
+  },
+  "pit": {
+    "entryAtM": 3342,
+    "exitAtM": 160,
+    "lengthM": 418,
+    "speedLimitKmh": 80,
+    "timeLossS": 24.3
+  },
+  "apexKmh": [
+    0,
+    80,
+    0,
+    67,
+    0,
+    114,
+    0,
+    114,
+    0,
+    97,
+    0,
+    97,
+    0,
+    73,
+    0,
+    84,
+    0,
+    78,
+    0,
+    67,
+    0,
+    79,
+    0,
+    63,
+    0,
+    65,
+    0,
+    61,
+    0
+  ],
+  "scenery": [
+    {
+      "atM": 0,
+      "lengthM": 211.387,
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atM": 3282.029,
+      "lengthM": 317.971,
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atM": 396.722,
+      "lengthM": 27.204,
+      "side": "right",
+      "kind": "harbour",
+      "size": "large",
+      "note": "Marina with moored yachts"
+    },
+    {
+      "atM": 1020.531,
+      "lengthM": 189.082,
+      "side": "right",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Plane trees along the park promenade"
+    },
+    {
+      "atM": 1611.355,
+      "lengthM": 31.601,
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand beside the old fountain"
+    },
+    {
+      "atM": 2341.532,
+      "lengthM": 27.204,
+      "side": "right",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Old port warehouses and cafes"
+    },
+    {
+      "atM": 2728.684,
+      "lengthM": 346.466,
+      "side": "right",
+      "kind": "water",
+      "size": "large",
+      "note": "Marina basin"
+    }
+  ],
+  "character": {
+    "archetype": "stop_start",
+    "design_intent": "A street-focused venue that rewards deliberate setup choices and consistent execution across a 3.6 km lap.",
+    "location_fictional": {
+      "country": "Caldria",
+      "city": "Old City"
+    },
+    "setting": {
+      "type": "city_park",
+      "time_of_race": "night",
+      "visual_theme": "Historic port streets, tight hairpins and close walls"
+    },
+    "climate": {
+      "typical_air_temperature_c": [
+        20,
+        32
+      ],
+      "rain_probability_0_to_10": 6,
+      "wind_exposure_0_to_10": 6
+    },
+    "demands_0_to_10": {
+      "power": 4,
+      "downforce": 4,
+      "braking": 7,
+      "traction": 7,
+      "tyre_wear": 4,
+      "engine_cooling": 4
+    },
+    "surface": {
+      "primary": "street_asphalt",
+      "abrasiveness_0_to_10": 3,
+      "grip_evolution_0_to_10": 6,
+      "wet_grip_loss_0_to_10": 6
+    },
+    "strengths_and_weaknesses": {
+      "strengths": [
+        "distinct setup trade-offs",
+        "multiple strategic tyre-management choices",
+        "recognisable visual identity"
+      ],
+      "weaknesses": [
+        "traffic can compromise qualifying laps",
+        "one sector rewards a narrow setup window"
+      ]
+    },
+    "incidents": {},
+    "draftEstimates": {
+      "top_speed_kmh": 305,
+      "slowest_corner_speed_kmh": 52,
+      "fastest_corner_speed_kmh": 270,
+      "estimated_qualifying_lap_time_s": 83,
+      "average_lap_speed_kmh": 156.1
+    }
+  }
+}

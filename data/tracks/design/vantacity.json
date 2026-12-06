@@ -1,0 +1,359 @@
+{
+  "id": "vantacity",
+  "name": "Vanta City Grand Prix",
+  "draftId": "T15",
+  "direction": "anticlockwise",
+  "lapLengthM": 4200,
+  "altitudeM": 22,
+  "airTempC": 26,
+  "widthM": 11,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 265.9,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Vanta Elbow",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 91
+    },
+    {
+      "kind": "straight",
+      "name": "Vanta Link",
+      "lengthM": 167.2
+    },
+    {
+      "kind": "corner",
+      "name": "Rail Yard Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 83
+    },
+    {
+      "kind": "straight",
+      "name": "Rail Yard Link",
+      "lengthM": 175.2
+    },
+    {
+      "kind": "corner",
+      "name": "Pylon Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 75
+    },
+    {
+      "kind": "straight",
+      "name": "Pylon Link",
+      "lengthM": 174.2
+    },
+    {
+      "kind": "corner",
+      "name": "Turbine Elbow",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Turbine Link",
+      "lengthM": 172.3
+    },
+    {
+      "kind": "corner",
+      "name": "Signal Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 79
+    },
+    {
+      "kind": "straight",
+      "name": "Signal Run",
+      "lengthM": 393.2
+    },
+    {
+      "kind": "corner",
+      "name": "Gantry Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 86
+    },
+    {
+      "kind": "straight",
+      "name": "Gantry Run",
+      "lengthM": 306
+    },
+    {
+      "kind": "corner",
+      "name": "Boiler Sweep",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 115
+    },
+    {
+      "kind": "straight",
+      "name": "Boiler Link",
+      "lengthM": 97
+    },
+    {
+      "kind": "corner",
+      "name": "Canal Sweep",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 115
+    },
+    {
+      "kind": "straight",
+      "name": "Canal Run",
+      "lengthM": 302.4
+    },
+    {
+      "kind": "corner",
+      "name": "Foundry Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 93
+    },
+    {
+      "kind": "straight",
+      "name": "Foundry Link",
+      "lengthM": 170.6
+    },
+    {
+      "kind": "corner",
+      "name": "Depot Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 74
+    },
+    {
+      "kind": "straight",
+      "name": "Depot Run",
+      "lengthM": 526.6,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Smelter Sweep",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 146
+    },
+    {
+      "kind": "straight",
+      "name": "Smelter Link",
+      "lengthM": 83.9
+    },
+    {
+      "kind": "corner",
+      "name": "Cooling Tower Sweep",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 146
+    },
+    {
+      "kind": "straight",
+      "name": "Cooling Tower Run",
+      "lengthM": 295.8
+    },
+    {
+      "kind": "corner",
+      "name": "Slag Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 93
+    },
+    {
+      "kind": "straight",
+      "name": "Slag Link",
+      "lengthM": 168.2
+    },
+    {
+      "kind": "corner",
+      "name": "Rivet Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 79
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 346
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0357,
+      "heightM": 0.1
+    },
+    {
+      "atFraction": 0.0714,
+      "heightM": 1.5
+    },
+    {
+      "atFraction": 0.1071,
+      "heightM": 3.3
+    },
+    {
+      "atFraction": 0.1429,
+      "heightM": 4.8
+    },
+    {
+      "atFraction": 0.1786,
+      "heightM": 5.9
+    },
+    {
+      "atFraction": 0.2143,
+      "heightM": 6.7
+    },
+    {
+      "atFraction": 0.25,
+      "heightM": 7.7
+    },
+    {
+      "atFraction": 0.2857,
+      "heightM": 9.1
+    },
+    {
+      "atFraction": 0.3214,
+      "heightM": 10.8
+    },
+    {
+      "atFraction": 0.3571,
+      "heightM": 12.3
+    },
+    {
+      "atFraction": 0.3929,
+      "heightM": 13.2
+    },
+    {
+      "atFraction": 0.4286,
+      "heightM": 13.5
+    },
+    {
+      "atFraction": 0.4643,
+      "heightM": 13.3
+    },
+    {
+      "atFraction": 0.5,
+      "heightM": 13.3
+    },
+    {
+      "atFraction": 0.5357,
+      "heightM": 13.7
+    },
+    {
+      "atFraction": 0.5714,
+      "heightM": 14.8
+    },
+    {
+      "atFraction": 0.6071,
+      "heightM": 16.3
+    },
+    {
+      "atFraction": 0.6429,
+      "heightM": 18
+    },
+    {
+      "atFraction": 0.6786,
+      "heightM": 19.8
+    },
+    {
+      "atFraction": 0.7143,
+      "heightM": 21.2
+    },
+    {
+      "atFraction": 0.75,
+      "heightM": 21.8
+    },
+    {
+      "atFraction": 0.7857,
+      "heightM": 21.2
+    },
+    {
+      "atFraction": 0.8214,
+      "heightM": 19.1
+    },
+    {
+      "atFraction": 0.8571,
+      "heightM": 15.3
+    },
+    {
+      "atFraction": 0.8929,
+      "heightM": 10.5
+    },
+    {
+      "atFraction": 0.9286,
+      "heightM": 5.6
+    },
+    {
+      "atFraction": 0.9643,
+      "heightM": 1.9
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Rail Yard Turn",
+      "side": "both",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Factory blocks and chimney stacks"
+    },
+    {
+      "atElement": "Pylon Link",
+      "side": "left",
+      "kind": "bridge",
+      "size": "medium",
+      "note": "Rail bridge over the circuit"
+    },
+    {
+      "atElement": "Gantry Corner",
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Trackside stand at the rail yard"
+    },
+    {
+      "atElement": "Canal Run",
+      "side": "right",
+      "kind": "water",
+      "size": "medium",
+      "note": "Industrial canal"
+    },
+    {
+      "atElement": "Smelter Sweep",
+      "side": "both",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Gasworks and storage tanks"
+    },
+    {
+      "atElement": "Slag Turn",
+      "side": "both",
+      "kind": "trees",
+      "size": "small",
+      "note": "Scrub between the works"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "oldport",
+  "name": "Old Port Marina Circuit",
+  "draftId": "T11",
+  "direction": "clockwise",
+  "lapLengthM": 3600,
+  "altitudeM": 8,
+  "airTempC": 26,
+  "widthM": 10,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 211.4,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Chandler Elbow",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Chandler Link",
+      "lengthM": 148.4
+    },
+    {
+      "kind": "corner",
+      "name": "Clock Tower Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 67
+    },
+    {
+      "kind": "straight",
+      "name": "Clock Tower Run",
+      "lengthM": 453.8,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Old Port Turn",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 114
+    },
+    {
+      "kind": "straight",
+      "name": "Old Port Link",
+      "lengthM": 78.3
+    },
+    {
+      "kind": "corner",
+      "name": "Rope Walk Turn",
+      "turn": "left",
+      "angleDeg": 45,
+      "apexKmh": 114
+    },
+    {
+      "kind": "straight",
+      "name": "Rope Walk Link",
+      "lengthM": 189.1
+    },
+    {
+      "kind": "corner",
+      "name": "Plane Tree Turn",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 97
+    },
+    {
+      "kind": "straight",
+      "name": "Plane Tree Link",
+      "lengthM": 85.7
+    },
+    {
+      "kind": "corner",
+      "name": "Sail Loft Turn",
+      "turn": "right",
+      "angleDeg": 45,
+      "apexKmh": 97
+    },
+    {
+      "kind": "straight",
+      "name": "Sail Loft Run",
+      "lengthM": 265.5
+    },
+    {
+      "kind": "corner",
+      "name": "Arcade Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 73
+    },
+    {
+      "kind": "straight",
+      "name": "Arcade Link",
+      "lengthM": 143.5
+    },
+    {
+      "kind": "corner",
+      "name": "Promenade Elbow",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 84
+    },
+    {
+      "kind": "straight",
+      "name": "Promenade Link",
+      "lengthM": 141.1
+    },
+    {
+      "kind": "corner",
+      "name": "Bandstand Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 78
+    },
+    {
+      "kind": "straight",
+      "name": "Bandstand Run",
+      "lengthM": 338.5
+    },
+    {
+      "kind": "corner",
+      "name": "Boathouse Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 67
+    },
+    {
+      "kind": "straight",
+      "name": "Boathouse Link",
+      "lengthM": 148.8
+    },
+    {
+      "kind": "corner",
+      "name": "Lido Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 79
+    },
+    {
+      "kind": "straight",
+      "name": "Lido Link",
+      "lengthM": 150.6
+    },
+    {
+      "kind": "corner",
+      "name": "Bollard Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 63
+    },
+    {
+      "kind": "straight",
+      "name": "Bollard Run",
+      "lengthM": 346.5
+    },
+    {
+      "kind": "corner",
+      "name": "Lantern Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 65
+    },
+    {
+      "kind": "straight",
+      "name": "Lantern Link",
+      "lengthM": 158.1
+    },
+    {
+      "kind": "corner",
+      "name": "Pavilion Turn",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 61
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 318
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0417,
+      "heightM": -1.2
+    },
+    {
+      "atFraction": 0.0833,
+      "heightM": -0.9
+    },
+    {
+      "atFraction": 0.125,
+      "heightM": 0.6
+    },
+    {
+      "atFraction": 0.1667,
+      "heightM": 2.8
+    },
+    {
+      "atFraction": 0.2083,
+      "heightM": 5.3
+    },
+    {
+      "atFraction": 0.25,
+      "heightM": 7.7
+    },
+    {
+      "atFraction": 0.2917,
+      "heightM": 10
+    },
+    {
+      "atFraction": 0.3333,
+      "heightM": 12.1
+    },
+    {
+      "atFraction": 0.375,
+      "heightM": 14.1
+    },
+    {
+      "atFraction": 0.4167,
+      "heightM": 15.9
+    },
+    {
+      "atFraction": 0.4583,
+      "heightM": 16.7
+    },
+    {
+      "atFraction": 0.5,
+      "heightM": 16
+    },
+    {
+      "atFraction": 0.5417,
+      "heightM": 13.7
+    },
+    {
+      "atFraction": 0.5833,
+      "heightM": 10.5
+    },
+    {
+      "atFraction": 0.625,
+      "heightM": 7.9
+    },
+    {
+      "atFraction": 0.6667,
+      "heightM": 7.3
+    },
+    {
+      "atFraction": 0.7083,
+      "heightM": 8.8
+    },
+    {
+      "atFraction": 0.75,
+      "heightM": 11.5
+    },
+    {
+      "atFraction": 0.7917,
+      "heightM": 13.4
+    },
+    {
+      "atFraction": 0.8333,
+      "heightM": 13.2
+    },
+    {
+      "atFraction": 0.875,
+      "heightM": 10.7
+    },
+    {
+      "atFraction": 0.9167,
+      "heightM": 6.8
+    },
+    {
+      "atFraction": 0.9583,
+      "heightM": 2.8
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Clock Tower Corner",
+      "side": "right",
+      "kind": "harbour",
+      "size": "large",
+      "note": "Marina with moored yachts"
+    },
+    {
+      "atElement": "Rope Walk Link",
+      "side": "right",
+      "kind": "trees",
+      "size": "medium",
+      "note": "Plane trees along the park promenade"
+    },
+    {
+      "atElement": "Arcade Turn",
+      "side": "left",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Stand beside the old fountain"
+    },
+    {
+      "atElement": "Boathouse Corner",
+      "side": "right",
+      "kind": "buildings",
+      "size": "medium",
+      "note": "Old port warehouses and cafes"
+    },
+    {
+      "atElement": "Bollard Run",
+      "side": "right",
+      "kind": "water",
+      "size": "large",
+      "note": "Marina basin"
+    }
+  ],
+  "archetype": "stop_start"
+}

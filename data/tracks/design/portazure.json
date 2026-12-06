@@ -1,0 +1,242 @@
+{
+  "id": "portazure",
+  "name": "Port Azure Street Circuit",
+  "draftId": "T03",
+  "direction": "clockwise",
+  "lapLengthM": 3620,
+  "altitudeM": 12,
+  "airTempC": 20,
+  "widthM": 12,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 545.1,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Customs Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 55
+    },
+    {
+      "kind": "straight",
+      "name": "Old Port Approach",
+      "lengthM": 208.7
+    },
+    {
+      "kind": "corner",
+      "name": "Old Port Left",
+      "turn": "left",
+      "angleDeg": 41,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Old Port Link",
+      "lengthM": 100.9
+    },
+    {
+      "kind": "corner",
+      "name": "Old Port Right",
+      "turn": "right",
+      "angleDeg": 41,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Dockside Link",
+      "lengthM": 303.2
+    },
+    {
+      "kind": "corner",
+      "name": "Warehouse Turn",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 50
+    },
+    {
+      "kind": "straight",
+      "name": "Dockside Straight",
+      "lengthM": 316.9
+    },
+    {
+      "kind": "corner",
+      "name": "Foundry Entry",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 95
+    },
+    {
+      "kind": "straight",
+      "name": "Foundry Rise",
+      "lengthM": 179.8
+    },
+    {
+      "kind": "corner",
+      "name": "Foundry Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 70
+    },
+    {
+      "kind": "straight",
+      "name": "Central Boulevard",
+      "lengthM": 332.2
+    },
+    {
+      "kind": "corner",
+      "name": "Museum Corner",
+      "turn": "left",
+      "angleDeg": 90,
+      "apexKmh": 65
+    },
+    {
+      "kind": "straight",
+      "name": "Museum Descent",
+      "lengthM": 199
+    },
+    {
+      "kind": "corner",
+      "name": "Gallery Bend",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 60
+    },
+    {
+      "kind": "straight",
+      "name": "Gallery Straight",
+      "lengthM": 233.5
+    },
+    {
+      "kind": "corner",
+      "name": "Lighthouse Corner",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 80
+    },
+    {
+      "kind": "straight",
+      "name": "Lighthouse Run",
+      "lengthM": 588.1
+    },
+    {
+      "kind": "corner",
+      "name": "Final Harbour Bend",
+      "turn": "right",
+      "angleDeg": 90,
+      "apexKmh": 95
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 330
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.1847,
+      "heightM": 2
+    },
+    {
+      "atFraction": 0.293,
+      "heightM": 4
+    },
+    {
+      "atFraction": 0.3831,
+      "heightM": 10
+    },
+    {
+      "atFraction": 0.4652,
+      "heightM": 20
+    },
+    {
+      "atFraction": 0.544,
+      "heightM": 22
+    },
+    {
+      "atFraction": 0.6245,
+      "heightM": 19
+    },
+    {
+      "atFraction": 0.6904,
+      "heightM": 13
+    },
+    {
+      "atFraction": 0.7816,
+      "heightM": 8
+    },
+    {
+      "atFraction": 0.8628,
+      "heightM": 3
+    },
+    {
+      "atFraction": 0.9544,
+      "heightM": 1
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "both",
+      "kind": "harbour",
+      "size": "large",
+      "note": "Waterfront marina and illuminated spectator promenade"
+    },
+    {
+      "atElement": "Customs Corner",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the first braking zone"
+    },
+    {
+      "atElement": "Dockside Straight",
+      "side": "right",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Old customs warehouses converted into hospitality"
+    },
+    {
+      "atElement": "Foundry Rise",
+      "side": "left",
+      "kind": "bridge",
+      "size": "medium",
+      "note": "Pedestrian bridge across the dockside road"
+    },
+    {
+      "atElement": "Central Boulevard",
+      "side": "both",
+      "kind": "buildings",
+      "size": "large",
+      "note": "Dense central commercial district"
+    },
+    {
+      "atElement": "Museum Corner",
+      "side": "right",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Compact stand overlooking the central corner"
+    },
+    {
+      "atElement": "Gallery Straight",
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Open harbour water and illuminated marina"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Temporary garage and race operations complex"
+    }
+  ]
+}

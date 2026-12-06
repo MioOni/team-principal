@@ -1,0 +1,380 @@
+{
+  "id": "frostmere",
+  "name": "Frostmere International Circuit",
+  "draftId": "T12",
+  "direction": "anticlockwise",
+  "lapLengthM": 5300,
+  "altitudeM": 260,
+  "airTempC": 20,
+  "widthM": 14,
+  "elements": [
+    {
+      "kind": "straight",
+      "name": "Start straight",
+      "lengthM": 314.1,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Reed Sweep",
+      "turn": "right",
+      "angleDeg": 71.7,
+      "apexKmh": 115
+    },
+    {
+      "kind": "straight",
+      "name": "Reed Run",
+      "lengthM": 327.6
+    },
+    {
+      "kind": "corner",
+      "name": "Heron Turn",
+      "turn": "left",
+      "angleDeg": 97.9,
+      "apexKmh": 95
+    },
+    {
+      "kind": "straight",
+      "name": "Heron Run",
+      "lengthM": 474.8
+    },
+    {
+      "kind": "corner",
+      "name": "Willow Bend",
+      "turn": "left",
+      "angleDeg": 49.4,
+      "apexKmh": 155
+    },
+    {
+      "kind": "straight",
+      "name": "Willow Link",
+      "lengthM": 196.3
+    },
+    {
+      "kind": "corner",
+      "name": "Shingle Kink",
+      "turn": "right",
+      "angleDeg": 18.4,
+      "apexKmh": 245
+    },
+    {
+      "kind": "straight",
+      "name": "Shingle Link",
+      "lengthM": 147.3
+    },
+    {
+      "kind": "corner",
+      "name": "Stoat Kink",
+      "turn": "left",
+      "angleDeg": 21.4,
+      "apexKmh": 260
+    },
+    {
+      "kind": "straight",
+      "name": "Stoat Link",
+      "lengthM": 137.4
+    },
+    {
+      "kind": "corner",
+      "name": "Fen Bend",
+      "turn": "left",
+      "angleDeg": 33.2,
+      "apexKmh": 225
+    },
+    {
+      "kind": "straight",
+      "name": "Fen Run",
+      "lengthM": 286.2
+    },
+    {
+      "kind": "corner",
+      "name": "Boathouse Curve",
+      "turn": "left",
+      "angleDeg": 44.9,
+      "apexKmh": 170
+    },
+    {
+      "kind": "straight",
+      "name": "Boathouse Run",
+      "lengthM": 286.4
+    },
+    {
+      "kind": "corner",
+      "name": "Lakeshore Bend",
+      "turn": "right",
+      "angleDeg": 47.2,
+      "apexKmh": 185
+    },
+    {
+      "kind": "straight",
+      "name": "Lakeshore Run",
+      "lengthM": 339
+    },
+    {
+      "kind": "corner",
+      "name": "Jetty Turn",
+      "turn": "left",
+      "angleDeg": 105,
+      "apexKmh": 85
+    },
+    {
+      "kind": "straight",
+      "name": "Jetty Run",
+      "lengthM": 310.8
+    },
+    {
+      "kind": "corner",
+      "name": "Skerry Curve",
+      "turn": "right",
+      "angleDeg": 31.4,
+      "apexKmh": 230
+    },
+    {
+      "kind": "straight",
+      "name": "Skerry Run",
+      "lengthM": 511.6,
+      "drs": true
+    },
+    {
+      "kind": "corner",
+      "name": "Frost Elbow",
+      "turn": "left",
+      "angleDeg": 91.1,
+      "apexKmh": 105
+    },
+    {
+      "kind": "straight",
+      "name": "Frost Run",
+      "lengthM": 372.9
+    },
+    {
+      "kind": "corner",
+      "name": "Mere Curve",
+      "turn": "right",
+      "angleDeg": 40.6,
+      "apexKmh": 185
+    },
+    {
+      "kind": "straight",
+      "name": "Mere Run",
+      "lengthM": 263.6
+    },
+    {
+      "kind": "corner",
+      "name": "Alder Bend",
+      "turn": "left",
+      "angleDeg": 55.2,
+      "apexKmh": 145
+    },
+    {
+      "kind": "straight",
+      "name": "Alder Run",
+      "lengthM": 284
+    },
+    {
+      "kind": "corner",
+      "name": "Causeway Sweep",
+      "turn": "left",
+      "angleDeg": 71.1,
+      "apexKmh": 130
+    },
+    {
+      "kind": "straight",
+      "name": "Pit straight",
+      "lengthM": 325
+    }
+  ],
+  "elevation": [
+    {
+      "atFraction": 0,
+      "heightM": 0
+    },
+    {
+      "atFraction": 0.0286,
+      "heightM": 0.3
+    },
+    {
+      "atFraction": 0.0571,
+      "heightM": 0.7
+    },
+    {
+      "atFraction": 0.0857,
+      "heightM": 1.6
+    },
+    {
+      "atFraction": 0.1143,
+      "heightM": 2.9
+    },
+    {
+      "atFraction": 0.1429,
+      "heightM": 4.4
+    },
+    {
+      "atFraction": 0.1714,
+      "heightM": 5.8
+    },
+    {
+      "atFraction": 0.2,
+      "heightM": 6.7
+    },
+    {
+      "atFraction": 0.2286,
+      "heightM": 7.2
+    },
+    {
+      "atFraction": 0.2571,
+      "heightM": 7.1
+    },
+    {
+      "atFraction": 0.2857,
+      "heightM": 6.9
+    },
+    {
+      "atFraction": 0.3143,
+      "heightM": 7
+    },
+    {
+      "atFraction": 0.3429,
+      "heightM": 7.4
+    },
+    {
+      "atFraction": 0.3714,
+      "heightM": 8.3
+    },
+    {
+      "atFraction": 0.4,
+      "heightM": 9.4
+    },
+    {
+      "atFraction": 0.4286,
+      "heightM": 10.3
+    },
+    {
+      "atFraction": 0.4571,
+      "heightM": 11.1
+    },
+    {
+      "atFraction": 0.4857,
+      "heightM": 11.7
+    },
+    {
+      "atFraction": 0.5143,
+      "heightM": 12.5
+    },
+    {
+      "atFraction": 0.5429,
+      "heightM": 13.7
+    },
+    {
+      "atFraction": 0.5714,
+      "heightM": 15.8
+    },
+    {
+      "atFraction": 0.6,
+      "heightM": 18.3
+    },
+    {
+      "atFraction": 0.6286,
+      "heightM": 20.9
+    },
+    {
+      "atFraction": 0.6571,
+      "heightM": 22.7
+    },
+    {
+      "atFraction": 0.6857,
+      "heightM": 23
+    },
+    {
+      "atFraction": 0.7143,
+      "heightM": 21.3
+    },
+    {
+      "atFraction": 0.7429,
+      "heightM": 17.8
+    },
+    {
+      "atFraction": 0.7714,
+      "heightM": 13.1
+    },
+    {
+      "atFraction": 0.8,
+      "heightM": 8.2
+    },
+    {
+      "atFraction": 0.8286,
+      "heightM": 4
+    },
+    {
+      "atFraction": 0.8571,
+      "heightM": 1
+    },
+    {
+      "atFraction": 0.8857,
+      "heightM": -0.5
+    },
+    {
+      "atFraction": 0.9143,
+      "heightM": -0.9
+    },
+    {
+      "atFraction": 0.9429,
+      "heightM": -0.7
+    },
+    {
+      "atFraction": 0.9714,
+      "heightM": -0.3
+    }
+  ],
+  "scenery": [
+    {
+      "atElement": "Start straight",
+      "side": "left",
+      "kind": "grandstand_large",
+      "size": "large",
+      "note": "Main grandstand overlooking the start and finish straight"
+    },
+    {
+      "atElement": "Pit straight",
+      "side": "right",
+      "kind": "pit_buildings",
+      "size": "large",
+      "note": "Pit complex, garages and team facilities"
+    },
+    {
+      "atElement": "Reed Run",
+      "side": "left",
+      "kind": "water",
+      "size": "large",
+      "note": "Cold grey lake beside the circuit"
+    },
+    {
+      "atElement": "Stoat Kink",
+      "side": "right",
+      "kind": "trees",
+      "size": "large",
+      "note": "Birch and pine woods"
+    },
+    {
+      "atElement": "Boathouse Curve",
+      "side": "both",
+      "kind": "grandstand_small",
+      "size": "medium",
+      "note": "Lakeside stand"
+    },
+    {
+      "atElement": "Jetty Run",
+      "side": "right",
+      "kind": "hills",
+      "size": "medium",
+      "note": "Misty hills beyond the lake"
+    },
+    {
+      "atElement": "Alder Bend",
+      "side": "right",
+      "kind": "buildings",
+      "size": "small",
+      "note": "Boathouses and jetty"
+    }
+  ]
+}
