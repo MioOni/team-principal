@@ -1,0 +1,57 @@
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Tessaro Works", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: bright yellow (#FFC800). Second colour: midnight blue (#1D2B53). Accent colour: silver-grey (#AEB8C7). The team logo may use the team's three colours, as shown on image (2).
+
+PAINT LAYOUT. Yellow upper body; midnight blue lower body and rear wing; one thin silver line along the shoulder.
+
+FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
+
+NUMBERS. Dark midnight-blue digits inside a white roundel (the base colour is light), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Sculpted, mid rake, wide track.
+- Nose: Slim nose with a bridge-like lower keel and a delta vane under the chassis.
+- Front wing: Four elements, outer flap raised, footplate with a ridge.
+- Sidepods: Split inlet: a main mouth and a small upper intake.
+- Bargeboards: Large delta winglet and a row of small vanes.
+- Engine cover: Twin-inlet airbox with a visible roll hoop; medium fin.
+- Rear wing: Beam wing with gill-like cuts; rounded endplates.
+- Details: Wheel-arch winglets above the front tyres.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+TEAM LOGO. The logo is a rounded yellow square holding a slanted navy letter T with a thin silver bar under its top bar, with the word TESSARO in heavy italic capitals, navy, with WORKS beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The badge is filled with the car's main colour (#FFC800). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
+
+SPONSOR LOGOS. Sheet (4) shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "Galvera" in a wide heavy sans-serif, with a ring with a dot to its left
+2. right sidepod: the word "dovenna" in a clean geometric sans-serif with "WIRELESS" in small spaced capitals beneath, with three signal arcs to its left
+3. engine cover: the word "BEVRO" in a wide heavy sans-serif with "LOGISTICS" in small spaced capitals beneath
+
+Medium spots:
+4. nose top: the word "MARLEND" in a clean geometric sans-serif with "POWER" in small spaced capitals beneath, with a water drop to its left
+5. front-wing endplate left: a house shape above the word "Ilvaro" in a classical serif
+6. front-wing endplate right: the word "BRAKEL" in a classical serif with "TRUST" in small spaced capitals beneath, with three rising bars to its left
+7. rear-wing endplate left: the word "Zandora" in a classical serif
+8. rear-wing endplate right: a four-point star above the word "ulrich" in a clean geometric sans-serif with "SOUND" in small spaced capitals beneath
+9. rear-wing top: the word "GRAVIK" in a heavy italic sans-serif inside a thin rounded rectangle outline with "GAMES" in small spaced capitals beneath
+10. airbox: the word "CASSIVA" in a slab serif
+
+Small spots:
+11. halo: the word "Estrelle" in a clean geometric sans-serif with "LABS" in small spaced capitals beneath, with a hexagon outline with a dot to its left
+12. shark fin left: the word "ISENDAL" in a wide heavy sans-serif with "DISPATCH" in small spaced capitals beneath, with an upward arrow to its left
+13. shark fin right: the word "WENTA" in a heavy italic sans-serif inside a thin rounded rectangle outline
+14. rear-wing beam: four rounded squares above the word "Underby" in a slab serif
+15. sidepod front left: the word "xerno" in a clean geometric sans-serif inside a thin rounded rectangle outline with "RESORTS" in small spaced capitals beneath
+16. sidepod front right: the word "FARRONA" in a classical serif with "HOTELS" in small spaced capitals beneath
+
+LEAVE PLAIN (no sponsor): front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

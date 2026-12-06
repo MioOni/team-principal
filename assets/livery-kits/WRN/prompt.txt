@@ -1,0 +1,58 @@
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Wren Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: deep teal (#0B7C79). Second colour: off-white (#F4F1E8). Accent colour: coral (#FF6B6B). The team logo may use the team's three colours, as shown on image (2).
+
+PAINT LAYOUT. Teal body; a swoosh-shaped off-white block across the sidepod; coral on the nose tip and the front-wing flap edges.
+
+FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
+
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Compact and tidy, short wheelbase, mild rake.
+- Nose: Short thumb nose with extended front-wing pillars that channel air under the nose.
+- Front wing: Four elements, plain rounded endplates.
+- Sidepods: Small round inlets, mild undercut, flat flanks.
+- Bargeboards: Modest, two-piece.
+- Engine cover: Low airbox; small plain shark fin, no T-wing.
+- Rear wing: Plain straight endplates, two pillars.
+- Details: No S-duct; a visible bump behind the front axle.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+TEAM LOGO. The logo is a teal arch-shaped badge holding a cream perched wren (round body, cocked tail, short beak) with a coral wing line, coral legs and a coral perch, with the word wren in heavy rounded lowercase letters, teal, with racing beneath it in light spaced lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The badge is filled with the car's main colour (#0B7C79). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
+
+SPONSOR LOGOS. Sheet (4) shows 17 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "larkspur" in a clean geometric sans-serif
+2. right sidepod: the word "Lunara" in a clean geometric sans-serif with "CONNECT" in small spaced capitals beneath, with two wave lines to its left
+3. engine cover: the word "EVARUNE" in a heavy condensed sans-serif with "OIL" in small spaced capitals beneath, with a lightning bolt to its left
+
+Medium spots:
+4. nose top: the word "KRAGEN" in a wide heavy sans-serif
+5. front-wing endplate left: the word "COLBROOK" in a wide heavy sans-serif, with a shield outline with a dot to its left
+6. front-wing endplate right: the word "Foxglove" in a slab serif with "NEWS" in small spaced capitals beneath, with four rounded squares to its left
+7. rear-wing endplate left: the word "BELLARO" in a wide heavy sans-serif with "ATHLETIC" in small spaced capitals beneath, with two stacked chevrons to its left
+8. rear-wing endplate right: the word "ashborne" in a clean geometric sans-serif with "BAKERY" in small spaced capitals beneath, with a ring with a dot to its left
+9. rear-wing top: a small sun with rays above the word "LINDHURST" in a classical serif with "TIME" in small spaced capitals beneath
+10. airbox: three slanted stripes above the word "CALVARO" in a wide heavy sans-serif with "OILS" in small spaced capitals beneath
+
+Small spots:
+11. halo: the word "Barrowick" in a clean geometric sans-serif, with a four-point star to its left
+12. shark fin left: the word "STONECROSS" in a classical serif inside a thin rounded rectangle outline
+13. shark fin right: the word "Lorimer" in a clean geometric sans-serif with "JOURNEYS" in small spaced capitals beneath, with a mountain peak to its left
+14. rear-wing beam: the word "KESTERMERE" in a clean geometric sans-serif
+15. sidepod front left: the word "IRONVALE" in a slab serif
+16. sidepod front right: the word "TARKAN" in a clean geometric sans-serif with "STORES" in small spaced capitals beneath
+17. front-wing flap left: the word "rafferty" in a clean geometric sans-serif inside a thin rounded rectangle outline
+
+LEAVE PLAIN (no sponsor): front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

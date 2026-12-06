@@ -1,0 +1,62 @@
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Ravenscar Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: bright orange (#FF5F1F). Second colour: petrol blue (#0F4C5C). Accent colour: cream (#FFE9C7). The team logo may use the team's three colours, as shown on image (2).
+
+PAINT LAYOUT. Orange upper body; petrol blue lower body, split by one long sweeping curve behind the cockpit; one cream pinstripe along the curve.
+
+FINISH. High-gloss clear coat with sharp reflections and bright highlights.
+
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Wide and flat, very narrow tail, tall coke-bottle.
+- Nose: Short, blunt nose with a tiny tip.
+- Front wing: Plain, bold shape with large endplates and few slits.
+- Sidepods: Small round inlets high on the flank, like periscopes, with a deep undercut.
+- Bargeboards: Two tall plain vanes.
+- Engine cover: Very short, tapered like a dorsal ridge; shark fin with a Gurney-style trim.
+- Rear wing: Large central pylon and a split beam wing.
+- Details: No visible S-duct; air exits behind the front wheels.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+TEAM LOGO. The logo is an orange pointed shield holding a petrol-blue raven head in profile, made of flat angular facets, with a hooked beak and a small cream eye, with the word RAVENSCAR in tall condensed bold capitals, petrol blue, with RACING beneath it in small spaced condensed capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The badge is filled with the car's main colour (#FF5F1F). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
+
+SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "heldora" in a clean geometric sans-serif inside a thin rounded rectangle outline
+2. right sidepod: the word "KALLISTO" in a wide heavy sans-serif inside a thin rounded rectangle outline
+3. engine cover: the word "WYNDHAM" in a slab serif with "STEEL" in small spaced capitals beneath
+
+Medium spots:
+4. nose top: the word "Zindo" in a classical serif inside a thin rounded rectangle outline
+5. front-wing endplate left: the word "IONOVA" in a clean geometric sans-serif with "POWER" in small spaced capitals beneath
+6. front-wing endplate right: the word "yonder" in a wide heavy sans-serif, with two wave lines to its left
+7. rear-wing endplate left: a leaf outline with a stem above the word "Quillon" in a clean geometric sans-serif with "ENERGY" in small spaced capitals beneath
+8. rear-wing endplate right: the word "Kendrick" in a classical serif, with a triangle with a cut-out to its left
+9. rear-wing top: the word "Quirina" in a wide heavy sans-serif with "CARGO" in small spaced capitals beneath
+10. airbox: the word "Hadrova" in a clean geometric sans-serif, with a plus sign in a ring to its left
+
+Small spots:
+11. halo: the word "XYLORA" in a slab serif, with a triangle with a cut-out to its left
+12. shark fin left: the word "CORVIK" in a wide heavy sans-serif with "LUBE" in small spaced capitals beneath
+13. shark fin right: the word "pulvex" in a clean geometric sans-serif with "TELECOM" in small spaced capitals beneath, with three signal arcs to its left
+14. rear-wing beam: the word "Tessel" in a classical serif
+15. sidepod front left: the word "hanto" in a wide heavy sans-serif with "LABS" in small spaced capitals beneath, with four rounded squares to its left
+16. sidepod front right: the word "Ostrel" in a clean geometric sans-serif, with a hexagon outline with a dot to its left
+17. front-wing flap left: the word "JARVALE" in a classical serif with "INSURANCE" in small spaced capitals beneath, with a ring with a dot to its left
+18. front-wing flap right: the word "osmo" in a wide heavy sans-serif, with a ring with an orbiting dot to its left
+19. mirror left: the word "Wexla" in a light, wide-spaced sans-serif inside a thin rounded rectangle outline with "TIME" in small spaced capitals beneath
+20. mirror right: the word "Brennick" in a wide heavy sans-serif with a thick underline with "CONSTRUCTION" in small spaced capitals beneath
+21. rear impact structure: the word "TORVI" in a clean geometric sans-serif inside a thin rounded rectangle outline with "MART" in small spaced capitals beneath
+22. floor edge left: the word "Ismere" in a clean geometric sans-serif, with a ring with an orbiting dot to its left
+23. floor edge right: a mountain peak above the word "Corvane" in a clean geometric sans-serif
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

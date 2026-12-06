@@ -280,7 +280,7 @@ Proposed from the owner's 23:58 request, with items 9 and 10 added after the 01:
 | 7 | Four bench identities that inherit the bought team's car and change the paint only | Yes | Open |
 | 8 | Scope: about +0.3 to +0.6 session | Yes | Open |
 | 9 | Team logos drawn in code (badge, emblem, wordmark in the team's three colours); your redesign replaces them later as a skin (added 6 Dec 01:24 from your request for logos) | Yes | Open |
-| 10 | Sponsor draft and kit: 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and three-step prompts with files to attach (added 6 Dec 01:24 from your request for sponsors) | Yes | Open |
+| 10 | Sponsor draft and kit: 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (added 6 Dec 01:24 from your request for sponsors; combined into one prompt at 02:22) | Yes | Open |
 
 ## 7. Design rounds, then the freeze
 
@@ -294,7 +294,7 @@ Proposed from the owner's 23:58 request, with items 9 and 10 added after the 01:
 | 6 | 18 Experience and business (**draft v1.2, 5 Dec; no open questions**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, extensive modding (data, assets, UI as data), platforms and performance budget, a $20 price, distribution and demo, name, licence, data licence, age rating |
 | 7 | 19 Management prototype (**draft v1.1, 5 Dec; no open questions**: `19-management-prototype-design.md`) | A thin playable test of the between-race loop before slice 2: slots, inbox with bands, delegation, four meetings, the debrief, the board; the weekend time budget; a sacking with a way back |
 | 8 | 20 Visual world (**draft v1.1, 5 Dec; no open questions**: `20-visual-world-design.md`) | Living circuits (biome and signature sets, a life layer, light and weather), team campuses with facility tiers and construction, room backdrops, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people |
-| 9 | 21 Team identities (**draft v1, 6 Dec; batch 15 open**: `21-team-identities-design.md`) | Names, codes, three colours, histories and car-shape signatures for the ten set teams and four bench identities; colour checks under colour-vision simulation; the livery prompts for the concept car sheet; team logos and 227 sponsors with three-step prompts and files to attach |
+| 9 | 21 Team identities (**draft v1, 6 Dec; batch 15 open**: `21-team-identities-design.md`) | Names, codes, three colours, histories and car-shape signatures for the ten set teams and four bench identities; colour checks under colour-vision simulation; the livery prompts for the concept car sheet; team logos and 227 sponsors folded into one prompt per team, with files to attach |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 

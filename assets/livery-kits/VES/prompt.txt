@@ -1,0 +1,62 @@
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Vessanti Corse", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: deep claret red (#7C1A33). Second colour: cream (#E8D9B0). Accent colour: antique gold (#D4A63A). The team logo may use the team's three colours, as shown on image (2).
+
+PAINT LAYOUT. Claret on nose, engine cover and sidepods; one cream stripe at a slant across each sidepod; gold pinstripe outlines and number roundels.
+
+FINISH. High-gloss clear coat with sharp reflections and bright highlights.
+
+NUMBERS. White digits on a dark claret panel, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Broad and muscular, mid rake, a slightly short wheelbase.
+- Nose: Thumb-tip nose with a large inlet at the tip.
+- Front wing: Scalloped outer elements and a wide footplate.
+- Sidepods: Tall rectangular inlets with a moderate undercut and a curled shoulder vane.
+- Bargeboards: Dense cluster with a large delta winglet.
+- Engine cover: Big shark fin and a hooped T-wing.
+- Rear wing: Wide, scalloped endplates and a small monkey-seat winglet below.
+- Details: Cooling outlet slots behind the rear wheels.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+TEAM LOGO. The logo is a heater-shaped claret shield with a gold band across the top (three small claret dots on it) and a large cream letter V, with the word VESSANTI in classical serif capitals, claret, with CORSE beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The badge is filled with the car's main colour (#7C1A33). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
+
+SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: four rounded squares above the word "Sorvo" in a clean geometric sans-serif with "TELECOM" in small spaced capitals beneath
+2. right sidepod: the word "ZEPHYRA" in a classical serif inside a thin rounded rectangle outline
+3. engine cover: the word "MOORFIELD" in a wide heavy sans-serif inside a thin rounded rectangle outline
+
+Medium spots:
+4. nose top: the word "savro" in a clean geometric sans-serif, with an upward arrow to its left
+5. front-wing endplate left: the word "RENKO" in a classical serif
+6. front-wing endplate right: the word "Hoskel" in a classical serif with a thick underline
+7. rear-wing endplate left: a four-point star above the word "TREVIX" in a wide heavy sans-serif
+8. rear-wing endplate right: the word "vorlek" in a clean geometric sans-serif, with four rounded squares to its left
+9. rear-wing top: the word "sentoro" in a clean geometric sans-serif with "MARKET" in small spaced capitals beneath
+10. airbox: four rounded squares above the word "madrigal" in a clean geometric sans-serif
+
+Small spots:
+11. halo: the word "LAVENDIS" in a clean geometric sans-serif with "POWER" in small spaced capitals beneath
+12. shark fin left: the word "Corsetta" in a clean geometric sans-serif with a thick underline with "PROPERTIES" in small spaced capitals beneath
+13. shark fin right: the word "vanterra" in a wide heavy sans-serif
+14. rear-wing beam: the word "Cantrelle" in a clean geometric sans-serif, with a water drop to its left
+15. sidepod front left: the word "STANMERE" in a classical serif, with a shield outline with a dot to its left
+16. sidepod front right: the word "ODALYS" in a classical serif with a thick underline with "MAISON" in small spaced capitals beneath
+17. front-wing flap left: a lightning bolt above the word "ISTARA" in a heavy condensed sans-serif with "ATHLETIC" in small spaced capitals beneath
+18. front-wing flap right: a triangle with a cut-out above the word "Hollowick" in a clean geometric sans-serif with "AIRLINES" in small spaced capitals beneath
+19. mirror left: the word "brovera" in a clean geometric sans-serif, with a leaf outline with a stem to its left
+20. mirror right: the word "OAKHURST" in a heavy italic sans-serif
+21. rear impact structure: the word "norwell" in a wide heavy sans-serif with "AUDIO" in small spaced capitals beneath, with two wave lines to its left
+22. floor edge left: the word "INGLEMERE" in a classical serif with a thick underline with "TRUST" in small spaced capitals beneath
+23. floor edge right: the word "Upton" in a clean geometric sans-serif, with a small sun with rays to its left
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

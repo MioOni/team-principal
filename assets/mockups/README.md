@@ -19,7 +19,7 @@ Concept art for era 1 (2014-2019 inspired), made by the owner with ChatGPT's ima
 
 ## Livery prompts
 
-`livery-prompts.md` (6 Dec 2026) has three prompts per team (ten set teams, four bench identities), used in order: the livery, the team logo and the sponsors, with the files to attach from `assets/livery-kits/<TLA>/`, plus a list of tweak prompts. Feed the AI the car design sheet first, then prompt 1, then the result with prompts 2 and 3. The output is reference only and follows the same rules as above. The logos and sponsors come from the kit and are invented; check each result against the sheet.
+`livery-prompts.md` (6 Dec 2026) has one prompt per team (ten set teams, four bench identities) that makes the livery, adds the team logo and adds the sponsors in one go, plus a list of tweak prompts. Attach the car design sheet and the team's `logo.png`, `emblem.png` and `sponsors.png` from `assets/livery-kits/<TLA>/`, then paste the prompt. If one prompt is too much for the AI, each kit folder also has the same job split in three. The output is reference only and follows the same rules as above. The logos and sponsors come from the kit and are invented; check each result against the sheet.
 
 ## HUD checklist from the race screen (slice 2, task 2.5)
 

@@ -1,0 +1,63 @@
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Halvane Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: deep violet (#3B1E8C). Second colour: hot pink (#FF3D81). Accent colour: bright aqua (#12E0D0). The team logo may use the team's three colours, as shown on image (2).
+
+PAINT LAYOUT. Violet body; hot-pink angular wedges on the sidepod front and the rear-wing lower plate; one thin aqua line on the wing edges.
+
+FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
+
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Pointy and aggressive, high rake, sharp edges.
+- Nose: Hollow-tip nose with a nostril slot and two pylons.
+- Front wing: Arrow-shaped cut-outs in the endplates and a very high-downforce flap stack.
+- Sidepods: Narrow, steep, with a pronounced S-curve and twin cooling gills on the flank.
+- Bargeboards: Tall vertical fins with a notch near the floor.
+- Engine cover: Short engine cover with a tall flat-topped shark fin; no T-wing.
+- Rear wing: Twin-pillar mount with a deep central cut-out.
+- Details: Pullrod rear suspension fairings visible over the gearbox.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+TEAM LOGO. The logo is a deep-violet hexagon (point up) holding a pink letter H made of two vertical bars joined by a turquoise diagonal bar, with the word HALVANE in heavy wide sans-serif capitals, deep violet, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The badge is filled with the car's main colour (#3B1E8C). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
+
+SPONSOR LOGOS. Sheet (4) shows 22 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "DALMIRA" in a wide heavy sans-serif inside a thin rounded rectangle outline with "STEEL" in small spaced capitals beneath
+2. right sidepod: the word "Gelvina" in a clean geometric sans-serif with "PAY" in small spaced capitals beneath, with a ring with an orbiting dot to its left
+3. engine cover: three signal arcs above the word "Amarel" in a clean geometric sans-serif with "DATA" in small spaced capitals beneath
+
+Medium spots:
+4. nose top: a plus sign in a ring above the word "Berrino" in a clean geometric sans-serif with "MEDICAL" in small spaced capitals beneath
+5. front-wing endplate left: the word "HADLEY" in a wide heavy sans-serif with "MART" in small spaced capitals beneath, with a leaf outline with a stem to its left
+6. front-wing endplate right: the word "Ulmerin" in a clean geometric sans-serif with "LEISURE" in small spaced capitals beneath, with a leaf outline with a stem to its left
+7. rear-wing endplate left: the word "PAVANTO" in a classical serif with "ESTATES" in small spaced capitals beneath
+8. rear-wing endplate right: the word "ravensdale" in a clean geometric sans-serif with "SHOP" in small spaced capitals beneath, with a ring with an orbiting dot to its left
+9. rear-wing top: the word "Draxen" in a clean geometric sans-serif with "RENEWABLES" in small spaced capitals beneath, with a leaf outline with a stem to its left
+10. airbox: a small sun with rays above the word "Halvern" in a clean geometric sans-serif
+
+Small spots:
+11. halo: the word "NORTHSPAN" in a classical serif inside a thin rounded rectangle outline with "HOTELS" in small spaced capitals beneath
+12. shark fin left: the word "Dimarra" in a classical serif with "MUTUAL" in small spaced capitals beneath, with a house shape to its left
+13. shark fin right: the word "marenzo" in a clean geometric sans-serif, with a ring with an orbiting dot to its left
+14. rear-wing beam: the word "AKLON" in a wide heavy sans-serif inside a thin rounded rectangle outline with "GAMES" in small spaced capitals beneath
+15. sidepod front left: the word "YARDLOW" in a wide heavy sans-serif with "EXPEDITION" in small spaced capitals beneath, with a leaf outline with a stem to its left
+16. sidepod front right: the word "Tamsin" in a clean geometric sans-serif with "FIBRE" in small spaced capitals beneath
+17. front-wing flap left: the word "elmarch" in a heavy italic sans-serif with "FIZZ" in small spaced capitals beneath
+18. front-wing flap right: the word "Harborline" in a clean geometric sans-serif with a thick underline
+19. mirror left: the word "SELVARA" in a wide heavy sans-serif inside a thin rounded rectangle outline
+20. mirror right: the word "Yarvo" in a clean geometric sans-serif with "SEND" in small spaced capitals beneath, with an upward arrow to its left
+21. rear impact structure: the word "ZETHBURY" in a wide heavy sans-serif with "CARGO" in small spaced capitals beneath
+22. floor edge left: the word "vardane" in a wide heavy sans-serif with "LABS" in small spaced capitals beneath, with four rounded squares to its left
+
+LEAVE PLAIN (no sponsor): floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

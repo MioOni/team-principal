@@ -137,7 +137,7 @@ spot_lines = (
 
 sec7a = f"""## 7a. Logos and sponsors for the kits (6 Dec, 01:24) [owner] [D]
 
-You asked for the logos and the sponsors to be made and attached to each team's prompt. They are made: **{len(T)} team logos and {nsp} invented sponsors**, with files to attach and two more prompts per team (`assets/livery-kits/`, `assets/mockups/livery-prompts.md`). They are drafts for the image AI to copy; the game keeps the recipes, not these pictures.
+You asked for the logos and the sponsors to be made and attached to each team's prompt. They are made: **{len(T)} team logos and {nsp} invented sponsors**, with files to attach, folded into **one prompt per team** (`assets/livery-kits/`, `assets/mockups/livery-prompts.md`). They are drafts for the image AI to copy; the game keeps the recipes, not these pictures.
 
 ### 7a.1 The team logos
 
@@ -160,16 +160,13 @@ Each logo is a **badge** filled with the team's base colour, an **emblem** in it
 
 ### 7a.3 How to use the kit
 
-Each team has a folder with `logo.png`, `emblem.png`, `sponsors.png` and its three prompts.
-1. **Livery.** Attach the concept car sheet and paste prompt 1. Keep the best image.
-2. **Logo.** Attach that image, `logo.png` and `emblem.png`, and paste prompt 2. It adds the emblem and the lockup in the places above and leaves the sponsor areas free.
-3. **Sponsors.** Attach the image from step 2 and `sponsors.png`, and paste prompt 3. It lists each sponsor by spot. Do the large and medium spots first and the small spots in a second pass if the AI struggles.
+Each team has **one prompt** (6 Dec, 02:22: "combined the 3 livery prompts into one"). Attach the concept car sheet and the team's `logo.png`, `emblem.png` and `sponsors.png` (in `assets/livery-kits/<TLA>/`), paste the prompt from `assets/mockups/livery-prompts.md` (or `prompt.txt` in the folder) and check the result against the sheet. The numbers on `sponsors.png` are for you and for the prompt; the prompt tells the AI not to draw them.
 
-Check each step against the sheet before the next. The numbers on `sponsors.png` are for you and for the prompt; the prompt tells the AI not to draw them.
+One prompt asks the AI to do three jobs at once, so it is more likely to drop a logo or drift on colour. If that happens, the same job is saved split into three in each folder: `1-livery.txt`, then `2-logo.txt` with the image it made, then `3-sponsors.txt` (large and medium spots first and the small spots in a second pass if needed).
 
 ### 7a.4 Honest limits
 
-- Image AIs often redraw or misspell logo text. Three small steps, a sheet to copy from and one tweak at a time make that less likely; they do not remove it.
+- Image AIs often redraw or misspell logo text. A sheet to copy from and one tweak at a time make that less likely; they do not remove it. One prompt with up to 23 sponsors is the hardest case for the AI, which is why the split version is kept as a fallback.
 - The 13 small spots are tiny from the aerial camera, so a second pass or leaving them to the decal board is fine.
 - The logos are first-draft geometry. A designer's logos replace them as a skin; the recipes stay.
 - The {nsp} sponsors are a hand-written draft pool. The real pool of about 400 comes from the world generator (doc 15). The names and logos still need a lawyer's read before release.
@@ -295,9 +292,9 @@ A livery in the game is **a layout id, three colours and a finish**. The ten set
 
 ## 7. The livery prompts
 
-`assets/mockups/livery-prompts.md` has fourteen entries (ten set teams, four bench), a common brief, and a list of tweak prompts for iterations. Prompt 1 of each entry tells the image AI to keep the concept car sheet's layout, gives the three colours by name and hex, says where the colour blocks fall, gives the finish and the number style, lists the shape differences for that team, and leaves the sponsor areas clean. Each prompt avoids real names, logos, flags and readable text (the existing rule in `assets/mockups/README.md`).
+`assets/mockups/livery-prompts.md` has fourteen entries (ten set teams, four bench), a common brief, and a list of tweak prompts for iterations. Each prompt tells the image AI to keep the concept car sheet's layout, gives the three colours by name and hex, says where the colour blocks fall, gives the finish and the number style, lists the shape differences for that team, places the team logo, and lists the sponsors by spot from the sheet. The only text on the car is the team logo and those sponsors; no real names, flags or barcodes (the rule in `assets/mockups/README.md`).
 
-Since 6 Dec each team's entry has **three steps**: this livery, then the team logo, then the sponsors, with the files to attach for each (section 7a).
+Since 6 Dec each team's entry is **one prompt** that also adds the team logo and the sponsors, with four files to attach: the concept sheet and the team's logo, emblem and sponsor sheet (section 7a).
 
 What comes back is **reference only**, like the earlier art. It is not shipped, and an AI image may not be protected by copyright, so it cannot be our final livery art. The final art is code recipes or your redesign.
 
@@ -323,7 +320,7 @@ What comes back is **reference only**, like the earlier art. It is not shipped, 
 | Histories feel generic | They are the first thing a player reads | Short, with one hook each; the cast generator adds people and stories |
 | Colour limits too strict or too weak | Fewer or worse choices | The limits are inputs in the data file, not hard-coded |
 | An invented sponsor name or a logo looks like a real one | Trademark and confusion | A blocklist and similarity check now; a manual pass and the lawyer before release (doc 15 section 13) |
-| Image AIs redraw logos and misspell names | The sponsor step may come back wrong | Three small steps, a sheet to copy from, and one-logo-at-a-time tweaks |
+| Image AIs redraw logos and misspell names, and one big prompt drops logos | The sponsors may come back wrong | A sheet to copy from, one-logo-at-a-time tweaks, and the split three-step version kept as a fallback |
 | The small spots are too tiny to read from above | Wasted prompt effort | Do them in a second pass or leave them to the decal board |
 
 ## 10. Effect on the plan [D]
@@ -342,7 +339,7 @@ The data file and the check script are written and run. The remaining work is pa
 | 7 | **Bench identities:** four (investor rescue, road-car maker, lifestyle brand, returning heritage name) that inherit the bought team's car and change the paint only | Yes |
 | 8 | **Scope:** accept about +0.3 to +0.6 session | Yes |
 | 9 | **Team logos in code:** each team gets a badge, emblem and wordmark drawn from a recipe in its three colours (section 7a.1); your redesign replaces them later as a skin | Yes |
-| 10 | **Sponsor draft and kit:** {nsp} invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and the three-step prompts with files to attach (section 7a). The real pool of about 400 is still made by the world generator (doc 15) | Yes |
+| 10 | **Sponsor draft and kit:** {nsp} invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (section 7a). The real pool of about 400 is still made by the world generator (doc 15) | Yes |
 
 **Owner-side items:** your read of the names and colours; the images you get from the prompts (reference only); your later livery redesign; and who does the name and colour clearance before release.
 
@@ -440,6 +437,60 @@ def prompt_sponsors(t):
     L_.append("OUTPUT. One image with all five views, framed like image (1), no watermark.")
     return "\n".join(L_)
 
+
+def prompt_all(t):
+    """ONE prompt: livery + team logo + sponsors (attach: concept sheet, logo.png, emblem.png, sponsors.png)"""
+    c = t['colours']; nm = NAMES[t['id']]; cs = t['carStyle']; lg = t['logo']
+    d = deals_of(t)
+    colh = SP.logo_colour_for(c['base'])
+    white_logos = colh.upper() == '#FFFFFF'
+    L_ = []
+    L_.append(f"Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called \"{t['name']}\", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).")
+    L_.append("")
+    white_rule = ("White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS)." if white_logos else "White is used only for numbers and number roundels.")
+    L_.append(f"COLOURS. Use exactly three colours plus carbon black and white, and nothing else. {white_rule} Main colour: {nm[0]} ({c['base']}). Second colour: {nm[1]} ({c['second']}). Accent colour: {nm[2]} ({c['accent']}). The team logo may use the team's three colours, as shown on image (2).")
+    L_.append("")
+    L_.append(f"PAINT LAYOUT. {t['layout']}")
+    L_.append("")
+    L_.append(f"FINISH. {FINISH[t['finish']].capitalize()}.")
+    L_.append("")
+    L_.append(f"NUMBERS. {NUMBERS[t['id']].capitalize()}, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.")
+    L_.append("")
+    if t['kind'] == 'bench':
+        L_.append("SHAPE. Do not change the car's shape. Only the paint changes.")
+    else:
+        L_.append("SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:")
+        for k, lab_ in [('stance','Stance'),('nose','Nose'),('frontWing','Front wing'),('sidepods','Sidepods'),('bargeboards','Bargeboards'),('engineCover','Engine cover'),('rearWing','Rear wing'),('details','Details')]:
+            L_.append(f"- {lab_}: {cs[k]}")
+        L_.append("In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.")
+    L_.append("")
+    L_.append(f"TEAM LOGO. The logo is {lg['badge']}, with {lg['wordmark']}. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.")
+    L_.append("- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.")
+    L_.append("- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.")
+    L_.append(f"- The badge is filled with the car's main colour ({c['base']}). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.")
+    L_.append("")
+    L_.append(f"SPONSOR LOGOS. Sheet (4) shows {len(d)} sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, {colname(colh)} ({colh}), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.")
+    L_.append("")
+    L_.append("PLACEMENT. One logo per spot and no logo twice. \"Left\" and \"right\" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.")
+    n = 0
+    for code, title in [('L', 'Large spots'), ('M', 'Medium spots'), ('S', 'Small spots')]:
+        items = [x for x in d if x[2] == code]
+        if not items: continue
+        L_.append("")
+        L_.append(f"{title}:")
+        for spot, sp, _ in items:
+            n += 1
+            L_.append(f"{n}. {spot}: {SP.describe(sp)}")
+    unsold = S['deals'][t['id']]['unsold'] or ([x for x in SPOT_S if x not in {y[0] for y in d}])
+    if unsold:
+        L_.append("")
+        L_.append("LEAVE PLAIN (no sponsor): " + ", ".join(unsold) + ".")
+    L_.append("")
+    L_.append("RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.")
+    L_.append("")
+    L_.append("OUTPUT. One image with all five views, framed like the sheet, no watermark.")
+    return "\n".join(L_)
+
 def prompt_extra_note(t):
     if t['kind'] == 'bench':
         return "A bench identity takes over a bought-out team's car, so these prompts change the paint and the logos only. Use them on any of the ten shapes."
@@ -448,45 +499,41 @@ def prompt_extra_note(t):
 parts = []
 parts.append("""# Livery prompts
 
-Proposed 6 Dec 2026 (doc 21, round 9; logos and sponsors added the same day, section 7a). Each team has **three prompts, used one after the other**: (1) the livery, (2) the team logo, (3) the sponsors. Each comes with the files to attach, in `assets/livery-kits/<TLA>/`. They are written for an image AI that is given the concept car sheet first. **The output is reference only**: it is not shipped, and an AI image may not be protected by copyright. In the game a livery is a layout, three colours and a finish, drawn in code (doc 21 section 6.4). Your own redesign can replace a layout later as a skin.
+Proposed 6 Dec 2026 (doc 21, round 9; logos and sponsors added the same day, section 7a). Each team has **one prompt** that makes the livery, adds the team logo and adds the sponsors in a single go, with four files to attach: the concept car sheet and the team's `logo.png`, `emblem.png` and `sponsors.png` from `assets/livery-kits/<TLA>/`. They are written for an image AI that is given the concept car sheet first. **The output is reference only**: it is not shipped, and an AI image may not be protected by copyright. In the game a livery is a layout, three colours and a finish, drawn in code (doc 21 section 6.4). Your own redesign can replace a layout later as a skin.
 
 ## How to use
 
-1. **Livery.** Attach the concept car sheet (`assets/mockups/`, the car design sheet from prompt C in `prompts.md`) and paste prompt 1. Keep the best image.
-2. **Logo.** Attach that image plus the team's `logo.png` and `emblem.png`, and paste prompt 2.
-3. **Sponsors.** Attach the image from step 2 plus the team's `sponsors.png`, and paste prompt 3. If the AI struggles, ask for the large and medium spots first and the small spots in a second pass.
-4. Check each result against the checklist before the next step, then iterate with one tweak at a time from the list at the end. Image AIs drift: change one thing, keep the rest. Image AIs often misspell logo text, so compare the words with the sheet.
-5. Keep the images you like next to the prompts that made them. The only logos on a car are the ones in the kit; do not add real names, logos, flags or sponsors by hand. The rule in `README.md` stays.
-6. The same three prompts are saved as `1-livery.txt`, `2-logo.txt` and `3-sponsors.txt` in each team's kit folder.
+1. Attach four files: the concept car sheet (`assets/mockups/`, the car design sheet from prompt C in `prompts.md`) and the team's `logo.png`, `emblem.png` and `sponsors.png` (in `assets/livery-kits/<TLA>/`). Paste the team's prompt. It is complete on its own.
+2. Check the result against the checklist, then iterate with one tweak at a time from the list at the end. Image AIs drift: change one thing, keep the rest. Image AIs often misspell logo text, so compare the words with the sheet.
+3. **If one big prompt is too much for the AI** (logos dropped, words misspelt, colours drifting), the same job split in three is in each team's folder: `1-livery.txt`, then `2-logo.txt` with the image it made, then `3-sponsors.txt`. If the small spots are the problem, ask for the large and medium spots first and the small spots in a second pass.
+4. Keep the images you like next to the prompt that made them. The only logos on a car are the ones in the kit; do not add real names, logos, flags or sponsors by hand. The rule in `README.md` stays.
+5. The prompt for each team is also saved as `prompt.txt` in its kit folder.
 
 ## What the prompts copy from real livery practice (doc 21 section 2)
 
 - Real liveries are a brand: a dominant main colour with a second and an accent, repeated on both cars. So each prompt gives three colours and a clear split of where each goes.
 - Matte, satin and gloss are stated, because matte reads more vividly on camera [S, Williams F1].
-- Sponsor space is left clean in step 1 and filled in step 3 from a sheet, one logo per named spot (doc 15 section 5.2, the 23 spots). The team's own emblem sits on the nose and the front wing, outside the 23 [D].
+- Sponsors come from a sheet, one logo per named spot (doc 15 section 5.2, the 23 spots). The team's own emblem sits on the nose and the front wing, outside the 23 [D].
 - Sponsor logos are drawn in one colour, so the car keeps to its three colours.
 - Real cars differ in nose, front-wing endplates, sidepod inlets and undercut, bargeboards, fin and T-wing, and rear-wing endplates [S, 2017 tech analyses]. Each prompt lists these for its team.
 
 ## Checklist for each result
 
-- Exactly three colours plus carbon black and white (white only for numbers and roundels).
+- Exactly three colours plus carbon black and white (white only for numbers, roundels and, on dark cars, the sponsor logos).
 - The five views are in the same positions as the sheet.
 - The shape differences show in the top and side views.
-- No readable text, logos, flags or brand names; no real team's scheme. (Step 1 only. After steps 2 and 3 the only text is the team's logo and the sponsors from the sheet, spelt exactly as on the sheet.)
+- The only text and logos are the numbers, the team's logo and the sponsors from the sheet, spelt exactly as on the sheet. No flags, no barcodes, no real team's scheme.
 - The base colour is easy to name from a thumbnail (it must work as a 16-pixel chip).
 
 ## Prompts: the ten set teams
 """)
 def entry(t):
     d = deals_of(t)
-    base = t['colours']['base']
-    colh = SP.logo_colour_for(base)
+    colh = SP.logo_colour_for(t['colours']['base'])
     out = [f"### {t['id']} {t['name']} ({t['tla']})", ""]
-    out.append(f"Files to attach: `assets/livery-kits/{t['tla']}/logo.png`, `emblem.png`, `sponsors.png`.")
+    out.append(f"Attach: the concept car sheet, `assets/livery-kits/{t['tla']}/logo.png`, `emblem.png` and `sponsors.png`.")
     out.append("")
-    out.append("**Prompt 1: livery** (attach the concept car sheet)\n\n```\n" + prompt(t) + "\n```\n")
-    out.append("**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)\n\n```\n" + prompt_logo(t) + "\n```\n")
-    out.append("**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)\n\n```\n" + prompt_sponsors(t) + "\n```\n")
+    out.append("```\n" + prompt_all(t) + "\n```\n")
     rows = ["| # | Spot | Sponsor | Segment | Country |", "|---|---|---|---|---|"]
     for i, (spot, sp, sz) in enumerate(d, 1):
         rows.append(f"| {i} | {spot} | {sp['name']} | {sp['segment'].replace('-', ' ')} | {sp['country']} |")
@@ -533,6 +580,7 @@ parts.append("""## Tweak prompts (one change per message)
 open(f'{ROOT}/assets/mockups/livery-prompts.md', 'w').write("\n".join(parts))
 for t in T:
     kd = f"{ROOT}/assets/livery-kits/{t['tla']}"
+    open(f"{kd}/prompt.txt", 'w').write(prompt_all(t) + "\n")
     open(f"{kd}/1-livery.txt", 'w').write(prompt(t) + "\n")
     open(f"{kd}/2-logo.txt", 'w').write(prompt_logo(t) + "\n")
     open(f"{kd}/3-sponsors.txt", 'w').write(prompt_sponsors(t) + "\n")

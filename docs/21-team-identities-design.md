@@ -388,15 +388,15 @@ A livery in the game is **a layout id, three colours and a finish**. The ten set
 
 ## 7. The livery prompts
 
-`assets/mockups/livery-prompts.md` has fourteen entries (ten set teams, four bench), a common brief, and a list of tweak prompts for iterations. Prompt 1 of each entry tells the image AI to keep the concept car sheet's layout, gives the three colours by name and hex, says where the colour blocks fall, gives the finish and the number style, lists the shape differences for that team, and leaves the sponsor areas clean. Each prompt avoids real names, logos, flags and readable text (the existing rule in `assets/mockups/README.md`).
+`assets/mockups/livery-prompts.md` has fourteen entries (ten set teams, four bench), a common brief, and a list of tweak prompts for iterations. Each prompt tells the image AI to keep the concept car sheet's layout, gives the three colours by name and hex, says where the colour blocks fall, gives the finish and the number style, lists the shape differences for that team, places the team logo, and lists the sponsors by spot from the sheet. The only text on the car is the team logo and those sponsors; no real names, flags or barcodes (the rule in `assets/mockups/README.md`).
 
-Since 6 Dec each team's entry has **three steps**: this livery, then the team logo, then the sponsors, with the files to attach for each (section 7a).
+Since 6 Dec each team's entry is **one prompt** that also adds the team logo and the sponsors, with four files to attach: the concept sheet and the team's logo, emblem and sponsor sheet (section 7a).
 
 What comes back is **reference only**, like the earlier art. It is not shipped, and an AI image may not be protected by copyright, so it cannot be our final livery art. The final art is code recipes or your redesign.
 
 ## 7a. Logos and sponsors for the kits (6 Dec, 01:24) [owner] [D]
 
-You asked for the logos and the sponsors to be made and attached to each team's prompt. They are made: **14 team logos and 227 invented sponsors**, with files to attach and two more prompts per team (`assets/livery-kits/`, `assets/mockups/livery-prompts.md`). They are drafts for the image AI to copy; the game keeps the recipes, not these pictures.
+You asked for the logos and the sponsors to be made and attached to each team's prompt. They are made: **14 team logos and 227 invented sponsors**, with files to attach, folded into **one prompt per team** (`assets/livery-kits/`, `assets/mockups/livery-prompts.md`). They are drafts for the image AI to copy; the game keeps the recipes, not these pictures.
 
 ### 7a.1 The team logos
 
@@ -453,16 +453,13 @@ Each logo is a **badge** filled with the team's base colour, an **emblem** in it
 
 ### 7a.3 How to use the kit
 
-Each team has a folder with `logo.png`, `emblem.png`, `sponsors.png` and its three prompts.
-1. **Livery.** Attach the concept car sheet and paste prompt 1. Keep the best image.
-2. **Logo.** Attach that image, `logo.png` and `emblem.png`, and paste prompt 2. It adds the emblem and the lockup in the places above and leaves the sponsor areas free.
-3. **Sponsors.** Attach the image from step 2 and `sponsors.png`, and paste prompt 3. It lists each sponsor by spot. Do the large and medium spots first and the small spots in a second pass if the AI struggles.
+Each team has **one prompt** (6 Dec, 02:22: "combined the 3 livery prompts into one"). Attach the concept car sheet and the team's `logo.png`, `emblem.png` and `sponsors.png` (in `assets/livery-kits/<TLA>/`), paste the prompt from `assets/mockups/livery-prompts.md` (or `prompt.txt` in the folder) and check the result against the sheet. The numbers on `sponsors.png` are for you and for the prompt; the prompt tells the AI not to draw them.
 
-Check each step against the sheet before the next. The numbers on `sponsors.png` are for you and for the prompt; the prompt tells the AI not to draw them.
+One prompt asks the AI to do three jobs at once, so it is more likely to drop a logo or drift on colour. If that happens, the same job is saved split into three in each folder: `1-livery.txt`, then `2-logo.txt` with the image it made, then `3-sponsors.txt` (large and medium spots first and the small spots in a second pass if needed).
 
 ### 7a.4 Honest limits
 
-- Image AIs often redraw or misspell logo text. Three small steps, a sheet to copy from and one tweak at a time make that less likely; they do not remove it.
+- Image AIs often redraw or misspell logo text. A sheet to copy from and one tweak at a time make that less likely; they do not remove it. One prompt with up to 23 sponsors is the hardest case for the AI, which is why the split version is kept as a fallback.
 - The 13 small spots are tiny from the aerial camera, so a second pass or leaving them to the decal board is fine.
 - The logos are first-draft geometry. A designer's logos replace them as a skin; the recipes stay.
 - The 227 sponsors are a hand-written draft pool. The real pool of about 400 comes from the world generator (doc 15). The names and logos still need a lawyer's read before release.
@@ -489,7 +486,7 @@ Check each step against the sheet before the next. The numbers on `sponsors.png`
 | Histories feel generic | They are the first thing a player reads | Short, with one hook each; the cast generator adds people and stories |
 | Colour limits too strict or too weak | Fewer or worse choices | The limits are inputs in the data file, not hard-coded |
 | An invented sponsor name or a logo looks like a real one | Trademark and confusion | A blocklist and similarity check now; a manual pass and the lawyer before release (doc 15 section 13) |
-| Image AIs redraw logos and misspell names | The sponsor step may come back wrong | Three small steps, a sheet to copy from, and one-logo-at-a-time tweaks |
+| Image AIs redraw logos and misspell names, and one big prompt drops logos | The sponsors may come back wrong | A sheet to copy from, one-logo-at-a-time tweaks, and the split three-step version kept as a fallback |
 | The small spots are too tiny to read from above | Wasted prompt effort | Do them in a second pass or leave them to the decal board |
 
 ## 10. Effect on the plan [D]
@@ -508,7 +505,7 @@ The data file and the check script are written and run. The remaining work is pa
 | 7 | **Bench identities:** four (investor rescue, road-car maker, lifestyle brand, returning heritage name) that inherit the bought team's car and change the paint only | Yes |
 | 8 | **Scope:** accept about +0.3 to +0.6 session | Yes |
 | 9 | **Team logos in code:** each team gets a badge, emblem and wordmark drawn from a recipe in its three colours (section 7a.1); your redesign replaces them later as a skin | Yes |
-| 10 | **Sponsor draft and kit:** 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and the three-step prompts with files to attach (section 7a). The real pool of about 400 is still made by the world generator (doc 15) | Yes |
+| 10 | **Sponsor draft and kit:** 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (section 7a). The real pool of about 400 is still made by the world generator (doc 15) | Yes |
 
 **Owner-side items:** your read of the names and colours; the images you get from the prompts (reference only); your later livery redesign; and who does the name and colour clearance before release.
 

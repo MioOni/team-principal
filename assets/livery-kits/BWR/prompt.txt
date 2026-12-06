@@ -1,0 +1,53 @@
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Brightwater Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: cyan (#43C6F0). Second colour: deep navy (#0D2B45). Accent colour: amber (#FF9F1C). The team logo may use the team's three colours, as shown on image (2).
+
+PAINT LAYOUT. Cyan from nose to tail; navy lower body and rear wing; amber on the front-wing tips and the number panel.
+
+FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
+
+NUMBERS. Dark navy digits inside a white roundel (the base colour is light), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Clean and conservative, mid rake.
+- Nose: Standard thumb nose.
+- Front wing: Four elements, flat plain endplates.
+- Sidepods: Plain with a small inlet; narrow cooling outlets that look bought in.
+- Bargeboards: Standard two-piece set.
+- Engine cover: Plain shark fin, no T-wing.
+- Rear wing: Plain endplates and a simple mount.
+- Details: Parts that clearly came from a partner: a slightly different fairing style at the front.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+TEAM LOGO. The logo is a cyan round badge with an amber sun and rays rising over two midnight-blue waves, with the word brightwater in medium-weight lowercase letters, midnight blue, with racing beneath it in light spaced lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The badge is filled with the car's main colour (#43C6F0). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
+
+SPONSOR LOGOS. Sheet (4) shows 12 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: a lightning bolt above the word "Alvento" in a clean geometric sans-serif with "SOLAR" in small spaced capitals beneath
+2. right sidepod: the word "Esperon" in a clean geometric sans-serif with "DEVICES" in small spaced capitals beneath, with a ring with a dot to its left
+3. engine cover: the word "orsino" in a clean geometric sans-serif, with a ring with an orbiting dot to its left
+
+Medium spots:
+4. nose top: the word "synthara" in a classical serif, with a house shape to its left
+5. front-wing endplate left: the word "STERLING" in a heavy condensed sans-serif inside a thin rounded rectangle outline with "CHARGE" in small spaced capitals beneath
+6. front-wing endplate right: the word "PENDRAY" in a heavy italic sans-serif inside a thin rounded rectangle outline with "INTERACTIVE" in small spaced capitals beneath
+7. rear-wing endplate left: the word "Brynex" in a classical serif
+8. rear-wing endplate right: the word "DANVERE" in a wide heavy sans-serif, with a ring with a dot to its left
+9. rear-wing top: the word "vellana" in a clean geometric sans-serif with a thick underline with "SODA" in small spaced capitals beneath
+10. airbox: the word "Olvera" in a clean geometric sans-serif with "MEDICAL" in small spaced capitals beneath, with a ring with an orbiting dot to its left
+
+Small spots:
+11. halo: the word "BRINDLE" in a wide heavy sans-serif with "GROUP" in small spaced capitals beneath, with a hexagon outline with a dot to its left
+12. shark fin left: the word "kalmera" in a clean geometric sans-serif, with a leaf outline with a stem to its left
+
+LEAVE PLAIN (no sponsor): shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

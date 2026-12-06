@@ -1,0 +1,62 @@
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Lyra Motorsport", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: warm stone beige (#C9BFA9). Second colour: graphite grey (#2B2F36). Accent colour: electric blue (#2A6BFF). The team logo may use the team's three colours, as shown on image (2).
+
+PAINT LAYOUT. Stone on nose top, engine cover and upper sidepods; graphite on lower sidepods, floor edge and wing endplates; one thin blue line along the sidepod shoulder and the wing edges.
+
+FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
+
+NUMBERS. Dark graphite digits inside a white roundel (the base colour is light), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
+
+SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
+- Stance: Long wheelbase, high rake, very low and smooth from nose to tail.
+- Nose: Slender tapered nose, no thumb bump, with a visible S-duct slot under the tip.
+- Front wing: Five elements with tall, curved endplates and a stack of small downwash slits.
+- Sidepods: Shallow wide inlets, extreme undercut and a very tight waist behind them.
+- Bargeboards: Tall three-piece flow conditioners, each vane curved at the top.
+- Engine cover: Very long and smooth; small low fin and a separate T-wing on its own pillar.
+- Rear wing: Low and raked, three elements, rounded endplates.
+- Details: Narrow tail, pushrod front suspension fairings, no louvres on the flanks.
+In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
+
+TEAM LOGO. The logo is a round sand-coloured badge holding a charcoal lyre (a U-shaped harp with three thin vertical blue strings) and a small blue four-point star above it, with the word LYRA in wide-spaced geometric capitals, charcoal, with MOTORSPORT beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
+- The badge is filled with the car's main colour (#C9BFA9). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
+
+SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+
+PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
+
+Large spots:
+1. left sidepod: the word "dorvino" in a wide heavy sans-serif with "CONNECT" in small spaced capitals beneath, with three signal arcs to its left
+2. right sidepod: the word "Lanternway" in a clean geometric sans-serif, with a ring with an orbiting dot to its left
+3. engine cover: a hexagon outline with a dot above the word "AMBROSE" in a classical serif with "TRUST" in small spaced capitals beneath
+
+Medium spots:
+4. nose top: the word "Quarrybank" in a wide heavy sans-serif with "GEAR" in small spaced capitals beneath
+5. front-wing endplate left: the word "calder" in a clean geometric sans-serif, with two stacked chevrons to its left
+6. front-wing endplate right: the word "Windermoor" in a clean geometric sans-serif with "AIRLINES" in small spaced capitals beneath, with an upward arrow to its left
+7. rear-wing endplate left: the word "kynetra" in a heavy italic sans-serif inside a thin rounded rectangle outline
+8. rear-wing endplate right: the word "GALDRIN" in a clean geometric sans-serif with a thick underline with "EXPRESS" in small spaced capitals beneath
+9. rear-wing top: the word "Nalvo" in a wide heavy sans-serif with "GAMES" in small spaced capitals beneath
+10. airbox: the word "jorsten" in a wide heavy sans-serif with "ELECTRONICS" in small spaced capitals beneath, with a ring with a dot to its left
+
+Small spots:
+11. halo: the word "Mandrell" in a slab serif inside a thin rounded rectangle outline
+12. shark fin left: the word "rinto" in a clean geometric sans-serif with a thick underline with "BAKERY" in small spaced capitals beneath
+13. shark fin right: the word "nitra" in a clean geometric sans-serif with "THERAPEUTICS" in small spaced capitals beneath, with a plus sign in a ring to its left
+14. rear-wing beam: three slanted stripes above the word "Garrick" in a heavy condensed sans-serif
+15. sidepod front left: the word "Helvira" in a wide heavy sans-serif with "GUARD" in small spaced capitals beneath
+16. sidepod front right: the word "Yotrel" in a wide heavy sans-serif with "DEVICES" in small spaced capitals beneath, with a four-point star to its left
+17. front-wing flap left: the word "Zolta" in a wide heavy sans-serif inside a thin rounded rectangle outline
+18. front-wing flap right: the word "vantro" in a clean geometric sans-serif with "LEISURE" in small spaced capitals beneath, with a small sun with rays to its left
+19. mirror left: the word "Xandrel" in a clean geometric sans-serif, with a mountain peak to its left
+20. mirror right: a lightning bolt above the word "Aldrava" in a clean geometric sans-serif with "ENERGY" in small spaced capitals beneath
+21. rear impact structure: the word "Lanvier" in a wide heavy sans-serif
+22. floor edge left: the word "Yarlen" in a wide heavy sans-serif, with a house shape to its left
+23. floor edge right: a ring with a dot above the word "PRESTWICK" in a wide heavy sans-serif
+
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
+
+OUTPUT. One image with all five views, framed like the sheet, no watermark.

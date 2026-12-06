@@ -1,50 +1,47 @@
 # Livery prompts
 
-Proposed 6 Dec 2026 (doc 21, round 9; logos and sponsors added the same day, section 7a). Each team has **three prompts, used one after the other**: (1) the livery, (2) the team logo, (3) the sponsors. Each comes with the files to attach, in `assets/livery-kits/<TLA>/`. They are written for an image AI that is given the concept car sheet first. **The output is reference only**: it is not shipped, and an AI image may not be protected by copyright. In the game a livery is a layout, three colours and a finish, drawn in code (doc 21 section 6.4). Your own redesign can replace a layout later as a skin.
+Proposed 6 Dec 2026 (doc 21, round 9; logos and sponsors added the same day, section 7a). Each team has **one prompt** that makes the livery, adds the team logo and adds the sponsors in a single go, with four files to attach: the concept car sheet and the team's `logo.png`, `emblem.png` and `sponsors.png` from `assets/livery-kits/<TLA>/`. They are written for an image AI that is given the concept car sheet first. **The output is reference only**: it is not shipped, and an AI image may not be protected by copyright. In the game a livery is a layout, three colours and a finish, drawn in code (doc 21 section 6.4). Your own redesign can replace a layout later as a skin.
 
 ## How to use
 
-1. **Livery.** Attach the concept car sheet (`assets/mockups/`, the car design sheet from prompt C in `prompts.md`) and paste prompt 1. Keep the best image.
-2. **Logo.** Attach that image plus the team's `logo.png` and `emblem.png`, and paste prompt 2.
-3. **Sponsors.** Attach the image from step 2 plus the team's `sponsors.png`, and paste prompt 3. If the AI struggles, ask for the large and medium spots first and the small spots in a second pass.
-4. Check each result against the checklist before the next step, then iterate with one tweak at a time from the list at the end. Image AIs drift: change one thing, keep the rest. Image AIs often misspell logo text, so compare the words with the sheet.
-5. Keep the images you like next to the prompts that made them. The only logos on a car are the ones in the kit; do not add real names, logos, flags or sponsors by hand. The rule in `README.md` stays.
-6. The same three prompts are saved as `1-livery.txt`, `2-logo.txt` and `3-sponsors.txt` in each team's kit folder.
+1. Attach four files: the concept car sheet (`assets/mockups/`, the car design sheet from prompt C in `prompts.md`) and the team's `logo.png`, `emblem.png` and `sponsors.png` (in `assets/livery-kits/<TLA>/`). Paste the team's prompt. It is complete on its own.
+2. Check the result against the checklist, then iterate with one tweak at a time from the list at the end. Image AIs drift: change one thing, keep the rest. Image AIs often misspell logo text, so compare the words with the sheet.
+3. **If one big prompt is too much for the AI** (logos dropped, words misspelt, colours drifting), the same job split in three is in each team's folder: `1-livery.txt`, then `2-logo.txt` with the image it made, then `3-sponsors.txt`. If the small spots are the problem, ask for the large and medium spots first and the small spots in a second pass.
+4. Keep the images you like next to the prompt that made them. The only logos on a car are the ones in the kit; do not add real names, logos, flags or sponsors by hand. The rule in `README.md` stays.
+5. The prompt for each team is also saved as `prompt.txt` in its kit folder.
 
 ## What the prompts copy from real livery practice (doc 21 section 2)
 
 - Real liveries are a brand: a dominant main colour with a second and an accent, repeated on both cars. So each prompt gives three colours and a clear split of where each goes.
 - Matte, satin and gloss are stated, because matte reads more vividly on camera [S, Williams F1].
-- Sponsor space is left clean in step 1 and filled in step 3 from a sheet, one logo per named spot (doc 15 section 5.2, the 23 spots). The team's own emblem sits on the nose and the front wing, outside the 23 [D].
+- Sponsors come from a sheet, one logo per named spot (doc 15 section 5.2, the 23 spots). The team's own emblem sits on the nose and the front wing, outside the 23 [D].
 - Sponsor logos are drawn in one colour, so the car keeps to its three colours.
 - Real cars differ in nose, front-wing endplates, sidepod inlets and undercut, bargeboards, fin and T-wing, and rear-wing endplates [S, 2017 tech analyses]. Each prompt lists these for its team.
 
 ## Checklist for each result
 
-- Exactly three colours plus carbon black and white (white only for numbers and roundels).
+- Exactly three colours plus carbon black and white (white only for numbers, roundels and, on dark cars, the sponsor logos).
 - The five views are in the same positions as the sheet.
 - The shape differences show in the top and side views.
-- No readable text, logos, flags or brand names; no real team's scheme. (Step 1 only. After steps 2 and 3 the only text is the team's logo and the sponsors from the sheet, spelt exactly as on the sheet.)
+- The only text and logos are the numbers, the team's logo and the sponsors from the sheet, spelt exactly as on the sheet. No flags, no barcodes, no real team's scheme.
 - The base colour is easy to name from a thumbnail (it must work as a 16-pixel chip).
 
 ## Prompts: the ten set teams
 
 ### T1 Lyra Motorsport (LYR)
 
-Files to attach: `assets/livery-kits/LYR/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/LYR/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Lyra Motorsport". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Lyra Motorsport", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: warm stone beige (#C9BFA9). Second colour: graphite grey (#2B2F36). Accent colour: electric blue (#2A6BFF).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: warm stone beige (#C9BFA9). Second colour: graphite grey (#2B2F36). Accent colour: electric blue (#2A6BFF). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Stone on nose top, engine cover and upper sidepods; graphite on lower sidepods, floor edge and wing endplates; one thin blue line along the sidepod shoulder and the wing edges.
 
 FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
 
-NUMBERS. Dark graphite digits inside a white roundel (the base colour is light), on the nose and the engine cover. No other text.
+NUMBERS. Dark graphite digits inside a white roundel (the base colour is light), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Long wheelbase, high rake, very low and smooth from nose to tail.
@@ -57,36 +54,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: Narrow tail, pushrod front suspension fairings, no louvres on the flanks.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Lyra Motorsport" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a round sand-coloured badge holding a charcoal lyre (a U-shaped harp with three thin vertical blue strings) and a small blue four-point star above it, with the word LYRA in wide-spaced geometric capitals, charcoal, with MOTORSPORT beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#C9BFA9). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Lyra Motorsport" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -119,9 +92,9 @@ Small spots:
 22. floor edge left: the word "Yarlen" in a wide heavy sans-serif, with a house shape to its left
 23. floor edge right: a ring with a dot above the word "PRESTWICK" in a wide heavy sans-serif
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (23), logos in near-black on the base colour:
@@ -154,20 +127,18 @@ Sponsors on this car (23), logos in near-black on the base colour:
 
 ### T2 Vessanti Corse (VES)
 
-Files to attach: `assets/livery-kits/VES/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/VES/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Vessanti Corse". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Vessanti Corse", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: deep claret red (#7C1A33). Second colour: cream (#E8D9B0). Accent colour: antique gold (#D4A63A).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: deep claret red (#7C1A33). Second colour: cream (#E8D9B0). Accent colour: antique gold (#D4A63A). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Claret on nose, engine cover and sidepods; one cream stripe at a slant across each sidepod; gold pinstripe outlines and number roundels.
 
 FINISH. High-gloss clear coat with sharp reflections and bright highlights.
 
-NUMBERS. White digits on a dark claret panel, on the nose and the engine cover. No other text.
+NUMBERS. White digits on a dark claret panel, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Broad and muscular, mid rake, a slightly short wheelbase.
@@ -180,36 +151,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: Cooling outlet slots behind the rear wheels.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Vessanti Corse" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a heater-shaped claret shield with a gold band across the top (three small claret dots on it) and a large cream letter V, with the word VESSANTI in classical serif capitals, claret, with CORSE beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#7C1A33). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Vessanti Corse" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -242,9 +189,9 @@ Small spots:
 22. floor edge left: the word "INGLEMERE" in a classical serif with a thick underline with "TRUST" in small spaced capitals beneath
 23. floor edge right: the word "Upton" in a clean geometric sans-serif, with a small sun with rays to its left
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (23), logos in white on the base colour:
@@ -277,20 +224,18 @@ Sponsors on this car (23), logos in white on the base colour:
 
 ### T3 Halvane Racing (HAL)
 
-Files to attach: `assets/livery-kits/HAL/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/HAL/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Halvane Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Halvane Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: deep violet (#3B1E8C). Second colour: hot pink (#FF3D81). Accent colour: bright aqua (#12E0D0).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: deep violet (#3B1E8C). Second colour: hot pink (#FF3D81). Accent colour: bright aqua (#12E0D0). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Violet body; hot-pink angular wedges on the sidepod front and the rear-wing lower plate; one thin aqua line on the wing edges.
 
 FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
 
-NUMBERS. White digits, on the nose and the engine cover. No other text.
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Pointy and aggressive, high rake, sharp edges.
@@ -303,36 +248,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: Pullrod rear suspension fairings visible over the gearbox.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Halvane Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a deep-violet hexagon (point up) holding a pink letter H made of two vertical bars joined by a turquoise diagonal bar, with the word HALVANE in heavy wide sans-serif capitals, deep violet, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#3B1E8C). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Halvane Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 22 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 22 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -366,9 +287,9 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (22), logos in white on the base colour:
@@ -400,20 +321,18 @@ Sponsors on this car (22), logos in white on the base colour:
 
 ### T4 Wren Racing (WRN)
 
-Files to attach: `assets/livery-kits/WRN/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/WRN/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Wren Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Wren Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: deep teal (#0B7C79). Second colour: off-white (#F4F1E8). Accent colour: coral (#FF6B6B).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: deep teal (#0B7C79). Second colour: off-white (#F4F1E8). Accent colour: coral (#FF6B6B). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Teal body; a swoosh-shaped off-white block across the sidepod; coral on the nose tip and the front-wing flap edges.
 
 FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
 
-NUMBERS. White digits, on the nose and the engine cover. No other text.
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Compact and tidy, short wheelbase, mild rake.
@@ -426,36 +345,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: No S-duct; a visible bump behind the front axle.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Wren Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a teal arch-shaped badge holding a cream perched wren (round body, cocked tail, short beak) with a coral wing line, coral legs and a coral perch, with the word wren in heavy rounded lowercase letters, teal, with racing beneath it in light spaced lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#0B7C79). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Wren Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 17 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 17 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -484,9 +379,9 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (17), logos in white on the base colour:
@@ -513,20 +408,18 @@ Sponsors on this car (17), logos in white on the base colour:
 
 ### T5 Penhallow Racing (PEN)
 
-Files to attach: `assets/livery-kits/PEN/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/PEN/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Penhallow Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Penhallow Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: azure blue (#2F8FE5). Second colour: white (#F3F5F8). Accent colour: navy blue (#0A2A66).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: azure blue (#2F8FE5). Second colour: white (#F3F5F8). Accent colour: navy blue (#0A2A66). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Azure upper body; white lower body and the fin; navy bands on the rear wing, the bargeboards and one low sidepod stripe.
 
 FINISH. High-gloss clear coat with sharp reflections and bright highlights.
 
-NUMBERS. White digits, on the nose and the engine cover. No other text.
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Classic and upright, short engine cover, long tail.
@@ -539,36 +432,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: Mirrors on tall stalks above the bargeboards.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Penhallow Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is an azure round badge with a white ring, a white lighthouse with navy bands and two pale light beams, and navy waves along the bottom, with the word PENHALLOW in navy slab-serif capitals, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#2F8FE5). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Penhallow Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 22 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 22 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -602,9 +471,9 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (22), logos in near-black on the base colour:
@@ -636,20 +505,18 @@ Sponsors on this car (22), logos in near-black on the base colour:
 
 ### T6 Tessaro Works (TES)
 
-Files to attach: `assets/livery-kits/TES/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/TES/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Tessaro Works". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Tessaro Works", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: bright yellow (#FFC800). Second colour: midnight blue (#1D2B53). Accent colour: silver-grey (#AEB8C7).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: bright yellow (#FFC800). Second colour: midnight blue (#1D2B53). Accent colour: silver-grey (#AEB8C7). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Yellow upper body; midnight blue lower body and rear wing; one thin silver line along the shoulder.
 
 FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
 
-NUMBERS. Dark midnight-blue digits inside a white roundel (the base colour is light), on the nose and the engine cover. No other text.
+NUMBERS. Dark midnight-blue digits inside a white roundel (the base colour is light), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Sculpted, mid rake, wide track.
@@ -662,36 +529,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: Wheel-arch winglets above the front tyres.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Tessaro Works" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a rounded yellow square holding a slanted navy letter T with a thin silver bar under its top bar, with the word TESSARO in heavy italic capitals, navy, with WORKS beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#FFC800). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Tessaro Works" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -719,9 +562,9 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (16), logos in near-black on the base colour:
@@ -747,20 +590,18 @@ Sponsors on this car (16), logos in near-black on the base colour:
 
 ### T7 Ravenscar Racing (RAV)
 
-Files to attach: `assets/livery-kits/RAV/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/RAV/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Ravenscar Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Ravenscar Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: bright orange (#FF5F1F). Second colour: petrol blue (#0F4C5C). Accent colour: cream (#FFE9C7).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: bright orange (#FF5F1F). Second colour: petrol blue (#0F4C5C). Accent colour: cream (#FFE9C7). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Orange upper body; petrol blue lower body, split by one long sweeping curve behind the cockpit; one cream pinstripe along the curve.
 
 FINISH. High-gloss clear coat with sharp reflections and bright highlights.
 
-NUMBERS. White digits, on the nose and the engine cover. No other text.
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Wide and flat, very narrow tail, tall coke-bottle.
@@ -773,36 +614,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: No visible S-duct; air exits behind the front wheels.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Ravenscar Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is an orange pointed shield holding a petrol-blue raven head in profile, made of flat angular facets, with a hooked beak and a small cream eye, with the word RAVENSCAR in tall condensed bold capitals, petrol blue, with RACING beneath it in small spaced condensed capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#FF5F1F). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Ravenscar Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 23 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -835,9 +652,9 @@ Small spots:
 22. floor edge left: the word "Ismere" in a clean geometric sans-serif, with a ring with an orbiting dot to its left
 23. floor edge right: a mountain peak above the word "Corvane" in a clean geometric sans-serif
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (23), logos in near-black on the base colour:
@@ -870,20 +687,18 @@ Sponsors on this car (23), logos in near-black on the base colour:
 
 ### T8 Pallas Racing (PAL)
 
-Files to attach: `assets/livery-kits/PAL/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/PAL/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Pallas Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Pallas Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: white (#F3F5F8). Second colour: light violet (#8E74E6). Accent colour: deep violet (#3B1E8C).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: white (#F3F5F8). Second colour: light violet (#8E74E6). Accent colour: deep violet (#3B1E8C). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. White body; a light-violet diagonal wedge on the sidepods and nose tip; dark violet on the wing endplates, a family link to Halvane.
 
 FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
 
-NUMBERS. Deep-violet digits (the base colour is white), on the nose and the engine cover. No other text.
+NUMBERS. Deep-violet digits (the base colour is white), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Borrowed and busy: a year-old, cheaper copy of a bigger team's concept, mid rake.
@@ -896,36 +711,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: A visible seam where last year's floor meets this year's body.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Pallas Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a white round badge with a deep-violet outline, holding a violet owl face: two big lilac eyes with violet rings, an angled brow bar, two ear tufts, a small beak and two chevrons on the chest, with the word PALLAS in light, wide-spaced capitals, deep violet, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#F3F5F8). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Pallas Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 13 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 13 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -950,9 +741,9 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (13), logos in near-black on the base colour:
@@ -975,20 +766,18 @@ Sponsors on this car (13), logos in near-black on the base colour:
 
 ### T9 Brightwater Racing (BWR)
 
-Files to attach: `assets/livery-kits/BWR/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/BWR/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Brightwater Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Brightwater Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: cyan (#43C6F0). Second colour: deep navy (#0D2B45). Accent colour: amber (#FF9F1C).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: cyan (#43C6F0). Second colour: deep navy (#0D2B45). Accent colour: amber (#FF9F1C). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Cyan from nose to tail; navy lower body and rear wing; amber on the front-wing tips and the number panel.
 
 FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
 
-NUMBERS. Dark navy digits inside a white roundel (the base colour is light), on the nose and the engine cover. No other text.
+NUMBERS. Dark navy digits inside a white roundel (the base colour is light), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Clean and conservative, mid rake.
@@ -1001,36 +790,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: Parts that clearly came from a partner: a slightly different fairing style at the front.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Brightwater Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a cyan round badge with an amber sun and rays rising over two midnight-blue waves, with the word brightwater in medium-weight lowercase letters, midnight blue, with racing beneath it in light spaced lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#43C6F0). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Brightwater Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 12 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 12 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -1054,9 +819,9 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (12), logos in near-black on the base colour:
@@ -1078,20 +843,18 @@ Sponsors on this car (12), logos in near-black on the base colour:
 
 ### T10 Dunmere Racing (DUN)
 
-Files to attach: `assets/livery-kits/DUN/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/DUN/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Dunmere Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Dunmere Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: chocolate brown (#8A5A2B). Second colour: sand (#E8DCC8). Accent colour: azure blue (#1E88C8).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: chocolate brown (#8A5A2B). Second colour: sand (#E8DCC8). Accent colour: azure blue (#1E88C8). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Brown upper body; sand lower body and rear wing; one thin double azure stripe, an old-fashioned touch.
 
 FINISH. High-gloss clear coat with sharp reflections and bright highlights.
 
-NUMBERS. White digits, on the nose and the engine cover. No other text.
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Change the bodywork so this car is easy to tell apart from other cars, and keep it clearly the same kind of car:
 - Stance: Old-fashioned and narrow, low rake.
@@ -1104,36 +867,12 @@ SHAPE. Change the bodywork so this car is easy to tell apart from other cars, an
 - Details: Long, flat, empty panels that suit sponsor decals.
 In the top view the nose shape, the front-wing endplates, the sidepod waist, the fin and T-wing, and the rear-wing endplates must be clearly visible.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Dunmere Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a bronze egg-shaped oval holding three bone-coloured hills above an azure lake with two reflection lines, with the word DUNMERE in bold serif capitals, bronze, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#8A5A2B). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Dunmere Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 16 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -1161,9 +900,9 @@ Small spots:
 
 LEAVE PLAIN (no sponsor): front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (16), logos in white on the base colour:
@@ -1193,53 +932,27 @@ A bench identity takes over a bought-out team's car, so these change the paint, 
 
 ### B1 Aldermoor Racing (ALD)
 
-Files to attach: `assets/livery-kits/ALD/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/ALD/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Aldermoor Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Aldermoor Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: purple (#7A3DB8). Second colour: pale lilac (#E9E2F2). Accent colour: amber (#FFB84D).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: purple (#7A3DB8). Second colour: pale lilac (#E9E2F2). Accent colour: amber (#FFB84D). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Purple body; pale lilac lower body; amber on the front-wing tips and number roundels.
 
 FINISH. Soft satin paint with a gentle sheen and soft highlights, not mirror-like.
 
-NUMBERS. White digits, on the nose and the engine cover. No other text.
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Do not change the car's shape. Only the paint changes.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Aldermoor Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a purple octagon holding a pale-lilac alder leaf with an apricot midrib and apricot veins, with the word ALDERMOOR in bold serif capitals, purple, with RACING beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#7A3DB8). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Aldermoor Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -1259,9 +972,9 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (10), logos in white on the base colour:
@@ -1281,53 +994,27 @@ Sponsors on this car (10), logos in white on the base colour:
 
 ### B2 Auvel Automotive (AUV)
 
-Files to attach: `assets/livery-kits/AUV/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/AUV/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Auvel Automotive". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Auvel Automotive", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: pale lime green (#BEF5A3). Second colour: deep pine green (#14342B). Accent colour: electric blue (#3A6BFF).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers and number roundels. Main colour: pale lime green (#BEF5A3). Second colour: deep pine green (#14342B). Accent colour: electric blue (#3A6BFF). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Pale lime body; deep pine green lower body; electric blue on the sidepod shoulder and the rear-wing endplates.
 
 FINISH. Flat matte paint with no reflections, so the colours look even and saturated.
 
-NUMBERS. Dark pine-green digits (the base colour is light), on the nose and the engine cover. No other text.
+NUMBERS. Dark pine-green digits (the base colour is light), kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Do not change the car's shape. Only the paint changes.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Auvel Automotive" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a pale-green round badge with a bottle-green ring, a bottle-green letter A and a blue crossbar, with the word AUVEL in semi-bold wide-spaced capitals, bottle green, with AUTOMOTIVE beneath it in small light spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#BEF5A3). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Auvel Automotive" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, near-black (#14171C), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -1347,9 +1034,9 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (10), logos in near-black on the base colour:
@@ -1369,53 +1056,27 @@ Sponsors on this car (10), logos in near-black on the base colour:
 
 ### B3 Marisol Racing (MAR)
 
-Files to attach: `assets/livery-kits/MAR/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/MAR/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Marisol Racing". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Marisol Racing", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: raspberry (#C20061). Second colour: peach (#FFE4D1). Accent colour: royal blue (#2457C5).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: raspberry (#C20061). Second colour: peach (#FFE4D1). Accent colour: royal blue (#2457C5). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Raspberry body; peach lower body and wing endplates; deep blue on the number panel and the nose tip.
 
 FINISH. High-gloss clear coat with sharp reflections and bright highlights.
 
-NUMBERS. White digits, on the nose and the engine cover. No other text.
+NUMBERS. White digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Do not change the car's shape. Only the paint changes.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Marisol Racing" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a magenta round badge with a blush half-sun and rays over cobalt-blue waves, with the word marisol in bold lowercase letters, cobalt blue, with racing beneath it in bold lowercase. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#C20061). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Marisol Racing" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -1435,9 +1096,9 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (10), logos in white on the base colour:
@@ -1457,53 +1118,27 @@ Sponsors on this car (10), logos in white on the base colour:
 
 ### B4 Tolland Grand Prix (TOL)
 
-Files to attach: `assets/livery-kits/TOL/logo.png`, `emblem.png`, `sponsors.png`.
-
-**Prompt 1: livery** (attach the concept car sheet)
+Attach: the concept car sheet, `assets/livery-kits/TOL/logo.png`, `emblem.png` and `sponsors.png`.
 
 ```
-Take the attached concept car sheet and redraw it as the livery for a fictional racing team called "Tolland Grand Prix". Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
+Attached: (1) the concept car sheet, (2) the team logo, (3) the team emblem alone, (4) a sponsor sheet. Redraw the concept car sheet as the livery for a fictional racing team called "Tolland Grand Prix", carrying the team's logo and its sponsors' logos. Keep the sheet's layout exactly: side view, top view, front view, rear view and a three-quarter view, on the same plain light-grey background, in the same clean technical-illustration style and lighting. Keep the same era of open-wheel racing car (wide tyres, halo, shark fin).
 
-COLOURS. Use exactly three colours plus carbon black and white (white only for numbers and number roundels), and nothing else. Main colour: aubergine (#451736). Second colour: antique gold (#D9A441). Accent colour: ivory (#E8E1D3).
+COLOURS. Use exactly three colours plus carbon black and white, and nothing else. White is used only for numbers, number roundels and the sponsor logos (see SPONSOR LOGOS). Main colour: aubergine (#451736). Second colour: antique gold (#D9A441). Accent colour: ivory (#E8E1D3). The team logo may use the team's three colours, as shown on image (2).
 
 PAINT LAYOUT. Aubergine body; gold nose and sidepod band; ivory number roundels and a thin ivory line on the wing endplates.
 
 FINISH. High-gloss clear coat with sharp reflections and bright highlights.
 
-NUMBERS. Ivory digits, on the nose and the engine cover. No other text.
+NUMBERS. Ivory digits, kept small, on the front of the nose cone and just behind the cockpit on the engine cover, so the sponsor spots stay clear. No other text apart from the logos below.
 
 SHAPE. Do not change the car's shape. Only the paint changes.
 
-SPONSOR SPACE. Keep the large flat areas of the nose top, the sidepods, the engine cover and the rear-wing endplates simple so decals can be added later. No text, no logos, no brand names, no flags, no barcodes, and no copy of any real team's colour scheme.
-
-OUTPUT. One image with all five views, framed like the sheet, no watermark.
-```
-
-**Prompt 2: team logo** (attach the image from prompt 1, `logo.png` and `emblem.png`)
-
-```
-Attached: (1) the livery image of the "Tolland Grand Prix" car, (2) the team logo, (3) the team emblem alone. Keep image (1) exactly as it is: the same five views, the same car shape, the same colours, the same finish, the same numbers and the same background. Add only the team's logo to it.
-
 TEAM LOGO. The logo is a plum-coloured shield with a gold laurel wreath around an off-white serif letter T, with the word TOLLAND in serif capitals, plum, with GRAND PRIX beneath it in small spaced capitals. Copy attached images (2) and (3) exactly: the same shapes, the same colours, the same letters and the same spelling. Do not redraw them in another style and do not add anything to them.
-
-WHERE IT GOES.
-- The emblem alone (image 3) on both sides of the nose cone and on the centre section of the front wing.
-- The full logo (image 2) on both cockpit side panels, under the mirror, small and horizontal.
+- The emblem alone (image 3) goes on both sides of the nose cone and on the centre section of the front wing.
+- The full logo (image 2) goes on both cockpit side panels, under the mirror, small and horizontal.
 - The badge is filled with the car's main colour (#451736). Where the paint under it is also the main colour, only the emblem shows. That is intended: do not add an outline or a different background behind it.
 
-KEEP FREE. Put nothing on the nose top, the sidepods, the engine cover, the airbox or the rear-wing endplates. They are for sponsors in the next step.
-
-RULES. No other text, logos, sponsors, flags or barcodes. Do not change anything else.
-
-OUTPUT. One image with all five views, framed like image (1), no watermark.
-```
-
-**Prompt 3: sponsors** (attach the image from prompt 2 and `sponsors.png`)
-
-```
-Attached: (1) the "Tolland Grand Prix" car with its team logo, (2) a sponsor sheet. Keep image (1) exactly as it is: the same five views, the same car shape, the same paint, the same numbers and the same team logo. Add only the sponsor logos.
-
-SPONSOR LOGOS. The sheet shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
+SPONSOR LOGOS. Sheet (4) shows 10 sponsor logos on a chip in the car's main colour. The small number in the corner of each chip is a reference for you: do not draw the numbers. Every sponsor logo is drawn in one colour only, white (#FFFFFF), with no outline, no shadow, no gradient and no second colour. Copy each logo exactly: the same word, the same spelling, the same letters and the same symbol.
 
 PLACEMENT. One logo per spot and no logo twice. "Left" and "right" mean the car's own left and right, as the driver sits. Draw each logo flat on its spot, following the bodywork. Sizes stay in proportion: medium logos about half the width of a large one, small logos about a third of a large one.
 
@@ -1523,9 +1158,9 @@ Medium spots:
 
 LEAVE PLAIN (no sponsor): halo, shark fin left, shark fin right, rear-wing beam, sidepod front left, sidepod front right, front-wing flap left, front-wing flap right, mirror left, mirror right, rear impact structure, floor edge left, floor edge right.
 
-RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. No other text, logos, flags or barcodes, and no extra title sponsor. Do not change the paint, the shape or the team logo.
+RULES. If space runs out, leave the last small logos out rather than shrinking the earlier ones. The only text and logos on the car are the numbers, the team logo and the sponsors listed above. No other text, no flags, no barcodes, no extra title sponsor, and no copy of any real team's colour scheme.
 
-OUTPUT. One image with all five views, framed like image (1), no watermark.
+OUTPUT. One image with all five views, framed like the sheet, no watermark.
 ```
 
 Sponsors on this car (10), logos in white on the base colour:
