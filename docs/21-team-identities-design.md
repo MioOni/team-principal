@@ -1,6 +1,6 @@
 # 21 Team identities: names, colours, histories and car shapes
 
-Status: draft v1, 6 Dec 2026, written after the owner's request at 23:58 on 5 Dec. Design round 9. **Batch 15 is open (section 11).** Nothing here is built and nothing will be until the freeze and "go" (and the slice 1b prototype in doc 19 comes first). It gives the ten set teams and the four bench identities a name, a three-colour scheme, a history and a car silhouette, and it writes the livery prompts you asked for in `assets/mockups/livery-prompts.md`.
+Status: draft v1, 6 Dec 2026, written after the owner's request at 23:58 on 5 Dec. Design round 9. **Batch 15 was answered on 7 Dec at 02:04: yes to all ten items, with three changes (item 6 the livery path, item 7 bench identities, item 9 logos; section 11).** Nothing here is built and nothing will be until the freeze and "go" (and the slice 1b prototype in doc 19 comes first). It gives the ten set teams and the four bench identities a name, a three-colour scheme, a history and a car silhouette, and it writes the livery prompts you asked for in `assets/mockups/livery-prompts.md`.
 
 | Tag | Meaning |
 |---|---|
@@ -324,7 +324,7 @@ A sports-car racer built the team thirty-three seasons before the start. It has 
 
 An investor group that buys a team near the end of its money, pays the creditors and renames it. It keeps the staff, trims the budget and expects a return within three seasons.
 
-**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint only.
+**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint and the name. **It also keeps the staff and the team's facilities** [owner, 7 Dec]: a bench identity is a rebrand and not a clean sweep, so the new owner's plan plays out through the existing people. The new owner **may** replace the senior roles from the technical director up to the board (my reading of "maybe the TD up to the board"; doc 13 section 7.2).
 
 ### 5.12 B2 Auvel Automotive (AUV): Road-car manufacturer entering the sport
 
@@ -334,7 +334,7 @@ An investor group that buys a team near the end of its money, pays the creditors
 
 A road-car company that wants the sport's attention for a new model line and will pay for it, for a while. It buys a team to learn, not to sell tickets.
 
-**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint only.
+**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint and the name. **It also keeps the staff (perhaps the technical director, up to the board) and the team's facilities** [owner, 7 Dec]: a bench identity is a rebrand and not a clean sweep, so the new owner's plan plays out through the existing people (doc 13 section 3.1).
 
 ### 5.13 B3 Marisol Racing (MAR): Lifestyle-brand buyer
 
@@ -344,7 +344,7 @@ A road-car company that wants the sport's attention for a new model line and wil
 
 A brand that sells clothes and sunglasses buys a team for the pictures. Its owners want the car on posters and the drivers at parties; the race results come second until they do not.
 
-**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint only.
+**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint and the name. **It also keeps the staff (perhaps the technical director, up to the board) and the team's facilities** [owner, 7 Dec]: a bench identity is a rebrand and not a clean sweep, so the new owner's plan plays out through the existing people (doc 13 section 3.1).
 
 ### 5.14 B4 Tolland Grand Prix (TOL): Heritage name returning
 
@@ -356,7 +356,7 @@ A famous name from the previous generation that folded thirty-one seasons ago. A
 
 **Milestones:** 1969: Founded by a racing-car designer. 1980: Three constructors' titles in six seasons. 1986: Folds after losing its main sponsor.
 
-**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint only.
+**Car shape:** inherits the shape of the car of the team it takes over, and changes the paint and the name. **It also keeps the staff (perhaps the technical director, up to the board) and the team's facilities** [owner, 7 Dec]: a bench identity is a rebrand and not a clean sweep, so the new owner's plan plays out through the existing people (doc 13 section 3.1).
 
 ## 6. How the identities reach the game [D]
 
@@ -384,7 +384,7 @@ The 3D car (doc 03) is a low-poly body made of swappable parts. Each identity pi
 Era 2 replaces the sidepod, floor and wing parts with the era 2 kit; each team's `era2Concept` says which sidepod idea it follows (zero-pod, in-wash ramp, downwash, split intake and so on). Bench identities keep the shape of the entry they take over.
 
 ### 6.4 Liveries as recipes
-A livery in the game is **a layout id, three colours and a finish**. The ten set teams use ten layouts, each a small generator: a main body fill, a lower-body fill, one or two stripe or wedge shapes, a number roundel, and keep-out areas for the 23 decal spots (doc 15). The owner's redesigned art, when it comes, replaces a layout as a skin (doc 18 section 8.6); the prompts in section 7 are the briefing for it.
+A livery in the game is **a layout id, three colours and a finish**. The ten set teams use ten layouts, each a small generator: a main body fill, a lower-body fill, one or two stripe or wedge shapes, a number roundel, and keep-out areas for the 23 decal spots (doc 15). **Updated 7 Dec [owner]:** the owner's uploaded liveries are the **liveries for that season**; players then change the livery in Customise, with presets, an extensive layer editor and import onto the 3D car. The full design is `25-livery-system-design.md`; a livery there is a recipe (this section's triple plus zone paint and layers) baked to one atlas, and the owner's art is one source of that atlas.
 
 ## 7. The livery prompts
 
@@ -470,7 +470,7 @@ One prompt asks the AI to do three jobs at once, so it is more likely to drop a 
 2. **Colours:** every pair of bases is above the limit under all four vision types; every chip is legible at 16 pixels on the tower background.
 3. **Layouts:** each layout draws on all five car views and leaves the 23 decal spots clear.
 4. **Kit:** each identity's parts exist for era 1 and era 2, and no two teams share the same nose, front wing and sidepod combination.
-5. **Bench:** a bench identity applied to a bought-out entry keeps that car's shape.
+5. **Bench:** a bench identity applied to a bought-out entry keeps that car's shape, **its staff and its facilities**; only the paint and the name change.
 6. **Rename:** a renamed team keeps its colours, history and shape unless the player changes them.
 7. **Sponsor roster:** `scripts/check-sponsors.ts` runs in `scripts/check.sh`: unique names, valid categories and countries, no banned word (tobacco, betting, alcohol), no name close to the real-brand list, 3 large and 7 medium deals per car, small deals by the reach rule, one sponsor per segment per car, one-colour logos at least 4.5 to 1 against the car's base colour, and the kit files present.
 8. **Logos at size:** every team logo and emblem stays legible at 64 pixels on a light and a dark ground (a look test, by eye, before the freeze).
@@ -492,22 +492,22 @@ One prompt asks the AI to do three jobs at once, so it is more likely to drop a 
 ## 10. Effect on the plan [D]
 The data file and the check script are written and run. The remaining work is part of slices already counted: the livery layout recipes (about +0.3 session on top of doc 15's livery build), the parts kit variants for the ten silhouettes (inside doc 20's car and campus work), and the names and colours in the cast file (inside doc 13's cast generator). The logo and sponsor recipes in section 7a sit inside doc 15's logo and decal work (section 5.1), which is already counted. **Net about +0.3 to +0.6 session**, so the total is about 79.3 to 102.6 (still a placeholder, rechecked with the prototype's measured build rate before the freeze).
 
-## 11. Decisions (batch 15, open)
+## 11. Decisions (batch 15, answered 7 Dec 02:04)
 
-| # | Decision | Recommended |
-|---|---|---|
-| 1 | **Names and codes:** the ten set names and four bench names in section 4, as working names, with a full clearance before release; players can rename in the Customise screen | Yes |
-| 2 | **Colours:** three per team (base, second, accent) with the tower chip rule and the limits in section 3 (closest pair 13.3 among the set teams, 11.7 among all fourteen) | Yes |
-| 3 | **Real-colour closeness:** accept the five warnings for now and settle them at the pre-release check; Pallas (white) is the first change if needed | Yes |
-| 4 | **Histories:** short invented histories with milestones stored as seasons before the start; no named people (the cast generator makes them). **Year display:** show calendar years computed from a start year that defaults to 2017 [placeholder] | Yes |
-| 5 | **Car shapes:** each identity has a signature built from a parts kit chosen to read from the aerial camera, with an era 2 sidepod idea | Yes |
-| 6 | **Livery prompts:** you feed the concept sheet and a prompt, and the output is reference only; in the game a livery is a layout, three colours and a finish, and your redesign replaces a layout later as a skin | Yes |
-| 7 | **Bench identities:** four (investor rescue, road-car maker, lifestyle brand, returning heritage name) that inherit the bought team's car and change the paint only | Yes |
-| 8 | **Scope:** accept about +0.3 to +0.6 session | Yes |
-| 9 | **Team logos in code:** each team gets a badge, emblem and wordmark drawn from a recipe in its three colours (section 7a.1); your redesign replaces them later as a skin | Yes |
-| 10 | **Sponsor draft and kit:** 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (section 7a). The real pool of about 400 is still made by the world generator (doc 15) | Yes |
+| # | Decision | Recommended | Answer |
+|---|---|---|---|
+| 1 | **Names and codes:** the ten set names and four bench names in section 4, as working names, with a full clearance before release; players can rename in the Customise screen | Yes | **Yes** |
+| 2 | **Colours:** three per team (base, second, accent) with the tower chip rule and the limits in section 3 (closest pair 13.3 among the set teams, 11.7 among all fourteen) | Yes | **Yes** |
+| 3 | **Real-colour closeness:** accept the five warnings for now and settle them at the pre-release check; Pallas (white) is the first change if needed | Yes | **Yes** |
+| 4 | **Histories:** short invented histories with milestones stored as seasons before the start; no named people (the cast generator makes them). **Year display:** show calendar years computed from a start year that defaults to 2017 [placeholder] | Yes | **Yes** |
+| 5 | **Car shapes:** each identity has a signature built from a parts kit chosen to read from the aerial camera, with an era 2 sidepod idea | Yes | **Yes** |
+| 6 | **Livery prompts:** you feed the concept sheet and a prompt, and the output is reference only; in the game a livery is a layout, three colours and a finish, and your redesign replaces a layout later as a skin | Yes | **Yes, changed:** the uploaded liveries are the season liveries; players customise through Customise, with presets, a layer editor and import onto the 3D car (doc 25) |
+| 7 | **Bench identities:** four (investor rescue, road-car maker, lifestyle brand, returning heritage name) that inherit the bought team's car and change the paint only | Yes | **Yes, changed:** bench identities change the paint and the name but **keep the staff and the facilities**; the new owner may replace the senior roles from the technical director up to the board (my reading of "maybe the TD up to the board") |
+| 8 | **Scope:** accept about +0.3 to +0.6 session | Yes | **Yes** |
+| 9 | **Team logos in code:** each team gets a badge, emblem and wordmark drawn from a recipe in its three colours (section 7a.1); your redesign replaces them later as a skin | Yes | **Yes:** keep the designed team logos |
+| 10 | **Sponsor draft and kit:** 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (section 7a). The real pool of about 400 is still made by the world generator (doc 15) | Yes | **Yes** |
 
-**Owner-side items:** your read of the names and colours; the images you get from the prompts (reference only); your later livery redesign; and who does the name and colour clearance before release.
+**Owner-side items:** your read of the names and colours; the images you get from the prompts (reference only unless you decide otherwise, doc 25 section 8.1); the liveries you uploaded (send them as a ZIP, doc 25 section 9); and who does the name and colour clearance before release.
 
 ## 12. Sources
 

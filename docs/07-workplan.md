@@ -151,7 +151,8 @@ The owner stopped the move to the prototype with "wait we haven't figured out th
 
 - [x] Doc 23 written; the wireframes built with real numbers (Monteluce lap and outline, the crew example)
 - [x] The car and decals screen (W13, the decal board as a 3D car turned with the mouse) added at the owner's 03:36 request; the track asset status written in doc 20 section 4.5
-- [ ] The owner reacts to the wireframes and sends any reference screenshots; batch 18 answered
+- [x] Batch 18 answered (7 Dec, 02:04: yes to all twelve) and 13 reference screenshots received and read (doc 23 section 14); the colour scheme follows the team's main colour (contrast clamp, about +0.2 to +0.3 session)
+- [ ] The owner reacts to the wireframes (including W13) and the style sheet
 - [ ] A throwaway style sheet of three directions on the Home screen (not game code); the owner picks one
 - [ ] Fold the answers into doc 19 section 3.3 (cards, layout) and the slice 1b.7 task; add the drawer, the palette and the calendar screen (about +0.3 to +0.5 session; plus about +0.4 to +0.7 for the 3D car viewer, +0.2 to +0.3 for the track marks and +0.7 to +1.2 for a code-built car body in place of the grey block, if batch 18 items 10, 11 and 12 are accepted)
 
@@ -210,7 +211,7 @@ Tasks
 Exit: after a race you can read why you lost time, talk to a driver, and see the next race's scatter shift inside its allowed band. In the playtest
 you say whether the loop is interesting. If not, we change the design before building slice 5.
 
-### Slice 3: Race sim v2, "Race day" (4-6 sessions; about 9-12 with doc 17)
+### Slice 3: Race sim v2, "Race day" (4-6 sessions; about 9-12 with doc 17; about 12.5 to 17.5 with doc 24)
 
 Sub-steps (each ends playable): 3a overtaking, DRS, slipstream, dirty air, with a real lateral position per car so cars can run side by side and the aerial view shows it. 3b safety car, VSC, accidents, failures. 3c energy deployment and
 lift and coast. 3d weather and track evolution (dry first, wet later). 3e team orders, radio and the first "why am I slow?" diagnostics.
@@ -223,6 +224,9 @@ Exit, measured over 200 simulated races against doc 06 section 7 targets (2014-2
 - Wake and slipstream effects follow the FIA table shape (downforce retained: 55% at 10 m and 65% at 20 m for the era-1 car).
 - Overtake counts per race are plausible for a short-pass-gap track and a long-pass-gap track (targets to be taken from public timing data offline).
 - The race engineer can name at least six distinct causes of lost pace (tyre state, fuel, traffic, damage, energy, setup balance) and each is shown to be true in the sim.
+- (Doc 24, if batch 19 is accepted) The **queue watchdog counters are zero** over the 200 races and over a forced-incident suite of about 2,000 scenarios (a stopped car on the line, a spin in a braking zone, debris, a half-blocked track, a blocked pit exit, a restart with a stalled car); lapped cars yield without a pre-set spot; no two cars overlap except at a recorded contact; the same seed gives the same contacts.
+
+**Proposed 7 Dec 2026 (round 12, `24-live-racing-design.md` v1; batch 19 open), at the owner's "very important" request for wheel-to-wheel combat, overtaking and incidents that do not stop the field in a line.** The thin "3a overtaking, DRS, slipstream, dirty air" line becomes: **3a-0** a lateral model (position across the track, footprints, track edges, a family of seven lines, the corridor test, swept contact; 0.9 to 1.3); **3a-1** following, wake and slipstream with real offsets, DRS (0.6 to 0.9); **3a-2** the lateral planner, the behaviours, overtaking and defending under the real rules, backing off, blue flags (1.2 to 1.8); **3b-1** contact outcomes, the slide integrator, damage, debris and the queue watchdog (0.9 to 1.4); **3b-2** the hazard lifecycle, yellow zones, marshals and the link to doc 17's race director (0.5 to 0.8); **3f** the camera director, trackside, chase, wheel-to-wheel and incident-replay shots, and camera data per circuit (0.9 to 1.4). About 1 to 1.5 of the sum is already in doc 17's items, so the net is about **+3.5 to +5.5**. The recommended first deliverable is a **throwaway racing lab** (2D, 20 cars, a "crash here" button, the queue detector), built only on "go".
 
 First full playtest. This is where we decide if slice 7 (3D) moves earlier.
 
@@ -280,14 +284,18 @@ the order and the engineer can explain why.
 
 ### Slice 7: Driver cameras and 3D detail (2-3 sessions)
 
-Chase, cockpit and front-wing cameras on the same 3D scene as the aerial view, higher-detail car models (needs art or asset packs), simplification at high game speed (lower detail, or the flat map fallback only if the slice 2 benchmark showed weak devices need it), and a performance budget for 20 cars with close-up cameras.
+Chase, cockpit and front-wing cameras on the same 3D scene as the aerial view (if doc 24 batch 19 item 10 is accepted, the camera director and the trackside, chase, wheel-to-wheel and incident-replay shots move into slice 3, and cockpit and front wing stay here), higher-detail car models (needs art or asset packs), simplification at high game speed (lower detail, or the flat map fallback only if the slice 2 benchmark showed weak devices need it), and a performance budget for 20 cars with close-up cameras.
 Exit: the same race can be watched from the aerial, chase, cockpit and front-wing cameras from the same snapshot data, with no state changes from rendering.
 
 ### Slice 8: Art, audio and polish (3-5 sessions, ongoing; plus the doc 18 work below)
 
 **Accepted 5 Dec 2026 23:58 (round 8, `20-visual-world-design.md`, batch 14: yes to all seven):** biome and signature scenery sets, a life layer, team campuses with facility tiers, room backdrops and a face generator with fixed starting faces. Net about +6.5 to +9.0 sessions across slices 5a, 6 and 8 (about 79 to 102 sessions in total, a placeholder). The face numbers must exist before the cast is frozen (slice 5a).
 
-**Proposed 6 Dec 2026 (round 9, `21-team-identities-design.md` v1; batch 15 open):** a name, code, three colours (base, second, accent), history and car-shape signature for the ten set teams and four bench identities, with colour limits checked under colour-vision simulation by `scripts/check-team-identities.ts` (now part of `scripts/check.sh`), and fourteen prompts (each makes the livery and adds the team logo and the sponsors) in `assets/mockups/livery-prompts.md` for the owner's concept car sheet, with a kit per team in `assets/livery-kits/` (14 logos drawn in code, 227 invented sponsors with one-colour logos on the 23 named spots; `scripts/check-sponsors.ts` is part of `scripts/check.sh`). The logo and sponsor recipes sit inside doc 15's logo work. The livery layout recipes (about +0.3 session) land with the livery build in slice 8; the parts kit for the ten silhouettes is inside the car and campus work of doc 20; the names and colours go into the cast file (slice 5a). Net about +0.3 to +0.6 session, about 79.3 to 102.6 in total (a placeholder).
+**Accepted 7 Dec 2026, 02:04 (batch 15: yes to all ten; items 6, 7 and 9 changed):** the owner's uploaded liveries are the season liveries, players customise through Customise (presets, a layer editor, import onto the 3D car: see the round 13 note below), bench identities keep their staff and facilities, and the designed team logos stay.
+
+**Proposed 7 Dec 2026 (round 13, `25-livery-system-design.md` v1; batch 20 open):** a livery is a recipe baked to one atlas per car; about 16 code-made presets; a layer editor (up to 24 layers) in the Customise screen; import by a UV template exported from the code-built car (exact) or by up to five flat views projected onto the car with an alignment step (approximate); a season livery table with the owner's art as the season 1 defaults, baked by a build tool. About +2.3 to +3.7 gross, **+1.8 to +3.0 net**, after the code-built car body (doc 23 item 12). The livery files arrived as a RAR that cannot be opened here; they need to be re-sent as a ZIP.
+
+**Proposed 6 Dec 2026 (round 9, `21-team-identities-design.md` v1; batch 15 answered 7 Dec):** a name, code, three colours (base, second, accent), history and car-shape signature for the ten set teams and four bench identities, with colour limits checked under colour-vision simulation by `scripts/check-team-identities.ts` (now part of `scripts/check.sh`), and fourteen prompts (each makes the livery and adds the team logo and the sponsors) in `assets/mockups/livery-prompts.md` for the owner's concept car sheet, with a kit per team in `assets/livery-kits/` (14 logos drawn in code, 227 invented sponsors with one-colour logos on the 23 named spots; `scripts/check-sponsors.ts` is part of `scripts/check.sh`). The logo and sponsor recipes sit inside doc 15's logo work. The livery layout recipes (about +0.3 session) land with the livery build in slice 8; the parts kit for the ten silhouettes is inside the car and campus work of doc 20; the names and colours go into the cast file (slice 5a). Net about +0.3 to +0.6 session, about 79.3 to 102.6 in total (a placeholder).
 
 Your mockups applied, procedural liveries for fictional teams, sound, onboarding, accessibility, balancing from playtest notes.
 

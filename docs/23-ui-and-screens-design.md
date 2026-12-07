@@ -1,6 +1,6 @@
 # 23 UI and screens: the shell, the cards, the wireframes
 
-Status: draft v1, 6 Dec 2026, design round 11. **Batch 17 was answered at 03:14 ("yes to all four", section 1). Batch 18 (section 13) is open.** Written after the owner said "we haven't figured out the UI" in reply to my question about starting the prototype, and asked me to look at F1 Manager's UI for inspiration. **Nothing here is built.** The wireframes are in a Design canvas called "Team Principal: UI wireframes" (https://claude.ai/artifact/7iWXMM1ULbKieh8VrRPdBW, private to the owner; section 8.2 lists the 17 screens); they are grey boxes with real labels and real numbers from our sim, made to be reacted to. Style comes after them (section 10).
+Status: draft v1, 6 Dec 2026, design round 11. **Batch 17 was answered at 03:14 ("yes to all four", section 1). Batch 18 (section 13) was answered on 7 Dec at 02:04: yes to all twelve items (the twelfth, the timing of the car body, as "your default"). The same message sent 13 F1 Manager screenshots, read in section 14, and asked for our own UI, our own camera angles and a colour scheme that follows the team's main colour.** Written after the owner said "we haven't figured out the UI" in reply to my question about starting the prototype, and asked me to look at F1 Manager's UI for inspiration. **Nothing here is built.** The wireframes are in a Design canvas called "Team Principal: UI wireframes" (https://claude.ai/artifact/7iWXMM1ULbKieh8VrRPdBW, private to the owner; section 8.2 lists the 17 screens); they are grey boxes with real labels and real numbers from our sim, made to be reacted to. Style comes after them (section 10).
 
 | Tag | Meaning |
 |---|---|
@@ -21,7 +21,7 @@ Status: draft v1, 6 Dec 2026, design round 11. **Batch 17 was answered at 03:14 
 
 ## 2. What F1 Manager and Motorsport Manager do [S]
 
-**What I read and what I did not.** I read reviews and guides as text: GeekMom on F1 Manager 2022, Overtake.gg on 2022, The Race on 2024, TechRadar on 2023 and 2024, Digitally Downloaded on Motorsport Manager, and others. I did not look at screenshots, and I did not save any: the art and layouts are another studio's, and our rule is not to copy another game's art or UI (`03-architecture.md`). What follows is what the writers say, paraphrased. **I have not played either game**, so every "what it does" is a reviewer's report.
+**What I read and what I did not.** I read reviews and guides as text: GeekMom on F1 Manager 2022, Overtake.gg on 2022, The Race on 2024, TechRadar on 2023 and 2024, Digitally Downloaded on Motorsport Manager, and others. When this section was written I had not seen any screenshots, and I saved none: the art and layouts are another studio's, and our rule is not to copy another game's art or UI (`03-architecture.md`). **Update, 7 Dec:** the owner sent 13 screenshots as samples; section 14 reads them, and still saves none. What follows is what the writers say, paraphrased. **I have not played either game**, so every "what it does" is a reviewer's report.
 
 ### 2.1 What they do
 
@@ -220,7 +220,7 @@ Regions follow the reference mockup checklist (`assets/mockups/README.md`): a to
 | **B: Dossier** | Warm light paper, serif headlines, cards like folders, stamps for "as of" and urgent | Fits bands and "believed against true"; the least like other sims |
 | **C: Operations room** | Mid-dark slate, thin lines, pale text, rounded chips, a little colour for state | The safe choice; between A and B |
 
-**Fixed whatever we choose** [D]: colour is never the only cue (shape, word or sign with it); deltas carry a sign and a unit; a contrast of at least 4.5 to 1 for body text, checked by a script; three themes (dark by default, light, high contrast); the team's colours appear in the top bar and badges only, so ten liveries do not fight the interface; the fonts must have a licence that allows shipping (an open licence such as the SIL Open Font License, to verify per font) [K]. The sheet is a design aid and not game code.
+**Fixed whatever we choose** [D]: colour is never the only cue (shape, word or sign with it); deltas carry a sign and a unit; a contrast of at least 4.5 to 1 for body text, checked by a script; three themes (dark by default, light, high contrast); **the colour scheme follows the team's main colour** (the owner, 7 Dec: "the colour scheme should reflect the team's main colour"), through derived tokens and a contrast clamp (section 14.4), which replaces the earlier rule that team colours appear in the top bar and badges only; the fonts must have a licence that allows shipping (an open licence such as the SIL Open Font License, to verify per font) [K]. The sheet is a design aid and not game code.
 
 ## 11. Accessibility hooks [D]
 Doc 18 section 6 binds. This doc adds: a **walk test** that tabs through every screen of the prototype and fails on a missing focus ring or a dead end; a **text-length test** at 200 percent (doc 18 section 5.3); **dismissals persist** (a tutorial card dismissed stays dismissed across a reload, a test); the drawer and quick panels trap focus and return it on close; and the command palette is a standard combobox.
@@ -245,26 +245,79 @@ Doc 18 section 6 binds. This doc adds: a **walk test** that tabs through every s
 
 A **layout file** places cards on the grid by id, size and group; a **token file** holds colours, type and spacing (so a UI pack can restyle); strings are keyed (doc 18 section 5.3). The rule from doc 19 stands: about twelve cards and one layout in the prototype, because the rule is far dearer to add later.
 
-## 13. Scope, and batch 18
+## 13. Scope, and batch 18 (answered 7 Dec 02:04: yes to all twelve)
 
 **Cost.** The wireframes cost no build. The shell, the evidence drawer, the command palette and the calendar screen are in slice 5 and the prototype's P7 (0.7 to 0.9 session); what the review changes is a drawer and a palette that were not specified before, and a calendar screen of its own. I put that at about **+0.3 to +0.5 net** [D], not added to the total in doc 12 until batch 18 is answered. The 3D car screen adds about **+0.4 to +0.7** [D] (a Three.js viewer with a hand-written orbit camera, the parts-kit car at close-up detail, spot picking and the clean-livery switch), and the track marks in doc 20 section 4.5 add about **+0.2 to +0.3** [D], and the code-built car body (item 12) adds about **+0.7 to +1.2** [D]. So batch 18 comes to about **+1.6 to +2.7**.
 
-| # | Decision (batch 18, open) | Recommended | Answer |
+| # | Decision (batch 18, answered 7 Dec 02:04) | Recommended | Answer |
 |---|---|---|---|
-| 1 | Home is "this week" (a week strip, the needs-you list and five cards), not a hat, and it is where a career opens | Yes | Open |
-| 2 | The calendar is a screen of its own and a strip on Home; you book by dragging, by a Book button or by the keyboard | Yes | Open |
-| 3 | Evidence opens in a drawer on the right, one at a time, with Esc to close, and never in a nested screen | Yes | Open |
-| 4 | A command palette (Ctrl+K) reaches any screen, person, meeting type or action | Yes | Open |
-| 5 | The Continue button names the next stop and stops at the next decision; Simulate is a separate menu (to my next decision, this weekend, the next four weeks) | Yes | Open |
-| 6 | The race screen has non-locking quick panels (forecast, tyres, radio, data) and the pit button is always on each driver panel | Yes | Open |
-| 7 | The rail has twelve items in three groups (places, six hats, world), and the hat desk has one shape for all six hats | Yes | Open |
-| 8 | The prototype uses the wireframes marked P (section 7) and the race weekend, technical and people desks only; the other three desks come with slice 5 | Yes | Open |
-| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 to 12 below | Yes | Open |
-| 10 | **The car and decals screen:** the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | Open |
-| 11 | **Track marks and markers** added to the circuit asset list: a racing line that darkens with running, tyre marks, painted braking zones, pit-lane and grid markings, sector and start and finish boards (about +0.2 to +0.3 session, doc 20 section 4.5) | Yes | Open |
-| 12 | **A better car than the block:** build the car body in code from the views on the car sheet (nose, front and rear wing, sidepods, engine cover, halo, wheels and wheel guards), as shaped surfaces in the parts kit of doc 21, instead of grey boxes. It will match the sheet in shape and proportion, not copy the picture exactly (an exact picture-to-3D conversion is not possible), and it carries the livery texture and decal spots. Alternatives: an artist model or a CC0 car (doc 21 section 7). About +0.7 to +1.2 session, on top of item 10's viewer; timing: after the style sheet is chosen, or sooner if you say so | Yes | Open |
+| 1 | Home is "this week" (a week strip, the needs-you list and five cards), not a hat, and it is where a career opens | Yes | **Yes** |
+| 2 | The calendar is a screen of its own and a strip on Home; you book by dragging, by a Book button or by the keyboard | Yes | **Yes** |
+| 3 | Evidence opens in a drawer on the right, one at a time, with Esc to close, and never in a nested screen | Yes | **Yes** |
+| 4 | A command palette (Ctrl+K) reaches any screen, person, meeting type or action | Yes | **Yes** |
+| 5 | The Continue button names the next stop and stops at the next decision; Simulate is a separate menu (to my next decision, this weekend, the next four weeks) | Yes | **Yes** |
+| 6 | The race screen has non-locking quick panels (forecast, tyres, radio, data) and the pit button is always on each driver panel | Yes | **Yes** |
+| 7 | The rail has twelve items in three groups (places, six hats, world), and the hat desk has one shape for all six hats | Yes | **Yes** |
+| 8 | The prototype uses the wireframes marked P (section 7) and the race weekend, technical and people desks only; the other three desks come with slice 5 | Yes | **Yes** |
+| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 to 12 below | Yes | **Yes** |
+| 10 | **The car and decals screen:** the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | **Yes** |
+| 11 | **Track marks and markers** added to the circuit asset list: a racing line that darkens with running, tyre marks, painted braking zones, pit-lane and grid markings, sector and start and finish boards (about +0.2 to +0.3 session, doc 20 section 4.5) | Yes | **Yes** |
+| 12 | **A better car than the block:** build the car body in code from the views on the car sheet (nose, front and rear wing, sidepods, engine cover, halo, wheels and wheel guards), as shaped surfaces in the parts kit of doc 21, instead of grey boxes. It will match the sheet in shape and proportion, not copy the picture exactly (an exact picture-to-3D conversion is not possible), and it carries the livery texture and decal spots. Alternatives: an artist model or a CC0 car (doc 21 section 7). About +0.7 to +1.2 session, on top of item 10's viewer; timing: after the style sheet is chosen, or sooner if you say so | Yes | **Yes**, timing as your default: after the style sheet is chosen |
 
-## 14. Sources
+## 14. The screenshots: what they show, our own UI, the camera and the team-colour theme (7 Dec)
+
+The owner sent **13 F1 Manager screenshots** and asked to "take these as samples and create our own UI, camera angle and anything useful", with "the colour scheme reflecting the team's main colour". I looked at all 13 (a wet-race contact with sparks, a street circuit in the rain, a side-by-side shot, a pit stop, a trackside view at a fast corner, two home screens, two team-management cars screens, the chassis design screen, a driver-card carousel, the team-select showroom, and a sheet of UI components and patterns). A saved image-search page came with them; it holds no extra content. **The images are another studio's and are not saved in this repo.** What follows is a structural description in my own words, the ideas we take, and what we do differently. **I have not played the game;** this is what the screens show.
+
+### 14.1 The race view, as shown
+- **Timing tower** (left): a header with the session and the lap as "n of N"; a selector with arrows that switches what the column shows (interval is shown); 20 rows of position, a small team mark, the three-letter code and a gap; the player's two drivers highlighted; a marker for the fastest lap; the word "in pit" in place of a gap.
+- **Top right:** a three-tab strip and a settings button; the clock and a forecast line (minutes to rain, a rain percentage); a track panel (temperature, wetness in millimetres, rubber and grip in words).
+- **Minimap:** the circuit outline with a dot per car and the selected car's number.
+- **Two driver panels** (bottom corners), one per player car: the name; a column of tabs down the side (tactics, timings, telemetry and others); a lap time with **three sector bars**; a driver **confidence** meter. A second layout shows tyre wear and temperature, fuel mass and fuel in laps, energy store, and **three selectors (pace, fuel, energy) as rows of dots**.
+- **Bottom centre:** play and pause, a speed multiplier, and a **camera selector** with arrows and about six position markers.
+- **Pit stop:** a close view of the crew and a panel with the stop time to three decimals.
+- **Camera shots seen:** a low trackside TV view, a behind-the-car chase view, a close two-car view, a high corner view, and spray with reduced visibility in the rain.
+
+### 14.2 The management screens, as shown
+- **Home:** the board's confidence, season and long-term objective, two driver cards with ratings, a standings table with Teams and Drivers tabs, a "time until race" card with a circuit picture, an **upcoming events list** with day counts, a large **Continue** button that names the next stop, and a **bottom bar of twelve icon tabs** with notification badges and the date and money beside it.
+- **Cars:** two car tiles, a car analysis entry, a parts-development tile, the assigned race engineer with a one-line mood sentence ("happy with car performance"), an up-next card for the next race and a grid of numbered contribution cells.
+- **Chassis design:** a list of testing hours and design-focus areas with percentages and **plus-deltas**, a centre panel explaining the wind-tunnel allowance, and a car-performance table of old and new values with "recommended" and "crucial" ticks.
+- **Create a team:** a **carousel of driver cards** (photo, salary, age, a rating and three stats), with filters along the bottom.
+- **Team select:** a 3D showroom with the car and the two drivers, a left panel with the objectives and the board's budget, and a strip of team logos.
+- **The component sheet:** dark navy surfaces, thin outlines, cut corners, a red accent with cyan for positive, small repeated patterns (hexagons, plus signs, dots), chevron and slash accents, floating cards, a ring chart and a rating badge.
+
+### 14.3 What we take, and what we do differently [D]
+
+| We take (as ideas, in our own form) | Because | We do differently | Because |
+|---|---|---|---|
+| A **timing tower** with a selector for what it shows, a minimap and one panel per player car | Every motorsport broadcast uses them; players expect them | **Our layout, icons, type, shapes and wording.** We do not reuse their arrangement, icon set, patterns, chevron and slash motifs, or red-accent look | Our rule (doc 03): do not copy another game's art or UI |
+| **Tyre, fuel and energy at a glance** with a small mode control | It answers the questions a pit wall asks | **Calm numbers**: a rounded value with a band, not figures like 59.82 percent (P5); "show more" for detail | Our rule 6 (doc 18 section 5.1) |
+| **A camera selector** with named positions | Players like to choose the view | A **named shot strip** and keys, with a **director** that cuts automatically (doc 24 section 15) | Doc 24 |
+| **Continue naming the next stop** and an **upcoming events list** | They are P7 already | Our **week strip** and **needs-you list** are the home, not twelve equal tabs | Section 2.2 |
+| **A bottom bar of icon tabs with badges** | Familiar | Our **left rail**, twelve items in three groups, with the badge idea for the inbox | Section 4 |
+| **A mood sentence** per person; **driver cards** with a few stats | It reads fast | Our confidence words and bands, and our own card anatomy (section 5) | P5, P8 |
+| **A rating badge, floating cards** | Modern look | Ours come from the style sheet in section 10, not copied from the component sheet | Section 10 |
+| A **pit-stop close-up** with the stop time | Players like to see the crew | Our time is shown with the crew's band and cause of a slow stop (doc 22) | Doc 22 |
+
+**What the screenshots tell me that the reviews did not:** the race screen is dense but not locked (the two panels sit at the corners and the view stays clear); the home screen leads with the board, the drivers and the next events, as the reviews said; the design screen shows **deltas next to values**, which suits our "what changed" rule (P5), but at false precision, which we avoid.
+
+### 14.4 The colour scheme follows the team [owner, D]
+The owner's rule: **the colour scheme reflects the team's main colour.** It replaces doc 23's earlier rule (section 10) that team colours stay in the top bar and badges. How we do it safely:
+
+1. **Source:** the team's **base colour** (doc 21 section 3), or the colour the livery gives explicitly (doc 18 section 8.6), including a player's customised livery (an option can lock the theme).
+2. **Derived tokens:** the neutral surfaces are tinted a little toward the team's hue (a few percent), and the **accent** is the base colour (or the second colour) adjusted for the surface it sits on. A **token file** holds colours, type and spacing (section 12), so a pack can restyle.
+3. **The contrast clamp:** for every token pair that carries text or a control, if the contrast is under **4.5 to 1** (**7 to 1** in the high-contrast theme), the *derived* token is moved lighter or darker, keeping its hue, until it passes. Text colour is never moved; a **text-on-accent** colour is chosen automatically (black or white). A **script** checks all 14 teams, three themes and every pair, and fails the checks on a miss.
+4. **Hard cases:** Pallas (white), Tessaro (yellow), Penhallow (azure) and Wren (teal) (doc 21 section 3 warnings): a pale base becomes the accent on a dark surface and a border on a light surface, never a large flat fill with pale text.
+5. **Status colours stay fixed.** Good, warning and bad use a semantic set with a **shape and a word** as well as a colour. If a team's hue sits too near a status colour, the status set shifts away from it, so a green team does not hide "good".
+6. **Rivals keep their own chips** in the tower and tables (the base colour with the dark-base edge rule, doc 21 section 6.2). If the player's tint is close to a rival's chip, the chip gets the edge rule.
+7. **The three themes stay** (dark by default, light, high contrast), each tinted. A setting turns the tint **off** for a neutral interface (accessibility and taste).
+8. **All three style directions** in section 10 (A pit-wall night, B dossier, C operations room) take the tint, so the style sheet shows the same home screen in three directions **in Wren's teal** and in one pale team to show the clamp.
+
+### 14.5 What changes in the plan [D]
+- A **theme derivation function** and the **contrast script** (about 0.2 to 0.3 session, inside slice 5's shell work: P10 and the token file).
+- The **camera strip** and the director belong to doc 24 (slice 3, not slice 7).
+- The **race screen wireframe (W9)** keeps its regions, and gains **battle chips** on the tower, a **stance** control and a camera strip (doc 24 sections 14 and 15). The wireframes are updated after the style sheet; the owner's reactions to the wireframes, including W13, are still awaited.
+
+## 15. Sources
 
 - GeekMom, F1 Manager 2022 overview of the home screen and tabs. https://geekdad.com/2022/09/geekmom-f1-manager-2022-manage-your-favorite-f1-team-in-detail/
 - Overtake.gg, F1 Manager 22 review, "Presentation and Menus". https://overtake.gg/news/f1-manager-22-review.743/page/presentation-and-menus.152

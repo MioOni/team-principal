@@ -1,6 +1,6 @@
 # 22 Pit-crew training, fatigue and the meeting calendar
 
-Status: draft v1, 6 Dec 2026, written after the owner's message at 02:52. Design round 10. **Batch 16 is open (section 9).** The owner allowed coding of the foundations after this doc, so the first modules were built the same night (section 8). Nothing here changes a decided rule; it fills two gaps that docs 06, 08, 11 and 17 pointed at ("pit crew cohesion and fatigue" in doc 08 section 5, the `pit` item in doc 11, "the calendar" in doc 13 and slice 5b).
+Status: draft v1, 6 Dec 2026, written after the owner's message at 02:52. Design round 10. **Batch 16 was answered on 7 Dec at 02:04: yes (ten "yes" and an "okay"; read as yes to all twelve items, the last answer taken to cover items 11 and 12; section 9).** The owner allowed coding of the foundations after this doc, so the first modules were built the same night (section 8). Nothing here changes a decided rule; it fills two gaps that docs 06, 08, 11 and 17 pointed at ("pit crew cohesion and fatigue" in doc 08 section 5, the `pit` item in doc 11, "the calendar" in doc 13 and slice 5b).
 
 | Tag | Meaning |
 |---|---|
@@ -195,24 +195,24 @@ The owner allows coding of the foundations after this doc. They are the parts th
 
 The seeded random source is the existing `src/sim/rng.ts` (named forks, saved state). The thin management prototype (slice 1b) still waits for "go prototype". The calibration of every [D] number in this doc is a task of the slices that use it. One mapping to settle in slice 2: the era data's crew tiers (doc 06 section 7) are stop times **relative to the fastest stop of a race**, while this model's mean is absolute stationary time.
 
-## 9. Batch 16: round 10 decisions (proposed 6 Dec 2026; open)
+## 9. Batch 16: round 10 decisions (proposed 6 Dec 2026; answered 7 Dec 02:04)
 
 A plain "yes" takes each recommended answer.
 
 | # | Decision | Recommended | Answer |
 |---|---|---|---|
-| 1 | The crew is a department with six numbers (speed, consistency, fitness, sync, fatigue, rotation depth) and one named chief, not 20 records | Yes | Open |
-| 2 | Training sessions: rig practice, fitness block, video review, cross-training, recovery, at Light, Standard or Heavy | Yes | Open |
-| 3 | Fatigue shows as a band and a number; speed and consistency stay estimates until practice data sharpens them | Yes | Open |
-| 4 | Fatigue raises error chance and spread, and slows the mean only when Exhausted | Yes | Open |
-| 5 | Rotation depth 1 to 3 trades fatigue per person for a lower sync ceiling and a cross-training project | Yes | Open |
-| 6 | Race-weekend practice stops (Thursday, Friday, Saturday) are calendar items that train, tire and feed the `pit` item | Yes | Open |
-| 7 | The pit crew chief can run the plan, with the delegation levels and a trait-driven bias (default: Supervise) | Yes | Open |
-| 8 | The calendar has two layers: your slots, and a department layer of work blocks | Yes | Open |
-| 9 | Location rule: factory in factory weeks, circuit in race weeks, a call costs a slot and works at half effect | Yes | Open |
-| 10 | People can request meetings through the inbox, and ignoring a request lets it escalate | Yes | Open |
-| 11 | The calendar belongs to you, the team principal; the technical director has a smaller one for the technical departments | Yes | Open |
-| 12 | Foundations first in code: calendar module, pit crew module, data definitions, seeded random and event log, with tests | Yes | Open |
+| 1 | The crew is a department with six numbers (speed, consistency, fitness, sync, fatigue, rotation depth) and one named chief, not 20 records | Yes | **Yes** |
+| 2 | Training sessions: rig practice, fitness block, video review, cross-training, recovery, at Light, Standard or Heavy | Yes | **Yes** |
+| 3 | Fatigue shows as a band and a number; speed and consistency stay estimates until practice data sharpens them | Yes | **Yes** |
+| 4 | Fatigue raises error chance and spread, and slows the mean only when Exhausted | Yes | **Yes** |
+| 5 | Rotation depth 1 to 3 trades fatigue per person for a lower sync ceiling and a cross-training project | Yes | **Yes** |
+| 6 | Race-weekend practice stops (Thursday, Friday, Saturday) are calendar items that train, tire and feed the `pit` item | Yes | **Yes** |
+| 7 | The pit crew chief can run the plan, with the delegation levels and a trait-driven bias (default: Supervise) | Yes | **Yes** |
+| 8 | The calendar has two layers: your slots, and a department layer of work blocks | Yes | **Yes** |
+| 9 | Location rule: factory in factory weeks, circuit in race weeks, a call costs a slot and works at half effect | Yes | **Yes** |
+| 10 | People can request meetings through the inbox, and ignoring a request lets it escalate | Yes | **Yes** |
+| 11 | The calendar belongs to you, the team principal; the technical director has a smaller one for the technical departments | Yes | **Yes** |
+| 12 | Foundations first in code: calendar module, pit crew module, data definitions, seeded random and event log, with tests | Yes | **Yes** |
 
 ## 10. Sources
 

@@ -1,6 +1,6 @@
 # 12 Design finalisation: what is settled, what is open, and how we close it
 
-Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 04:40 with the answers to batch 2 and 11:55 with the answers to batch 3. Updated 5 Dec 19:09 with the owner's four answers to the gameplay discussion and a proposed round 7 (doc 19, a management prototype); updated 20:55 with the owner's visual-side request and a proposed round 8 (doc 20); updated 6 Dec with the owner's 23:58 answer (yes to all seven in batch 14) and a proposed round 9 (doc 21, team identities and livery prompts, batch 15 open). Nothing here is built. It is the checklist for the design freeze (section 7).
+Status: working register, started 5 Dec 2026 04:04 after the owner asked to **finalise everything about the game in discussion before any coding starts**. Updated 04:25 with the owner's answers to batch 1 04:40 with the answers to batch 2 and 11:55 with the answers to batch 3. Updated 5 Dec 19:09 with the owner's four answers to the gameplay discussion and a proposed round 7 (doc 19, a management prototype); updated 20:55 with the owner's visual-side request and a proposed round 8 (doc 20); updated 6 Dec with the owner's 23:58 answer (yes to all seven in batch 14) and a proposed round 9 (doc 21, team identities and livery prompts, batch 15 open). Updated 7 Dec 02:04 with the owner's answers to batches 15, 16 and 18 and three new requests (the F1 Manager screenshots with a team-colour UI, live racing, and livery customisation), with rounds 12 and 13 proposed (docs 24 and 25, batches 19 and 20 open). Nothing here is built. It is the checklist for the design freeze (section 7).
 
 ## 1. What is settled
 
@@ -58,7 +58,7 @@ The practice programme belongs to the engineering lead of the race team, not to 
 | Junior ladder and a bigger driver market (11:55) | Five background series, about 150 drivers, licence points, academies, Talent list (`13a`) | +2.0, counted in the round 1 figure below |
 | Car development and power units (round 4, 5 Dec) | Twelve areas with spec levels, projects with true and predicted gains, aero testing allowance (flat in era 1, sliding scale in era 2), correlation breaks and verdicts, five facilities of one to five stars, four makers (a fifth possible in era 2, and your own power-unit programme) with contracts and an integration level, element mileage, allocations and grid penalties (`16`) | About +6 net, counted in the estimate below |
 
-The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1.1: onboarding, information components, accessibility, the save system, extensive modding with UI as data, asset packs, the Customise screen and the mod kit, determinism tests, desktop extras, the demo build and store preparation) adds about **+10.5 net** (range +8.5 to +12.5), which makes it about **71.5 to 91.5 sessions**. At 6 sessions a week that is about 12-15 weeks. Round 7 (doc 19, accepted 19:48: a thin management prototype before slice 2 that folds in slice 2b) adds about **+1.0 to +1.8 net**, making it about **72.5 to 93 sessions**. Round 8 (doc 20, accepted 23:58: living circuits, team campuses and a face generator with fixed starting faces) adds about **+6.5 to +9.0 net**, making it about **79 to 102 sessions**, about 13 to 17 weeks at 6 sessions a week. Round 9 (doc 21, proposed: team names, three colours each, histories, car shapes and the livery prompts) would add about **+0.3 to +0.6 net**, making it about **79.3 to 102.6 sessions**. These are placeholders until the freeze, and the prototype's measured build rate is meant to settle them.
+The first five rows together are about **+5 to +6 sessions** (from about 41-54 to about 46-60). Design round 1 then adds about **+4.5 net** (doc 13 section 8: the ten set teams and bench, board and unemployment, era-change preparation, +2.0 for the driver market and junior ladder in `13a`, and +1.0 for the fixed starting cast and its generator, section 3.5), which makes the release candidate about **51 to 64 sessions** after round 1. Round 3 (doc 15) adds about **+0.7 net** and round 4 (doc 16 v2) about **+6** (it replaces a 3-session slice 4 with about 9 sessions of work spread over slices 3 to 6, including the fifth maker and your own power-unit programme), which makes it about **58 to 71 sessions**. Round 5 (doc 17 v1: qualifying, the start, neutralisations, stewards, the full rain model, orders, radio, the diagnosis and the race-day cards) adds about **+6.2 net** (range +5 to +7.5, including the steward panel and the radio sound), which makes it about **63 to 79 sessions**. Round 6 (doc 18 v1.1: onboarding, information components, accessibility, the save system, extensive modding with UI as data, asset packs, the Customise screen and the mod kit, determinism tests, desktop extras, the demo build and store preparation) adds about **+10.5 net** (range +8.5 to +12.5), which makes it about **71.5 to 91.5 sessions**. At 6 sessions a week that is about 12-15 weeks. Round 7 (doc 19, accepted 19:48: a thin management prototype before slice 2 that folds in slice 2b) adds about **+1.0 to +1.8 net**, making it about **72.5 to 93 sessions**. Round 8 (doc 20, accepted 23:58: living circuits, team campuses and a face generator with fixed starting faces) adds about **+6.5 to +9.0 net**, making it about **79 to 102 sessions**, about 13 to 17 weeks at 6 sessions a week. Round 9 (doc 21, proposed: team names, three colours each, histories, car shapes and the livery prompts) would add about **+0.3 to +0.6 net**, making it about **79.3 to 102.6 sessions**. Round 10 (doc 22) is mostly the foundations already built and is not added separately. Round 11 (doc 23, batch 18 accepted 7 Dec) adds about **+1.6 to +2.7 net**, the team-colour theme about **+0.2 to +0.3**, round 12 (doc 24, live racing, proposed) about **+3.5 to +5.5**, and round 13 (doc 25, livery system, proposed) about **+1.8 to +3.0**: together about **+7.1 to +11.5**, which would make it about **86 to 114 sessions**, about 14 to 19 weeks at 6 sessions a week. That is a large rise, and the cut list (doc 20 section 7, doc 15's first cuts) is the place to look if the owner wants it smaller. These are placeholders until the freeze, and the prototype's measured build rate is meant to settle them.
 
 ## 5. Staff roles read from Mercedes' own page and a trade guide
 
@@ -266,43 +266,43 @@ The owner asked for (1) more assets to bring each track alive, (2) assets for ea
 
 Answered 5 Dec 2026 at 23:58 with "yes to all". In the same message the owner asked for team histories, three main colours per team (the 20-livery sheet had too many colours and will be redesigned by the owner later), and image-generation prompts that describe how each team's car looks, to be used on the concept car sheet. That is round 9 (section 6m and doc 21).
 
-## 6m. Batch 15: round 9 decisions (team identities and livery prompts, proposed 6 Dec 2026; open)
+## 6m. Batch 15: round 9 decisions (team identities and livery prompts, proposed 6 Dec 2026; answered 7 Dec 02:04: yes to all ten, with items 6, 7 and 9 changed)
 
 Proposed from the owner's 23:58 request, with items 9 and 10 added after the 01:24 request for logos and sponsors. Detail in doc 21 (section 7a); the prompts are in `assets/mockups/livery-prompts.md` and the kits in `assets/livery-kits/`. A plain "yes" takes every recommendation.
 
 | # | Decision (doc 21 section 11) | Recommended | Answer |
 |---|---|---|---|
-| 1 | Names and codes for the ten set teams and four bench identities, as working names with a full clearance before release; players can rename in Customise | Yes | Open |
-| 2 | Three colours per team (base, second, accent), the tower chip rule and the colour limits (closest pair 13.3 among the set teams, 11.7 among all fourteen) | Yes | Open |
-| 3 | Accept the five real-colour warnings (Pallas white, Tessaro yellow, Penhallow azure, Wren teal) for now; settle them at the pre-release check, Pallas first | Yes | Open |
-| 4 | Short invented histories with milestones stored as seasons before the start; no named people; calendar years computed from a start year that defaults to 2017 (placeholder) | Yes | Open |
-| 5 | Each team's car shape built from a parts kit chosen to read from the aerial camera, plus an era 2 sidepod idea | Yes | Open |
-| 6 | Livery prompts: the output is reference only; in the game a livery is a layout, three colours and a finish; your redesign replaces a layout later as a skin | Yes | Open |
-| 7 | Four bench identities that inherit the bought team's car and change the paint only | Yes | Open |
-| 8 | Scope: about +0.3 to +0.6 session | Yes | Open |
-| 9 | Team logos drawn in code (badge, emblem, wordmark in the team's three colours); your redesign replaces them later as a skin (added 6 Dec 01:24 from your request for logos) | Yes | Open |
-| 10 | Sponsor draft and kit: 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (added 6 Dec 01:24 from your request for sponsors; combined into one prompt at 02:22) | Yes | Open |
+| 1 | Names and codes for the ten set teams and four bench identities, as working names with a full clearance before release; players can rename in Customise | Yes | **Yes** |
+| 2 | Three colours per team (base, second, accent), the tower chip rule and the colour limits (closest pair 13.3 among the set teams, 11.7 among all fourteen) | Yes | **Yes** |
+| 3 | Accept the five real-colour warnings (Pallas white, Tessaro yellow, Penhallow azure, Wren teal) for now; settle them at the pre-release check, Pallas first | Yes | **Yes** |
+| 4 | Short invented histories with milestones stored as seasons before the start; no named people; calendar years computed from a start year that defaults to 2017 (placeholder) | Yes | **Yes** |
+| 5 | Each team's car shape built from a parts kit chosen to read from the aerial camera, plus an era 2 sidepod idea | Yes | **Yes** |
+| 6 | Livery prompts: the output is reference only; in the game a livery is a layout, three colours and a finish; your redesign replaces a layout later as a skin | Yes | **Yes, changed:** the uploaded liveries are the season liveries; players change them in Customise, with presets, a layer editor and import onto the 3D car (doc 25) |
+| 7 | Four bench identities that inherit the bought team's car and change the paint only | Yes | **Yes, changed:** bench identities change paint and name but keep the staff and the facilities; the new owner may replace the senior roles from the technical director up to the board (my reading of "maybe the TD up to the board") |
+| 8 | Scope: about +0.3 to +0.6 session | Yes | **Yes** |
+| 9 | Team logos drawn in code (badge, emblem, wordmark in the team's three colours); your redesign replaces them later as a skin (added 6 Dec 01:24 from your request for logos) | Yes | **Yes:** keep the designed team logos |
+| 10 | Sponsor draft and kit: 227 invented sponsors with one-colour logos on the 23 named spots, team-brand spots outside them, and one combined prompt per team with files to attach (added 6 Dec 01:24 from your request for sponsors; combined into one prompt at 02:22) | Yes | **Yes** |
 
-## 6n. Batch 16: round 10 decisions (pit-crew training, fatigue and the meeting calendar, proposed 6 Dec 2026; open)
+## 6n. Batch 16: round 10 decisions (pit-crew training, fatigue and the meeting calendar, proposed 6 Dec 2026; answered 7 Dec 02:04: "yes" ten times and an "okay", read as yes to all twelve)
 
 Proposed from the owner's 02:52 message: pit crews train to be faster and make fewer errors, but training builds fatigue and fatigue raises the error chance; and a calendar where the player schedules meetings with staff, drivers and departments. The same message allows coding of the foundations after the design. Detail in doc 22 (section 9 has the table). A plain "yes" takes every recommendation.
 
 | # | Decision (doc 22 section 9) | Recommended | Answer |
 |---|---|---|---|
-| 1 | The crew is a department with six numbers and one named chief, not 20 records | Yes | Open |
-| 2 | Training sessions (rig, fitness, video, cross-training, recovery) at Light, Standard or Heavy | Yes | Open |
-| 3 | Fatigue shown as a band and a number; speed and consistency stay estimates | Yes | Open |
-| 4 | Fatigue raises error chance and spread, and slows the mean only when Exhausted | Yes | Open |
-| 5 | Rotation depth 1 to 3 trades fatigue for a lower sync ceiling and a cross-training project | Yes | Open |
-| 6 | Race-weekend practice stops are calendar items that train, tire and feed the `pit` item | Yes | Open |
-| 7 | The pit crew chief can run the plan, default Supervise, with a trait-driven bias | Yes | Open |
-| 8 | The calendar has two layers: your slots and a department layer | Yes | Open |
-| 9 | Location rule: factory in factory weeks, circuit in race weeks, a call costs a slot at half effect | Yes | Open |
-| 10 | People request meetings through the inbox; ignoring escalates | Yes | Open |
-| 11 | The calendar is yours (team principal); the technical director has a smaller one | Yes | Open |
-| 12 | Foundations first in code: calendar module, pit crew module, data definitions, seeded random and event log, with tests | Yes | Open |
+| 1 | The crew is a department with six numbers and one named chief, not 20 records | Yes | **Yes** |
+| 2 | Training sessions (rig, fitness, video, cross-training, recovery) at Light, Standard or Heavy | Yes | **Yes** |
+| 3 | Fatigue shown as a band and a number; speed and consistency stay estimates | Yes | **Yes** |
+| 4 | Fatigue raises error chance and spread, and slows the mean only when Exhausted | Yes | **Yes** |
+| 5 | Rotation depth 1 to 3 trades fatigue for a lower sync ceiling and a cross-training project | Yes | **Yes** |
+| 6 | Race-weekend practice stops are calendar items that train, tire and feed the `pit` item | Yes | **Yes** |
+| 7 | The pit crew chief can run the plan, default Supervise, with a trait-driven bias | Yes | **Yes** |
+| 8 | The calendar has two layers: your slots and a department layer | Yes | **Yes** |
+| 9 | Location rule: factory in factory weeks, circuit in race weeks, a call costs a slot at half effect | Yes | **Yes** |
+| 10 | People request meetings through the inbox; ignoring escalates | Yes | **Yes** |
+| 11 | The calendar is yours (team principal); the technical director has a smaller one | Yes | **Yes** |
+| 12 | Foundations first in code: calendar module, pit crew module, data definitions, seeded random and event log, with tests | Yes | **Yes** |
 
-## 6o. Batch 17 (answered) and batch 18: round 11 decisions (UI and screens, 6 Dec 2026)
+## 6o. Batch 17 (answered) and batch 18 (answered 7 Dec 02:04): round 11 decisions (UI and screens, 6 Dec 2026)
 
 The owner replied to "can we start coding now?" with "wait we haven't figured out the UI" and then, at 03:14, "yes to all four. take a look at f1 manager ui for inspiration". Detail in doc 23. At 03:36 the owner added a screen under Sponsors where the car is shown in 3D and turned with the mouse, and asked what track assets are left; the screen is W13 on the canvas and the asset status is doc 20 section 4.5.
 
@@ -317,22 +317,61 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 
 **Cast names, 6 Dec 03:50.** The owner asked for every staff and driver name. A draft of 481 invented people is in `data/world/drafts/cast-names.json` (doc 13 section 3.5, "Names draft"). Nothing in batch 18 depends on it. Its one open point is the owner's reading of the names and the choices listed there (women in the cast, owners and principals included).
 
-**Batch 18, open.** Proposed from the wireframes (doc 23 section 13). A plain "yes" takes every recommendation. Net cost about +1.6 to +2.7 sessions (+0.3 to +0.5 for the shell and screens, +0.4 to +0.7 for the 3D car viewer, +0.2 to +0.3 for the track marks, +0.7 to +1.2 for the code-built car body), not yet added to the total.
+**Batch 18, answered 7 Dec 02:04: yes to all twelve (the owner's last answer, "your default", is taken as item 12's timing: after the style sheet).** Proposed from the wireframes (doc 23 section 13). Net cost about +1.6 to +2.7 sessions (+0.3 to +0.5 for the shell and screens, +0.4 to +0.7 for the 3D car viewer, +0.2 to +0.3 for the track marks, +0.7 to +1.2 for the code-built car body), now added to the total (section 4 note, 7 Dec).
 
 | # | Decision (doc 23 section 13) | Recommended | Answer |
 |---|---|---|---|
-| 1 | Home is "this week" (a week strip, the needs-you list and five cards), not a hat, and it is where a career opens | Yes | Open |
-| 2 | The calendar is a screen of its own and a strip on Home; you book by dragging, by a Book button or by the keyboard | Yes | Open |
-| 3 | Evidence opens in a drawer on the right, one at a time, with Esc to close, never in a nested screen | Yes | Open |
-| 4 | A command palette (Ctrl+K) reaches any screen, person, meeting type or action | Yes | Open |
-| 5 | The Continue button names the next stop and stops at the next decision; Simulate is a separate menu | Yes | Open |
-| 6 | The race screen has non-locking quick panels and the pit button is always on each driver panel | Yes | Open |
-| 7 | The rail has twelve items in three groups, and the hat desk has one shape for all six hats | Yes | Open |
-| 8 | The prototype uses the wireframes marked P and the race weekend, technical and people desks only | Yes | Open |
-| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 to 12 | Yes | Open |
-| 10 | The car and decals screen: the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | Open |
-| 11 | Track marks and markers added to the circuit asset list (racing line, tyre marks, braking-zone paint, pit-lane and grid markings, sector and start and finish boards; about +0.2 to +0.3 session) | Yes | Open |
-| 12 | A better car than the block: the car body built in code from the views on the car sheet (shaped surfaces in the parts kit, with the livery texture and decal spots); matches the sheet in shape, not an exact copy of the picture; about +0.7 to +1.2 session on top of item 10, timing after the style sheet unless you say sooner | Yes | Open |
+| 1 | Home is "this week" (a week strip, the needs-you list and five cards), not a hat, and it is where a career opens | Yes | **Yes** |
+| 2 | The calendar is a screen of its own and a strip on Home; you book by dragging, by a Book button or by the keyboard | Yes | **Yes** |
+| 3 | Evidence opens in a drawer on the right, one at a time, with Esc to close, never in a nested screen | Yes | **Yes** |
+| 4 | A command palette (Ctrl+K) reaches any screen, person, meeting type or action | Yes | **Yes** |
+| 5 | The Continue button names the next stop and stops at the next decision; Simulate is a separate menu | Yes | **Yes** |
+| 6 | The race screen has non-locking quick panels and the pit button is always on each driver panel | Yes | **Yes** |
+| 7 | The rail has twelve items in three groups, and the hat desk has one shape for all six hats | Yes | **Yes** |
+| 8 | The prototype uses the wireframes marked P and the race weekend, technical and people desks only | Yes | **Yes** |
+| 9 | Scope: about +0.3 to +0.5 session for the shell and screens, plus items 10 to 12 | Yes | **Yes** |
+| 10 | The car and decals screen: the decal board is the car in 3D under Sponsors, turned with the mouse, with views, zoom, spot picking and a clean-livery switch (about +0.4 to +0.7 session) | Yes | **Yes** |
+| 11 | Track marks and markers added to the circuit asset list (racing line, tyre marks, braking-zone paint, pit-lane and grid markings, sector and start and finish boards; about +0.2 to +0.3 session) | Yes | **Yes** |
+| 12 | A better car than the block: the car body built in code from the views on the car sheet (shaped surfaces in the parts kit, with the livery texture and decal spots); matches the sheet in shape, not an exact copy of the picture; about +0.7 to +1.2 session on top of item 10, timing after the style sheet unless you say sooner | Yes | **Yes**, timing as your default (after the style sheet) |
+
+## 6p. The owner's 7 Dec 02:04 requests: rounds 12 and 13 (batches 19 and 20, open)
+
+Besides the batch 15, 16 and 18 answers above, the message asked for four things. **(1) Our own UI from 13 F1 Manager screenshots, with a colour scheme that follows the team's main colour:** read and recorded in doc 23 section 14 (no screenshots are saved in the repo); the colour rule replaces the earlier "team colour in the top bar and badges only", with a contrast clamp (about +0.2 to +0.3 session). **(2) Live racing, "very important":** doc 24 (wheel-to-wheel combat, overtaking, and incidents that do not stop the field in a line), with batch 19 below. **(3) Livery presets and extensive livery customisation, with import that maps onto the 3D car:** doc 25, with batch 20 below. **(4)** The livery files arrived as a RAR that I cannot open here; they need to be re-sent as a ZIP or loose images (doc 25 section 9).
+
+**Batch 19: round 12, live racing (doc 24 section 20).** A plain "yes" takes every recommendation. Net about +3.5 to +5.5 sessions.
+
+| # | Decision | Recommended | Answer |
+|---|---|---|---|
+| 1 | Every car has a position across the track and occupies width; speed profiles on a family of seven lines | Yes | Open |
+| 2 | The queue rule: a car is constrained only by what is in its own corridor; a hazard is an obstacle with a passing speed, not a slow car; a watchdog and a forced-incident test suite enforce it | Yes | Open |
+| 3 | Overtaking emerges from pace, room and rules; the 1 s threshold and time losses are calibration targets only; zone difficulty weights a choice and never gates it | Yes | Open |
+| 4 | Defending follows the real rules (one move, none under braking, racing room); the AI breaks them rarely and the steward sees it | Yes | Open |
+| 5 | Contact and spins come from the same model and play out as short deterministic clips with damage on named parts; no physics engine | Yes | Open |
+| 6 | Yellow zones, marshals and recovery with timers, and the escalation to VSC, safety car or red flag from doc 17 | Yes | Open |
+| 7 | Blue flags and lapped cars yield and are let by anywhere, not at pre-set spots | Yes | Open |
+| 8 | A stance per car (Attack, Balanced, Defend) as a quick lever with a tyre and energy cost, on top of doc 17's orders | Yes | Open |
+| 9 | Battle chips on the timing tower and pit-wall voices that explain fights | Yes | Open |
+| 10 | Cameras: a director with trackside, chase, wheel-to-wheel, pit and incident shots from slice 3 (not slice 7); the player can override; cockpit and front wing stay in slice 7 | Yes | Open |
+| 11 | Automatic incident replays (about 8 s from stored snapshots), skippable | Yes | Open |
+| 12 | A throwaway racing lab (2D, 20 cars, a crash button, the queue detector) as the first step of slice 3, built only on your "go" | Yes | Open |
+| 13 | Scope: about +3.5 to +5.5 sessions net, with the data additions in doc 24 section 17 | Yes | Open |
+
+**Batch 20: round 13, the livery system (doc 25 section 12).** Net about +1.8 to +3.0 sessions.
+
+| # | Decision | Recommended | Answer |
+|---|---|---|---|
+| 1 | A livery is a recipe (preset, three colours, finish, zone paint, up to 24 layers, number) baked to one atlas per car; pack art is another source | Yes | Open |
+| 2 | About 16 launch presets in code with generic names, plus "randomise within a style" and "match a sponsor's colours" | Yes | Open |
+| 3 | Route A: export a UV template from the code-built car and import the painted result (exact) | Yes | Open |
+| 4 | Route B: a blueprint pack of up to five flat views, projected onto the car with an alignment step and baked (approximate) | Yes | Open |
+| 5 | Route C: share liveries as small recipe files; image packs follow doc 18's pack rules | Yes | Open |
+| 6 | Your liveries are the season 1 defaults, baked by a build tool with a hand-tuned alignment per team; later seasons are generated variations unless you supply more | Yes | Open |
+| 7 | Sponsor decals stay on top in the 23 spots by default; baked is the opt-in | Yes | Open |
+| 8 | Helmets, overalls and pit-crew kit use the same engine, after the car | Yes | Open |
+| 9 | Livery changes are free, cosmetic and any time; sponsors react only through doc 15's clauses | Yes | Open |
+| 10 | **If the uploads are AI images:** (a) ship them as they are, (b) ship code recipes that match them, with the uploads as the brief, or (c) an artist repaints them. Your call | Your choice (my default: b for the shipped game) | Open |
+| 11 | Scope: about +1.8 to +3.0 sessions net, after the code-built car body | Yes | Open |
+| 12 | Re-send the liveries as a ZIP or loose images with the team code and the views in each | Needed | Open |
 
 ## 7. Design rounds, then the freeze
 
@@ -346,9 +385,11 @@ The owner replied to "can we start coding now?" with "wait we haven't figured ou
 | 6 | 18 Experience and business (**draft v1.2, 5 Dec; no open questions**: `18-experience-and-business-design.md`) | Onboarding and the guided first season, challenge and timing assists, information design and UI language, accessibility, saves and cloud saves, extensive modding (data, assets, UI as data), platforms and performance budget, a $20 price, distribution and demo, name, licence, data licence, age rating |
 | 7 | 19 Management prototype (**draft v1.1, 5 Dec; no open questions**: `19-management-prototype-design.md`) | A thin playable test of the between-race loop before slice 2: slots, inbox with bands, delegation, four meetings, the debrief, the board; the weekend time budget; a sacking with a way back |
 | 8 | 20 Visual world (**draft v1.1, 5 Dec; no open questions**: `20-visual-world-design.md`) | Living circuits (biome and signature sets, a life layer, light and weather), team campuses with facility tiers and construction, room backdrops, and a face generator with a heritage-mix model, fixed starting faces and new faces for new people |
-| 9 | 21 Team identities (**draft v1, 6 Dec; batch 15 open**: `21-team-identities-design.md`) | Names, codes, three colours, histories and car-shape signatures for the ten set teams and four bench identities; colour checks under colour-vision simulation; the livery prompts for the concept car sheet; team logos and 227 sponsors folded into one prompt per team, with files to attach |
-| 10 | 22 Pit-crew training and the calendar (**draft v1, 6 Dec; batch 16 open**: `22-pit-crew-and-calendar-design.md`) | The crew model (speed, consistency, fitness, sync, fatigue, rotation), training sessions and their trade-off, the player's two-layer calendar with agendas, requests, availability and location, and which parts become code first |
-| 11 | 23 UI and screens (**draft v1, 6 Dec; batch 18 open**: `23-ui-and-screens-design.md`) | What F1 Manager and Motorsport Manager do (from text reviews, no screenshots), ten principles, the shell (top bar, twelve-item rail, card grid, evidence drawer, Ctrl+K palette), the card anatomy, the hat desk template, the screen inventory, 17 wireframe screens in a Design canvas with real sim numbers, the race screen, three visual directions to judge after the wireframes, accessibility hooks and UI as data |
+| 9 | 21 Team identities (**draft v1, 6 Dec; batch 15 answered 7 Dec**: `21-team-identities-design.md`) | Names, codes, three colours, histories and car-shape signatures for the ten set teams and four bench identities; colour checks under colour-vision simulation; the livery prompts for the concept car sheet; team logos and 227 sponsors folded into one prompt per team, with files to attach |
+| 10 | 22 Pit-crew training and the calendar (**draft v1, 6 Dec; batch 16 answered 7 Dec**: `22-pit-crew-and-calendar-design.md`) | The crew model (speed, consistency, fitness, sync, fatigue, rotation), training sessions and their trade-off, the player's two-layer calendar with agendas, requests, availability and location, and which parts become code first |
+| 11 | 23 UI and screens (**draft v1, 6 Dec, with section 14 added 7 Dec; batch 18 answered 7 Dec**: `23-ui-and-screens-design.md`) | What F1 Manager and Motorsport Manager do (from text reviews, no screenshots), ten principles, the shell (top bar, twelve-item rail, card grid, evidence drawer, Ctrl+K palette), the card anatomy, the hat desk template, the screen inventory, 17 wireframe screens in a Design canvas with real sim numbers, the race screen, three visual directions to judge after the wireframes, accessibility hooks and UI as data |
+| 12 | 24 Live racing (**draft v1, 7 Dec; batch 19 open**: `24-live-racing-design.md`) | A lateral track-width model with a line family, a three-layer driver brain, following by corridor, overtaking and defending under the real rules, contact and spins as deterministic clips, incidents with hazards, yellow zones, recovery and a queue watchdog so a crash cannot freeze the field, pit lane, start, restarts and blue flags, a camera director with replays, tests and a racing lab |
+| 13 | 25 Livery system (**draft v1, 7 Dec; batch 20 open**: `25-livery-system-design.md`) | Liveries as recipes baked to an atlas, sixteen presets, a layer editor, import by UV template or by flat views projected onto the code-built car, the owner's art as the season 1 defaults |
 
 Running alongside: the FIA extract (`06a`), a second pass at a time.
 
